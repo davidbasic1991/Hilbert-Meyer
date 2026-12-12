@@ -26,7 +26,8 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 |---|---|
 | 1: N1, N2, N3, N4 | fertig, siehe `etappe-1/` |
 | 1: Prüfbericht | deckt N1 bis N4 ab (Detailberichte n1a bis n4e); N3 wurde nach der Prüfung korrigiert |
-| 2 bis 4 | noch nicht begonnen |
+| 2: Synthese | Entwurf liegt in `etappe-2/Synthese.md` (unverändert übernommen, von Gemini erstellt), in Prüfung gegen N1 bis N4 |
+| 3 und 4 | noch nicht begonnen |
 
 ## Inhalt von `etappe-1/`
 
@@ -36,3 +37,7 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 - `N4-unterrichtsplanung.md`
 - `Pruefbericht-Etappe-1.md`: Gesamtprüfbericht (N1 bis N4; der Titel im Dokument nennt N3 nicht, der Inhalt schon)
 - `pruefberichte/`: Detailberichte pro Kapitelblock (n1a bis n4e)
+
+## Inhalt von `etappe-2/`
+
+- `Synthese.md`: Synthese der vier Notizen (Entwurf, in Prüfung)
