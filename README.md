@@ -28,7 +28,7 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 | 1: Prüfbericht | deckt N1 bis N4 ab (Detailberichte n1a bis n4e); N3 wurde nach der Prüfung korrigiert |
 | 2: Synthese | überarbeitete Fassung in `etappe-2/Synthese.md` (Entwurf von Gemini, gegen N1 bis N4 geprüft und korrigiert; die erste Fassung bleibt in der Git-Historie), wartet auf Freigabe |
 | 3: Praxis-Transfer | Unterrichtsleitfaden geprüft und überarbeitet (Etappe 3 zur Freigabe) |
-| 4: Gesamthandbuch | fertig zur Freigabe: `etappe-4/Gesamthandbuch.md` (Bauplan geprüft; Prüfbericht und Qualitätscheck in `etappe-4/`) |
+| 4: Gesamthandbuch | Gesamthandbuch freigegeben (Markdown), Word-Fassung in Arbeit: `etappe-4/Gesamthandbuch.md` (Bauplan geprüft; Prüfbericht und Qualitätscheck in `etappe-4/`) |
 
 ## Inhalt von `etappe-1/`
 
