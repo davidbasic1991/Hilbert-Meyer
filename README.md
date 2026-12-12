@@ -49,12 +49,10 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 
 ## Inhalt von `etappe-4/`
 
-- `Gesamthandbuch.md`: das Gesamthandbuch mit Praxisleitfaden (Teil 0 bis 6)
+- `Gesamthandbuch.md`: das Gesamthandbuch mit Praxisleitfaden (Teil 0 bis 6), Original
 - `Gesamthandbuch-Bauplan.md`: Bauplan (Gemini-Entwurf, unverändert)
 - `Pruefbericht-Bauplan.md`: Prüfung des Bauplans mit Korrekturen und Strukturänderungen
 - `Qualitaetscheck-Gesamthandbuch.md`: Entstehung, Prüfung und offene Punkte
-
-- `Gesamthandbuch.md`: Original (Markdown)
 - `Gesamthandbuch_Quellen-Meyer.md`: Markdown mit Quellenangaben nach Meyer
 - `Gesamthandbuch.docx`: Word-Fassung
 - `word-build/`: Skripte, mit denen die Word-Fassung gebaut wurde
