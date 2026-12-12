@@ -24,14 +24,15 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 
 | Etappe | Stand |
 |---|---|
-| 1: N1, N2, N4 | fertig und gegen die Quellen geprüft, siehe `etappe-1/` |
-| 1: N3 (Q3) | wird noch korrigiert, folgt |
+| 1: N1, N2, N3, N4 | fertig, siehe `etappe-1/` |
+| 1: Prüfbericht | deckt N1, N2 und N4 ab; N3 wurde nach der Prüfung korrigiert, die Detailberichte n3a bis n3i liegen bei |
 | 2 bis 4 | noch nicht begonnen |
 
 ## Inhalt von `etappe-1/`
 
 - `N1-was-ist-guter-unterricht.md`
 - `N2-unterrichtsmethoden-1.md`
+- `N3-unterrichtsmethoden-2.md`
 - `N4-unterrichtsplanung.md`
-- `Pruefbericht-Etappe-1.md`: Gesamtprüfbericht
-- `pruefberichte/`: Detailberichte pro Kapitelblock (n1a bis n4e; die Berichte zu N3 folgen mit N3)
+- `Pruefbericht-Etappe-1.md`: Gesamtprüfbericht (N1, N2, N4)
+- `pruefberichte/`: Detailberichte pro Kapitelblock (n1a bis n4e)
