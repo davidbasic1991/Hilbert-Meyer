@@ -26,7 +26,7 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 |---|---|
 | 1: N1, N2, N3, N4 | fertig, siehe `etappe-1/` |
 | 1: Prüfbericht | deckt N1 bis N4 ab (Detailberichte n1a bis n4e); N3 wurde nach der Prüfung korrigiert |
-| 2: Synthese | Entwurf liegt in `etappe-2/Synthese.md` (unverändert übernommen, von Gemini erstellt). Prüfbericht gegen N1 bis N4 liegt vor: noch nicht freigabereif, Korrekturen stehen aus (siehe Claude Doc «Prüfbericht Etappe 2: Synthese gegen N1–N4») |
+| 2: Synthese | überarbeitete Fassung in `etappe-2/Synthese.md` (Entwurf von Gemini, gegen N1 bis N4 geprüft und korrigiert; die erste Fassung bleibt in der Git-Historie), wartet auf Freigabe |
 | 3 und 4 | noch nicht begonnen |
 
 ## Inhalt von `etappe-1/`
