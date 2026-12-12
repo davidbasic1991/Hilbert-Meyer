@@ -25,7 +25,7 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 | Etappe | Stand |
 |---|---|
 | 1: N1, N2, N3, N4 | fertig, siehe `etappe-1/` |
-| 1: Prüfbericht | deckt N1, N2 und N4 ab; N3 wurde nach der Prüfung korrigiert, die Detailberichte n3a bis n3i liegen bei |
+| 1: Prüfbericht | deckt N1 bis N4 ab (Detailberichte n1a bis n4e); N3 wurde nach der Prüfung korrigiert |
 | 2 bis 4 | noch nicht begonnen |
 
 ## Inhalt von `etappe-1/`
@@ -34,5 +34,5 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 - `N2-unterrichtsmethoden-1.md`
 - `N3-unterrichtsmethoden-2.md`
 - `N4-unterrichtsplanung.md`
-- `Pruefbericht-Etappe-1.md`: Gesamtprüfbericht (N1, N2, N4)
+- `Pruefbericht-Etappe-1.md`: Gesamtprüfbericht (N1 bis N4; der Titel im Dokument nennt N3 nicht, der Inhalt schon)
 - `pruefberichte/`: Detailberichte pro Kapitelblock (n1a bis n4e)
