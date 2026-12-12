@@ -1,0 +1,37 @@
+# Hilbert Meyer: Gesamthandbuch mit Praxisleitfaden
+
+Aus drei Büchern von Hilbert Meyer und einem Dokument zur Unterrichtsvorbereitung entsteht in vier Etappen ein Gesamthandbuch mit Praxisleitfaden für Lehrpersonen.
+
+## Etappen
+
+1. **Einzel-Extraktion**: pro Quelle eine geprüfte Notiz (N1 bis N4)
+2. **Synthese**: die Notizen werden zusammengeführt
+3. **Praxis-Transfer**: Anwendung im Unterricht
+4. **Gesamthandbuch**
+
+## Quellen
+
+| Kürzel | Quelle | Notiz |
+|---|---|---|
+| Q1 | Hilbert Meyer: *Was ist guter Unterricht?* | N1 |
+| Q2 | Hilbert Meyer: *Unterrichtsmethoden I* | N2 |
+| Q3 | Hilbert Meyer: *Unterrichtsmethoden II* | N3 |
+| Q4 | Dokument zur Unterrichtsvorbereitung / Unterrichtsplanung (Meyer) | N4 |
+
+Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in diesem Repository.
+
+## Status
+
+| Etappe | Stand |
+|---|---|
+| 1: N1, N2, N4 | fertig und gegen die Quellen geprüft, siehe `etappe-1/` |
+| 1: N3 (Q3) | wird noch korrigiert, folgt |
+| 2 bis 4 | noch nicht begonnen |
+
+## Inhalt von `etappe-1/`
+
+- `N1-was-ist-guter-unterricht.md`
+- `N2-unterrichtsmethoden-1.md`
+- `N4-unterrichtsplanung.md`
+- `Pruefbericht-Etappe-1.md`: Gesamtprüfbericht
+- `pruefberichte/`: Detailberichte pro Kapitelblock (n1a bis n4e; die Berichte zu N3 folgen mit N3)
