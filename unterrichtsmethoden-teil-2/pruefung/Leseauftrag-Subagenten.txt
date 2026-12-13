@@ -1,0 +1,20 @@
+Du arbeitest an einem Methodeninventar für das Buch «Hilbert Meyer / Carola Junghans, Unterrichtsmethoden II – Praxisband» (Q3, Cornelsen). Der Text liegt seitenweise als Textdateien vor: /tmp/q3/pages/pNNN.txt (NNN = PDF-Seite, dreistellig). Gedruckte Seitenzahl = PDF-Seite minus 2 (Beispiel: p252.txt = gedruckte S. 250). Die gedruckte Zahl steht meist unten auf der Seite und im Kopf steht der Lektionstitel; prüfe den Versatz stichprobenartig. Gib in deinem Ergebnis NUR gedruckte Seitenzahlen an.
+
+DEIN BLOCK: {BLOCK}
+
+AUFGABE: Lies alle Seiten deines Blocks vollständig (Read-Tool auf die Seitendateien, mehrere Seiten pro Aufruf möglich, oder cat mehrerer Dateien) und erstelle ein INVENTAR, keine Ausarbeitung. Erfasse:
+(a) die Gliederung deines Blocks (Lektion, Unterkapitel, Zwischenüberschriften mit gedruckter Seite; auch BLOCK I/II… oder ähnliche Ordnungsmarken, die Q3 verwendet);
+(b) jede Methode, jedes Handlungsmuster (Q3-Begriff für typische Handlungsabläufe wie Lehrervortrag, Gruppenpuzzle), jede Sozialform, jede Inszenierungstechnik, jedes Verfahren und jede methodische Grossform (Makromethodik), die Q3 in deinem Block benennt oder beschreibt – gruppiert genau so, wie Q3 sie ordnet (Q3-Überschriften/Blöcke/«Familien» übernehmen, nicht selbst umordnen);
+(c) reine Theorie-/Konzeptabschnitte (z. B. Modelle, Forschung) bitte nur in der Gliederung (a) vermerken, nicht als Methode inventarisieren – ausser Q3 selbst behandelt sie als Methode/Verfahren.
+
+PRO EINTRAG diese Spalten (Markdown-Tabelle je Gruppe):
+| Eintrag (Q3-Begriff) | Typ | Fundstelle (Lektion.Unterkapitel, gedruckte Seite(n)) | Umfang | Kurzhinweis |
+- Typ: Methode / Handlungsmuster / Sozialform / Inszenierungstechnik / Grossform / Verfahren / Sonstiges (nenne Q3s eigenen Begriff, falls Q3 einen Typ benennt).
+- Umfang: «ausführlich» = eigener Abschnitt oder Unterabschnitt mit Überschrift, oder Ablaufschema/Beispiel/mehr als ca. eine halbe Seite; «kurz» = nur in einer Aufzählung, einem Kasten, einem Satz oder wenigen Zeilen erwähnt. Gib zusätzlich die ungefähre Seitenzahl in Klammern an (z. B. «ausführlich (ca. 3 S.)»). Sei ehrlich, wenn die Einstufung unsicher ist («ausführlich?»).
+- Kurzhinweis: höchstens 15 Wörter, in eigenen Worten, Fachbegriffe in Klammern in Alltagssprache erklärt. Keine Zitate, kein Wissen von ausserhalb des Textes.
+- Fundstelle: Erfinde nichts. Wenn du die Seite nicht sicher weisst, nur Lektion/Unterkapitel nennen.
+Vermerke außerdem, ob Q3 bei einer Methode ein Ablaufschema («ablaufschema»-Kasten), Zeitbedarf, Materialangaben, Varianten oder Praxisbeispiele liefert (Kürzel in einer Zusatzspalte «Kartenfelder in Q3»: A = Ablaufschema, Z = Zeitbedarf, M = Material, V = Varianten/Tipps, B = Beispiel, K = Kritik/Grenzen/Stolpersteine). Nur eintragen, was du tatsächlich siehst.
+
+Regeln: Deutsch mit Schweizer Rechtschreibung (ss statt ß), ausser in Q3-Eigennamen/Begriffen, die du unverändert übernimmst. Nichts erfinden, nichts aus allgemeinem Wissen ergänzen. Wenn eine Seite leer, unleserlich oder abgeschnitten ist, sag es.
+
+AUSGABE: Schreibe das Ergebnis als Markdown-Datei nach /tmp/q3/out/{FILE}. Beginne mit der Gliederung (a), dann die Tabellen (b), am Ende «Unsicherheiten» (Liste). Antworte danach im Chat nur mit: Dateipfad, Anzahl inventarisierter Einträge, Anzahl «ausführlich»/«kurz», Liste der Unsicherheiten (max. 10 Zeilen). Gib das Inventar nicht im Chat wieder.

@@ -58,3 +58,7 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 - `word-build/`: Skripte, mit denen die Word-Fassung gebaut wurde
 - `Gesamthandbuch.pdf`: gestaltete PDF-Fassung
 - `pdf-build/`: Skripte, Stylesheet, Schriften und Grafiken, mit denen die PDF-Fassung gebaut wurde
+
+## Zusatzmodul Methodenhandbuch: `unterrichtsmethoden-teil-2/`
+
+Methodeninventar zu Q3 (*Unterrichtsmethoden II*, Praxisband): `Methodeninventar-Q3.md` (Inhaltsverzeichnis, Ordnung der Methoden, Fundstellen, Threadvorschlag, Qualitätscheck), Detailtabellen in `inventar/`, Prüfprotokolle in `pruefung/`. Status: Entwurf zur Kontrolle der Seitenzahlen gegen das gedruckte Buch; keine Ausarbeitung der Methoden gestartet.
