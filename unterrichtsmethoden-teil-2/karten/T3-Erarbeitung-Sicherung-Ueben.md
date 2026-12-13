@@ -1,10 +1,10 @@
 # Methodenkarten T3: Erarbeitung, Ergebnissicherung, Üben
 
-Quelle: Hilbert Meyer / Junghans, *Unterrichtsmethoden II*, Lektion 8 «Einstieg, Erarbeitung, Ergebnissicherung», Abschnitte 8.3 bis 8.6, S. 262–288. Alle Karten beschreiben nur, was in diesem Buch steht. Wo das Buch zu einem Feld nichts sagt, steht «in Q3 nicht angegeben». Ableitungen, die nicht wörtlich im Buch stehen, sind mit «sinngemäss» gekennzeichnet.
+Quelle: Hilbert Meyer / Junghans, *Unterrichtsmethoden II*, Lektion 8 «Einstieg, Erarbeitung, Ergebnissicherung», Abschnitte 8.3 bis 8.6, S. 262–288. Alle Karten beschreiben nur, was in diesem Buch steht. Felder, zu denen das Buch nichts sagt, fehlen. Ableitungen, die nicht wörtlich im Buch stehen, sind mit «sinngemäss» gekennzeichnet.
 
 ## Überblick
 
-**Acht ausführliche Methodenkarten** (festes Zwölf-Felder-Muster):
+**Acht ausführliche Methodenkarten:**
 
 | Phase | Methode | Fundstelle |
 |---|---|---|
@@ -29,65 +29,62 @@ Quelle: Hilbert Meyer / Junghans, *Unterrichtsmethoden II*, Lektion 8 «Einstieg
 
 #### Mindmapping (Mindmap)
 
-**1. Name (und andere Bezeichnungen):** Mindmapping; Mindmap. Das Buch nennt Mindmaps «selbst hergestellte Gedankenlandkarten» (S. 264). Weitere Bezeichnungen: in Q3 nicht angegeben.
+**Auch genannt:** Mindmap. Das Buch nennt Mindmaps «selbst hergestellte Gedankenlandkarten» (S. 264).
 
-**2. Kurz erklärt:** Eine Mindmap ist eine Karte, die man selbst auf ein Blatt zeichnet. In der Mitte steht das Thema, von dort gehen Äste mit Unterpunkten nach aussen, ähnlich wie die Äste eines Baums. So sieht man auf einen Blick, wie die Teile eines Themas zusammenhängen. Die Mindmap folgt einem einfachen, strikt vorgegebenen Schema, das die meisten Schülerinnen und Schüler schon aus der Sekundarstufe I oder der Grundschule kennen (S. 264).
+**Kurz erklärt:** Eine Mindmap ist eine Karte, die man selbst auf ein Blatt zeichnet. In der Mitte steht das Thema, von dort gehen Äste mit Unterpunkten nach aussen, ähnlich wie die Äste eines Baums. So sieht man auf einen Blick, wie die Teile eines Themas zusammenhängen. Die Mindmap folgt einem einfachen, strikt vorgegebenen Schema, das die meisten Schülerinnen und Schüler schon aus der Sekundarstufe I oder der Grundschule kennen (S. 264).
 
-**3. Wofür geeignet:** Mit Mindmaps können Schülerinnen und Schüler laut Buch komplexe Fachzusammenhänge durchdringen, verdichten und für sich verständlich machen (der Satz steht beim Conceptmapping und gilt dort ausdrücklich «wie das Mindmapping», S. 265). Eine Mindmap kann zudem als Stütze für einen mündlichen Vortrag dienen (S. 265, Verweis auf S. 116) und gehört als fertiges Produkt ins persönliche Portfolio (Sammelmappe der eigenen Lernergebnisse) (S. 265). Weitere Ziele oder Kompetenzen: in Q3 nicht angegeben.
+**Wofür geeignet:** Mit Mindmaps können Schülerinnen und Schüler laut Buch komplexe Fachzusammenhänge durchdringen, verdichten und für sich verständlich machen (der Satz steht beim Conceptmapping und gilt dort ausdrücklich «wie das Mindmapping», S. 265). Eine Mindmap kann zudem als Stütze für einen mündlichen Vortrag dienen (S. 265, Verweis auf S. 116) und gehört als fertiges Produkt ins persönliche Portfolio (Sammelmappe der eigenen Lernergebnisse) (S. 265).
 
-**4. Einsatz:** Das Buch nennt die Erarbeitungsphase als Haupteinsatz. Die Mindmap kann aber auch im Einstieg oder bei der Ergebnissicherung genutzt werden (S. 265). Sozialform: Einzelarbeit oder Tandem bei der Herstellung; Präsentation im Plenum bei der Ergebnissicherung (S. 265). Für den Einstieg eignet sie sich nur, wenn ausreichende Vorkenntnisse vorhanden sind (S. 265).
+**Einsatz:** Das Buch nennt die Erarbeitungsphase als Haupteinsatz. Die Mindmap kann aber auch im Einstieg oder bei der Ergebnissicherung genutzt werden (S. 265). Sozialform: Einzelarbeit oder Tandem bei der Herstellung; Präsentation im Plenum bei der Ergebnissicherung (S. 265). Für den Einstieg eignet sie sich nur, wenn ausreichende Vorkenntnisse vorhanden sind (S. 265).
 
-**5. Ablauf Schritt für Schritt** (Ablaufschema «Mindmap», S. 264):
+**Ablauf Schritt für Schritt** (Ablaufschema «Mindmap», S. 264):
 1. Das Thema wird in den Mittelkreis des Blattes geschrieben; meist gibt die Lehrperson es vor.
 2. Vier, fünf oder höchstens sechs Unterpunkte werden als «Hauptäste» notiert, im Uhrzeigersinn und beginnend bei 13 Uhr.
 3. Die Hauptäste werden bei Bedarf mit Unterpunkten («Nebenäste» oder «Zweige») weiter ausgebaut.
 
 Hinweis des Buchs: Man kann vorgeben, welche Äste auftauchen sollen, oder den Zuschnitt ganz freigeben. Mindmaps lassen sich auch digital herstellen (S. 264).
 
-**6. Rollen:**
-- Lehrperson: Gibt in der Regel das Thema im Mittelkreis vor. Entscheidet, ob und welche Hauptäste vorgegeben werden. Ob sie während der Herstellung begleitet, ist in Q3 nicht angegeben.
+**Rollen:**
+- Lehrperson: Gibt in der Regel das Thema im Mittelkreis vor. Entscheidet, ob und welche Hauptäste vorgegeben werden.
 - Schülerinnen und Schüler: Zeichnen die Mindmap nach dem Schema, in Einzelarbeit oder im Tandem. Ergänzen die Äste und Zweige mit eigenen Unterpunkten. Präsentieren das Ergebnis im Plenum, wenn dies vorgesehen ist (S. 265).
 
-**7. Rahmen:**
-- Zeitbedarf: in Q3 nicht angegeben.
-- Material: Ein Blatt. Die Mindmap kann von Hand oder digital hergestellt werden (S. 264). Das Buch nennt keine weiteren Materialien.
-- Raum: in Q3 nicht angegeben.
+**Rahmen:**
+- Material: Ein Blatt. Die Mindmap kann von Hand oder digital hergestellt werden (S. 264).
 - Gruppengrösse: Einzelarbeit oder Tandem (zwei Personen); Plenum für die Präsentation (S. 265).
 
-**8. Gelingensbedingungen:**
+**Gelingensbedingungen:**
 - Das Schema einhalten: Thema im Mittelkreis, vier bis höchstens sechs Hauptäste, Uhrzeigersinn ab 13 Uhr (S. 264).
 - Die Einsatzphase zum Arbeitsstand der Klasse wählen: Im Einstieg nur bei ausreichenden Vorkenntnissen. Bei wenigen oder breit gestreuten Vorkenntnissen wird die Mindmap in der Erarbeitungsphase in Einzelarbeit oder im Tandem (Zweiergruppe) hergestellt und danach im Plenum präsentiert (S. 265).
 - Bewusst entscheiden, ob Äste vorgegeben werden oder der Zuschnitt frei bleibt (S. 264).
 - Die fertigen Mindmaps in das individuelle Portfolio aufnehmen (S. 265).
 
-**9. Stolpersteine:**
+**Stolpersteine:**
 - Mindmap im Einstieg bei wenigen oder breit gestreuten Vorkenntnissen: Das Buch hält den Einstieg dann für ungeeignet. Besser ist es, die Mindmap in der Erarbeitungsphase herstellen zu lassen (Einzelarbeit oder Tandem) und im Plenum zu präsentieren (S. 265).
-- Weitere typische Fehler: in Q3 nicht angegeben.
 
-**10. Varianten und Kombinationsmöglichkeiten:**
+**Varianten und Kombinationsmöglichkeiten:**
 - Handgezeichnet oder digital (S. 264).
 - Äste vorgegeben oder Zuschnitt frei (S. 264).
 - Einsatz im Einstieg (bei ausreichenden Vorkenntnissen), in der Erarbeitung (Einzelarbeit oder Tandem) oder in der Ergebnissicherung (Präsentation im Plenum) (S. 265).
 - Mindmap als Stütze für einen mündlichen Vortrag (S. 265, Verweis auf S. 116).
 - Verwandtes Handlungsmuster: Conceptmapping, das das Buch gleich anschliessend als eigene Methode darstellt (S. 265–266).
 
-**11. Beispiel aus dem Buch:** Hilbert Meyer zeigt eine handgezeichnete Mindmap, die er für Oldenburger Lehramtsstudierende angefertigt hat (S. 264). Im Mittelkreis steht «eine Mindmap zum Thema „Direkte Instruktion“». Von dort gehen Hauptäste ab, beschriftet unter anderem mit «Definition», «typische Handlungsmuster» (Unterpunkte u. a. Text- und Tafelarbeit, gelenkte Unterrichtsgespräche, Lehrervortrag und Schülerreferat), «Funktionen im Unterricht», «Prozess», «Möglichkeiten zur Verbesserung», «Forschungsergebnisse» und «Kritik». Die Handschrift ist teilweise schwer lesbar, deshalb sind die weiteren Unterpunkte hier nicht wiedergegeben. Beim Zählen auf dem Bild ergeben sich etwa sieben Hauptäste, das Schema nennt vier bis höchstens sechs (S. 264).
+**Beispiel aus dem Buch:** Hilbert Meyer zeigt eine handgezeichnete Mindmap, die er für Oldenburger Lehramtsstudierende angefertigt hat (S. 264). Im Mittelkreis steht «eine Mindmap zum Thema „Direkte Instruktion“». Von dort gehen Hauptäste ab, beschriftet unter anderem mit «Definition», «typische Handlungsmuster» (Unterpunkte u. a. Text- und Tafelarbeit, gelenkte Unterrichtsgespräche, Lehrervortrag und Schülerreferat), «Funktionen im Unterricht», «Prozess», «Möglichkeiten zur Verbesserung», «Forschungsergebnisse» und «Kritik». Die Handschrift ist teilweise schwer lesbar, deshalb sind die weiteren Unterpunkte hier nicht wiedergegeben. Beim Zählen auf dem Bild ergeben sich etwa sieben Hauptäste, das Schema nennt vier bis höchstens sechs (S. 264).
 
-**12. Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.3.2, S. 264–265 (Ablaufschema S. 264; Methodenreflexion S. 265; Abbildung S. 264).
+**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.3.2, S. 264–265 (Ablaufschema S. 264; Methodenreflexion S. 265; Abbildung S. 264).
 
 ---
 
 #### Conceptmapping (Beispiel Sek. II «Klimawandel»)
 
-**1. Name (und andere Bezeichnungen):** Conceptmapping; das Ergebnis heisst «Conceptmap» (S. 265). Weitere Bezeichnungen: in Q3 nicht angegeben.
+**Auch genannt:** Das Ergebnis heisst «Conceptmap» (S. 265).
 
-**2. Kurz erklärt:** Die Lernenden zeichnen oder legen eine Art Begriffslandkarte: Zentrale Begriffe eines Themas werden als Knoten angeordnet und mit Pfeilen, Über- und Unterordnungen oder Einkreisungen miteinander verbunden. So wird sichtbar, wie die Begriffe zusammenhängen. Das Buch betont, dass Menschen nicht linear, sondern vernetzt und lieber in Bildern denken (S. 265).
+**Kurz erklärt:** Die Lernenden zeichnen oder legen eine Art Begriffslandkarte: Zentrale Begriffe eines Themas werden als Knoten angeordnet und mit Pfeilen, Über- und Unterordnungen oder Einkreisungen miteinander verbunden. So wird sichtbar, wie die Begriffe zusammenhängen. Das Buch betont, dass Menschen nicht linear, sondern vernetzt und lieber in Bildern denken (S. 265).
 
-**3. Wofür geeignet:** Laut Buch dient die Methode dazu, komplexe Fachzusammenhänge zu durchdringen, zu komprimieren und für sich verständlich zu machen (S. 265). Die Lernenden machen eigene begriffliche Vorstellungen (concepts) sichtbar und können Ursache-Wirkungs-Zusammenhänge ausdrücken (S. 265–266). Sie eignet sich ausserdem, um einen Gedankenaustausch über einen Text anzustossen (S. 265). Beim Einsatz im Einstieg kann ein Vorher-Nachher-Vergleich zeigen, welche Verschiebungen es in der persönlichen Conceptmap aufgrund des Unterrichts gegeben hat (S. 266).
+**Wofür geeignet:** Laut Buch dient die Methode dazu, komplexe Fachzusammenhänge zu durchdringen, zu komprimieren und für sich verständlich zu machen (S. 265). Die Lernenden machen eigene begriffliche Vorstellungen (concepts) sichtbar und können Ursache-Wirkungs-Zusammenhänge ausdrücken (S. 265–266). Sie eignet sich ausserdem, um einen Gedankenaustausch über einen Text anzustossen (S. 265). Beim Einsatz im Einstieg kann ein Vorher-Nachher-Vergleich zeigen, welche Verschiebungen es in der persönlichen Conceptmap aufgrund des Unterrichts gegeben hat (S. 266).
 
-**4. Einsatz:** Das Buch stellt die Methode unter den Erarbeitungsmethoden vor (Abschnitt 8.3.2, S. 265–266). Sie folgt dem Schema Think-Pair-Share (Denken, Austauschen, Vorstellen: zuerst Einzelarbeit, dann Tandem, dann Plenum) (S. 265–266). Als Einstiegsmethode ist sie ebenfalls geeignet, wenn die Schülerinnen und Schüler schon mehr oder weniger differenzierte Vorkenntnisse haben (S. 266). Sozialform: Einzelarbeit, Tandem (Zweiergruppe), Plenum.
+**Einsatz:** Das Buch stellt die Methode unter den Erarbeitungsmethoden vor (Abschnitt 8.3.2, S. 265–266). Sie folgt dem Schema Think-Pair-Share (Denken, Austauschen, Vorstellen: zuerst Einzelarbeit, dann Tandem, dann Plenum) (S. 265–266). Als Einstiegsmethode ist sie ebenfalls geeignet, wenn die Schülerinnen und Schüler schon mehr oder weniger differenzierte Vorkenntnisse haben (S. 266). Sozialform: Einzelarbeit, Tandem (Zweiergruppe), Plenum.
 
-**5. Ablauf Schritt für Schritt** (Ablaufschema «Conceptmapping», S. 266):
+**Ablauf Schritt für Schritt** (Ablaufschema «Conceptmapping», S. 266):
 1. Vorbereitung: Jede Schülerin und jeder Schüler erhält eine vorbereitete Liste mit den Schlüsselbegriffen der neuen Unterrichtseinheit, ungeordnet in kleinen Kästchen. Dazu gibt es eine Schere, einen Bogen Papier zum Hin- und Herschieben und Klebstoff.
 2. Die Lernenden suchen sich zwei oder drei für sie zentrale concepts (Begriffe) zum Thema heraus (im Beispiel «Klimawandel») und platzieren sie auf dem Arbeitsblatt.
 3. Sie ordnen die anderen Begriffe den zentralen concepts zu und schieben die Zettel hin und her, bis sie zufrieden sind.
@@ -96,47 +93,43 @@ Hinweis des Buchs: Man kann vorgeben, welche Äste auftauchen sollen, oder den Z
 6. Nach 20 Minuten werden die Conceptmaps der Tandempartnerin oder dem Tandempartner vorgestellt und kritisch kommentiert; gegebenenfalls wird noch etwas verändert.
 7. Danach werden alle Conceptmaps im Plenum präsentiert und diskutiert. Das entspricht dem Think-Pair-Share-Schema auf S. 324 (Verweis des Buchs).
 
-**6. Rollen:**
-- Lehrperson: Sie erteilt den Arbeitsauftrag; die vorbereitete Liste mit den Schlüsselbegriffen und das Material stellt sie sinngemäss bereit (S. 266). Weitere Aufgaben der Lehrperson: in Q3 nicht angegeben.
+**Rollen:**
+- Lehrperson: Sie erteilt den Arbeitsauftrag; die vorbereitete Liste mit den Schlüsselbegriffen und das Material stellt sie sinngemäss bereit (S. 266).
 - Schülerinnen und Schüler: wählen die zentralen concepts, ordnen Begriffe zu, stellen Beziehungen her und bringen ihr Verständnis der Ursache-Wirkungs-Zusammenhänge zum Ausdruck. Sie stellen ihre Map im Tandem vor, kommentieren kritisch und präsentieren und diskutieren im Plenum (S. 266).
 
-**7. Rahmen:**
-- Zeitbedarf: 20 Minuten bis zur Tandem-Vorstellung (S. 266). Die Dauer der Einzelarbeit allein und die Zeit für das Plenum: in Q3 nicht angegeben.
+**Rahmen:**
+- Zeitbedarf: 20 Minuten bis zur Tandem-Vorstellung (S. 266).
 - Material: vorbereitete Liste mit Schlüsselbegriffen in kleinen Kästchen, Schere, ein Bogen Papier, Klebstoff (S. 266). Das Buch hält Conceptmapping für «sehr gut digital» durchführbar (S. 266).
-- Raum: in Q3 nicht angegeben.
 - Gruppengrösse: Einzelarbeit, dann Tandem (zwei Personen), dann Plenum (S. 266).
 
-**8. Gelingensbedingungen:**
+**Gelingensbedingungen:**
 - Die Lernenden visualisieren zuerst ihre eigenen Vorstellungen (concepts) und gehen erst danach in den Austausch (S. 265).
 - Sie stellen die Beziehungen zwischen den Begriffen selbst her; eigene Begriffe zu ergänzen oder Begriffe wegzulassen ist ausdrücklich erlaubt (S. 266).
 - Die Methode ist laut Buch gut erforscht, ihre hohe Lernwirksamkeit sei nachgewiesen (S. 265). Fussnote 22 nennt bei Hattie & Zierer (2020, S. 170) eine Effektstärke von d = 0,61 (Effektstärke = Mass dafür, wie stark eine Massnahme das Lernen fördert).
-- Weitere Gelingensbedingungen: in Q3 nicht angegeben.
 
-**9. Stolpersteine:** in Q3 nicht angegeben.
-
-**10. Varianten und Kombinationsmöglichkeiten:**
+**Varianten und Kombinationsmöglichkeiten:**
 - Digital durchführbar (S. 266).
 - Einsatz im Einstieg, wenn Vorkenntnisse vorhanden sind. Dann ist ein Vorher-Nachher-Vergleich möglich, der zeigt, welche Verschiebungen es in der persönlichen Conceptmap aufgrund des Unterrichts gegeben hat (S. 266).
 - Kombination mit Think-Pair-Share (S. 265–266).
 - Verwandte Methoden: Mindmapping (S. 264–265) und Placemat (S. 266–267). Das Vier-Ecken-Gespräch (S. 280) nutzt das Conceptmapping-Muster, um Schlüsselbegriffe in Beziehung zu setzen.
 
-**11. Beispiel aus dem Buch:** Sekundarstufe II: Die Klasse soll einen komplexen Sachtext zum Klimawandel durchdringen, um danach in einen Gedankenaustausch über den Text zu treten. Nach dem Schema Think-Pair-Share visualisieren die Schülerinnen und Schüler zuerst ihre eigenen concepts (begrifflichen Vorstellungen) in einer Grafik mit zentralen, einander zugeordneten Begriffen (S. 265). Die Beispielabbildung (nach Brumsack 2014, S. 93) beginnt oben mit «Verbrennung von Kohle, Öl und Erdgas» und «Freisetzung von CO2». Von dort gehen Pfeile zu den Kästen «Ozean» (mit «Versauerung», «Auflösung von Kalkschalen», «Absterben von Korallenriffen») und «Atmosphäre» (mit «Treibhauseffekt» und «Zunahme von Stürmen und Starkregenereignissen»). Der Treibhauseffekt führt zum hervorgehobenen Kasten «Erwärmung». Von dort gehen Verbindungen zu «Gletscherschmelze» (weiter zu «Meeresspiegelanstieg» und «Überflutung von Küstenregionen») und zu «Auftauen von Permafrostböden» (weiter zu «Freisetzung von CH4 (Methan)») (S. 265, Abbildung). Einzelne Pfeilrichtungen sind auf dem Bild schwer eindeutig zu lesen.
+**Beispiel aus dem Buch:** Sekundarstufe II: Die Klasse soll einen komplexen Sachtext zum Klimawandel durchdringen, um danach in einen Gedankenaustausch über den Text zu treten. Nach dem Schema Think-Pair-Share visualisieren die Schülerinnen und Schüler zuerst ihre eigenen concepts (begrifflichen Vorstellungen) in einer Grafik mit zentralen, einander zugeordneten Begriffen (S. 265). Die Beispielabbildung (nach Brumsack 2014, S. 93) beginnt oben mit «Verbrennung von Kohle, Öl und Erdgas» und «Freisetzung von CO2». Von dort gehen Pfeile zu den Kästen «Ozean» (mit «Versauerung», «Auflösung von Kalkschalen», «Absterben von Korallenriffen») und «Atmosphäre» (mit «Treibhauseffekt» und «Zunahme von Stürmen und Starkregenereignissen»). Der Treibhauseffekt führt zum hervorgehobenen Kasten «Erwärmung». Von dort gehen Verbindungen zu «Gletscherschmelze» (weiter zu «Meeresspiegelanstieg» und «Überflutung von Küstenregionen») und zu «Auftauen von Permafrostböden» (weiter zu «Freisetzung von CH4 (Methan)») (S. 265, Abbildung). Einzelne Pfeilrichtungen sind auf dem Bild schwer eindeutig zu lesen.
 
-**12. Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.3.2, S. 265–266 (Beispielkasten S. 265, Abbildung S. 265, Ablaufschema-Kasten S. 266).
+**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.3.2, S. 265–266 (Beispielkasten S. 265, Abbildung S. 265, Ablaufschema-Kasten S. 266).
 
 ---
 
 #### Placemat
 
-**1. Name (und andere Bezeichnungen):** Placemat. Das Buch nennt es ein «weiteres kooperatives Handlungsmuster» (S. 266). Weitere Bezeichnungen: in Q3 nicht angegeben.
+**Auch genannt:** Das Buch nennt es ein «weiteres kooperatives Handlungsmuster» (S. 266).
 
-**2. Kurz erklärt:** Vierergruppen arbeiten an einem grossen Papierbogen mit fünf Feldern: vier Felder am Rand, eines pro Person, und ein Gemeinschaftsfeld in der Mitte. Zuerst schreibt jede Person allein Stichwörter, Thesen oder Antworten in ihr Feld. Dann stellen alle der Reihe nach vor, was sie notiert haben, und erarbeiten gemeinsam eine Antwort, die ins Mittelfeld kommt (S. 266–267). Das Buch beschreibt Placemat als Kombination aus Gruppengespräch, Textarbeit und Visualisierung (Sichtbarmachen durch Notieren und Zeichnen) (S. 266).
+**Kurz erklärt:** Vierergruppen arbeiten an einem grossen Papierbogen mit fünf Feldern: vier Felder am Rand, eines pro Person, und ein Gemeinschaftsfeld in der Mitte. Zuerst schreibt jede Person allein Stichwörter, Thesen oder Antworten in ihr Feld. Dann stellen alle der Reihe nach vor, was sie notiert haben, und erarbeiten gemeinsam eine Antwort, die ins Mittelfeld kommt (S. 266–267). Das Buch beschreibt Placemat als Kombination aus Gruppengespräch, Textarbeit und Visualisierung (Sichtbarmachen durch Notieren und Zeichnen) (S. 266).
 
-**3. Wofür geeignet:** Das Buch nennt Placemat eine Kombination aus Gruppengespräch, Textarbeit und Visualisierung (S. 266). Die Einzelarbeit zwingt alle, konzentriert zu arbeiten, und am Ende steht eine gemeinsame, von allen getragene Antwort (S. 267). Ausdrücklich genannte Lernziele oder Kompetenzen: in Q3 nicht angegeben.
+**Wofür geeignet:** Das Buch nennt Placemat eine Kombination aus Gruppengespräch, Textarbeit und Visualisierung (S. 266). Die Einzelarbeit zwingt alle, konzentriert zu arbeiten, und am Ende steht eine gemeinsame, von allen getragene Antwort (S. 267).
 
-**4. Einsatz:** Das Ablaufschema steht im Abschnitt «Erarbeitung» (S. 266–267). Placemat lässt sich auch gut in der Ergebnissicherungsphase nutzen (S. 267). Das Think-Pair-Share-Muster bildet die Grundlage (S. 266). Sozialform: Vierergruppen mit Einzelarbeit und Gruppengespräch, danach Präsentation im Plenum (S. 267).
+**Einsatz:** Das Ablaufschema steht im Abschnitt «Erarbeitung» (S. 266–267). Placemat lässt sich auch gut in der Ergebnissicherungsphase nutzen (S. 267). Das Think-Pair-Share-Muster bildet die Grundlage (S. 266). Sozialform: Vierergruppen mit Einzelarbeit und Gruppengespräch, danach Präsentation im Plenum (S. 267).
 
-**5. Ablauf Schritt für Schritt** (Ablaufschema «Placemat», S. 266–267):
+**Ablauf Schritt für Schritt** (Ablaufschema «Placemat», S. 266–267):
 1. Vorbereitung: Es werden Vierergruppen gebildet, die um einen oder zwei zusammengeschobene Tische sitzen. Jede Gruppe erhält einen Bogen DIN-A3-Papier oder ein Blatt vom Flipchart-Ständer. Auf dem Bogen sind bereits fünf Felder markiert, eines davon ist das Gemeinschaftsfeld (S. 266).
 2. Die Lehrperson erläutert das Thema, zu dem das Placemat durchgeführt wird (S. 267).
 3. Die vier Schülerinnen und Schüler markieren je eines der Felder mit ihrem Namen. Sie starten mit Einzelarbeit und tragen Stichwörter, Thesen oder Antworten in ihr Feld ein (S. 267).
@@ -144,24 +137,21 @@ Hinweis des Buchs: Man kann vorgeben, welche Äste auftauchen sollen, oder den Z
 5. Auf Basis der vier Einzellösungen erarbeiten sie eine gemeinsame, von allen getragene Antwort und tragen sie im Gemeinschaftsfeld in der Mitte ein (S. 267).
 6. Anschliessend präsentieren sie ihr Ergebnis im Plenum. Das Buch nennt dafür auch den Galeriegang als gut möglich (siehe Methodenkarte Galeriegang, S. 279) (S. 267).
 
-**6. Rollen:**
-- Lehrperson: erläutert das Thema, zu dem das Placemat durchgeführt wird (S. 267). Weitere Aufgaben der Lehrperson während der Gruppenarbeit oder im Plenum sind in Q3 nicht angegeben.
+**Rollen:**
+- Lehrperson: erläutert das Thema, zu dem das Placemat durchgeführt wird (S. 267).
 - Schülerinnen und Schüler: markieren ein Feld mit dem eigenen Namen, arbeiten zuerst allein, stellen ihre Notizen der Gruppe vor und erarbeiten gemeinsam die Antwort im Gemeinschaftsfeld. Anschliessend präsentieren sie im Plenum (S. 267).
 
-**7. Rahmen:**
-- Zeitbedarf: in Q3 nicht angegeben.
-- Material: ein Bogen DIN-A3-Papier oder ein Flipchart-Blatt mit fünf markierten Feldern (S. 266). Schreibmaterial: in Q3 nicht angegeben.
+**Rahmen:**
+- Material: ein Bogen DIN-A3-Papier oder ein Flipchart-Blatt mit fünf markierten Feldern (S. 266).
 - Raum: Die Gruppen sitzen um einen oder zwei zusammengeschobene Tische (S. 266).
 - Gruppengrösse: vier Personen, ein Feld pro Person plus Gemeinschaftsfeld. Je nach Gruppengrösse kann der Bogen auch in drei, fünf oder sechs Felder aufgeteilt werden (S. 267).
 
-**8. Gelingensbedingungen:** Das Buch nennt keine ausdrückliche Liste von Gelingensbedingungen für Placemat (in Q3 nicht angegeben). Aus der Methodenreflexion (S. 267) lassen sich folgende Punkte entnehmen:
+**Gelingensbedingungen:** Aus der Methodenreflexion (S. 267) lassen sich folgende Punkte entnehmen:
 - Die Einzelarbeit zwingt alle, konzentriert zu arbeiten; deshalb hat jede Person vor dem Austausch einen eigenen Gedanken notiert (S. 267).
 - Die Lernenden sehen, was die anderen tun, und können sich darauf beziehen, auch wenn nicht gesprochen wird (S. 267).
 - Die Felder sollten so angeordnet werden, dass alle gleichzeitig schreiben können, zum Beispiel mit «über Kopf» platzierten Feldern (S. 267).
 
-**9. Stolpersteine:** in Q3 nicht angegeben.
-
-**10. Varianten und Kombinationsmöglichkeiten:**
+**Varianten und Kombinationsmöglichkeiten:**
 - Redeverbot in der Einzelarbeitsphase (S. 267).
 - Felder «über Kopf» anordnen, damit alle zeitgleich schreiben können (S. 267).
 - Bogen in drei, fünf oder sechs Felder aufteilen, je nach Gruppengrösse (S. 267).
@@ -169,9 +159,9 @@ Hinweis des Buchs: Man kann vorgeben, welche Äste auftauchen sollen, oder den Z
 - Präsentation der Ergebnisse als Galeriegang (S. 267; siehe Methodenkarte Galeriegang).
 - Grundlage ist das Think-Pair-Share-Muster (S. 266; Schema auf S. 324).
 
-**11. Beispiel aus dem Buch:** «Placemat in einem Geschichtskurs der Oberstufe» (S. 267). Die Aufgabenstellung auf der Abbildung lautet sinngemäss: Die wesentlichen Unterschiede in der Schwerpunktsetzung und in der Quellennutzung zwischen dem eigenen Geschichts-Schulbuch und Yuval Hararis Bestseller «Eine kurze Geschichte der Menschheit» sind zu erarbeiten. Die Abbildung zeigt vier Felder mit «Name» und Stichpunkten sowie in der Mitte das Gemeinschaftsfeld «Unsere gemeinsame Position». Dort sind in Handschrift Schwerpunktsetzungen («1. Der Autor …, 2. Im Geschichtsbuch …») und Quellennutzung («1. Auf den ersten 200 Seiten fällt auf …») festgehalten. Der Text in den Einzelfeldern ist nur angedeutet.
+**Beispiel aus dem Buch:** «Placemat in einem Geschichtskurs der Oberstufe» (S. 267). Die Aufgabenstellung auf der Abbildung lautet sinngemäss: Die wesentlichen Unterschiede in der Schwerpunktsetzung und in der Quellennutzung zwischen dem eigenen Geschichts-Schulbuch und Yuval Hararis Bestseller «Eine kurze Geschichte der Menschheit» sind zu erarbeiten. Die Abbildung zeigt vier Felder mit «Name» und Stichpunkten sowie in der Mitte das Gemeinschaftsfeld «Unsere gemeinsame Position». Dort sind in Handschrift Schwerpunktsetzungen («1. Der Autor …, 2. Im Geschichtsbuch …») und Quellennutzung («1. Auf den ersten 200 Seiten fällt auf …») festgehalten. Der Text in den Einzelfeldern ist nur angedeutet.
 
-**12. Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.3.2, S. 266–267.
+**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.3.2, S. 266–267.
 
 ---
 
@@ -179,61 +169,57 @@ Hinweis des Buchs: Man kann vorgeben, welche Äste auftauchen sollen, oder den Z
 
 #### Mündliche Zusammenfassung
 
-**1. Name (und andere Bezeichnungen):** Mündliche Zusammenfassung. Das Buch nennt sie auch die «Standardform» der Präsentation und Auswertung von Arbeitsergebnissen (S. 278). Weitere Bezeichnungen: in Q3 nicht angegeben.
+**Auch genannt:** Das Buch nennt sie auch die «Standardform» der Präsentation und Auswertung von Arbeitsergebnissen (S. 278).
 
-**2. Kurz erklärt:** Nach einer Gruppen- oder Einzelarbeit stellen die Lernenden ihre Ergebnisse mündlich vor der Klasse vor. Eine Person pro Gruppe berichtet, danach kommen die Sprecherinnen und Sprecher der anderen Gruppen an die Reihe. Die Lehrperson kommentiert, ergänzt, lobt und kritisiert und fasst am Schluss das Gesamtergebnis zusammen. Das Buch beschreibt dies als Standardform, die in vielen Fächern regelmässig eingesetzt wird, besonders nach Gruppenunterricht, aber auch nach Einzelarbeitsphasen (S. 278).
+**Kurz erklärt:** Nach einer Gruppen- oder Einzelarbeit stellen die Lernenden ihre Ergebnisse mündlich vor der Klasse vor. Eine Person pro Gruppe berichtet, danach kommen die Sprecherinnen und Sprecher der anderen Gruppen an die Reihe. Die Lehrperson kommentiert, ergänzt, lobt und kritisiert und fasst am Schluss das Gesamtergebnis zusammen. Das Buch beschreibt dies als Standardform, die in vielen Fächern regelmässig eingesetzt wird, besonders nach Gruppenunterricht, aber auch nach Einzelarbeitsphasen (S. 278).
 
-**3. Wofür geeignet:** Die Schülerinnen und Schüler sollen lernen, ihren eigenen Arbeitsprozess so zu präsentieren, dass die Mitschülerinnen und Mitschüler ihn verstehen. Sie sollen zudem auf kritische Anmerkungen der Mitschülerinnen und Mitschüler sowie der Lehrperson eingehen (S. 278). Als Beispiele für Auswertungskriterien nennt das Buch die Verständlichkeit des Vortrags und die fachliche Korrektheit (S. 278). Weitere Kompetenzen nennt das Buch auf diesen Seiten nicht.
+**Wofür geeignet:** Die Schülerinnen und Schüler sollen lernen, ihren eigenen Arbeitsprozess so zu präsentieren, dass die Mitschülerinnen und Mitschüler ihn verstehen. Sie sollen zudem auf kritische Anmerkungen der Mitschülerinnen und Mitschüler sowie der Lehrperson eingehen (S. 278). Als Beispiele für Auswertungskriterien nennt das Buch die Verständlichkeit des Vortrags und die fachliche Korrektheit (S. 278).
 
-**4. Einsatz:** Ergebnissicherungsphase, also nach der Gruppen- oder Einzelarbeitsphase, wenn die Ergebnisse präsentiert und besprochen werden (S. 278). Sozialform: Präsentation vor der ganzen Klasse, also im Plenum. Diese Sozialform ist im Buch nicht ausdrücklich genannt, sie ergibt sich sinngemäss aus dem Ablauf (S. 278).
+**Einsatz:** Ergebnissicherungsphase, also nach der Gruppen- oder Einzelarbeitsphase, wenn die Ergebnisse präsentiert und besprochen werden (S. 278). Sozialform: Präsentation vor der ganzen Klasse, also im Plenum (aus dem Ablauf abgeleitet, S. 278).
 
-**5. Ablauf Schritt für Schritt:**
+**Ablauf Schritt für Schritt:**
 1. Die Lehrperson beendet die Gruppen- oder Einzelarbeitsphase und erinnert daran, worauf es bei der Präsentation ankommt: neue Einsichten, Verständlichkeit, Bericht über Probleme und Hürden (Ablaufschema, S. 278).
 2. Eine Schülerin oder ein Schüler berichtet, was in der eigenen Gruppe erarbeitet wurde. Die Lehrperson kommentiert, ergänzt, lobt und kritisiert (Ablaufschema, S. 278).
 3. Die Sprecherinnen und Sprecher der anderen Gruppen berichten nacheinander (Ablaufschema, S. 278).
 4. Die Lehrperson fasst das Gesamtergebnis zusammen, kommentiert es und erläutert, wie die Arbeitsergebnisse in den nachfolgenden Stunden genutzt werden können (Ablaufschema, S. 278).
 
-**6. Rollen:**
+**Rollen:**
 - Lehrperson: Sie erinnert zu Beginn an die Anforderungen an die Präsentation, kommentiert und ergänzt die Berichte, lobt und kritisiert, und fasst am Schluss das Gesamtergebnis zusammen (S. 278).
 - Schülerinnen und Schüler: Pro Gruppe berichtet eine Person über das eigene Ergebnis. Die Sprecherinnen und Sprecher der anderen Gruppen berichten ebenfalls. Alle Zuhörenden sollen die Präsentationen verfolgen und verstehen. Die Vortragenden sollen ihren Arbeitsprozess verständlich darstellen und auf kritische Anmerkungen eingehen (S. 278).
 
-**7. Rahmen:**
-- Zeitbedarf: in Q3 nicht angegeben. Das Buch erwähnt nur, dass eine Wiederholung am Ende der Präsentationsphase angesetzt werden kann, «wenn die Zeit reicht» (S. 278).
-- Material: in Q3 nicht angegeben.
-- Raum: in Q3 nicht angegeben.
-- Gruppengrösse: in Q3 nicht angegeben. Vorausgesetzt ist eine vorangegangene Gruppen- oder Einzelarbeit, bei der die Ergebnisse entstanden sind (S. 278).
+**Rahmen:**
+- Zeit: Eine Wiederholung am Ende der Präsentationsphase kann angesetzt werden, «wenn die Zeit reicht» (S. 278).
+- Voraussetzung: eine vorangegangene Gruppen- oder Einzelarbeit, bei der die Ergebnisse entstanden sind (S. 278).
 
-**8. Gelingensbedingungen:**
+**Gelingensbedingungen:**
 - Auswertungskriterien vereinbaren, die zur Aufgabenstellung passen, zum Beispiel Verständlichkeit des Vortrags und fachliche Korrektheit (S. 278). Das gelingt am besten am Ende der Einstiegsphase, zusammen mit der Formulierung des Arbeitsauftrags für die Erarbeitungsphase (vgl. S. 248, S. 278).
 - Nur wenn Präsentieren und Auswerten beide beachtet werden, wird aus dem Vortragen und Kommentieren eine lernförderliche Situation (S. 278).
 
-**9. Stolpersteine:**
+**Stolpersteine:**
 - Die Zuhörenden sind nur bei der eigenen Gruppe hoch aufmerksam. Die Berichte der anderen Gruppen im Eiltempo werden kaum verstanden und behalten (S. 278). Abhilfe: Wenn die Zeit reicht, am Ende der Präsentationsphase eine Wiederholung ansetzen. Sie verlangsamt das Zuhören und Nachvollziehen (S. 278). Ist keine Zeit dafür da, muss die Lehrperson damit rechnen, dass nur die selbst erarbeiteten Ergebnisse wirklich angeeignet werden (S. 278).
 - Die Auswertung bleibt beim allgemeinen Loben und Anschauen stehen, wenn keine Kriterien vereinbart wurden (S. 278). Abhilfe: Die Auswertungskriterien vorher festlegen, wie in Gelingensbedingungen beschrieben.
 
-**10. Varianten und Kombinationsmöglichkeiten:**
+**Varianten und Kombinationsmöglichkeiten:**
 - Vorphase: Die Präsentation kann nach Gruppenarbeit oder nach Einzelarbeit stattfinden (S. 278).
 - Wiederholung am Ende der Präsentationsphase, um das Zuhören zu verlangsamen, wenn genügend Zeit vorhanden ist (S. 278).
 - Kombination mit der Einstiegsphase: Die Auswertungskriterien werden zusammen mit dem Arbeitsauftrag formuliert (S. 278, vgl. S. 248).
 - Verwandte, eigenständige Methode mit Postern: Galeriegang (S. 279). Dort stellen die Gruppen ihre Ergebnisse auf Postern dar, die gemeinsam abgegangen werden.
 
-**11. Beispiel aus dem Buch:** in Q3 nicht angegeben. Auf den Seiten zu dieser Methode steht nur das allgemeine Ablaufschema, kein konkretes Unterrichtsbeispiel.
-
-**12. Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.4.3 (Beispiele für Handlungsmuster), S. 278 (Standardform und Ablaufschema); Einordnung auf S. 277.
+**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.4.3 (Beispiele für Handlungsmuster), S. 278 (Standardform und Ablaufschema); Einordnung auf S. 277.
 
 ---
 
 #### Galeriegang
 
-**1. Name (und andere Bezeichnungen):** Galeriegang. Den Namen haben sich Kolleginnen und Kollegen der Realschule Enger (2003) ausgedacht; die Praxis, Poster in Kleingruppen herzustellen, ist älter (S. 279). Das Buch erklärt das Klassenzimmer zur «Kunstgalerie», in der die Verfasserinnen und Verfasser der Poster als «Künstler*innen» anwesend sind (S. 279). Weitere Bezeichnungen: in Q3 nicht angegeben.
+**Name und Herkunft:** Galeriegang. Den Namen haben sich Kolleginnen und Kollegen der Realschule Enger (2003) ausgedacht; die Praxis, Poster in Kleingruppen herzustellen, ist älter (S. 279). Das Buch erklärt das Klassenzimmer zur «Kunstgalerie», in der die Verfasserinnen und Verfasser der Poster als «Künstler*innen» anwesend sind (S. 279).
 
-**2. Kurz erklärt:** Jede Kleingruppe gestaltet ein Poster zu ihrem Teilthema. Die Poster werden im Klassenzimmer aufgehängt, und alle gehen gemeinsam von Poster zu Poster. Die Verfasserinnen und Verfasser stehen neben ihrem Poster und erklären es, und die übrigen Schülerinnen und Schüler schlüpfen in die Rolle der «Kritischen Freunde» (Personen, die loben und konstruktiv Kritik üben) (S. 279).
+**Kurz erklärt:** Jede Kleingruppe gestaltet ein Poster zu ihrem Teilthema. Die Poster werden im Klassenzimmer aufgehängt, und alle gehen gemeinsam von Poster zu Poster. Die Verfasserinnen und Verfasser stehen neben ihrem Poster und erklären es, und die übrigen Schülerinnen und Schüler schlüpfen in die Rolle der «Kritischen Freunde» (Personen, die loben und konstruktiv Kritik üben) (S. 279).
 
-**3. Wofür geeignet:** Eine eigene Liste von Lernzielen oder Kompetenzen nennt das Buch für den Galeriegang nicht (in Q3 nicht angegeben). Laut Ablaufschema werden Gruppenergebnisse präsentiert, kommentiert, gelobt und konstruktiv kritisiert (S. 279). Allgemein gilt für die Ergebnissicherung, Ergebnisse «kritisch, aber solidarisch» zu bewerten (S. 276). Die ausgehängten Poster können Anregungen für die Weiterarbeit liefern (S. 280).
+**Wofür geeignet:** Laut Ablaufschema werden Gruppenergebnisse präsentiert, kommentiert, gelobt und konstruktiv kritisiert (S. 279). Allgemein gilt für die Ergebnissicherung, Ergebnisse «kritisch, aber solidarisch» zu bewerten (S. 276). Die ausgehängten Poster können Anregungen für die Weiterarbeit liefern (S. 280).
 
-**4. Einsatz:** Phase der Ergebnissicherung, nach der Erarbeitungsphase. Die Kleingruppen arbeiten vorher themendifferenziert am Rahmenthema (S. 279). Im Galeriegang selbst arbeitet die gesamte Klasse im Plenum (Sozialform: Klassenverband): Die Poster werden dort aufgehängt, alle gehen gemeinsam von Poster zu Poster, und jede Gruppe kommentiert ihr Poster (S. 279). Vorher arbeiten die Schülerinnen und Schüler in Kleingruppen.
+**Einsatz:** Phase der Ergebnissicherung, nach der Erarbeitungsphase. Die Kleingruppen arbeiten vorher themendifferenziert am Rahmenthema (S. 279). Im Galeriegang selbst arbeitet die gesamte Klasse im Plenum (Sozialform: Klassenverband): Die Poster werden dort aufgehängt, alle gehen gemeinsam von Poster zu Poster, und jede Gruppe kommentiert ihr Poster (S. 279). Vorher arbeiten die Schülerinnen und Schüler in Kleingruppen.
 
-**5. Ablauf Schritt für Schritt** (nach dem Ablaufschema auf S. 279):
+**Ablauf Schritt für Schritt** (nach dem Ablaufschema auf S. 279):
 1. In der Erarbeitungsphase bilden sich Kleingruppen, die je einen Teilaspekt des Rahmenthemas bearbeiten.
 2. Jede Kleingruppe erstellt ein Poster. Gegebenenfalls gibt es vorher formulierte Auflagen (Vorgaben, was das Poster enthalten muss).
 3. Die Poster werden im Plenum an den Wänden oder an Stellwänden/Flipcharts (grosse Papierbögen auf Ständern) angepinnt.
@@ -244,52 +230,52 @@ Hinweis des Buchs: Man kann vorgeben, welche Äste auftauchen sollen, oder den Z
 
 *Kritische Freunde (Verfahren aus S. 276–277, Teil von Schritt 7):* Die Schülerinnen und Schüler sollen in drei Schritten vorgehen. (a) Konkret angeben, was an den Arbeitsergebnissen der anderen besonders positiv auffällt und was für die eigene Arbeit anregend ist. (b) Die Frage beantworten, was noch nicht ausreichend geklärt ist. (c) Erst im dritten Schritt sagen, was an den Ergebnissen der anderen und an den eigenen verbessert werden kann. Die Grundregel lautet: Meckern ist verboten, konstruktive Kritik ist erwünscht (Fussnote 30, S. 276).
 
-**6. Rollen:**
-- Lehrperson: Sie eröffnet die Auswertungsrunde mit einer lobenden Vorbemerkung (S. 279). Schon in der Erarbeitungsphase achtet sie darauf, dass wirklich vertieft gearbeitet wird (S. 280). Sie sorgt dafür, dass das Gruppenergebnis und nicht die Meinung einzelner besonders Redegewandter präsentiert wird (S. 280). Inhaltliche Schwachstellen kann sie dezent in Reflexionsaufträge (Fragen oder Aufgaben zum Nachdenken für alle) umformulieren (S. 280). Wer die Poster anpinnt, ist in Q3 nicht angegeben.
+**Rollen:**
+- Lehrperson: Sie eröffnet die Auswertungsrunde mit einer lobenden Vorbemerkung (S. 279). Schon in der Erarbeitungsphase achtet sie darauf, dass wirklich vertieft gearbeitet wird (S. 280). Sie sorgt dafür, dass das Gruppenergebnis und nicht die Meinung einzelner besonders Redegewandter präsentiert wird (S. 280). Inhaltliche Schwachstellen kann sie dezent in Reflexionsaufträge (Fragen oder Aufgaben zum Nachdenken für alle) umformulieren (S. 280).
 - Schülerinnen und Schüler: Die Kleingruppe erstellt das Poster. Die Verfasserinnen und Verfasser stehen neben ihrem Poster und kommentieren es. Alle gehen von Poster zu Poster. Die Kritischen Freunde loben und üben konstruktive Kritik (S. 279).
 
-**7. Rahmen:**
+**Rahmen:**
 - Zeitbedarf: 15 bis 25 Minuten (S. 279).
 - Material: Poster (Plakate) und Wände, Stellwände oder Flipcharts zum Anpinnen (S. 279).
 - Raum: Das Klassenzimmer wird zur «Kunstgalerie» (S. 279).
-- Gruppengrösse: Die Kleingruppen sind themendifferenziert, eine konkrete Gruppengrösse ist in Q3 nicht angegeben. Bei grösseren Lerngruppen gibt es eine Variante (siehe Feld 10).
+- Gruppengrösse: Die Kleingruppen sind themendifferenziert. Bei grösseren Lerngruppen gibt es eine Variante (siehe Varianten und Kombinationsmöglichkeiten).
 
-**8. Gelingensbedingungen:**
+**Gelingensbedingungen:**
 - Die Erarbeitung muss zu einer echten Vertiefung führen, bevor die Poster gestaltet werden (S. 280).
 - Bei der Präsentation zählt das Gruppenergebnis, nicht die Meinung einzelner Personen (S. 280).
 - Die Poster bleiben nach der Präsentation eine Zeitlang an der Klassenzimmerwand hängen, weil sie Anregungen für die Weiterarbeit liefern (S. 280).
 - Die Kritik folgt den drei Schritten der Kritischen Freunde: zuerst Positives und Anregendes, dann offene Fragen, erst zuletzt Verbesserungsvorschläge (S. 276–277).
 - Ob die Poster zuerst frei angesehen werden oder die Schülerinnen und Schüler sofort einen Analyseauftrag mit ein oder zwei festen Kriterien erhalten, sollte vorab geklärt werden. Solche Kriterien sollten möglichst schon am Ende der Einstiegsphase festgelegt worden sein (S. 276, Bezug auf die Kritischen Freunde).
 
-**9. Stolpersteine:**
+**Stolpersteine:**
 - Routinierte Poster-Produzentinnen und -Produzenten beginnen oft direkt nach der Aufgabenstellung mit dem Bemalen des Bogens. So entgeht die Klasse einer vertieften Auseinandersetzung mit dem Thema. Abhilfe: Auf echte Vertiefung in der Erarbeitungsphase achten (S. 280).
 - Wenn bei der Präsentation die lautstärkste Person spricht, wird die Teamarbeit entwertet. Abhilfe: Das Gruppenergebnis abfragen (S. 280).
 - Inhaltliche Schwachstellen eines Posters sollen nicht bloss korrigiert, sondern dezent in Reflexionsaufträge für alle umformuliert werden (S. 280).
 
-**10. Varianten und Kombinationsmöglichkeiten:**
+**Varianten und Kombinationsmöglichkeiten:**
 - Grössere Lerngruppen: Je eine Vertreterin oder ein Vertreter der Kleingruppe bleibt neben dem Poster und steht Rede und Antwort. Alle anderen gehen herum und befragen das jeweilige Gruppenmitglied. Nach 15 Minuten wird das Gruppenmitglied ausgetauscht, damit es ebenfalls herumgehen kann (S. 279).
 - Poster mit vorher formulierten Auflagen (Vorgaben für den Inhalt) (S. 279).
-- Kritische Freunde mit freiem Betrachten oder mit Analyseauftrag (siehe Feld 8, S. 276).
+- Kritische Freunde mit freiem Betrachten oder mit Analyseauftrag (siehe Gelingensbedingungen, S. 276).
 - Vier-Ecken-Gespräch als zweiter Schritt nach dem Präsentieren, um die Ergebnisse zu vertiefen (S. 280).
 - Placemat-Ergebnisse können als Galeriegang präsentiert werden (S. 267).
 
-**11. Beispiel aus dem Buch:** Ein ausgearbeitetes Unterrichtsbeispiel zum Galeriegang ist in Q3 nicht angegeben. Die Zeichnung auf S. 279 zeigt mehrere Personen vor Postern an Stellwänden, einzelne zeigen auf die Poster.
+**Beispiel aus dem Buch:** Die Zeichnung auf S. 279 zeigt mehrere Personen vor Postern an Stellwänden, einzelne zeigen auf die Poster.
 
-**12. Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.4.3, S. 279–280 (Ablaufschema, Abbildung, Hinweise zur Durchführung). Kritische Freunde: Abschnitt 8.4.2, S. 276–277.
+**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.4.3, S. 279–280 (Ablaufschema, Abbildung, Hinweise zur Durchführung). Kritische Freunde: Abschnitt 8.4.2, S. 276–277.
 
 ---
 
 #### Vier-Ecken-Gespräch
 
-**1. Name (und andere Bezeichnungen):** Vier-Ecken-Gespräch. Andere Bezeichnungen: in Q3 nicht angegeben. Das Buch nennt es ein «Handlungsmuster» (eine wiederkehrende Form, Unterricht zu gestalten) (S. 280).
+**Einordnung:** Das Buch nennt es ein «Handlungsmuster» (eine wiederkehrende Form, Unterricht zu gestalten) (S. 280).
 
-**2. Kurz erklärt:** Die Lehrperson bereitet zentrale Kategorien (Schlüsselbegriffe zum Thema) auf grossen Karteikarten oder Flipchart-Bögen vor und hängt sie im Raum auf. Die Schülerinnen und Schüler werden den Ecken zugeteilt und setzen die Begriffe nach dem Muster des Conceptmapping (Begriffe anordnen und mit Pfeilen, Linien oder Einkreisungen verbinden, siehe Methodenkarte Conceptmapping) in Beziehung zueinander. Danach präsentieren die Gruppen ihr Ergebnis und beantworten Rückfragen (S. 280).
+**Kurz erklärt:** Die Lehrperson bereitet zentrale Kategorien (Schlüsselbegriffe zum Thema) auf grossen Karteikarten oder Flipchart-Bögen vor und hängt sie im Raum auf. Die Schülerinnen und Schüler werden den Ecken zugeteilt und setzen die Begriffe nach dem Muster des Conceptmapping (Begriffe anordnen und mit Pfeilen, Linien oder Einkreisungen verbinden, siehe Methodenkarte Conceptmapping) in Beziehung zueinander. Danach präsentieren die Gruppen ihr Ergebnis und beantworten Rückfragen (S. 280).
 
-**3. Wofür geeignet:** Das Buch sieht die Methode als Hilfe, Ergebnisse zu vertiefen (S. 280). Zusätzlich kann damit eine Verständigung darüber eingeleitet werden, was verstanden wurde; dazu verweist das Buch auf den Metaunterricht (Unterricht über das eigene Lernen und Verstehen) auf S. 119 (S. 280). Die Schülerinnen und Schüler setzen Begriffe in Beziehung und machen diese Beziehungen sichtbar (Anordnung, Pfeile, Linien, Einkreisungen) (S. 280). Konkrete Kompetenzen werden im Text darüber hinaus in Q3 nicht genannt.
+**Wofür geeignet:** Das Buch sieht die Methode als Hilfe, Ergebnisse zu vertiefen (S. 280). Zusätzlich kann damit eine Verständigung darüber eingeleitet werden, was verstanden wurde; dazu verweist das Buch auf den Metaunterricht (Unterricht über das eigene Lernen und Verstehen) auf S. 119 (S. 280). Die Schülerinnen und Schüler setzen Begriffe in Beziehung und machen diese Beziehungen sichtbar (Anordnung, Pfeile, Linien, Einkreisungen) (S. 280).
 
-**4. Einsatz:** Ergebnissicherung bzw. Vertiefung nach der Erarbeitung. Das Buch empfiehlt die Methode als zweiten Schritt nach dem Präsentieren der Arbeitsergebnisse (S. 280). Sozialform: Gruppenarbeit an den Ecken, danach Präsentation im Plenum (sinngemäss aus dem Ablaufschema auf S. 280).
+**Einsatz:** Ergebnissicherung bzw. Vertiefung nach der Erarbeitung. Das Buch empfiehlt die Methode als zweiten Schritt nach dem Präsentieren der Arbeitsergebnisse (S. 280). Sozialform: Gruppenarbeit an den Ecken, danach Präsentation im Plenum (sinngemäss aus dem Ablaufschema auf S. 280).
 
-**5. Ablauf Schritt für Schritt** (nach dem Ablaufschema auf S. 280):
+**Ablauf Schritt für Schritt** (nach dem Ablaufschema auf S. 280):
 1. Vorbereitung: Die Lehrperson hält die zentralen Kategorien schon vor der Stunde auf grossen Karteikarten oder Flipchart-Bögen fest.
 2. Die Lehrperson hängt die vorbereiteten Karten an der Wand, an Stellwänden oder auf dem Flipchart auf.
 3. Die Schülerinnen und Schüler werden den Ecken zugeteilt.
@@ -298,92 +284,86 @@ Hinweis des Buchs: Man kann vorgeben, welche Äste auftauchen sollen, oder den Z
 6. Die Gruppen präsentieren ihr Diskussionsergebnis.
 7. Die Gruppen gehen auf Rückfragen und Anmerkungen der anderen Schülerinnen und Schüler sowie der Lehrperson ein.
 
-**6. Rollen:**
+**Rollen:**
 - Lehrperson: bereitet die zentralen Kategorien vor der Stunde vor, hängt die Karten auf und stellt Rückfragen bzw. gibt Anmerkungen zu den Präsentationen (S. 280).
 - Schülerinnen und Schüler: werden den Ecken zugeteilt, setzen die Begriffe in Beziehung, visualisieren sie, präsentieren das Gruppenergebnis und gehen auf Rückfragen ein (S. 280).
 
-**7. Rahmen:**
-- Zeitbedarf: 10 bis 15 Minuten für die Präsentation der Vertiefungsergebnisse und für Rückfragen (S. 280). Die Zeit für die Arbeit in den Ecken: in Q3 nicht angegeben.
-- Material: vorbereitete Karteikarten oder Flipchart-Bögen mit den Kategorien (S. 280). Weiteres Material: in Q3 nicht angegeben.
+**Rahmen:**
+- Zeitbedarf: 10 bis 15 Minuten für die Präsentation der Vertiefungsergebnisse und für Rückfragen (S. 280).
+- Material: vorbereitete Karteikarten oder Flipchart-Bögen mit den Kategorien (S. 280).
 - Raum: Wandflächen, Stellwände oder Flipcharts. Bei grösseren Lerngruppen können es mehr als vier Ecken sein, dann sind entsprechend viele Wandflächen oder Flipcharts nötig (S. 280).
-- Gruppengrösse: in Q3 nicht angegeben (das Buch nennt nur die Anzahl der Ecken).
 
-**8. Gelingensbedingungen:** in Q3 nicht angegeben. Aus dem Ablaufschema folgt sinngemäss: Die zentralen Kategorien müssen vor der Stunde vorbereitet sein, und für jede Ecke braucht es eine Wandfläche oder ein Flipchart (S. 280).
+**Gelingensbedingungen:** Die zentralen Kategorien müssen vor der Stunde vorbereitet sein, und für jede Ecke braucht es eine Wandfläche oder ein Flipchart (aus dem Ablaufschema abgeleitet, S. 280).
 
-**9. Stolpersteine:** in Q3 nicht angegeben. Das Buch nennt für diese Methode keine typischen Fehler. (Die Hinweise zur Durchführung auf S. 280 gehören zur Galeriegang-Methode auf S. 279 und sind hier nicht gemeint.)
-
-**10. Varianten und Kombinationsmöglichkeiten:**
+**Varianten und Kombinationsmöglichkeiten:**
 - Mehr als vier Ecken, wenn die Lerngruppe gross ist (S. 280).
 - Kombination mit dem Präsentieren der Arbeitsergebnisse: Das Vier-Ecken-Gespräch folgt auf die Präsentation (S. 280).
 - Verbindung mit dem Metaunterricht (Verständigung über das Verstehen), beschrieben auf S. 119 (S. 280).
-- Weitere Varianten in Q3 nicht angegeben.
 
-**11. Beispiel aus dem Buch:** in Q3 nicht angegeben. Das Buch beschreibt den Ablauf nur allgemein im Ablaufschema (S. 280).
-
-**12. Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.4.3, S. 280 (Ablaufschema und Zeitbedarf ebenfalls S. 280).
+**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.4.3, S. 280 (Ablaufschema und Zeitbedarf ebenfalls S. 280).
 
 ---
 
 #### Fishbowl
 
-**1. Name (und andere Bezeichnungen):** Fishbowl. Bei Brenner & Brenner (2014, S. 204) heisst das Handlungsmuster eingedeutscht «Aquarium». Der Name rührt laut Buch daher, dass die Diskutierenden wie Goldfische in einem runden Glas herumschwimmen und von den Menschen ausserhalb bestaunt werden (Fussnote 33, S. 280).
+**Name und Herkunft:** Fishbowl. Bei Brenner & Brenner (2014, S. 204) heisst das Handlungsmuster eingedeutscht «Aquarium». Der Name rührt laut Buch daher, dass die Diskutierenden wie Goldfische in einem runden Glas herumschwimmen und von den Menschen ausserhalb bestaunt werden (Fussnote 33, S. 280).
 
-**2. Kurz erklärt:** Eine Fishbowl ist ein geschickt inszeniertes Streitgespräch (S. 280). Im Innenkreis diskutieren wenige Schülerinnen und Schüler ein Thema, während der Rest der Klasse im Aussenkreis zuhört. Wer etwas beitragen will, löst jemanden im Innenkreis ab.
+**Kurz erklärt:** Eine Fishbowl ist ein geschickt inszeniertes Streitgespräch (S. 280). Im Innenkreis diskutieren wenige Schülerinnen und Schüler ein Thema, während der Rest der Klasse im Aussenkreis zuhört. Wer etwas beitragen will, löst jemanden im Innenkreis ab.
 
-**3. Wofür geeignet:** Vertiefung von Themen, bei denen es kein Richtig oder Falsch gibt, sondern ein Spektrum unterschiedlicher, je für sich legitimer Perspektiven (S. 280). Weitere Ziele oder Kompetenzen nennt das Buch auf diesen Seiten nicht ausdrücklich: in Q3 nicht angegeben.
+**Wofür geeignet:** Vertiefung von Themen, bei denen es kein Richtig oder Falsch gibt, sondern ein Spektrum unterschiedlicher, je für sich legitimer Perspektiven (S. 280).
 
-**4. Einsatz:** Das Buch sieht die Fishbowl nach der Erarbeitungsphase, um Themen zu vertiefen (S. 280). Bei Themen, zu denen die Schülerinnen und Schüler bereits differenziertes Vorwissen haben, kann sie auch als Einstiegsmethode dienen (S. 281). Sozialform: Plenum mit Innen- und Aussenkreis (sinngemäss aus dem Ablaufschema, S. 281).
+**Einsatz:** Das Buch sieht die Fishbowl nach der Erarbeitungsphase, um Themen zu vertiefen (S. 280). Bei Themen, zu denen die Schülerinnen und Schüler bereits differenziertes Vorwissen haben, kann sie auch als Einstiegsmethode dienen (S. 281). Sozialform: Plenum mit Innen- und Aussenkreis (sinngemäss aus dem Ablaufschema, S. 281).
 
-**5. Ablauf Schritt für Schritt** (nach dem Ablaufschema auf S. 281):
+**Ablauf Schritt für Schritt** (nach dem Ablaufschema auf S. 281):
 1. Es wird ein grosser Stuhlkreis gebildet. In dessen Mitte steht ein kleinerer Stuhlkreis mit fünf Stühlen, der halb zum Plenum geöffnet ist.
 2. Die Lehrperson nennt das Thema, über das diskutiert werden soll.
 3. Fünf Schülerinnen und Schüler gehen in die Fishbowl (den Innenkreis) und debattieren. Nur sie dürfen sprechen.
 4. Jederzeit kann eine Person aus dem Aussenkreis eine Person in der Fishbowl ablösen. Sie tippt ihr auf die Schulter, setzt sich auf den frei gewordenen Platz und bringt ihre eigene Sicht ein.
 5. Wer noch mitdiskutieren will, geht zum Stuhlkreis, tippt jemandem auf die Schulter, löst diese Person ab und versucht, eine neue Perspektive einzubringen.
 
-**6. Rollen:**
-- Lehrperson: Benennt das Thema und gibt den Diskussionsimpuls klar vor (S. 280–281). Der Impuls kann, damit er nicht vergessen wird, auf ein Blatt Papier geschrieben werden, das in der Mitte auf den Boden gelegt wird (S. 281). Weitere Aufgaben während der Diskussion (z. B. Moderation oder Beobachtung): in Q3 nicht angegeben.
+**Rollen:**
+- Lehrperson: Benennt das Thema und gibt den Diskussionsimpuls klar vor (S. 280–281). Der Impuls kann, damit er nicht vergessen wird, auf ein Blatt Papier geschrieben werden, das in der Mitte auf den Boden gelegt wird (S. 281).
 - Schülerinnen und Schüler: Fünf debattieren im Innenkreis. Die übrigen hören im Aussenkreis zu und wechseln bei Bedarf in den Innenkreis (S. 280–281).
 
-**7. Rahmen:**
+**Rahmen:**
 - Zeitbedarf: 15 bis 20 Minuten (S. 281).
 - Material: Blatt Papier für den Diskussionsimpuls, auf den Boden gelegt (S. 281). Stühle: fünf im Innenkreis und Stühle für den Aussenkreis.
 - Raum: Grosser Stuhlkreis mit einem kleinen Innenkreis in der Mitte (S. 280–281).
 - Gruppengrösse: Fünf Personen in der Fishbowl. Die übrige Klasse sitzt im Aussenkreis.
 
-**8. Gelingensbedingungen** (laut Meyer/Junghans):
+**Gelingensbedingungen** (laut Meyer/Junghans):
 - Das Thema muss so gewählt werden, dass es mindestens zwei kontroverse Positionen gibt (S. 281).
 - Der Diskussionsimpuls muss von der Lehrperson klar vorgegeben werden (S. 281).
 - Die Sitzordnung ist wichtig. Alle Zuhörenden sollten einen kurzen Weg zur Fishbowl haben, damit sie eine Person tatsächlich ablösen können (S. 281).
 - Die Fishbowl dient der Vertiefung. Es geht nicht um Richtig oder Falsch, sondern um mehrere legitime Perspektiven (S. 280).
 
-**9. Stolpersteine:**
+**Stolpersteine:**
 - Ein Thema, zu dem es nur eine richtige Antwort gibt, eignet sich nicht, denn es geht um ein Spektrum legitimer Perspektiven (S. 280). Vermeidung: ein Thema mit mindestens zwei kontroversen Positionen wählen (S. 281).
 - Der Impuls wird im Eifer des Gefechts vergessen. Vermeidung: den Impuls auf ein Blatt schreiben und in die Mitte auf den Boden legen (S. 281).
 - Die Zuhörenden lösen niemanden ab. Vermeidung: Sitzordnung so wählen, dass alle einen kurzen Weg zur Fishbowl haben (S. 281).
 
-**10. Varianten und Kombinationsmöglichkeiten:**
+**Varianten und Kombinationsmöglichkeiten:**
 - Als Einstiegsmethode, wenn die Klasse bereits differenziertes Vorwissen zum Thema hat (S. 281).
 - Als Vertiefung nach der Erarbeitungsphase (S. 280).
 - Im Buch folgt direkt anschliessend das Stumme Schreibgespräch als «Alternative zum mündlichen Gespräch» (S. 281; siehe eigene Methodenkarte).
 
-**11. Beispiel aus dem Buch:** in Q3 nicht angegeben. Auf S. 280–281 steht kein ausgearbeitetes Fishbowl-Unterrichtsbeispiel. Die Abbildung zeigt nur die Sitzordnung (Stuhlkreis mit Innenkreis).
+**Beispiel aus dem Buch:** Die Abbildung zeigt die Sitzordnung (Stuhlkreis mit Innenkreis; S. 280–281).
 
-**12. Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.4.3, S. 280–281.
+**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.4.3, S. 280–281.
 
 ---
 
 #### Stummes Schreibgespräch
 
-**1. Name (und andere Bezeichnungen):** Stummes Schreibgespräch (auch kurz «Schreibgespräch», S. 282). Das Buch nennt es eine Spass machende Alternative zum mündlichen Gespräch (S. 281). Weitere Bezeichnungen: in Q3 nicht angegeben.
+**Auch genannt:** Kurz «Schreibgespräch» (S. 282). Das Buch nennt es eine Spass machende Alternative zum mündlichen Gespräch (S. 281).
 
-**2. Kurz erklärt:** Die Klasse spricht nicht, sondern tauscht sich schriftlich aus. Auf Packpapierbogen, die auf Tischen liegen, kommentieren die Lernenden ein Thema, indem sie direkt auf die Beiträge anderer eingehen. Querverbindungen markieren sie mit Pfeilen und Strichen (S. 282).
+**Kurz erklärt:** Die Klasse spricht nicht, sondern tauscht sich schriftlich aus. Auf Packpapierbogen, die auf Tischen liegen, kommentieren die Lernenden ein Thema, indem sie direkt auf die Beiträge anderer eingehen. Querverbindungen markieren sie mit Pfeilen und Strichen (S. 282).
 
-**3. Wofür geeignet:** Die Schülerinnen und Schüler tauschen sich schriftlich über die Ergebnisse ihrer individualisierten oder kooperativ gestalteten Unterrichtsarbeit aus (S. 281). Das Buch hält die Methode nur dort für sinnvoll, wo es unterschiedliche Perspektiven auf das Thema und mehr als eine richtige Antwort gibt (S. 281). Ein Ergebnis entsteht auf der Inhaltsebene (Was ist geschrieben worden?) und auf der Prozessebene (Wie haben sich die Gedanken im Schreibprozess entwickelt und geschärft?) (S. 282). Die Lehrperson sieht, was aus der Erarbeitungsphase als sicheres Wissen eingebracht wird und wo noch offene Fragen bestehen (S. 282). Weitere Kompetenzen: in Q3 nicht angegeben.
+**Wofür geeignet:** Die Schülerinnen und Schüler tauschen sich schriftlich über die Ergebnisse ihrer individualisierten oder kooperativ gestalteten Unterrichtsarbeit aus (S. 281). Das Buch hält die Methode nur dort für sinnvoll, wo es unterschiedliche Perspektiven auf das Thema und mehr als eine richtige Antwort gibt (S. 281). Ein Ergebnis entsteht auf der Inhaltsebene (Was ist geschrieben worden?) und auf der Prozessebene (Wie haben sich die Gedanken im Schreibprozess entwickelt und geschärft?) (S. 282). Die Lehrperson sieht, was aus der Erarbeitungsphase als sicheres Wissen eingebracht wird und wo noch offene Fragen bestehen (S. 282).
 
-**4. Einsatz:** Laut Buch eignet sich das Schreibgespräch sowohl für Auswertungs- und Feedbackrunden als auch für Einstiegsrunden (S. 282); im Buch steht es bei den Beispielen für die Ergebnissicherung (Abschnitt 8.4.3). Sozialform: Tischgruppen. In der Regel bleiben die Gruppen stabil um den Tisch herum stehen oder sitzen; älteren Schülerinnen und Schülern kann man freistellen, sich zu allen Tischen zu begeben (S. 282). Die Methode sollte nicht zu häufig genutzt werden (S. 281).
+**Einsatz:** Laut Buch eignet sich das Schreibgespräch sowohl für Auswertungs- und Feedbackrunden als auch für Einstiegsrunden (S. 282); im Buch steht es bei den Beispielen für die Ergebnissicherung (Abschnitt 8.4.3). Sozialform: Tischgruppen. In der Regel bleiben die Gruppen stabil um den Tisch herum stehen oder sitzen; älteren Schülerinnen und Schülern kann man freistellen, sich zu allen Tischen zu begeben (S. 282). Die Methode sollte nicht zu häufig genutzt werden (S. 281).
 
-**5. Ablauf Schritt für Schritt:** (Ablaufschema, S. 282)
+**Ablauf Schritt für Schritt:** (Ablaufschema, S. 282)
 1. Je nach Klassengrösse werden vier, fünf oder sechs Tische aufgestellt.
 2. Auf jedem Tisch wird ein Packpapierbogen ausgelegt. Gegebenenfalls können zwei kleinere Bogen zusammengeklebt werden.
 3. Die Lehrperson schreibt das Thema mit einem dicken Filzstift in einen Kreis in die Mitte des Bogens. Beispiele aus dem Buch: «Welche Vor- und Nachteile hatte die deutsche Wiedervereinigung?» oder «Schule schwänzen für Fridays for Future?»
@@ -394,38 +374,38 @@ Hinweis des Buchs: Man kann vorgeben, welche Äste auftauchen sollen, oder den Z
 
 Hinweis: Im Buch ist die Nummer (6) doppelt vergeben. Die Reihenfolge oben folgt dem Sinn des Schemas.
 
-**6. Rollen:**
+**Rollen:**
 - Lehrperson: Sie schreibt das Thema in die Mitte, erläutert den Reflexionsauftrag mit wenigen Worten und erinnert an die wichtigste Spielregel «Ab sofort wird nicht mehr gesprochen!» (S. 282). Danach entscheidet sie bei der Auswertung, ob sie die Inhaltsebene, die Prozessebene oder beide einbezieht (S. 282). Wer die Tische aufstellt und das Papier auslegt, ist im Buch nicht ausdrücklich genannt.
 - Schülerinnen und Schüler: kommentieren das Thema schriftlich, beziehen sich auf die Beiträge anderer und stellen mit Pfeilen und Strichen Querverbindungen her. Sie sprechen während der Schreibphase nicht (S. 282).
 
-**7. Rahmen:**
+**Rahmen:**
 - Zeitbedarf: 20 Minuten Schreibgespräch und 10 Minuten nachfolgendes Auswertungsgespräch (S. 282).
-- Material: Packpapierbogen (gegebenenfalls zwei kleinere, zusammengeklebt), dicker Filzstift (S. 282). Schreibmaterial für die Lernenden ist in Q3 nicht angegeben.
-- Raum: Tische im Klassenraum, je nach Klassengrösse vier bis sechs (S. 282). Weitere Raumangaben sind in Q3 nicht angegeben.
-- Gruppengrösse: Die Gruppen sind durch die Tische bestimmt. Eine Personenzahl pro Gruppe ist in Q3 nicht angegeben.
-- Digitale Variante: möglich über Online-Pinnwände wie ZUMpad, Flinga oder Padlet (S. 282). Zeit- und Materialangaben dafür sind in Q3 nicht angegeben.
+- Material: Packpapierbogen (gegebenenfalls zwei kleinere, zusammengeklebt), dicker Filzstift (S. 282).
+- Raum: Tische im Klassenraum, je nach Klassengrösse vier bis sechs (S. 282).
+- Gruppengrösse: Die Gruppen sind durch die Tische bestimmt.
+- Digitale Variante: möglich über Online-Pinnwände wie ZUMpad, Flinga oder Padlet (S. 282).
 
-**8. Gelingensbedingungen:**
+**Gelingensbedingungen:**
 - Das Thema muss unterschiedliche Perspektiven und mehr als eine richtige Antwort zulassen (S. 281).
 - Die Spielregel «Ab sofort wird nicht mehr gesprochen!» wird vor Beginn in Erinnerung gerufen (S. 282).
 - Bei geübten Klassen kann es «himmlisch leise» zugehen (S. 282).
 - Die Lehrperson entscheidet, ob Inhalts- und Prozessebene oder nur eine davon ausgewertet wird (S. 282).
 - Ein Vorteil laut Buch: Die Aussagen sind bereits protokolliert und können in der nächsten Stunde noch einmal angeschaut werden (S. 282).
 
-**9. Stolpersteine:**
+**Stolpersteine:**
 - Zu häufiger Einsatz: Das Buch warnt, die Methode nicht zu häufig zu nutzen (S. 281).
 - Ein Thema mit nur einer richtigen Antwort passt nicht (S. 281).
 - Die Herausforderung für die Lehrperson: Weil ein Ergebnis auf Inhalts- und Prozessebene entsteht, muss sie klären, welche Perspektive sie in die Auswertung einbezieht (S. 282).
 
-**10. Varianten und Kombinationsmöglichkeiten:**
+**Varianten und Kombinationsmöglichkeiten:**
 - Einsatz als Einstiegsrunde oder als Auswertungs- und Feedbackrunde (S. 282).
 - Digitale Durchführung, zum Beispiel über ZUMpad, Flinga oder Padlet (S. 282).
 - Ältere Schülerinnen und Schüler dürfen zu allen Tischen gehen, sonst bleiben die Gruppen am eigenen Tisch (S. 282).
-- Das Buch stellt das Schreibgespräch als Alternative zum mündlichen Gespräch vor (S. 281). Eine feste Kombination mit einer anderen Methode: in Q3 nicht angegeben.
+- Das Buch stellt das Schreibgespräch als Alternative zum mündlichen Gespräch vor (S. 281).
 
-**11. Beispiel aus dem Buch:** Im Ablaufschema steht das Thema «Welche Vor- und Nachteile hatte die deutsche Wiedervereinigung?» (S. 282). Die Lehrperson schreibt es in die Mitte eines Packpapierbogens in einen Kreis. Die Lernenden kommentieren schriftlich, beziehen sich auf die Beiträge anderer und markieren Verbindungen mit Pfeilen. Eine Auswertung schliesst sich an. Die Abbildung auf S. 282 zeigt Lernende, die um einen Tisch mit einem beschrifteten Bogen stehen.
+**Beispiel aus dem Buch:** Im Ablaufschema steht das Thema «Welche Vor- und Nachteile hatte die deutsche Wiedervereinigung?» (S. 282). Die Lehrperson schreibt es in die Mitte eines Packpapierbogens in einen Kreis. Die Lernenden kommentieren schriftlich, beziehen sich auf die Beiträge anderer und markieren Verbindungen mit Pfeilen. Eine Auswertung schliesst sich an. Die Abbildung auf S. 282 zeigt Lernende, die um einen Tisch mit einem beschrifteten Bogen stehen.
 
-**12. Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.4.3, S. 281–282.
+**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.4.3, S. 281–282.
 
 ---
 
@@ -606,7 +586,7 @@ Methoden- und Sozialkompetenz (S. 272–273):
 
 **Was ist das?** Eine Form, die Arbeitsergebnisse der Mitschülerinnen und Mitschüler und die eigenen Ergebnisse konstruktiv zu besprechen. Der Begriff kommt aus der internationalen Aktionsforschung. Die Grundregel lautet: «Meckern ist verboten, konstruktive Kritik ist erwünscht» (S. 276, Fussnote 30).
 
-**Einsatz/Zweck:** Nach der Präsentation der Arbeitsergebnisse, um sie kritisch, aber solidarisch zu bewerten und eine Klassenöffentlichkeit aufzubauen. Dort können demokratische Kontrolle von Planungs-, Mitbestimmungs- und Arbeitsprozessen geübt werden (S. 276). Im Galeriegang schlüpfen die Schülerinnen und Schüler in diese Rolle (S. 279). Sozialform in Q3 nicht angegeben.
+**Einsatz/Zweck:** Nach der Präsentation der Arbeitsergebnisse, um sie kritisch, aber solidarisch zu bewerten und eine Klassenöffentlichkeit aufzubauen. Dort können demokratische Kontrolle von Planungs-, Mitbestimmungs- und Arbeitsprozessen geübt werden (S. 276). Im Galeriegang schlüpfen die Schülerinnen und Schüler in diese Rolle (S. 279).
 
 **Wichtigste Punkte laut Buch:**
 1. Vorab klären, ob die Ergebnisse zuerst frei und ohne Lenkung angeschaut werden oder ob sofort ein Analyseauftrag mit ein oder zwei genau definierten Kriterien erteilt wird. Die Kriterien sollten möglichst schon am Ende der Einstiegsphase festgelegt worden sein (S. 276).
@@ -614,7 +594,7 @@ Methoden- und Sozialkompetenz (S. 272–273):
 3. Schritt 2: Die Frage beantworten, was noch nicht ausreichend geklärt ist (S. 277).
 4. Schritt 3: Erst jetzt sagen, was an den Ergebnissen der anderen und an den eigenen noch verbessert werden kann (S. 277).
 
-**Grenzen/Hinweise:** Verbesserungsvorschläge sind erst im dritten Schritt erlaubt (S. 277). Zu den Sozialformen und zum Zeitbedarf macht das Buch keine Angaben.
+**Grenzen/Hinweise:** Verbesserungsvorschläge sind erst im dritten Schritt erlaubt (S. 277).
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.4.2 (Qualitätskriterium 2, mit Fussnote 30), S. 276–277.
 
@@ -624,14 +604,14 @@ Methoden- und Sozialkompetenz (S. 272–273):
 
 **Was ist das?** Die Lehrperson hält das Arbeitsergebnis in komprimierter Form an der Tafel oder am Whiteboard fest. Das Buch zählt diese Form zu den traditionellen, noch immer stark genutzten Handlungsmustern (S. 279).
 
-**Einsatz/Zweck:** Ergebnissicherung, um das Ergebnis in verdichteter Form festzuhalten (S. 279). Sozialform in Q3 nicht angegeben.
+**Einsatz/Zweck:** Ergebnissicherung, um das Ergebnis in verdichteter Form festzuhalten (S. 279).
 
 **Wichtigste Punkte laut Buch:**
 - Ein klug strukturiertes Tafel- oder Whiteboardbild kann helfen, das Ergebnis festzuhalten (S. 279).
 - Die Lehrperson erstellt das Bild meist selbst. Vorher geht sie herum und schaut sich den Lernstand der Einzelnen bzw. der Gruppen an (S. 279).
 - Vorteil: Die inhaltliche Korrektheit ist gesichert, und es ist zeitsparend. Nachteil: Die Form ist lehrerzentriert (S. 279).
 
-**Grenzen/Hinweise:** Lehrerzentriert. Das Buch nennt auf dieser Seite keine weiteren Schritte zur Durchführung.
+**Grenzen/Hinweise:** Lehrerzentriert.
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.4.3 (Beispiele für Handlungsmuster), S. 279.
 
@@ -641,7 +621,7 @@ Methoden- und Sozialkompetenz (S. 272–273):
 
 **Was ist das?** Die Ergebnisse werden durch Aufgaben gesichert, die die Schülerinnen und Schüler nach dem Unterricht zu Hause erledigen. In weiterführenden Schulformen gehört diese Form laut Buch zu den dominierenden, «wahrscheinlich sogar die allerhäufigste Form der Ergebnissicherung» (S. 282).
 
-**Einsatz/Zweck:** Ergebnissicherung nach dem Unterricht. Das Buch weist darauf hin, dass Üben gern in die Hausaufgaben verlagert wird und Transfer dabei oft wegfällt (S. 275). Sozialform in Q3 nicht angegeben.
+**Einsatz/Zweck:** Ergebnissicherung nach dem Unterricht. Das Buch weist darauf hin, dass Üben gern in die Hausaufgaben verlagert wird und Transfer dabei oft wegfällt (S. 275).
 
 **Wichtigste Punkte laut Buch:**
 - Pro und Kontra werden seit Langem diskutiert. Eltern achten oft darauf, dass die Aufgaben weder zu viele noch zu wenige, zu schwere oder zu leichte sind (S. 282).
@@ -700,8 +680,6 @@ Methoden- und Sozialkompetenz (S. 272–273):
 - Das Konzept der Unterrichtseinheit visualisieren und die ganze Sequenz damit begleiten (S. 284).
 - Die methodische Leitfrage der Sequenz in Erinnerung rufen (Verweis auf S. 151) (S. 284).
 - Mit diesen Mitteln fällt es leichter, Bezugspunkte zu den Einzelstunden herzustellen und mit der Klasse darüber zu sprechen (S. 284).
-
-**Grenzen/Hinweise:** «in Q3 nicht angegeben»
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.5, S. 284.
 
@@ -766,8 +744,6 @@ Methoden- und Sozialkompetenz (S. 272–273):
 
 **Wichtigste Punkte laut Buch:** Die fünf Zwecke sind Ausgangspunkt für die Wahl der passenden Übe-Technik (S. 286). Die Zwecke wurden bereits in Abschnitt 8.4 angesprochen (S. 286).
 
-**Grenzen/Hinweise:** in Q3 nicht angegeben.
-
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.6, S. 285–286.
 
 #### Üben: Techniken
@@ -782,8 +758,6 @@ Methoden- und Sozialkompetenz (S. 272–273):
 - Anwendung: das neu erworbene Wissen und Können praktisch erproben und «träges» Wissen (Wissen, das nicht genutzt wird) in belangreiches Wissen und Können verwandeln. Anregungen dazu in Abschnitt 8.3.3 (S. 286).
 - Üben durch Transfer: die anspruchsvollste Form des Übens. Sie muss selbst geübt werden (S. 286).
 - Beispiel Auswendiglernen von Gedichten: ein gutes Beispiel dafür, dass der Lerngegenstand erst im Üben endgültig erschlossen wird (S. 286).
-
-**Grenzen/Hinweise:** Keine weiteren Angaben im Buch zu Grenzen der einzelnen Techniken.
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Lektion 8, Abschnitt 8.6, S. 286.
 
@@ -826,15 +800,16 @@ Diese Muster erwähnt Lektion 8, stellt sie aber nicht oder nur am Rand dar. Ein
 
 ## Qualitätscheck
 
-**Abgedeckt:** Lektion 8, Abschnitte 8.3 bis 8.6 (S. 262–288): drei Erarbeitungsmethoden (Mindmapping, Conceptmapping, Placemat) und fünf Methoden der Ergebnissicherung (Mündliche Zusammenfassung, Galeriegang, Vier-Ecken-Gespräch, Fishbowl, Stummes Schreibgespräch) als ausführliche Karten. Kurzkarten für Handlungsmuster-Überblick, Internetrecherche, Arbeitstechniken, Lernstrategien, Ideenkiste, Funktionen und Qualitätskriterien der Ergebnissicherung, Kritische Freunde, Tafelarbeit, Hausaufgaben, die sechs Querschnittaufgaben und den Exkurs zum Üben. Jede Karte wurde gegen die Buchseiten geprüft, die Abbildungen (Mindmap, Conceptmap, Placemat, Galeriegang, Fishbowl, Schreibgespräch, Grafik «Formen und Funktionen») wurden visuell gelesen.
+**Abgedeckt:** Lektion 8, Abschnitte 8.3 bis 8.6 (S. 262–288): drei Erarbeitungsmethoden (Mindmapping, Conceptmapping, Placemat) und fünf Methoden der Ergebnissicherung (Mündliche Zusammenfassung, Galeriegang, Vier-Ecken-Gespräch, Fishbowl, Stummes Schreibgespräch) als ausführliche Karten. Kurzkarten für Handlungsmuster-Überblick, Internetrecherche, Arbeitstechniken, Lernstrategien, Ideenkiste, Funktionen und Qualitätskriterien der Ergebnissicherung, Kritische Freunde, Tafelarbeit, Hausaufgaben, die sechs Querschnittaufgaben und den Exkurs zum Üben.
 
 **Nicht abgedeckt oder unsicher:**
 - Die Handschrift in der Mindmap (S. 264) und im Placemat-Beispiel (S. 267) ist teilweise schwer lesbar; die Karten geben nur das sicher Lesbare wieder. Die Pfeilrichtungen der Conceptmap (S. 265) sind an einzelnen Stellen nicht eindeutig.
-- Zeitbedarf ist nur bei Conceptmapping (20 Minuten), Galeriegang, Vier-Ecken-Gespräch, Fishbowl und Stummem Schreibgespräch angegeben. Bei Mindmapping, Placemat und Mündlicher Zusammenfassung fehlt er in Q3.
-- Gelingensbedingungen und Stolpersteine sind bei mehreren Methoden (Placemat, Conceptmapping, Vier-Ecken-Gespräch) im Buch nicht ausgeführt; die Felder tragen dann den Vermerk «in Q3 nicht angegeben». Wo eine Karte etwas sinngemäss ableitet, steht das so im Text.
+- Zeitbedarf ist nur bei Conceptmapping (20 Minuten), Galeriegang, Vier-Ecken-Gespräch, Fishbowl und Stummem Schreibgespräch angegeben. Bei Mindmapping, Placemat und Mündlicher Zusammenfassung macht das Buch dazu keine Angabe.
+- Gelingensbedingungen und Stolpersteine sind bei mehreren Methoden (Placemat, Conceptmapping, Vier-Ecken-Gespräch) im Buch nicht ausgeführt. Wo eine Karte etwas sinngemäss ableitet, steht das so im Text.
 - Die Qualitätskriterien für Erarbeitung (S. 263) und Einstieg stehen nicht auf den Karten (kein Bestandteil dieses Blocks); die Kriterien der Ergebnissicherung (S. 276–277) sind in der Kurzkarte zusammengefasst.
 - Think-Pair-Share, Gruppenpuzzle, Schreibkonferenz, Werkstattarbeit, Stationenlernen, Tuschelrunde und weitere werden in Lektion 8 nur genannt (siehe Verweisliste); ihre Karten gehören zu den Blöcken der Lektionen 9 bis 11.
 
-**Rückfragen an David:**
+**Rückfragen:**
 1. Sollen die Kurzkarten (Arbeitstechniken, Lernstrategien, Ideenkiste, Querschnittaufgaben, Üben) im Methodenhandbuch als eigene Karten erscheinen oder lieber als Hintergrundkapitel, da Meyer/Junghans sie nicht als Methoden bezeichnen?
-2. Soll der Vermerk «in Q3 nicht angegeben» im Endtext des Handbuchs bleiben oder durch «Das Buch macht dazu keine Angaben» ersetzt werden?
+
+Felder, zu denen das Buch nichts sagt, wurden weggelassen.
