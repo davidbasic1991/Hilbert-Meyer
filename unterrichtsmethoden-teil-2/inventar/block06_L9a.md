@@ -62,28 +62,30 @@ Kürzel «Kartenfelder in Q3»: A = Ablaufschema, Z = Zeitbedarf, M = Material, 
 
 | Eintrag (Q3-Begriff) | Typ | Fundstelle | Umfang | Kurzhinweis | Kartenfelder in Q3 |
 |---|---|---|---|---|---|
-| Lehrervortrag | Handlungsmuster (Vortragsform) | 9.2.1, S. 292–294 | ausführlich (ca. 2,5 S.) | kurzer, klar gegliederter Vortrag; keine Zwischenfragen; Hörauftrag am Anfang | V (Ratschläge für Berufseinsteiger*innen), K (Mischung mit Gespräch als Fehler), Z (5–10 Min. Sek I) |
+| Lehrervortrag | Handlungsmuster (Vortragsform) | 9.2.1, S. 292–294 | ausführlich (ca. 1,5 S. Text; Merkkasten L-K-K-Regel) | lebendig (wenn passend humorvoll), kurz, klar gegliedert vorgetragen (L-K-K-Regel); keine Zwischenfragen; Hörauftrag am Anfang | V (Ratschläge für Berufseinsteiger*innen), K (Mischung mit Gespräch als Fehler), Z (5–10 Min. Sek I) |
 | Zettelreferat | Handlungsmuster (Vortrag mit Karteikarten) | 9.2.2, S. 294–295 | ausführlich (ca. 1,5 S.) | Lehrperson trägt vor und legt dabei Karteikarten geordnet auf den Boden | A, Z (10–15 Min.), M (10–20 Karteikarten, dicker Filzstift), V (Moderationstipp) |
-| Schülerreferat | Handlungsmuster | 9.2.3, S. 296–297 | ausführlich (ca. 1,5 S.) | Lernende halten den Vortrag; sechs Ratschläge zur Betreuung durch die Lehrperson | V (Gliederung, Teilung mit Tuschelrunde), K (Plagiat, Benachteiligung, Benotung) |
+| Schülerreferat | Handlungsmuster | 9.2.3, S. 296–297 | ausführlich (ca. 1,5 S.) | Lernende halten den Vortrag; Ratschläge zur Betreuung durch die Lehrperson (Buch kündigt «sechs» an, führt aber sieben Spiegelstriche auf, der siebte zum Feedback, S. 297) | V (Gliederung, Teilung mit Tuschelrunde), K (Plagiat, Benachteiligung, Benotung) |
 | Dialogreferat | Handlungsmuster (Variante des Schülerreferats) | 9.2.3, S. 297 | kurz (ca. 5 Zeilen) | zwei Lernende referieren im Wechsel oder mit gegensätzlichen Positionen | V |
 | Powerpoint-Präsentation | Variante des Schülerreferats | 9.2.3, S. 297 | kurz (ca. 4 Zeilen) | Folien dienen dem Vortrag, nicht umgekehrt; nicht überladen | K |
-| Geschichtenerzählen (Q3 auch: Lehrererzählung, Storytelling) | Handlungsmuster (lehreraktiv) | 9.2.4, S. 297–301 | ausführlich (ca. 4 S.) | freies Erzählen: lokalisieren, personalisieren, dramatisieren; Funktionen, Kriterien, Anfängerratschläge | V (Schüler-Geschichten, Anfänger-Tipps), B (Beispiele für Schüler-Geschichten), K (Angst vor «Striptease» berechtigt) |
+| Geschichtenerzählen (Q3 auch: Lehrererzählung, Storytelling) | Handlungsmuster (lehreraktiv) | 9.2.4, S. 297–301 | ausführlich (ca. 4 S.) | freies Erzählen; Kriterien zusammengefasst in der «LPD-Regel» (lokalisieren, personalisieren, dramatisieren); Funktionen, Anfängerratschläge | V (Schüler-Geschichten, Anfänger-Tipps), B (Beispiele für Schüler-Geschichten), K (Angst vor «Striptease» berechtigt) |
 | Reihum-Geschichten | Variante der Schüler-Geschichten | 9.2.4, S. 300 | kurz (ca. 5 Zeilen) | Lehrperson gibt Anfang vor, Lernende spinnen die Geschichte reihum weiter | B (Fünf-Mark-Stück) |
 | Reizwort-Geschichten | Variante der Schüler-Geschichten | 9.2.4, S. 300 | kurz (ca. 3 Zeilen) | Lernende erfinden Geschichte zu drei bis fünf vorgegebenen Wörtern | B |
 | «Modernisierungen» | Variante der Schüler-Geschichten | 9.2.4, S. 300 | kurz (ca. 3 Zeilen) | alte Märchen/Fabeln in zeitgemässe Geschichte umformulieren | – |
 | Den Faden zu Ende spinnen | Variante der Schüler-Geschichten | 9.2.4, S. 300 | kurz (ca. 3 Zeilen) | Lehrperson erzählt erste Hälfte; Tandems erfinden Schluss und tragen ihn vor | – |
 | Erzählen im Fachunterricht der Oberstufe | Variante der Schüler-Geschichten | 9.2.4, S. 300 | kurz (ca. 3 Zeilen) | Lernende erzählen eine Entdeckungsgeschichte nach | B (Nilquelle, Marie Curie) |
-| Interview | Handlungsmuster (Variante des Vortrags) | 9.2.5, S. 301–302 | ausführlich? (ca. 0,8 S.) | Lernende oder Lehrperson werden befragt; auch externe Fachleute möglich | V (Alternativen), K (Technik muss erlernt werden) |
-| Partnerinterview | Alternative zum Interview | 9.2.5, S. 301 (Verweis auf 9.4.4) | kurz (nur Verweis) | Aufbau und Funktionen erst in Abschnitt 9.4.4 | – |
+| Interview | Handlungsmuster (Variante des Vortrags) | 9.2.5, S. 301–302 | kurz (ca. 0,5 S. Text einschliesslich Alternativen, kein Ablaufschema; herabgestuft von «ausführlich?») | Lernende oder Lehrperson werden befragt; auch externe Fachleute möglich | V (Alternativen), K (Technik muss erlernt werden) |
+| Partnerinterview | Alternative zum Interview | 9.2.5, S. 301 (Verweis auf «9.4.4», Druckfehler; richtig 9.5.4, S. 330) | kurz (nur Verweis) | Aufbau und Funktionen in Abschnitt 9.5.4 (Buch nennt hier irrtümlich 9.4.4) | – |
 | Drei-Schritt-Interview | Alternative zum Interview | 9.2.5, S. 301 | kurz (ein Satz) | Erweiterung des Partnerinterviews auf drei Lernende | – |
 | Kreuzverhör | Alternative zum Interview | 9.2.5, S. 301 | kurz (ca. 5 Zeilen) | eine eingearbeitete Person in der Stuhlkreismitte wird von anderen ausgefragt | – |
-| Erklärvideo und Podcast | Handlungsmuster (digitale Vortragsform) | 9.2.6, S. 302 | ausführlich? (ca. 0,4 S.; eigener Abschnitt, aber kurzer Text) | digitale Ersatzformen des Vortrags, auch von Lernenden produziert; Qualitätskriterien | V (Idee Erklärvideo-Festival, Lernplattform), K (didaktische Ansprüche nötig) |
+| Erklärvideo und Podcast | Handlungsmuster (digitale Vortragsform) | 9.2.6, S. 302 | kurz (ca. 0,4 S.; eigener Abschnitt, aber kurzer Text ohne Ablaufschema; herabgestuft von «ausführlich?») | digitale Ersatzformen des Vortrags, auch von Lernenden produziert; Qualitätskriterien | V (Idee Erklärvideo-Festival, Lernplattform), K (didaktische Ansprüche nötig) |
 | Erklärvideo-Festival | Idee (Vorschlag für die ganze Schule) | 9.2.6, S. 302 | kurz (ein Satz) | Jury aus Lehrenden und Lernenden prämiert die drei besten Videos | – |
 | Hörauftrag | Inszenierungstechnik (Tipp zum Lehrervortrag) | 9.2.1, S. 293 | kurz (ein Spiegelstrich) | Zuhörende bekommen vorab Auftrag, z. B. Frage für Auswertungsgespräch formulieren | – |
 | Tuschelrunde | Verfahren (Q3-Begriff, hier nur verwendet) | 9.2.3, S. 296; im Beispiel S. 315 | kurz (halber Satz) | kurze Flüsterrunde im Plenum, hier zur Fragenvorbereitung; Erklärung nicht im Block | – |
 | Spickzettel / Mindmap | Hilfsmittel für Vortragsanfänger*innen | 9.2.1, S. 294; 9.2.4, S. 300 | kurz (Spiegelstrich) | Stichwortzettel gibt Sicherheit beim freien Sprechen oder Erzählen | – |
 | Marionette, Stofftier, Bild als «Krücke» beim Erzählen | Inszenierungstechnik | 9.2.4, S. 300 | kurz (ca. 3 Zeilen) | Gegenstand gibt unsicheren Erzählenden Halt | – |
 | Handout / Ergebnissicherung nach dem Vortrag (Tafeltext, Portfolio, Server) | Verfahren (Ergebnissicherung) | 9.2.1, S. 294 | kurz (ein Spiegelstrich) | vorher klären, wie das Gehörte gesichert wird | – |
+| L-K-K-Regel | Merkkasten (Merkregel zum Lehrervortrag) | 9.2.1, S. 293 | kurz (Kasten, zwei Zeilen) | Vortrag lebendig vortragen, kurz halten, klar gliedern | – |
+| LPD-Regel (Kastentitel «L-P-D-Regel») | Merkkasten (Merkregel zum Geschichtenerzählen) | 9.2.4, S. 299–300 (Ankündigung S. 299, Kasten S. 300) | kurz (Kasten, zwei Zeilen) | tote Sachverhalte in lebendige Handlungen übersetzen: lokalisieren, personalisieren, dramatisieren | – |
 
 ### Gruppe 4: Familie 2 «Gesprächsformen», Überblick laut Q3-Kasten 9.3.1 (S. 303–305), in Q3-Reihenfolge der drei Blöcke
 
@@ -91,7 +93,7 @@ Q3-Blocküberschrift 1: «Gesprächsformen mit hoher Lehrerlenkung»
 
 | Eintrag (Q3-Begriff) | Typ | Fundstelle | Umfang | Kurzhinweis | Kartenfelder in Q3 |
 |---|---|---|---|---|---|
-| Gelenktes Unterrichtsgespräch (Lehrgespräch) | Handlungsmuster (Gesprächsform) | 9.3.2, S. 305–308; Überblick S. 303 | ausführlich (ca. 3 S.) | meistgenutztes Plenumsmuster; erschliesst Inhalt und steuert zugleich Prozess und Beziehung | V (Gelingensbedingungen, Themenspeicher), K (Fehlform, «Osterhasenpädagogik») |
+| Gelenktes Unterrichtsgespräch (Lehrgespräch) | Handlungsmuster (Gesprächsform) | 9.3.2, S. 305–308; Überblick S. 303 | ausführlich (ca. 3 S.) | meistgenutztes Plenumsmuster; erschliesst Inhalt und steuert zugleich Prozess und Beziehung (vier latente Funktionen, s. Gruppe 5) | V (Gelingensbedingungen, Themenspeicher), K (Fehlform, «Osterhasenpädagogik») |
 | Fragend-entwickelndes Gespräch | Handlungsmuster (Gesprächsform) | 9.3.3, S. 308–309; Überblick S. 303 | ausführlich (ca. 1,7 S.) | Lehrperson entwickelt Inhalt aus den Denkwegen der Lernenden; sehr anspruchsvoll | B (Sokrates, Copei, Wagenschein), K (oft nur gelenktes Gespräch) |
 | Katechisieren | Handlungsmuster (Gesprächsform) | 9.3.1, S. 303 (Häufigkeit S. 305) | kurz (ca. 6 Zeilen) | Üben, Wiederholen, Abprüfen durch kurzschrittige Lehrerfragen; heute aus der Mode | K (aus der Mode) |
 | Planungsgespräch | Handlungsmuster (Gesprächsform) | 9.3.1, S. 303 | kurz (ca. 6 Zeilen) | einige Tage vor einer Einheit: Überblick, Wünsche, Vorkenntnisse, erste Aufträge | – |
@@ -101,8 +103,8 @@ Q3-Blocküberschrift 2: «Gesprächsformen mit festen Regeln, aber ohne direktes
 
 | Eintrag (Q3-Begriff) | Typ | Fundstelle | Umfang | Kurzhinweis | Kartenfelder in Q3 |
 |---|---|---|---|---|---|
-| Pro-und-Kontra-Debatte | Handlungsmuster (Gesprächsform) | 9.3.5, S. 312–316; Überblick S. 303 | ausführlich (ca. 4,5 S.) | zwei gegensätzliche Gruppen debattieren nach Regeln; Beobachtende werten aus | A, Z (45–60 Min.), M (Karteikarten, Smartphone, optional), V, B, K (Gelingensbedingungen) |
-| Sprechmühle | Handlungsmuster (Q3: auch «Reflexionsübung», «Methode») | 9.3.6, S. 316–319; Überblick S. 303 | ausführlich (ca. 3,5 S.) | Schlendern zu Musik, dann Tandemgespräch zu Lehrerfrage, mehrere Runden | A, Z (15–20 Min.), M (Musik, Klangschale, Fläche), V, B, K |
+| Pro-und-Kontra-Debatte | Handlungsmuster (Gesprächsform) | 9.3.5, S. 312–316; Überblick S. 303 | ausführlich (ca. 4,5 S., einschliesslich Praxisbeispiel «Should students wear school uniforms?», S. 314–315) | zwei gegensätzliche Gruppen debattieren nach Regeln; Beobachtende werten aus | A, Z (45–60 Min.), M (Karteikarten, Smartphone, optional), V, B, K (Gelingensbedingungen) |
+| Sprechmühle | Handlungsmuster (Q3: auch «Reflexionsübung», «Methode») | 9.3.6, S. 316–319; Überblick S. 303 | ausführlich (ca. 3,5 S., einschliesslich Beispiel «Plastiken der Gegenwart», S. 318–319) | Schlendern zu Musik, dann Tandemgespräch zu Lehrerfrage, mehrere Runden; aktives Zuhören; Auswertung mit Karteikarten | A, Z (15–20 Min.), M (Musik, Klangschale, Fläche), V, B, K |
 | Fishbowl | Gesprächsform (nur Verweis) | 9.3.1, S. 303 (Verweis auf Lektion 8.4.3) | kurz (nur Verweis) | hier nicht erklärt; in der Achten Lektion beschrieben | – |
 | Hearing | Gesprächsform | 9.3.1, S. 304 | kurz (ca. 6 Zeilen) | Interessenvertretende werden von Entscheidungsträgern befragt (Rollenspiel nach politischem Vorbild) | – |
 | Talkshow / Thementalk | Gesprächsform | 9.3.1, S. 304 | kurz (ca. 4 Zeilen) | Moderation und drei bis fünf Experten-Lernende streiten unterhaltsam | – |
@@ -116,7 +118,7 @@ Q3-Blocküberschrift 3: «Offene Gesprächsformen»
 | Morgenkreis / Stuhlkreis | Gesprächsform (nur Verweis) | 9.3.1, S. 304 (Verweis auf Lektion 8.2.3) | kurz (nur Verweis) | hier nicht erklärt | – |
 | Tandemgespräche (Partnerpuzzle, Partnerinterview, Lerntempoduett) | Gesprächsform (Sammelbegriff, nur Verweis auf 9.5.4) | 9.3.1, S. 304 | kurz (nur Verweis) | Gespräche zu zweit; Beschreibung in Abschnitt 9.5.4 | – |
 | Partnerpuzzle | Tandemgespräch | 9.3.1, S. 304; als Vorbereitung des gelenkten Gesprächs S. 307 | kurz (nur Nennung) | Name nur genannt, erklärt später | – |
-| Partnerinterview | Tandemgespräch | 9.3.1, S. 304; als Vorbereitung der Diskussion S. 310 | kurz (nur Nennung) | Name nur genannt, erklärt in 9.4.4 bzw. 9.5.4 | – |
+| Partnerinterview | Tandemgespräch | 9.3.1, S. 304; als Vorbereitung der Diskussion S. 310 | kurz (nur Nennung) | Name nur genannt; Erklärung in 9.5.4 (S. 330; der Verweis «9.4.4» auf S. 301 ist ein Druckfehler) | – |
 | Lerntempoduett | Tandemgespräch | 9.3.1, S. 304 | kurz (nur Nennung) | Name nur genannt | – |
 | Unterhaltung | Gesprächsform (lockerste Form) | 9.3.1, S. 304 | kurz (ca. 9 Zeilen) | zwanglos, ohne Planung; pflegt Klima; Lückenfüller bei kurzer Restzeit | – |
 
@@ -137,8 +139,12 @@ Q3-Blocküberschrift 3: «Offene Gesprächsformen»
 | Abstimmung vor und nach der Debatte | Verfahren (fakultativ, aus Fernsehformaten) | 9.3.5, S. 313–314 | kurz (ca. 4 Zeilen) | Meinungsbild vorher und nachher an der Tafel festhalten | – |
 | Einflüsterer*in / ghost speaker | Inszenierungstechnik (Debatte) | 9.3.5, S. 314 | kurz (ca. 6 Zeilen) | Helfende steht hinter Redner und springt bei Argumentationsnot kurz ein | – |
 | Beobachtungsaufträge / Protokoll (Rollen der Debatte) | Verfahren | 9.3.5, S. 313 | kurz (Absatz) | Rollen: Moderation, Gruppensprecher, Protokoll, Beobachtende | – |
-| Beispiel «Should students wear school uniforms?» (Englischunterricht, China) | Praxisbeispiel zur Debatte (Q3: «ein beispiel») | 9.3.5, S. 314–315 | ausführlich (ca. 1,3 S.) | Hospitationsbericht; Tuschelrunde, Gruppenarbeit, Auswertung mit Gruppensprechern | B |
-| Beispiel Sprechmühle «Plastiken der Gegenwart» (Kunst, Oberstufe) | Praxisbeispiel zur Sprechmühle (Q3: «beispiel») | 9.3.6, S. 318–319 | ausführlich (ca. 0,5 S.) | drei Reflexionsfragen zu Naturalismus und Abstraktion | B |
+| Einklinkfunktion (latente Funktion des gelenkten Gesprächs) | Funktion (Konzept) | 9.3.2, S. 306 | kurz (ca. 10 Zeilen) | Gespräch weckt und motiviert, schwingt gefühls- und körperbezogen auf das Stundenthema ein | – |
+| Scharnierstellen-Cleaning (latente Funktion) | Funktion (Konzept) | 9.3.2, S. 306 | kurz (ca. 6 Zeilen) | kurze Gespräche an den Stundenübergängen sichern verbal ab, ob Auftrag verstanden, Folgen, Verständnis und Stimmung stimmen | – |
+| Feedbackfunktion (latente Funktion) | Funktion (Konzept) | 9.3.2, S. 306 | kurz (ca. 4 Zeilen) | Lehrperson verschafft sich ein genaueres Bild der Vorkenntnisse | – |
+| Übungsfunktion (latente Funktion) | Funktion (Konzept) | 9.3.2, S. 306 | kurz (ca. 3 Zeilen) | Wiederholen und Festigen, z. B. durch Zusammenfassen oder eingebautes Katechisieren | – |
+| Aktives Zuhören (Element der Sprechmühle) | Spielregel / Verfahren (nach Humanistischer Psychologie) | 9.3.6, S. 317 (Regel 4); S. 318 (Ablauf Schritt 5); S. 319 (Moderationshinweis) | kurz (Teil der Spielregeln) | wer nicht spricht, hört ohne Dazwischenreden, Widersprechen oder Ergänzen zu | – |
+| Karteikarten-Auswertung der Sprechmühle | Verfahren (Auswertungsidee) | 9.3.6, S. 319 | kurz (ca. 4 Zeilen) | in der dritten Runde wichtigstes Stichwort auf Karte notieren, an die Tafel pinnen, Auswertungsgespräch damit gliedern | – |
 
 ### Gruppe 6: Sozialformen und Inszenierungselemente, die 9.3.1 anspricht
 
@@ -150,17 +156,30 @@ Q3-Blocküberschrift 3: «Offene Gesprächsformen»
 
 ## Zählung
 
-Inventarisierte Einträge insgesamt: 75 (davon 13 «ausführlich» einschliesslich Einstufungen mit Fragezeichen, 62 «kurz»).
+Inventarisierte Einträge insgesamt: 81 (davon 9 «ausführlich», 72 «kurz»). Stand nach Gemini-Prüfung vom 13.12.2026; vorher 75 (13 «ausführlich» einschliesslich «?», 62 «kurz»).
 
 ## Unsicherheiten
 
 - Der Lektionsauftakt (S. 289) spricht von «30 einzelnen Handlungsmustern», nennt sie aber nicht einzeln; die Zählung gilt nur für meinen Block.
 - Q3 bezeichnet die Abschnitte 9.4–9.8 in der Familienliste als «Lektion 9.x» (S. 291); die Folgeabschnitte liegen ausserhalb des Blocks.
-- «Ausführlich» bei Interview (9.2.5) und Erklärvideo und Podcast (9.2.6): eigene Überschrift, aber kurzer Text (ca. 0,8 bzw. 0,4 S.); Einstufung unsicher.
+- Geklärt (13.12.2026): Interview (9.2.5, ca. 0,5 S. Text) und Erklärvideo und Podcast (9.2.6, ca. 0,4 S.) haben zwar eigene Überschrift, aber kein Ablaufschema und nur kurzen Fliesstext; beide auf «kurz» herabgestuft. Interview ist mit gut einer halben Seite Text einschliesslich Alternativen ein Grenzfall.
 - Mikrodebatte hat drei Schritte, aber keinen Ablaufkasten und keine eigene Überschrift; Einstufung «kurz?» unsicher.
 - Kugellager: Beschreibung bricht am Blockende (S. 319) ab; Fortsetzung auf S. 320 nicht gelesen.
 - Typangaben «Handlungsmuster / Gesprächsform»: Q3 sagt in Fussnote 12 (S. 303), «Gesprächsverfahren» wäre nach der eigenen Methodendefinition präziser; Q3 nennt die Sprechmühle zugleich «Reflexionsübung», «Handlungsmuster» und «Methode».
-- Tuschelrunde und Partnerinterview werden im Block nur verwendet, nicht erklärt; Erklärung vermutlich in anderen Abschnitten.
+- Tuschelrunde wird im Block nur verwendet, nicht erklärt; Erklärung vermutlich in anderen Abschnitten. Partnerinterview geklärt (13.12.2026): Erklärung in 9.5.4 (S. 330, laut Inhaltsverzeichnis); der Verweis «9.4.4» auf S. 301 ist ein Druckfehler des Buches (9.4 ist «Arbeitsblätter und Arbeitshefte»), S. 304 nennt richtig 9.5.4.
+- Schülerreferat (9.2.3): Das Buch kündigt «sechs Ratschläge» an (S. 296), führt aber sieben Spiegelstriche auf (S. 296–297); der siebte betrifft das Feedback der Lehrperson. Buchinterne Unstimmigkeit, im Eintrag vermerkt.
 - Kartenfeld V bei Schülerreferat, Geschichtenerzählen u. a. ist grosszügig vergeben (Ratschläge/Tipps gelten hier als «V»); echte Variantenlisten gibt es nur bei Schüler-Geschichten, Interview, Dialogreferat.
 - Kartenfeld K ist dort gesetzt, wo Q3 ausdrücklich Fehlformen, Grenzen oder Warnungen nennt; bei Zettelreferat und Sprechmühle ist die «Methodenreflexion» (Vor- und Nachteile) als V/K gewertet.
 - «Marionette/Stofftier/Bild» und «Spickzettel», «Handout», «Hörauftrag» sind Hilfstechniken, keine Muster; nur zur Vollständigkeit aufgenommen, bei Bedarf streichen.
+
+## Änderungsprotokoll nach Gemini-Prüfung (13.12.2026)
+
+- Ergänzt: Eintrag «L-K-K-Regel» (Merkkasten, 9.2.1, S. 293; Kasten trägt den Titel «L-K-K-Regel»). Im Eintrag Lehrervortrag das Merkmal «lebendig» (wenn passend humorvoll) ergänzt; Umfang von «ca. 2,5 S.» auf «ca. 1,5 S. Text» korrigiert (Seitenspanne 292–294 unverändert).
+- Ergänzt: Eintrag «LPD-Regel» (Kastentitel «L-P-D-Regel», Ankündigung S. 299, Kasten S. 300); Regelname im Eintrag Geschichtenerzählen ergänzt.
+- Ergänzt (Gruppe 5): vier latente Funktionen des gelenkten Gesprächs (Einklinkfunktion, Scharnierstellen-Cleaning, Feedbackfunktion, Übungsfunktion; 9.3.2, S. 306); Verweis im Eintrag Gelenktes Unterrichtsgespräch.
+- Ergänzt (Gruppe 5): «Aktives Zuhören» (S. 317, 318, 319) und «Karteikarten-Auswertung» (S. 319) als Elemente der Sprechmühle; Kurzhinweis der Sprechmühle erweitert.
+- Schülerreferat: Kurzhinweis berichtigt; «sechs Ratschläge» ist die Ankündigung des Buches, aufgeführt sind sieben Spiegelstriche (S. 296–297).
+- Partnerinterview (Gruppe 3 und 4): Fehlverweis «9.4.4» (S. 301) als Druckfehler markiert, richtig 9.5.4 (S. 330).
+- Zusammengeführt (Gruppe 5): Praxisbeispiel «Should students wear school uniforms?» (S. 314–315) in den Eintrag Pro-und-Kontra-Debatte, Beispiel «Plastiken der Gegenwart» (S. 318–319) in den Eintrag Sprechmühle; beide Zeilen als eigene Einträge gestrichen.
+- Herabgestuft: Interview (9.2.5) und Erklärvideo und Podcast (9.2.6) von «ausführlich?» auf «kurz».
+- Zählung: 75 → 81 Einträge; «ausführlich» (inkl. «?») 13 → 9.
