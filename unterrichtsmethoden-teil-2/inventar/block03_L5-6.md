@@ -14,7 +14,7 @@ Q3 verwendet in diesem Block keine BLOCK-I/II-Ordnungsmarken und keine «Familie
 - Lektionsauftakt «Inhalt + Ziel» (S. 125): Orientierungsrahmen für kompetenzorientierte Unterrichtsplanung, Beispiel «Schreibgeheimnisse», dialogische Auswertung.
 - 5.1 Ende des 45-Minuten-Takts (S. 126–128)
   - Zwischenüberschriften (fett im Text): Flexible Planung des Zeitbedarfs (S. 127); Planungsbeteiligung der Schüler*innen? (S. 127); Lerntagebuch (S. 127); Planungshilfen (S. 128); Druck aus dem Kessel nehmen! (S. 128); Leseempfehlungen zur kompetenzorientierten Unterrichtsplanung (S. 128).
-- 5.2 Theorieschub: Entwicklungslogische Didaktik (S. 128–130) – reiner Theorieabschnitt (nächste Zone der Entwicklung; Schema Tiefen-/Sichtstruktur, individuell/gemeinsam; vier Planungsgrundsätze), nicht inventarisiert.
+- 5.2 Theorieschub: Entwicklungslogische Didaktik (S. 128–130) – Theorieabschnitt (nächste Zone der Entwicklung; Schema «Eigenständig am gemeinsamen Lerngegenstand arbeiten», S. 130; vier Planungsgrundsätze, S. 130); nach Gemini-Prüfung nur die beiden Planungs-Referenzen (Schema, Grundsätze) in Gruppe 1 aufgenommen, die Theorie selbst nicht.
 - 5.3 Planungsskizze und Standardraster (S. 131–134)
   - 5.3.1 Planungsskizze (S. 131–132)
   - 5.3.2 Standardraster (S. 132–134); darin Analyse und Strukturierung (S. 134), Vorüberlegungen zur Auswertung (S. 134), Schriftlicher Stundenentwurf (S. 134)
@@ -59,13 +59,15 @@ Q3 verwendet in diesem Block keine BLOCK-I/II-Ordnungsmarken und keine «Familie
 
 Gruppierung folgt Q3: zuerst die Planungs- und Auswertungsverfahren in der Reihenfolge der Lektion 5, dann die Lektion-6-Elemente in Q3-Ordnung (Säulen-Tabelle 6.2.1, 6.4, 6.5, 6.6). Die in der Lektion nur erwähnten Handlungsmuster sind in einer eigenen Tabelle zusammengefasst, weil Q3 sie hier nicht erklärt, sondern auf Lektion 9 usw. verweist.
 
-### Gruppe 1: Planungsverfahren und -raster (5.1–5.4)
+### Gruppe 1: Planungsverfahren und -raster (5.1–5.5)
 
 | Eintrag (Q3-Begriff) | Typ | Fundstelle | Umfang | Kurzhinweis | Kartenfelder in Q3 |
 |---|---|---|---|---|---|
+| Schema «Eigenständig am gemeinsamen Lerngegenstand arbeiten» (Entwicklungslogische Didaktik) | Sonstiges (Grafik, Planungsgrundlage; Theorie nach Feuser) | L5.2, S. 130 | kurz (ca. 0.4 S., Grafik mit Begleittext) | Gemeinsame und individuelle Lernausgangslagen führen in die nächste Zone der Entwicklung; daraus entsteht individuelle Arbeit am gemeinsamen Lerngegenstand. | A? (Grafik: Kreis «nächste Zone der Entwicklung» um die Lernausgangslagen, Pfeile nach oben zur gemeinsamen Arbeit, nach unten zu drei Kästen «Individuelle Arbeit am gemeinsamen Lerngegenstand») |
+| Vier Grundsätze kompetenzorientierter Unterrichtsplanung | Sonstiges (Planungsgrundsätze) | L5.2, S. 130 | kurz (ca. 0.3 S., vier Spiegelstriche) | Vom aktuellen Wissen und Können ausgehen, vom Ende her denken, in Schritten denken, die Sachstruktur zugrunde legen. | – |
 | Zwei Planungsdurchläufe (erst Planungsskizze, dann Standardraster) | Verfahren | L5.3, S. 131 | kurz (ca. 0.3 S.) | Erst grobe Ideen ordnen, dann feinarbeiten und schriftlich festhalten. | – |
-| Planungsskizze («Planungsraster», fünf Planungsschritte) | Verfahren | L5.3.1, S. 131–132 | ausführlich (ca. 1 S.) | Thema, Lernausgangslage, nächste Entwicklungszone, Aufgabe, Arbeitsschritte in Stichworten festlegen. | A (fünf nummerierte Schritte); V (Notizen im Lerntagebuch) |
-| Standardraster (sechs Schritte) | Verfahren | L5.3.2, S. 132–134; ausgeführt in 5.4–5.9, S. 135–162 | ausführlich (ca. 1.5 S. Einführung; Rahmen für 5.4–5.9) | Schritte der Skizze wiederholt, ergänzt um Vorüberlegungen zur Auswertung. | A (sechs Schritte, Raster als Grafik); B (Unterrichtsbeispiel 5.8.2) |
+| Planungsskizze («Planungsraster», fünf Planungsschritte) | Verfahren | L5.3.1, S. 131–132 | ausführlich (ca. 1 S.) | Thema, Lernausgangslage, nächste Entwicklungszone, Aufgabe, Arbeitsschritte in Stichworten festlegen. | A (fünf nummerierte Schritte; laut Grafik S. 131: vorläufiges Thema, erste Überlegungen zur Lernausgangslage, vorläufige nächste Zone der Entwicklung, erste Formulierung der Aufgabe, drei oder vier mögliche Arbeitsschritte); V (Notizen im Lerntagebuch) |
+| Standardraster (sechs Schritte) | Verfahren | L5.3.2, S. 132–134; ausgeführt in 5.4–5.9, S. 135–169 | ausführlich (ca. 1.5 S. Einführung; Rahmen für 5.4–5.9) | Schritte der Skizze wiederholt, ergänzt um Vorüberlegungen zur Auswertung. | A (sechs Schritte; laut Grafik S. 133: Themenstellung, Bedingungsanalyse, Didaktische Analyse, Didaktische Strukturierung, Verlaufsplanung, Vorüberlegungen zur Auswertung); B (Unterrichtsbeispiel 5.8.2) |
 | Schriftlicher Stundenentwurf (Gliederung für Examenslehrprobe) | Verfahren | L5.3.2, S. 134 | kurz (ca. 0.4 S.) | Gliederung vom Bedingungsanalyse-Kapitel bis zu Vorüberlegungen zur Auswertung, Anhang. | A (Gliederung) |
 | Themenstellung | Verfahren | L5.4, S. 135 | ausführlich (ca. 0.7 S.) | Thema im Kerncurriculum verorten; drei Beispiele für Formulierungen. | B |
 | Bedingungsanalyse (Lernausgangslage plus eigene Lehrvoraussetzungen) | Verfahren | L5.5, S. 135–140 | ausführlich (ca. 5 S.) | Konkret zum Thema klären, was Schüler*innen können und was man selbst braucht. | B (Sonne und Planeten, 5. Kl.); V (weil-Sätze); K (nicht pauschal, nüchtern einschätzen) |
@@ -75,9 +77,8 @@ Gruppierung folgt Q3: zuerst die Planungs- und Auswertungsverfahren in der Reihe
 | Themenspezifische Kompetenzstufenmodelle | Sonstiges (Verweis auf Vierte Lektion) | L5.5, S. 138 | kurz (ca. 0.2 S.) | Stufe darüber gilt als nächste Entwicklungszone; Selbstbau in Lektion 4 erklärt. | – |
 | Leistungshomogene oder -heterogene Gruppenbildung / Innere Differenzierung | Verfahren (Differenzierung) | L5.5, S. 138–139; L5.7.3, S. 153; Anwendung L5.8.2, S. 158–159 | ausführlich (ca. 1.2 S.) | Gruppen nach Lernstand oder gemischt bilden; heterogene Tandems rechnen Farbkombinationen. | B (Kombinatorik-Tandems, Fuchs); K (homogene Gruppen brauchen Potenzialkultur) |
 | «Weil»-Sätze / Argumentationsketten bei der Planung | Sonstiges (Formulierungshilfe) | L5.5, S. 139; L5.6.3, S. 146–147 | kurz (ca. 0.4 S.) | Planungsentscheide mit «weil» begründen, z. B. Gruppenpuzzle nach eingeübten Lernformen. | B |
-| «Ich-könnte-doch»-Sätze | Sonstiges (Formulierungshilfe) | L5.6.3, S. 146–147 | kurz (ca. 0.2 S.) | Entscheidungsmöglichkeiten offen halten, mit weil-Satz begründen. | B |
 | EMU (Beurteilungsbogen zur Unterrichtsdiagnostik) | Sonstiges (Instrument, erwähnt) | L5.5, S. 140 | kurz (ca. 0.2 S.) | Online-Bogen zur Selbsteinschätzung didaktisch-methodischer Kompetenzen mit Vergleichsdaten. | – |
-| Lerntagebuch (Kladde mit Randspalte; auch digital möglich) | Verfahren | L5.1, S. 127; erneut S. 132, S. 168 | ausführlich? (ca. 0.4 S., als Kasten mit Bild) | Planung, Gespräche und Überraschendes festhalten; Randspalte für spätere Notizen. | V (Randspalte, digitale Variante) |
+| Lerntagebuch (Kladde mit Randspalte; auch digital möglich) | Verfahren | L5.1, S. 127; erneut S. 132, S. 168 | kurz (ca. 0.3 S., Absatz neben Bild) | Planung, Gespräche und Überraschendes festhalten; Randspalte für spätere Notizen. | V (Randspalte, digitale Variante) |
 | Flexible Planung des Zeitbedarfs | Sonstiges (Planungshinweis) | L5.1, S. 127 | kurz (ca. 0.2 S.) | Zeit nicht minutengenau planen, bei Unvorhergesehenem neu justieren. | K |
 | Planungsbeteiligung der Schüler*innen | Verfahren? (Beteiligung) | L5.1, S. 127 | kurz (ca. 0.3 S.) | Aufgabe und Verlauf erläutern und begründen; Beteiligung muss schrittweise wachsen. | K |
 
@@ -91,7 +92,7 @@ Gruppierung folgt Q3: zuerst die Planungs- und Auswertungsverfahren in der Reihe
 | Thematischer Gang: sachlogisch (einfach zu komplex) | Sonstiges (Modell der Inhaltsstruktur) | L5.6.1, S. 141 | kurz (ca. 0.2 S.) | Lineare Sachlogik, z. B. Multiplizieren erst nach sicherem Addieren. | B |
 | Thematischer Gang: Schichtenmodell | Sonstiges (Modell der Inhaltsstruktur) | L5.6.1, S. 142 | kurz (ca. 0.3 S.) | Thema hat mehrere Bedeutungsschichten, z. B. Körpersprache. | B |
 | Thematischer Gang: Spiralcurriculum | Sonstiges (Modell der Inhaltsstruktur) | L5.6.1, S. 142 | kurz (ca. 0.3 S.) | Dasselbe Thema in Abständen auf höherem Niveau wieder aufnehmen. | B |
-| Thematischer Gang: vom Zentrum in mehrere Richtungen und zurück | Sonstiges (Modell der Inhaltsstruktur; nennt Differenzierung) | L5.6.1, S. 142–143 | ausführlich? (ca. 0.5 S.) | Zentrum gemeinsam erarbeiten, Teilaspekte in Gruppen, danach zurück ins Plenum. | B |
+| Thematischer Gang: vom Zentrum in mehrere Richtungen und zurück | Sonstiges (Modell der Inhaltsstruktur; nennt Differenzierung) | L5.6.1, S. 142–143 | kurz (ca. 0.4 S., ein Spiegelstrich der Modellliste) | Zentrum gemeinsam erarbeiten, Teilaspekte in Gruppen, danach zurück ins Plenum. | B |
 | Thematischer Gang: vom Rand ins Zentrum | Sonstiges (Modell der Inhaltsstruktur) | L5.6.1, S. 143 | kurz (ca. 0.2 S.) | Mit kleiner Randfrage starten und zum Kern des Themas vorstossen. | B |
 | Thematischer Gang: Stationenmodell | Sonstiges (Modell der Inhaltsstruktur) | L5.6.1, S. 143 | kurz (ca. 0.3 S.) | Kreisförmig angeordnete Teilaspekte; dazu Stationenlernen, Werkstattarbeit, Tandem- oder Einzelarbeit. | B (antike Stadt Athen) |
 | Zielanalyse | Verfahren | L5.6.2, S. 144–145 | ausführlich (ca. 1.5 S.) | Aus Lernpotenzial und Lernstand kompetenzbezogene Ziele ableiten; Kompetenz ist noch kein Ziel. | K (Deduktionsproblem, Fussnote 13) |
@@ -99,6 +100,7 @@ Gruppierung folgt Q3: zuerst die Planungs- und Auswertungsverfahren in der Reihe
 | Methodischer Gang (Prozessstruktur) | Sonstiges (Fachbegriff «methodischer Gang») | L5.6.3, S. 145 | kurz (ca. 0.3 S.) | Drei bis fünf Arbeitsschritte in plausibler, nachvollziehbarer Reihenfolge. | – |
 | Methodischer Grundrhythmus (Einstieg, Erarbeitung, Ergebnissicherung) | Sonstiges (Q3: «Grundrhythmus») | L5.6.3, S. 145–146; Variante S. 160 | kurz (ca. 0.4 S.) | Einstieg lehrergelenkter, Erarbeitung schüleraktiv, Sicherung gemeinsam; Stunde kann mit Sicherung beginnen. | – |
 | Auswahl von Handlungsmustern (Handlungsstrukturanalyse) | Verfahren | L5.6.3, S. 146–147 | ausführlich (ca. 1 S.) | Zwei, drei Handlungsmuster in die engere Wahl nehmen und begründen. | V (Ich-könnte-doch-/Weil-Sätze); B |
+| «Ich-könnte-doch»-Sätze | Sonstiges (Formulierungshilfe) | L5.6.3, S. 146–147 | kurz (ca. 0.2 S.) | Entscheidungsmöglichkeiten offen halten, mit weil-Satz begründen. | B |
 | Leitfragen Handlungsmusterwahl | Sonstiges (Kasten «Leitfragen») | L5.6.3, S. 146 | kurz (ca. 0.3 S.) | Stimmigkeit, Motivation, Kompetenz und Zeit prüfen. | – |
 | Methodenkarten für Schüler*innen | Sonstiges (Material/Verfahren) | L5.6.3, S. 147 | kurz (ca. 0.3 S.) | Karten mit Ablaufschema und Spielregeln; kopieren oder selbst gestalten, im Portfolio sammeln. | M; V |
 | Raumregie / Raumstruktur | Sonstiges (Q3-Begriff «Raumregie»; Typ nicht ausdrücklich genannt) | L5.6.3, S. 148 | kurz (ca. 0.3 S.) | Prüfen, ob Raum, Medien und Material die Planung tragen. | – |
@@ -122,6 +124,7 @@ Gruppierung folgt Q3: zuerst die Planungs- und Auswertungsverfahren in der Reihe
 | Geschlossene Aufgaben | Sonstiges (Aufgabentyp) | L5.7.1, S. 149 | kurz (ca. 0.2 S.) | Lehrperson legt Fragen, Prozess und Kontrolle verbindlich fest. | – |
 | Halb offene Aufgaben | Sonstiges (Aufgabentyp) | L5.7.1, S. 149 | kurz (ca. 0.2 S.) | Ziel und Erwartung fest, Schwerpunkte, Methoden und Medien wählbar. | – |
 | Offene Aufgaben | Sonstiges (Aufgabentyp) | L5.7.1, S. 150 | kurz (ca. 0.4 S.) | Spielraum für selbstreguliertes Arbeiten, aber klar formuliert; setzt Gewöhnung voraus. | B (Pantomime, Beweisverfahren, Mahltechnik); K |
+| Zwei- oder dreifache Ausdifferenzierung einer Aufgabenstellung (geschlossene, halb offene und offene Aufgabe zum selben Lerngegenstand) | Verfahren (Differenzierung) | L5.7.1, S. 150 | kurz (ca. 0.2 S., Absatz) | Lehrperson klärt, ob sie den Aufgabentyp vorgibt oder die Schüler*innen wählen lässt. | K (Offenheit muss ersichtlich sein) |
 | Kür und Pflicht (Pflicht- und Wahlanteile) | Verfahren (Differenzierung) | L5.7.1, S. 150 | kurz (ca. 0.2 S.) | Pflicht sichert Basiswissen, Wahl hält Leistungsstärkere bei Laune. | – |
 | Arbeitsaufträge | Verfahren | L5.7.1, S. 150–151 | ausführlich? (ca. 0.6 S.) | Konkretisieren die Aufgabe je Schritt; knapp, verständlich, an Tafel oder Whiteboard. | B (Liste von neun Auftragsformen) |
 | Ziel-, Inhalts- und Methodentransparenz | Sonstiges (Qualitätskriterium) | L5.7.1, S. 151 | kurz (ca. 0.2 S.) | Schüler*innen müssen wissen, was, wie und mit welchem Ergebnis. | – |
@@ -138,7 +141,7 @@ Gruppierung folgt Q3: zuerst die Planungs- und Auswertungsverfahren in der Reihe
 | Ablaufschema – traditionell (Verlaufsraster: Zeit, Phase, Unterrichtsschritte, Sozial-/Arbeitsform, Medien) | Verfahren (Q3: «Ablaufschema») | L5.8.1, S. 155 | ausführlich (ca. 0.6 S.) | Zeit senkrecht, Phasen und Schritte waagerecht; gilt auch für Planarbeit und Projekt. | A; Z; M |
 | Ablaufschema – kompetenzorientiert (Sichtstruktur und Tiefenstruktur / Aktivierungspotenzial) | Verfahren (Q3: «Ablaufschema») | L5.8.2, S. 156–161 | ausführlich (ca. 6 S.) | Neue Spalte «Aktivierungspotenzial/Sinnstiftungen»; Beispielstunde «Schreibgeheimnisse», 45 Minuten. | A (Raster mit Uhrzeiten); Z; M; B; K (bildet nur beabsichtigte Tiefenstruktur ab, aufwendig) |
 | Stundenbeispiel «Schreibgeheimnisse» (Der Brief, Rosie; 4. Klasse Deutsch) | Sonstiges (Praxisbeispiel) | L5.8.2, S. 156–161 | ausführlich (ca. 5 S.; in den Zeilen darüber mitgezählt) | Textuntersuchung in leistungshomogenen Gruppen, Präsentation mit Karten an der Tafel. | B; A; Z; M |
-| «Mein eigenes Schema» (Symbolraster mit Kästen, Kreisen, Raute) | Verfahren | L5.8.3, S. 161–162 | ausführlich? (ca. 0.8 S.) | Eigenes Verlaufsbild an der Tafel; eckig = Lehrperson aktiv, rund = Studierende aktiv. | V; B (Seminarkladde Meyer) |
+| «Mein eigenes Schema» (Symbolraster mit Kästen, Kreisen, Raute) | Verfahren | L5.8.3, S. 161–162 | ausführlich (eigener Abschnitt 5.8.3 mit Überschrift, ca. 0.8 S. mit Symbolliste) | Eigenes Verlaufsbild an der Tafel; eckig = Lehrperson aktiv, rund = Studierende aktiv. | V; B (Seminarkladde Meyer) |
 | Informierender Unterrichtseinstieg (Ablauf als Tafelbild über die ganze Sitzung) | Sonstiges (Q3-Begriff, nur beiläufig) | L5.8.3, S. 161 | kurz (zwei Sätze) | Meyers Seminarablauf wurde zu Beginn an die Tafel gemalt. | B |
 | Flexible Verlaufsplanung mit Kompetenzmatrix (Heißler/Hiebl) | Verfahren (fremdes Konzept) | L5.8.3, S. 162 | kurz (ca. 0.3 S.) | Schüler*innen auf zweidimensionaler Kompetenzmatrix verorten, passende Aufgaben stellen. | K (Q3 bedauert fehlende Stufung) |
 | Mindmap als Stundenverlauf | Verfahren | L5.8.3, S. 162 | kurz (ca. 0.3 S.) | Thema in Mitte, Aufgabe und Schritte als Äste, Zusatzinfos auf Querästen. | A? |
@@ -152,18 +155,19 @@ Gruppierung folgt Q3: zuerst die Planungs- und Auswertungsverfahren in der Reihe
 | Schüler-Feedback / Auswertungsgespräch / Lerntagebucheintrag als Auswertungswege | Verfahren (in Aufzählung) | L5.9.1, S. 163 | kurz (ein Spiegelstrich) | Drei genannte Möglichkeiten, wie man auswerten kann. | – |
 | Reflektierender Dialog | Verfahren (Q3: «Instrument» und «Methode im Professionalisierungsprozess») | L5.9.2, S. 163–164 | ausführlich (ca. 1.5 S.) | Strukturiertes, mehrperspektivisches Sprechen über Unterricht, Beobachtung, Beschreibung und Urteil trennen. | – |
 | Strukturiertes Kreisgespräch (Auswertungszirkel; sieben Schritte plus fakultativer achter) | Verfahren (Q3: «Ablaufschema»; Hospitationsgespräch) | L5.9.2, S. 164–168 | ausführlich (ca. 4.5 S.) | Kartenkreis mit Kategorien und Merkmalen guten Unterrichts; endet in persönlicher Entwicklungsaufgabe. | A (Schritte 1–8); Z (60–90 Min.); M (Karten innerer/äusserer Ring); V (Moderationswechsel, Kategorien anpassbar, auch für Lerngemeinschaften); B |
-| Analytischer Dreischritt (Beobachtung, Ursachenanalyse, Bewertung/Handlungsalternativen) | Verfahren (Q3: «Theorieschub» als Voraussetzung des Kreisgesprächs) | L5.9.2, S. 168 | ausführlich? (ca. 0.7 S.) | Beobachten, Ursachen vermuten, erst dann Alternativen; Tipps zurückhalten. | B (Placemat/Fishbowl-Beispiel) |
-| Argumentationsketten (im Kreisgespräch) | Sonstiges (Teilschritt 3, 5) | L5.9.2, S. 166, 167 | ausführlich? (ca. 0.5 S.) | Qualitätsurteil über Kartenkreise belegen, von Sicht- zu Tiefenstruktur wechseln. | B (7. Klasse Deutsch) |
+| Analytischer Dreischritt (Beobachtung, Ursachenanalyse, Bewertung/Handlungsalternativen) | Verfahren (Q3: «Theorieschub» als Voraussetzung des Kreisgesprächs) | L5.9.2, S. 168 | ausführlich (ca. 0.7 S., drei Stufen mit je einem Beispiel) | Beobachten, Ursachen vermuten, erst dann Alternativen; Tipps zurückhalten. | B (Placemat/Fishbowl-Beispiel) |
+| Unterscheidung von Sicht- und Tiefenstruktur (Leitfragen für die Auswertung; Theorieschub Punkt 2) | Sonstiges (Leitfragen im Theorieschub) | L5.9.2, S. 168–169 | kurz (ca. 0.3 S.) | Sichtstruktur: beobachtbare Handlungen und Entscheidungen. Tiefenstruktur: Qualität des methodischen Gangs, Aktivierung, Nutzung des Anregungspotenzials. | – |
+| Argumentationsketten (im Kreisgespräch) | Sonstiges (Teilschritt 3, 5) | L5.9.2, S. 166, 167 | kurz (ca. 0.45 S., Teilschritt mit Beispiel) | Qualitätsurteil über Kartenkreise belegen, von Sicht- zu Tiefenstruktur wechseln. | B (7. Klasse Deutsch) |
 | Gütekriterien des reflektierenden Dialogs (zehn Kriterien) | Sonstiges (Kasten) | L5.9.2, S. 169 | kurz (ca. 0.4 S.) | Zehn Kriterien zu Gesprächsprozess, -inhalt und -haltung. | – |
 | Kollegiale Hospitation | Sonstiges (Einsatzfeld, nur erwähnt) | L5.9.2, S. 163, S. 164 | kurz (Nebenerwähnung) | Gelegenheit, in der der Reflektierende Dialog genutzt wird. | – |
 
 ### Gruppe 7: In Lektion 5 und 6 nur erwähnte Handlungsmuster, Methoden und Arbeitstechniken
 
-Q3 erklärt diese hier nicht (Verweis auf andere Lektionen oder Beispielstunde). Alle «kurz», ausser Textnahes Lesen (ausführlich?).
+Q3 erklärt diese hier nicht (Verweis auf andere Lektionen oder Beispielstunde). Alle «kurz» (Textnahes Lesen: nach Gemini-Prüfung herabgestuft, Q3 erklärt es nur über Verwendung und Fussnote 24).
 
 | Eintrag (Q3-Begriff) | Typ | Fundstelle | Umfang | Kurzhinweis | Kartenfelder in Q3 |
 |---|---|---|---|---|---|
-| Textnahes Lesen | Methode (Q3: «Handlungsmuster»/«Textuntersuchungsmethode») | L5.7.1, S. 149; L5.7.2, S. 152; L5.8.2, S. 156–160 | ausführlich? (ca. 1 S. verteilt, mit Zitat in Fussnote 24) | Genaues, langsames Lesen mit Stiften und Zeit, um sprachliche Mittel zu finden. | B; M (Text auf A2, Metaplan) |
+| Textnahes Lesen | Methode (Q3: «Handlungsmuster»/«Textuntersuchungsmethode») | L5.7.1, S. 149; L5.7.2, S. 152; L5.8.2, S. 156–160 | kurz (nur Verwendung an mehreren Stellen, Fussnote 24 mit Zitat) | Genaues, langsames Lesen mit Stiften und Zeit, um sprachliche Mittel zu finden. | B; M (Text auf A2, Metaplan) |
 | Lehrervortrag | Handlungsmuster | L5.6.3, S. 147; L5.8.2, S. 158–159 | kurz | Als kurzer Vortrag, kombinierbar mit Film und Conceptmap; in Hinführung. | B |
 | Gelenktes Unterrichtsgespräch | Handlungsmuster | L5.8.2, S. 159, S. 160 | kurz | Im Plenum nach Lehrervortrag. | – |
 | Lehrfilm | Handlungsmuster? (nur Aufzählung) | L5.6.3, S. 147 | kurz | Neben Lehrervortrag und Conceptmap als Kombination genannt. | – |
@@ -172,9 +176,8 @@ Q3 erklärt diese hier nicht (Verweis auf andere Lektionen oder Beispielstunde).
 | Brainstorming | Handlungsmuster (als Arbeitsauftrag) | L5.7.1, S. 150 | kurz | Erste Auftragsform in der Liste der Arbeitsaufträge. | – |
 | Rollenspiel (Konfliktsituation simulieren) | Handlungsmuster (als Arbeitsauftrag) | L5.7.1, S. 150 | kurz | In der Auftragsliste genannt. | – |
 | Pantomime (Szene einer Kurzgeschichte nachspielen) | Handlungsmuster? (als Beispiel einer offenen Aufgabe) | L5.7.1, S. 150 | kurz | Beispielauftrag einer offenen Aufgabe. | B |
-| Think-Pair-Share, Placemat, Partnerpuzzle (kooperative Lernformen) | Handlungsmuster (kooperative Lernformen) | L5.5, S. 139 | kurz | Als eingeführte Formen genannt, auf denen Gruppenpuzzle aufbaut. | – |
+| Think-Pair-Share, Placemat, Partnerpuzzle (kooperative Lernformen) | Handlungsmuster (kooperative Lernformen) | L5.5, S. 139; Placemat auch L5.9.2, S. 168 | kurz | Als eingeführte Formen genannt, auf denen Gruppenpuzzle aufbaut. Placemat zusätzlich im Dreischritt-Beispiel als Hinführung mit drei Schritten. | B (Dreischritt-Beispiel, S. 168) |
 | Gruppenpuzzle | Handlungsmuster | L5.5, S. 139 | kurz | Beispiel einer Methode, die nach geübten Lernformen eingesetzt werden kann. | – |
-| Placemat | Handlungsmuster | L5.9.2, S. 168 | kurz | Im Beispiel zum Dreischritt: Hinführung mit Placemat, drei Schritte. | B |
 | Fishbowl | Handlungsmuster | L5.9.2, S. 168 | kurz | Im Beispiel als Erarbeitungsphase, die sich mit dem Placemat doppelte. | B |
 | Stationenlernen, Werkstattarbeit | Handlungsmuster | L5.6.1, S. 143 | kurz | Für Stationenmodell-Themen nach kurzer Einführung. | – |
 | Individualisierende Themenplanarbeit, kooperativer Projektunterricht | Grossform? (Q3: «Grundformen») | L5.8.1, S. 155 | kurz | Ablaufraster gilt auch dafür; Phasen ziehen sich über mehrere Stunden. | – |
@@ -187,6 +190,7 @@ Q3 erklärt diese hier nicht (Verweis auf andere Lektionen oder Beispielstunde).
 
 | Eintrag (Q3-Begriff) | Typ | Fundstelle | Umfang | Kurzhinweis | Kartenfelder in Q3 |
 |---|---|---|---|---|---|
+| Kernthese «Lernen in der Gemeinschaft ist dem individualisierten Lernen grundsätzlich überlegen!» (mit Maxime «Digitale Medien sind per se weder gut noch schlecht») | Sonstiges (These) | L6 Einleitung, S. 171 | kurz (ca. 0.2 S.) | Begründet, warum die Schule sich nur wenig verändert; zeigte sich laut Q3 im Schul-Shutdown 2020/21. | K (Gegenposition zu Prognosen vom Ende der Schule) |
 | Didaktischer Schieberegler (Wampfler/Krommer) | Sonstiges (Denkwerkzeug, Q3: Neufassung der Antinomien) | L6.2, S. 173 | kurz (ca. 0.4 S.) | Fünf Pole-Paare, z. B. synchron/asynchron, Peerfeedback/Lehrerfeedback, ausbalancieren. | K (Grafik; Regeln ist harte Arbeit) |
 | Digital gestützte Handlungsmuster und Arbeitstechniken, geordnet nach den drei Säulen (Direkte Instruktion / Individualisierender Unterricht / Kooperativer Unterricht) | Sonstiges (Übersichtstabelle) | L6.2.1, S. 174 | ausführlich? (ca. 0.7 S., Tabelle) | Q3 ordnet digitale Einsätze den drei Unterrichtsgrundformen zu, keine vierte Säule. | K (nicht nur individualisierend nutzen) |
 
@@ -200,7 +204,6 @@ Q3 erklärt diese hier nicht (Verweis auf andere Lektionen oder Beispielstunde).
 | Digitales Feedback zu Arbeitsergebnissen | Handlungsmuster (digital) | L6.2.1, S. 174 | kurz | Rückmeldungen über digitale Kanäle. | – |
 | Plenumsarbeit digital (Videokonferenz) | Handlungsmuster (digital) | L6.2.1, S. 174; L6.2.2, S. 174 | kurz | Klassenarbeit per Videokonferenz, mit digitalem Handzeichen. | – |
 | Metaunterricht (auch in Videokonferenzen) | Handlungsmuster (digital) | L6.2.1, S. 174; Prüfstein 2, S. 186 | kurz | Gespräch über das Lernen selbst; nennt peer tutoring, Feedbackrunden, Lernstrategien. | – |
-| Portfolioarbeit (z. B. digitales Lerntagebuch) | Handlungsmuster (digital) | L6.2.1, S. 174 | kurz | Lernweg digital dokumentieren; Spaltenzuordnung in der Tabelle unsicher. | – |
 
 **Säule «Individualisierender Unterricht» (S. 174)**
 
@@ -211,6 +214,7 @@ Q3 erklärt diese hier nicht (Verweis auf andere Lektionen oder Beispielstunde).
 | Reflexion des individuellen Lernfortschritts mit interaktiver Software | Handlungsmuster (digital) | L6.2.1, S. 174 | kurz | Software zeigt Lernstand und Fortschritt. | – |
 | Vertiefung und Übung von Inhalten des Plenumsunterrichts oder der Einzelarbeit | Handlungsmuster (digital) | L6.2.1, S. 174 | kurz | Üben und Vertiefen am Gerät. | – |
 | Feedback der Lehrperson an die Schüler*innen und umgekehrt | Handlungsmuster (digital) | L6.2.1, S. 174 | kurz | Wechselseitige Rückmeldung digital. | – |
+| Portfolioarbeit (z. B. mit einem digitalen Lerntagebuch) | Handlungsmuster (digital) | L6.2.1, S. 174 | kurz | Lernweg digital dokumentieren; letzter Punkt der Spalte «Individualisierender Unterricht» (Tabelle als Bild geprüft). | – |
 
 **Säule «Kooperativer Unterricht» (S. 174)**
 
@@ -227,15 +231,25 @@ Q3 erklärt diese hier nicht (Verweis auf andere Lektionen oder Beispielstunde).
 | Eintrag (Q3-Begriff) | Typ | Fundstelle | Umfang | Kurzhinweis | Kartenfelder in Q3 |
 |---|---|---|---|---|---|
 | Digitale Lern- und Arbeitsplattformen / Videokonferenzsysteme (mit Besprechungsräumen) | Sonstiges (Medium/Organisationsform) | L6.2.2, S. 174–175 | ausführlich? (ca. 0.8 S.) | Aufgaben verteilen und zurückgeben, Echtzeit-Kommunikation, getrennte kleine Besprechungsräume. | K (Wirksamkeit bisher nicht überwältigend) |
-| Learning Analytics | Sonstiges (Verfahren, kritisch behandelt) | L6.2.2, S. 175 | ausführlich? (ca. 0.4 S.) | Software wertet Lerndaten aus und passt Programm an; Chancen, Risiken, Ethik. | K |
+| Learning Analytics | Sonstiges (Verfahren, kritisch behandelt) | L6.2.2, S. 175 | kurz (ca. 0.3 S., ein Absatz) | Software wertet Lerndaten aus und passt Programm an; Chancen, Risiken, Ethik. | K |
 | SAMR-Modell (Substitution, Augmentation, Modification, Redefinition) | Sonstiges (Beurteilungsschema, vier Stufen) | L6.2.3, S. 175 | ausführlich (ca. 0.5 S.) | Stufenschema, wie tief digitale Medien den Unterricht verändern. | – |
-| Acht Haltungs-Profile von Lehrer*innen | Sonstiges (Selbstreflexionsinstrument) | L6.2.3, S. 176 | ausführlich? (ca. 0.5 S.) | Halb ironische Profile von «gewissenhaftem Neuling» bis «notorischem Blockierer». | – |
+| Acht Haltungs-Profile von Lehrer*innen | Sonstiges (Selbstreflexionsinstrument) | L6.2.3, S. 176 | kurz (ca. 0.4 S., Liste der acht Profile mit Kurzbeschrieb des Vorgehens) | Halb ironische Profile von «gewissenhaftem Neuling» bis «notorischem Blockierer». | – |
 | Arbeit an Haltungen (reflexive Distanz, Team) | Verfahren? | L6.2.3, S. 176 | kurz (ca. 0.3 S.) | Erst Haltung bewusst machen, dann im Team weiterarbeiten. | – |
 
-### Gruppe 9: Lektion 6, Medienmündigkeit (6.4): «Was tun, um Medienmündigkeit zu stärken?»
+### Gruppe 8a: Lektion 6, Stolpersteine und Forschungsbefunde (6.3)
+
+Nach Gemini-Prüfung angelegt (Drill-and-practice war zuvor in Gruppe 10 eingeordnet). Q3 behandelt 6.3 überwiegend als Kritik/Theorie (siehe Unsicherheit 7); aufgenommen sind nur die Gelingensbedingungen mit Handlungsbezug.
 
 | Eintrag (Q3-Begriff) | Typ | Fundstelle | Umfang | Kurzhinweis | Kartenfelder in Q3 |
 |---|---|---|---|---|---|
+| Drill-and-practice-Programme (Übungsprogramme mit Wiederholungsaufgaben) | Sonstiges (erwähnt, Forschungsbezug; Herzig 2014) | L6.3, S. 178 | kurz | Helfen vor allem leistungsschwächeren Schüler*innen. | – |
+| Hatties vier Gelingensbedingungen für digitale Medien (Effektstärke gesamt d = 0,32, unter Hatties Umschlagpunkt 0,40) | Sonstiges (Forschungsbefund mit Gelingensbedingungen) | L6.3, S. 179 (Hattie 2013, S. 263–268) | kurz (ca. 0.3 S., vier Spiegelstriche) | Mehr Wirkung bei Methodenvielfalt, Lehrertraining, Lernkontrolle bei den Lernenden sowie kooperativen Lernformen mit regelmässigem Feedback. | K (Befunde zeigen nur bisherige Nutzung, nicht das Potenzial) |
+
+### Gruppe 9: Lektion 6, Medienmündigkeit (6.4): Definition und «Was tun, um Medienmündigkeit zu stärken?»
+
+| Eintrag (Q3-Begriff) | Typ | Fundstelle | Umfang | Kurzhinweis | Kartenfelder in Q3 |
+|---|---|---|---|---|---|
+| Definition «Medienmündig ist, …» (fünf Merkmale) und 4K (critical thinking, communication, collaboration, creativity) | Sonstiges (Zielkatalog, Kasten) | L6.4, S. 180 | kurz (ca. 0.4 S.) | Technisches Know-how, Folgen der Digitalisierung erkennen, reflexive Distanz, ethischer Code, lebenslanges Lernen; entspricht den «21st century skills». | – |
 | Das Arbeitsbündnis sichern | Sonstiges (Massnahme) | L6.4, S. 181 | kurz | Stabiles Arbeitsbündnis (Lektion 2.5) gerade bei freien Lernwegen wichtig. | – |
 | Als Lehrperson zum Vorbild im lernenden Umgang mit digitalen Medien werden | Sonstiges (Massnahme; «Lernen am Modell») | L6.4, S. 181 | kurz (ca. 0.3 S.) | Zeigen, wie man selbst lernt und medienfreie Zeiten einhält. | – |
 | Ethische Spielregeln für die Mediennutzung / kritischer Medienunterricht (Unterricht über Medien) | Sonstiges (Massnahme mit Leitfragenliste) | L6.4, S. 181 | ausführlich? (ca. 0.6 S.) | Neun Leitfragen von Menschenwürde bis Mediensucht und Klimafolgen. | B (Leitfragen) |
@@ -250,22 +264,38 @@ Q3 erklärt diese hier nicht (Verweis auf andere Lektionen oder Beispielstunde).
 | Eintrag (Q3-Begriff) | Typ | Fundstelle | Umfang | Kurzhinweis | Kartenfelder in Q3 |
 |---|---|---|---|---|---|
 | Fernunterricht (distance learning) | Sonstiges (Unterrichtsform; Q3 nennt keinen Typ) | L6.5, S. 182–183 | ausführlich? (ca. 0.8 S.) | Radikale Individualisierung, verlangt Selbstregulation; Direkte Instruktion reduziert. | K (Heterogenität wächst, Kontrolle kaum möglich) |
-| Hybridunterricht (blended learning) | Sonstiges (Unterrichtsform; Q3 nennt keinen Typ) | L6.5, S. 183 | ausführlich? (ca. 0.7 S.) | Präsenz plus Fernunterricht; Chance liegt in anderer Rhythmisierung. | K (Rückfall in «Steinzeit-Didaktik») |
+| Hybridunterricht (blended learning) | Sonstiges (Unterrichtsform; Q3 nennt keinen Typ) | L6.5, S. 183 | kurz (ca. 0.4 S., ein Absatz mit Bild) | Präsenz plus Fernunterricht; Chance liegt in anderer Rhythmisierung. | K (Rückfall in «Steinzeit-Didaktik») |
 | Didaktische Ansprüche an Fern- und Hybridunterricht (Arbeitsbündnis nutzen, Aufgabenstellungen gründlich durchdenken, Feedbackkultur verstärken, Leistungsschwächere bevorzugen, Arbeitsblätter drosseln) | Sonstiges (fünf Massnahmen) | L6.5, S. 183–185 | ausführlich (ca. 2 S.) | Qualitätskriterien guten Unterrichts bleiben; fünf Schwerpunkte für Distanz. | K |
 | Peer-Feedback einüben | Verfahren? (in Massnahme «Feedbackkultur») | L6.5, S. 184 | kurz | Rückmeldungen nicht nur durch die Lehrperson. | – |
 | Metakommunikation | Sonstiges (erwähnt) | L6.5, S. 183 | kurz | Im Fern- und Hybridunterricht besonders wichtig, um Lernschritte sinnstiftend zu verbinden. | – |
-| Drill-and-practice-Programme | Sonstiges (erwähnt, Forschungsbezug) | L6.3, S. 178 | kurz | Helfen vor allem leistungsschwächeren Schüler*innen. | – |
 | 12 Prüfsteine für die Arbeit mit digitalen Medien (4 für Schüler*innen, 4 für Lehrer*innen, 4 für die Schulentwicklung) | Verfahren (Q3: Katalog zur «Qualitätsanalyse schulischer Arbeit») | L6.6, S. 185–187 | ausführlich (ca. 2.5 S.) | Zwölf Prüffragen von Aktivierung bis Nachhaltigkeit; Prüfstein 5 gilt als wichtigster. | – |
 
 ---
 
 ## Unsicherheiten
 
-1. Abbildungen und Kästen fehlen im Text: Planungsraster (S. 131), Standardraster (S. 133), Schema Tiefen-/Sichtstruktur (S. 130), Kastenschema der Aufgabenkonstruktion mit den fünf Bausteinen (S. 153), «Auswertungszirkel» (S. 165) sind nur als Bildunterschrift oder gar nicht vorhanden. Die Bausteine und Inhalte dieser Raster konnte ich nicht inventarisieren; Seitenangaben und Abläufe dort sind aus dem Begleittext erschlossen.
-2. Die Säulen-Tabelle «Einsatz von digital gestützten Handlungsmustern und Arbeitstechniken» (S. 174) ist in der Textextraktion spaltenverschoben. Die Zuordnung der einzelnen Zeilen zu den drei Säulen (insbesondere «Portfolioarbeit» und «digitales Feedback») ist aus der Zeilenlage geschlossen und daher leicht unsicher.
+1. (teilweise geklärt, 13.12.2026: Schema S. 130, Planungsraster S. 131 und Standardraster S. 133 als Bild gelesen und in Gruppe 1 ergänzt; Kastenschema S. 153 und Auswertungszirkel S. 165 weiterhin nicht gelesen) Abbildungen und Kästen fehlen im Text: Planungsraster (S. 131), Standardraster (S. 133), Schema Tiefen-/Sichtstruktur (S. 130), Kastenschema der Aufgabenkonstruktion mit den fünf Bausteinen (S. 153), «Auswertungszirkel» (S. 165) sind nur als Bildunterschrift oder gar nicht vorhanden. Die Bausteine und Inhalte dieser Raster konnte ich nicht inventarisieren; Seitenangaben und Abläufe dort sind aus dem Begleittext erschlossen.
+2. (geklärt, 13.12.2026: Tabelle S. 174 als Bild geprüft; Portfolioarbeit steht in der Spalte «Individualisierender Unterricht», siehe Änderungsprotokoll) Die Säulen-Tabelle «Einsatz von digital gestützten Handlungsmustern und Arbeitstechniken» (S. 174) ist in der Textextraktion spaltenverschoben. Die Zuordnung der einzelnen Zeilen zu den drei Säulen (insbesondere «Portfolioarbeit» und «digitales Feedback») ist aus der Zeilenlage geschlossen und daher leicht unsicher.
 3. Umfangsangaben (Seitenanteile) sind Schätzungen; bei Kästen, Tabellen und Fussnoten kann die Einstufung ausführlich/kurz auch anders gesehen werden (gekennzeichnet mit «?»).
 4. Methodentypen: Q3 benennt in Lektion 5/6 selten selbst Typen. Nur «Handlungsmuster» (L5.6.3, S. 146), «Sozialform», «Ablaufschema», «Instrument»/«Methode» (Reflektierender Dialog), «Grundformen» sind Q3-eigene Begriffe; die übrigen Typangaben sind meine Einordnung (mit «?» markiert, wo unsicher).
 5. Die Lektionen 5 und 6 sind Planungs-, Auswertungs- und Digitalisierungsthemen; echte Methodenbeschreibungen (Lehrervortrag, Placemat, Gruppenpuzzle usw.) stehen hier nur als Erwähnung. Wer Methodenkarten bauen will, findet in diesem Block vor allem das Strukturierte Kreisgespräch, die zwei Ablaufschemata und das Textnahe Lesen (nur als Verwendung) als nutzbaren Stoff.
 6. Verweis «Seite 241» für den methodischen Grundrhythmus (L5.8.2, S. 160) passt nicht zu der Stelle, an der Q3 den Grundrhythmus in diesem Block einführt (S. 145–146); möglicherweise ein Verweis auf den Praxisband an anderer Stelle oder ein Druckfehler.
-7. Nicht inventarisiert (reine Theorie/Konzept/Forschung, Q3 behandelt sie nicht als Methode): Entwicklungslogische Didaktik und «nächste Zone der Entwicklung» (5.2), Sicht-/Tiefenstruktur, Hattie-Befunde, Didaktisches Potenzial (6.1), Stolpersteine (6.3), Definition Medienmündigkeit und 4K (6.4). «Kompetenzstufenmodell» und «Haltungs-Profile» sind Grenzfälle und deshalb als «Sonstiges» aufgenommen.
+7. Nicht inventarisiert (reine Theorie/Konzept/Forschung, Q3 behandelt sie nicht als Methode): Entwicklungslogische Didaktik und «nächste Zone der Entwicklung» (5.2), Sicht-/Tiefenstruktur, Hattie-Befunde, Didaktisches Potenzial (6.1), Stolpersteine (6.3), Definition Medienmündigkeit und 4K (6.4). (Teilweise geklärt, 13.12.2026: Kernthese S. 171, Hatties Gelingensbedingungen S. 179, «Medienmündig ist …»/4K S. 180 sowie Schema und Planungsgrundsätze S. 130 sind nun als kurze Einträge aufgenommen.) «Kompetenzstufenmodell» und «Haltungs-Profile» sind Grenzfälle und deshalb als «Sonstiges» aufgenommen.
 8. Die S. 189 (p191.txt) enthält nur die Teilüberschrift «METHODEN AUF MIKRO-, MESO- UND MAKROEBENE» und gehört zum Folgeteil, nicht zu diesem Block.
+
+---
+
+## Änderungsprotokoll nach Gemini-Prüfung (13.12.2026)
+
+- Verschoben (B1): «Portfolioarbeit (z. B. digitales Lerntagebuch)» von Spalte «Direkte Instruktion» in «Individualisierender Unterricht» (letzter Punkt der Spalte; Tabelle S. 174 als Bild geprüft). Gemini hatte recht.
+- Korrigiert (C1): Standardraster, Fundstelle «ausgeführt in 5.4–5.9» jetzt S. 135–169 (zuvor S. 135–162).
+- Korrigiert (C2): Überschrift Gruppe 1 jetzt «5.1–5.5»; «Ich-könnte-doch»-Sätze von Gruppe 1 in Gruppe 2 (bei Auswahl von Handlungsmustern, 5.6.3) verschoben; «Drill-and-practice-Programme» (6.3, S. 178) von Gruppe 10 in die neue Gruppe 8a «Stolpersteine und Forschungsbefunde (6.3)» verschoben.
+- Zusammengeführt (C3): Placemat-Eintrag (L5.9.2, S. 168) in die Zeile «Think-Pair-Share, Placemat, Partnerpuzzle» (Gruppe 7) integriert; eigene Placemat-Zeile entfällt.
+- Ergänzt (A1): Schema «Eigenständig am gemeinsamen Lerngegenstand arbeiten» und vier Grundsätze kompetenzorientierter Planung (5.2, S. 130) als kurze Einträge in Gruppe 1; Schrittfolgen der Planungsskizze (S. 131) und des Standardrasters (S. 133) aus den Grafiken in die Kartenfeld-Spalte A übernommen; Gliederung (a) angepasst.
+- Ergänzt (A2): «Zwei- oder dreifache Ausdifferenzierung einer Aufgabenstellung» (5.7.1, S. 150, Gruppe 4); «Unterscheidung von Sicht- und Tiefenstruktur» mit Leitfragen (5.9.2, S. 168–169, Gruppe 6).
+- Ergänzt (A3): Hatties Gelingensbedingungen (6.3, S. 179, neue Gruppe 8a); «Medienmündig ist, …» und 4K (6.4, S. 180, Gruppe 9); Kernthese zum Lernen in der Gemeinschaft (S. 171, Gruppe 8). Didaktischer Schieberegler (S. 173), SAMR-Modell (S. 175) und 12 Prüfsteine (S. 185–187) waren bereits enthalten und blieben unverändert.
+- Herabgestuft auf kurz (D): Lerntagebuch (5.1, S. 127), Learning Analytics (6.2.2, S. 175), Acht Haltungs-Profile (6.2.3, S. 176). Zusätzlich nach eigener Prüfung (Textumfang unter einer halben Seite, kein eigener Abschnitt): Thematischer Gang «Zentrum in mehrere Richtungen» (S. 142–143), Argumentationsketten im Kreisgespräch (S. 166–167), Textnahes Lesen (nur Verwendung), Hybridunterricht (S. 183).
+- Bestätigt ausführlich (D): «Mein eigenes Schema» (5.8.3, eigener Abschnitt) und «Analytischer Dreischritt» (5.9.2, S. 168, drei Stufen mit Beispielen); Fragezeichen entfernt.
+- Unverändert als «ausführlich?» belassen: Arbeitsaufträge (S. 150–151), Säulen-Tabelle (S. 174), Lernplattformen (6.2.2, eigene Überschrift), Ethische Spielregeln (neun Leitfragen), Fernunterricht (S. 182–183).
+- Unsicherheiten 1, 2 und 7 als (teilweise) geklärt markiert.
+

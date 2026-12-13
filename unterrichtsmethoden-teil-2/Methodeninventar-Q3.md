@@ -10,7 +10,7 @@ Stand: 13.12.2026 · Status: Entwurf zur Kontrolle gegen das gedruckte Buch
 **Alle Seitenzahlen in diesem Inventar sind gedruckte Seitenzahlen des Buches und müssen vor der Weiterverwendung gegen das Originalbuch geprüft werden.** Sie wurden aus der Textebene der PDF-Datei gewonnen und von Hilfsprogrammen (KI-Subagenten) gegen den Seitentext gegengelesen. Ein Blick in das gedruckte Buch hat nicht stattgefunden.
 
 - **Seitenversatz:** Die PDF-Datei hat 504 Seiten. Gedruckte Seite = PDF-Seite minus 2. Beispiel: Das Vorwort beginnt auf gedruckter S. 9 (PDF-Seite 11); die Neunte Lektion beginnt auf gedruckter S. 289 (PDF-Seite 291). Der Versatz wurde in allen zehn Lesedurchgängen stichprobenartig und im Prüflauf durchgehend bestätigt.
-- **Was nicht lesbar war:** Abbildungen, Grafiken und Tabellen, die im PDF als Bild eingebettet sind, liefern keinen Text. Betroffen sind unter anderem die «Didaktische Landkarte Nr. 2» (S. 43), das Strukturmodell Mikro/Meso/Makro (S. 29), die Drei-Säulen-Grafik (S. 32), die Grafik «Familien der Inszenierungstechniken» (S. 198), die Strickmuster-Abbildungen zu Plenum und Gruppenunterricht (S. 380, 395), das Planungsraster und das Standardraster (S. 131, 133). Die Überblickskarte «Spielformen» (S. 338/339) wurde zusätzlich als Bild gelesen. **Einträge, die nur in solchen Abbildungen stehen, fehlen im Inventar.** Gerade bei diesen Stellen lohnt der Blick ins Buch.
+- **Was in der ersten Fassung nicht lesbar war, jetzt aber gelesen ist (Stand 13.12.2026, nach der Gemini-Prüfung):** Abbildungen, Grafiken und Tabellen sind im PDF als Bild eingebettet und liefern keinen Text. Sie wurden nachträglich als Bild angesehen und ins Inventar eingearbeitet: Strukturmodell Mikro/Meso/Makro (S. 29), Drei-Säulen-Grafik (S. 32), Didaktische Landkarte Nr. 2 (Abbildung S. 44 und Ausklapptafel PDF-S. 501, siehe `inventar/block00c_Landkarte-Nr2.md`), Didaktische Landkarte Nr. 1 (Ausklapptafel PDF-S. 499, siehe `block00b_Landkarte-Nr1.md`), Stufenmodell (S. 113), Planungsskizze und Standardraster (S. 131, 133), Tabelle Säulen und Digitales (S. 174), «Familien der Inszenierungstechniken» (S. 198), Reflexionsspirale (S. 230), Neun-Felder-Matrix (S. 232), Grundrhythmus (S. 241), Strickmuster Plenum und Gruppenunterricht (S. 380, 395), Überblickskarte Spielformen (S. 338/339) und das Drei-Säulen-Modell (S. 420). **Weiterhin nicht als Bild gelesen:** Kastenschema (S. 153), Auswertungszirkel (S. 165), Comic und Schema in 7.6 (S. 219–221), Illustrationen S. 345, Kompetenzstufenmodell S. 351, Ablaufgrafik Projektarbeit (S. 432), Zeichnung der T.E.A.M.-Schule (S. 447). Die Aussagen von Gemini zu S. 29, 32, 113, 131, 133, 380, 395, 420, 432, 439 und 447 wurden also nur dort nachgeprüft, wo sie oben stehen.
 - **Einstufung ausführlich/kurz:** «ausführlich» heisst: eigener Abschnitt mit Überschrift, Ablaufschema, Beispiel oder mehr als etwa eine halbe Seite. «kurz» heisst: Nennung in einer Aufzählung, einem Kasten, einem Satz. Die Seitenanteile («ca.») sind Schätzungen. Wo die Einstufung an der Grenze liegt, steht «ausführlich?».
 - **Typangaben** (Methode, Handlungsmuster, Sozialform usw.): Q3 benennt nur selten selbst einen Typ. Wo der Typ eine Einordnung des Inventars ist, steht ein «?» oder ein Hinweis in der Typspalte.
 - **Kartenfelder** (A = Ablaufschema, Z = Zeitbedarf, M = Material, V = Varianten/Tipps, B = Beispiel, K = Kritik/Grenzen/Stolpersteine) zeigen, was Q3 pro Eintrag tatsächlich liefert. Sie sind die Grundlage für spätere Methodenkarten («in Q3 nicht angegeben», wenn ein Feld fehlt).
@@ -123,40 +123,45 @@ Stand: 13.12.2026 · Status: Entwurf zur Kontrolle gegen das gedruckte Buch
 
 ## 3. Wie Q3 Methoden ordnet (Kurzbefund)
 
-Q3 arbeitet mit dem Dreiklang **Mikro-, Meso- und Makromethodik** (Strukturmodell, Lektion 1.2, S. 28–31; die Grafik selbst ist im Text nicht lesbar). Daraus ergibt sich die Ordnung von Teil III:
+Q3 arbeitet mit dem Dreiklang **Mikro-, Meso- und Makromethodik** (Strukturmodell, Lektion 1.2, S. 28–31; die Grafik S. 29 wurde nachträglich als Bild gelesen und eingearbeitet). Daraus ergibt sich die Ordnung von Teil III:
 
 | Ebene bei Q3 | Wo | Seiten (gedruckt) | Was dort steht (Q3-Begriffe) |
 |---|---|---|---|
 | Mikromethodik (kleinste Handlungseinheiten) | Siebte Lektion | 190–233 | Handlungssituationen, Operatoren (Arbeitsverben wie «beschreiben», «begründen»), Inszenierungstechniken, Gesprächsführung/Lehrerfrage, Sich melden und Drankommen, Körpersprache, Exkurs Unterrichtsstörungen |
 | Prozessstruktur: Einstieg, Erarbeitung, Ergebnissicherung | Achte Lektion | 234–288 | Einstiegsmethoden in sieben «BLOCK»-Gruppen I–VII (8.2.3), Erarbeitungsmethoden und Arbeitstechniken, Verfahren der Ergebnissicherung, Querschnittaufgaben, Exkurs Üben |
-| Mesomethodik: Handlungsmuster | Neunte Lektion | 289–372 | Q3 nennt rund 30 Handlungsmuster in **sieben «Familien»**: Vortragsformen, Gesprächsformen, Arbeit mit Arbeitsblättern, Kooperative Lernformen, Szenische Spielformen, Komplexmethoden, Feedbackverfahren (S. 291). Die Liste der 30 wird im Text nicht einzeln aufgezählt (sie stünde in der Landkarte Nr. 2, S. 43, einem Bild). |
+| Mesomethodik: Handlungsmuster | Neunte Lektion | 289–372 | Q3 nennt rund 30 Handlungsmuster in **sieben «Familien»**: Vortragsformen, Gesprächsformen, Arbeit mit Arbeitsblättern, Kooperative Lernformen, Szenische Spielformen, Komplexmethoden, Feedbackverfahren (S. 291). Die Liste steht nicht im Fliesstext, sondern in der Didaktischen Landkarte Nr. 2 (Begleittext S. 43–44, Abbildung S. 44); sie ist jetzt in `block00c_Landkarte-Nr2.md` inventarisiert. |
 | Sozialformen | Zehnte Lektion | 373–416 | Plenumsunterricht, Gruppenunterricht, Tandemarbeit, Einzelarbeit, hybrider Sozialformen-Mix |
 | Makromethodik: Grundformen des Unterrichts | Elfte Lektion | 417–443 | Fünf Grundformen (S. 419): Einrichtungsarbeit, Direkte Instruktion, Individualisierender Unterricht, Kooperativer Unterricht, Marktplatzarbeit; Drei-Säulen-Modell; Unterrichtsentwicklung; «Mischwald statt Monokultur» |
 | Ausblick | Zwölfte Lektion | 444–453 | Utopie für Realisten; Schulmodell «T.E.A.M.-Schule» (S. 447–451) |
 
 ## 4. Gesamtübersicht des Inventars
 
-Die Detailtabellen liegen in zehn Blockdateien (Ordner `inventar/`). Jede Datei enthält (a) die Gliederung des Blocks mit gedruckten Seiten, (b) die Einträge in Q3-Gruppen mit Fundstelle, Umfang, Kurzhinweis und Kartenfeldern, (c) die Unsicherheiten des Lesedurchgangs.
+Die Detailtabellen liegen in zehn Blockdateien plus drei Ergänzungsdateien zu Frontmatter und Landkarten (Ordner `inventar/`). Jede Datei enthält (a) die Gliederung mit gedruckten Seiten, (b) die Einträge in Q3-Gruppen mit Fundstelle, Umfang, Kurzhinweis und Kartenfeldern, (c) die Unsicherheiten des Lesedurchgangs und, soweit bearbeitet, ein Änderungsprotokoll nach der Gemini-Prüfung. Die Zahlen unten gelten **nach** der Korrektur vom 13.12.2026 (in Klammern: Stand der ersten Fassung).
 
 | Block | Datei | Lektionen | Seiten (gedruckt) | Einträge | davon ausführlich (inkl. «?») | Charakter |
 |---|---|---|---|---|---|---|
-| 1 | `block01_L1-2.md` | 1–2 | 14–71 | 108 | 7 | fast nur Theorie, Empirie, Geschichte; Ordnungsgerüst für das Methodenhandbuch |
-| 2 | `block02_L3-4.md` | 3–4 | 72–124 | 89 | 21 | Theorie; Methodenkompetenz-Stufenmodelle, Metaunterricht, 10 Lerngerüste |
-| 3 | `block03_L5-6.md` | 5–6 | 125–189 | 126 | 35 | Planung, Auswertung, Digitalisierung; Strukturiertes Kreisgespräch, 12 Prüfsteine |
-| 4 | `block04_L7.md` | 7 | 190–233 | 98 | 20 | Mikromethodik; kein «ablaufschema»-Kasten, nur das Ausblendexperiment hat einen Kasten mit Schritten |
-| 5 | `block05_L8.md` | 8 | 234–288 | 120 (+5 Theorie-Grenzfälle) | 35 | Einstieg (BLOCK I–VII), Erarbeitung, Ergebnissicherung; 14 Ablaufschemata |
-| 6 | `block06_L9a.md` | 9.1–9.3 | 289–319 | 75 | 13 | Vortrags- und Gesprächsformen |
-| 7 | `block07_L9b.md` | 9.4–9.6 | 320–354 | 89 | 15 | Arbeitsblätter, Kooperative Lernformen, Spielformen; 9 Ablaufschemata |
-| 8 | `block08_L9c.md` | 9.7–9.8 | 355–372 | 21 | 9 | Komplexmethoden, Feedbackverfahren |
-| 9 | `block09_L10.md` | 10 | 373–416 | 137 | 51 | Sozialformen mit Unterformen und «Handwerkszeug» |
-| 10 | `block10_L11-12.md` | 11–12, Fazit | 417–454 | 71 | 21 | Grundformen, Drei-Säulen-Modell, T.E.A.M.-Schule |
-| | | | | **934** | **227** | |
+| 0a | `block00a_Frontmatter-Vorwort.md` | Frontmatter, Vorwort | 6–12 | 134 Verzeichniszeilen plus Vorwortpunkte | 0 | Buchinternes Verzeichnis der Einzelmethoden (Referenzliste), Leitmotiv, vier Buch-Symbole |
+| 0b | `block00b_Landkarte-Nr1.md` | 1.5 | 35–41, PDF-S. 499 | 54 | 1 | Didaktische Landkarte Nr. 1, Vier Rezepte (überwiegend Konzepte, keine Methoden) |
+| 0c | `block00c_Landkarte-Nr2.md` | 2.1 | 43–44, PDF-S. 501 | 32 neue «nur Landkarte»-Einträge (plus Abgleich aller 156 Kästen) | 0 | Didaktische Landkarte Nr. 2, Mikromethodik-Zeile |
+| 1 | `block01_L1-2.md` | 1–2 | 14–71 | 112 (108) | 8 (7) | Theorie, Empirie, Geschichte; Ordnungsgerüst, Zehnerkatalog |
+| 2 | `block02_L3-4.md` | 3–4 | 72–124 | 104 (89) | 15 (21) | Theorie; Sechseck, Stufenmodelle, Metaunterricht, 10 Lerngerüste |
+| 3 | `block03_L5-6.md` | 5–6 | 125–189 | 132 (126) | 28 (35) | Planung, Auswertung, Digitalisierung; Strukturiertes Kreisgespräch, 12 Prüfsteine |
+| 4 | `block04_L7.md` | 7 | 190–233 | 159 (98) | 12 (20) | Mikromethodik; alle 59 Einträge der Abbildung S. 198 einzeln; 10 Ratschläge einzeln |
+| 5 | `block05_L8.md` | 8 | 234–288 | 144 (120), plus 6 Theorie-Grenzfälle | 17 (35) | Einstieg (BLOCK I–VII), Erarbeitung, Ergebnissicherung; Kriterien und Funktionen als Übersichten |
+| 6 | `block06_L9a.md` | 9.1–9.3 | 289–319 | 81 (75) | 9 (13) | Vortrags- und Gesprächsformen; L-K-K- und L-P-D-Regel |
+| 7 | `block07_L9b.md` | 9.4–9.6 | 320–354 | 93 (89) | 14 (15) | Arbeitsblätter, Kooperative Lernformen, Spielformen |
+| 8 | `block08_L9c.md` | 9.7–9.8 | 355–372 | 20 (21) | 6 (9) | Komplexmethoden, Feedbackverfahren |
+| 9 | `block09_L10.md` | 10 | 373–416 | 142 (137) | 27 (51) | Sozialformen mit Unterformen und «Handwerkszeug» |
+| 10 | `block10_L11-12.md` | 11–12, Fazit | 417–454 | 90 (71) | 12 (21) | Grundformen, Drei-Säulen-Modell samt Grafik S. 420, T.E.A.M.-Schule |
+| | | | | **Blöcke 1–10: 1077 (934)** · Zusatzdateien 0a–0c: 220 | **Blöcke 1–10: 148 (227)** | |
 
-Hinweis zur Zählung: Die 934 Einträge enthalten bewusst auch Theorie-Grenzfälle, Querverweise, Beispiele und Handwerkszeug (z. B. Klassenführung, Umgangsformen), die Q3 selbst nicht als Methode bezeichnet. Die Typspalte macht den Unterschied sichtbar. Für die spätere Methodenkarten-Etappe (M1) ist die Zahl der eigentlichen Methodenkarten deutlich kleiner (siehe Abschnitt 6).
+Hinweis zur Zählung: Die Einträge enthalten bewusst auch Theorie-Grenzfälle, Querverweise, Beispiele, Handwerkszeug und, neu, die Einzelzeilen der Abbildungen (z. B. 59 Inszenierungstechniken, 15 Arbeitsformen des Drei-Säulen-Modells), die Q3 selbst nicht als Methode bezeichnet. Der Anstieg der Eintragszahl kommt aus diesen Abbildungen und den ergänzten Übersichten, der Rückgang bei «ausführlich» aus der Straffung der Gewichtung (nur eigener Abschnitt, Ablaufschema, Beispielkasten oder deutlich mehr als eine halbe Seite zählt noch als ausführlich). Für die Methodenkarten-Etappe (M1) ist die Zahl der eigentlichen Methodenkarten deutlich kleiner (siehe Abschnitt 6). Zahlen aus den Tabellen gezählt, nicht aus dem Buch.
 
 ## 5. Ausführlich behandelte Methoden im Überblick (Kernliste)
 
 Diese Liste nennt die Einträge, die Q3 mit eigenem Abschnitt, Ablaufschema oder mehreren Seiten behandelt (Seitenanteile geschätzt). Alles Weitere steht in den Blockdateien.
+
+*Hinweis nach der Gemini-Prüfung:* Diese Kernliste stammt aus der ersten Fassung. Geändert hat sich die Einstufung von Learn-Present-Share (jetzt «ausführlich?», nur ca. 0,4 S. Text plus zwei Folienbilder); Gruppenrallye (S. 336), Stärken-Schwächen-Analyse (S. 372), Postkartenpuzzle (S. 402), Mein eigenes Schema (5.8.3) und Analytischer Dreischritt (5.9.2) sind als «ausführlich» bestätigt. Für Lektion 8 gilt die Einstufung in `block05_L8.md` (alle Einträge mit Ablaufschema bleiben ausführlich).
 
 **Lektion 7 (Mikromethodik):** Handlungssituationen (S. 191–193); Operatoren (193–196); Inszenierungstechniken (196–203, darunter «Vergrössern und Verkleinern» 200–201); Lehrerfrage mit «Paradox der Lehrerfrage» (203–208); Ausblendexperiment (211–213); 10 Ratschläge für Kommunikationshygiene (222–224); Analyserahmen Unterrichtsstörungen mit Reflexionsspirale, drei Handlungsebenen, Zeitpunkt der Intervention, Neun-Felder-Matrix (225–233).
 
@@ -193,26 +198,61 @@ Zur Reihenfolge: T4, T5 und T6 zusammen bilden die Neunte Lektion (Handlungsmust
 
 ## 7. Auffälligkeiten in Q3 selbst und bekannte Lücken
 
-- **Landkarte Nr. 2 nicht lesbar.** Die Liste der rund 30 Handlungsmuster steht in der «Didaktischen Landkarte Nr. 2» (S. 43), einer Abbildung. Das Inventar stützt sich deshalb auf die Textabschnitte, nicht auf diese Liste. Die wichtigste Kontrollstelle im Buch.
-- **Grafik «Familien der Inszenierungstechniken» (S. 198)** ist nicht lesbar; «Ordnen» (laut Register S. 198) fehlt deshalb im Inventar.
-- **Feedbackverfahren:** Q3 kündigt in 9.8.2 «zwölf» Verfahren an, im Text sind elf erkennbar (S. 368 ff.). Nichts ergänzt.
+- **Feedbackverfahren:** Q3 kündigt in 9.8.2 «zwölf» Verfahren an, im Text sind elf erkennbar (S. 368 ff.; auch die Seitenbilder S. 369/370 zeigen kein zwölftes). Wahrscheinlich ein Redaktionsfehler des Buches. Nichts ergänzt.
 - **Szenische Spielformen:** Q3 kündigt auf S. 341 «zwei Simulationsformen und zwei szenische Spielformen» an, ausgeführt sind Standbildbauen, Texttheater und Rollenspiel; das Statuentheater (S. 347) ist ein möglicher vierter Kandidat.
-- **Anzahl der Grundformen:** Q3 nennt fünf Grundformen (S. 419), im Winterhuder Beispiel (S. 440) «vier» und in 11.4 «drei». Das Inventar folgt der Fünf-Ordnung. Die Werkstattarbeit wird in 11.2.4 beim Kooperativen, in 11.3 beim Individualisierenden Unterricht zugeordnet.
-- **Nummerierung:** In Lektion 10 fehlt die Nummer 10.2.3 (springt von 10.2.2 auf 10.2.4); der unnummerierte Abschnitt ab S. 400 ist als «10.2.3?» geführt.
-- **Verweisfehler im Buch:** Der Verweis «Seite 241» zum methodischen Grundrhythmus (S. 160) trifft die Einführung auf S. 145–146 nicht; die Reflexionsspirale steht auf S. 229, der Verweis nennt S. 230. Als Buchfehler vermerkt, nicht korrigiert.
-- **Wortschöpfung des Inventars:** Der Begriff «Verantwortungsarrangements» (block02, S. 104) steht nicht im Buchtext; er ist eine Formulierung des Lesedurchgangs und sollte bei der Kontrolle ersetzt werden.
-- **Einstufung:** 90 Einträge sind mit «ausführlich?» markiert (Grenzfälle um 0,3 bis 0,5 Seiten).
-- **Nicht aufgenommen, aber in den Prüfprotokollen gelistet (Randpunkte):** zum Beispiel Facharbeiten, Lernecken, Mitmach-Zirkus (S. 427, 449), Schülerbüro und Ruheraum (S. 450), Industrieschulen und Kasernenhof-Methodik (S. 65–67), Lernortenetz (S. 358), L-K-K-Regel (S. 293), L-P-D-Regel (S. 300). Sie stehen in `pruefung/`.
+- **Anzahl der Grundformen:** Q3 nennt fünf Grundformen (S. 419), im Winterhuder Beispiel (S. 440) «vier» und in 11.4 «drei». Das Inventar folgt der Fünf-Ordnung. Die Winterhuder Reformschule ist ein Beispielkasten, keine Grossform.
+- **Werkstattarbeit:** Die Zuordnung ist im Buch uneinheitlich: Abschnitt 11.2.4 (S. 436) und die Grafik S. 420 («Kooperativer Unterricht») stehen gegen den Steckbrief 11.2.3 (S. 427), Muster 2 (S. 438) und den Winterhuder Kasten (S. 440) («Individualisierender Unterricht»). Gemini hat die vierte Fundstelle S. 427 richtig ergänzt, nicht aber die Grafik S. 420 beachtet; es steht also nicht einfach 3:1, sondern drei Textstellen für Individualisierend gegen zwei Belege für Kooperativ. Das Inventar führt sie unter Kooperativ und vermerkt den Widerspruch.
+- **Nummerierung:** In Lektion 10 fehlt die Nummer 10.2.3 (springt von 10.2.2 auf 10.2.4); der unnummerierte Abschnitt ab S. 400 ist als «10.2.3?» geführt. Das ist ein Redaktionsfehler des Buches.
+- **Buchverweise, die korrekt sind (Korrektur einer früheren Fehlmeldung des Inventars):** Die Grafik der Reflexionsspirale steht auf S. 230 (Text dazu S. 229), der Verweis «Spirale von Seite 230» stimmt. Auf S. 241 stehen Grafik und Definition des methodischen Grundrhythmus (EEE), der Verweis «Seite 241» (aus S. 160) stimmt ebenfalls. Beide wurden nach dem Bild der Seiten geprüft. Die frühere Fehlmeldung entstand, weil die Abbildungen in der Textebene fehlten.
+- **Echte Druckfehler und Zählabweichungen im Buch:** Schülerreferat: «sechs Ratschläge» angekündigt, sieben Spiegelstriche (S. 296–297). Partnerinterview: Verweis «9.4.4» statt 9.5.4 (S. 301). Feedbackverfahren: zwölf angekündigt, elf ausgeführt. Nummer 10.2.3 fehlt. Die Fussnote «Reyem & Snahgnu» (S. 117, Fn. 19) ist kein Lesefehler, sondern die auf S. 36 (Fn. 15) angekündigte Nonsens-Fussnote.
+- **Landkarte Nr. 2:** Die Abbildung steht auf S. 44 (Begleittext 2.1 auf S. 43–44), nicht auf S. 43. Die Karte enthält 8 Mikromethodik-Familienkästen (nicht 9, wie Gemini meldet; «Fragen/Zuhören/Antworten» sind Quallen ohne Familienkasten, «Nutzung der Körpersprache» ist ein Sonderkasten).
+- **Wortschöpfung des Inventars (behoben):** «Verantwortungsarrangements» (block02) war eine Formulierung des Lesedurchgangs; ersetzt durch die Buchformulierung zu S. 104 («Handlungssituationen schaffen, in denen die Schüler*innen Verantwortung für sich und für andere übernehmen können»).
+- **Einstufung:** Nach der Straffung stehen noch wenige Grenzfälle mit «ausführlich?» (Block 1–10 zusammen: siehe Tabelle in Abschnitt 4 für «ausführlich inkl. ?»). Eine Einstufung bleibt Ermessenssache um ca. 0,5 Seiten.
+- **Randpunkte:** Teilweise erledigt: L-K-K-Regel (S. 293), L-P-D-Regel (S. 299–300), Lernortenetz (S. 358), Facharbeit, Seminarfach und weitere Arbeitsformen aus der Grafik S. 420, Strickmuster. **Noch nicht eingefügt (nicht neu geprüft):** Industrieschulen und Kasernenhof-Methodik (S. 65–67), Mitmach-Zirkus (S. 427, 449), Schülerbüro und Ruheraum (S. 450); sie stehen in `pruefung/`.
 
 ## 8. Prüfstatus
 
-Zwei maschinelle Prüfläufe (Subagenten) sind erfolgt; sie ersetzen die Kontrolle am gedruckten Buch nicht.
+Maschinelle Prüfläufe (Subagenten, Gemini) und eine Gegenprüfung durch den Bearbeiter ersetzen die Kontrolle am gedruckten Buch nicht.
 
-1. **Fundstellenprüfung** pro Blockdatei: alle rund 930 Tabellenzeilen und die Gliederungen gegen die Seitentexte. Ergebnis: 11 Seitenangaben korrigiert (Block 1: 4, Block 5: 1, Block 7: 4, Block 9: 1, Block 10: 1), 2 Zeilen «unbestätigt» (Strickmuster-Abbildungen, Bild nicht lesbar), 2 Einstufungen von «ausführlich» auf «kurz» korrigiert. Stichproben zu ausführlich/kurz: 15 pro Block, fast alle bestätigt. Protokolle: `pruefung/pruefung_block*.md`.
-2. **Register-Abgleich:** 213 Methodenbegriffe aus dem Sach- und Personenregister (ab S. 479), davon 202 (rund 95 Prozent) im Inventar gefunden; die 11 Lücken sind überwiegend Randnotizen, nur «Ordnen» ist wahrscheinlich eine eigene Technik. Eine Seitenabweichung (Patenschaften: Register S. 429, Text und Inventar S. 430). Protokoll: `pruefung/register_abgleich.md`.
-3. **Inhaltsverzeichnis:** alle Seitenzahlen gegen die Überschriften auf den Seiten geprüft, keine Abweichung (Abschnitt 2 oben).
+1. **Fundstellenprüfung der ersten Fassung** pro Blockdatei (alle rund 930 Zeilen und Gliederungen gegen die Seitentexte): 11 Seitenangaben korrigiert, 2 Zeilen «unbestätigt» (Strickmuster, inzwischen bestätigt), 2 Einstufungen herabgesetzt. Protokolle: `pruefung/pruefung_block*.md`.
+2. **Register-Abgleich:** 213 Methodenbegriffe aus dem Sach- und Personenregister, 202 (rund 95 Prozent) gefunden; Protokoll: `pruefung/register_abgleich.md`. Von den 11 Lücken ist «Ordnen» (S. 198) mit der Abbildung nun erfasst.
+3. **Inhaltsverzeichnis:** alle Seitenzahlen gegen die Überschriften geprüft, keine Abweichung (Abschnitt 2 oben).
+4. **Gemini-Prüfung (13.12.2026):** Gemini hat das Inventar gegen das ganze Buch inklusive der Abbildungen geprüft (Abweichungen der Arten A fehlt, B falsch, C Fundstelle, D Gewichtung). Jede Meldung wurde von einem Subagenten gegen das Buch nachgeprüft, nicht blind übernommen; die Befunde stehen pro Blockdatei in `pruefung/gemini_abgleich/` (block00a–c, block01–block10) und als Änderungsprotokoll am Ende jeder Blockdatei. Anschliessend prüften drei weitere Subagenten stichprobenartig die neuen und geänderten Zeilen gegen die Seitentexte und Bilder (rund 390 Zeilen, eine Abweichung: Fundstelle Kounin, korrigiert) sowie die Liste der Grundgedanken (Abschnitt 9; drei Seitenkorrekturen eingearbeitet).
 
-Das Register (S. 479 ff.) enthält zusätzlich eine Rubrik-Übersicht der Methoden (z. B. «Einstiegsmethoden 249–262», «Erarbeitungsmethoden 262–268», «Ergebnissicherungsmethoden 277–283»), die als Gegenprobe für die Seitenbereiche dient. Auffällig: Das Register nennt «Einstiegsmethoden 249–262», die Inventargliederung beginnt Abschnitt 8.2 bereits auf S. 243; beides ist vereinbar (S. 243–249 Einführung und Einstiegsbeispiel).
+**Wo das Buch von Gemini abweicht** (das Buch gilt):
+
+| Gemini-Meldung | Befund im Buch |
+|---|---|
+| 9 Mikromethodik-Familien in Landkarte Nr. 2 | 8 Familienkästen; Fragen/Zuhören/Antworten sind Quallen, Körpersprache ein Sonderkasten (block00c) |
+| Landkarte Nr. 1, im Gegensatz zu Nr. 2, nicht inventarisiert | Auch Nr. 2 war nur nach den Textabsätzen erfasst, die Tafel selbst nicht |
+| Lerndialog gehört zu den Funktionen der Ergebnissicherung (8.4.1) | Der Lerndialog ist das gemeinsame Ziel (S. 275, Fn. 28), keine der 13 Funktionen (block05) |
+| Quantitative Drittelparität als ausgeführte Übersicht (S. 440) | Nur ein Satz; als kurzer Eintrag aufgenommen (block10) |
+| Werkstattarbeit: 3:1 für Individualisierend | Grafik S. 420 stellt sie zu Kooperativ: 3 Textstellen gegen 2 Belege (block10) |
+| Kooperativer Unterricht S. 431–437 statt 431–436 | Der Tabelleneintrag nannte schon S. 431–436; S. 437 trägt noch die Leseempfehlung (nur Gliederung präzisiert) |
+| Regeln der Tafelarbeit S. 387–388 | Die Regeln stehen auf S. 387 (block09) |
+| Distanzen-Modell (Hall) S. 217, 221–222 | S. 217; S. 221 ist das Grundfunktionen-Schema; die Intimzone hat zwei Grenzen (35 cm S. 217, 50 cm S. 224) (block04) |
+| Inszenierungstechniken: vier fehlende Familien | Die Abbildung hat 8 Familien mit 59 Einträgen; auch «erklären» (unter Sprechen) fehlte (block04) |
+| Bsp. 3 der Neun-Felder-Matrix eindeutig (S. 232–233) | Tabelle bestätigt es; der Text nennt nur Beziehungspflege und Nachsorge, das Feld Classroom-Management/Handeln steht nur in der Tabelle |
+| Motto-Wechsel «Mehr Reflexivität!» in 1.4 / Vorwort S. 9–10 | Der Wechsel steht im ersten Absatz von S. 9 (Vorwort), die Begründung läuft bis S. 10 |
+| Verzeichnis der Einzelmethoden S. 6–7: «über 100 Methoden» | 134 Zeilen, aber auch Sammelbegriffe, Grossformen und Inszenierungstechniken; Hauptfundstellen nicht markiert (block00a) |
+| Ungefähr 15 bzw. 18 zu hohe Einstufungen | Tatsächlich 18 (Block 5) und 24 (Block 9); einzelne Gemini-Vorschläge wurden bestätigt, einzelne Grenzfälle belassen |
+
+Alle übrigen Meldungen (u. a. Portfolioarbeit S. 174, Verantwortung S. 104, Verweise S. 230 und 241, Welcome Diversity ohne Material, Strickmuster, Schülerreferat 6/7, «9.4.4», 16 Bundesländer, Arbeitsbündnis S. 54) wurden am Buch bestätigt.
+
+## 9. Grundgedanken, Modelle und Übersichten für das Methodenhandbuch
+
+Diese zehn Punkte hat Gemini als unverzichtbare Rahmen für das Handbuch benannt; sie wurden gegen die Seitentexte geprüft (Seiten nach der Prüfung korrigiert). Details stehen in den Blockdateien.
+
+1. **Leitmotiv und Methodenverständnis:** Vorwort S. 9 (Wechsel von «Mehr Methodenvielfalt!» zu «Mehr Reflexivität!»); 1.1, S. 16–28; «Methodentiefe» als sechstes Merkmal des revidierten Zehnerkatalogs (1.4, S. 33–35); Methoden als Verfahren (konstituieren den Unterrichtsinhalt, S. 17) und Formen; «Zwangsjacke und Befreiungsangebot in einem» (S. 15, 454).
+2. **Mikro-, Meso- und Makromethodik** (1.2, S. 28–31): Mikro (Handlungssituationen, Operatoren, Inszenierungstechniken, Körpersprache), Meso (Verlaufsformen, Handlungsmuster, Sozialformen, Raumregie), Makro (fünf Grundformen).
+3. **Drei-Säulen-Modell** (1.3, S. 31–33; 11.1–11.4, S. 418–441): fünf Grundformen, drei Zuordnungskriterien und digitale Formate quer zu allen Säulen (S. 421, 174), drei Entwicklungsstrategien mit quantitativer Drittelparität und qualitativer Verschränkung (S. 438–440). «Mischwald statt Monokultur» steht im Kapiteleinstieg S. 417 und in 11.4 (S. 440–441), nicht in 1.3.
+4. **Didaktische Landkarten Nr. 1 und Nr. 2** (1.5, S. 35–41; 2.1, S. 43–44): mit den vier Rezepten (S. 40–41), der Quallen-Warnung vor einem Übermass an Handlungsmustern, Eigenlernen und Öffnung «vor Ort» (S. 43).
+5. **Didaktisches Sechseck, Sicht- und Tiefenstrukturen, Massstäbe** (3.2–3.7, S. 76–96): Wechselwirkungsgesetz (S. 78), Stimmigkeit (S. 79), «Nur wer die Oberfläche ernst nimmt, kann Tiefe erzeugen!» (S. 82), fünf Stellschrauben (S. 84), vier methodische Prinzipien (S. 90–91), sechs Didaktische Standards (S. 92–95); ethische Massstäbe: Q3 definiert acht, fünf davon nennt es auf S. 96.
+6. **Kompetenzorientierung** (Lektion 4, S. 97–124): Kompetenzformel «Wissen + Können + Wollen + Haltung» (S. 99), Allgemeines Stufenmodell (Stufen 0–3, S. 112 f.), Metaunterricht (S. 117–121), 10 Bausteine (S. 121–122), 10 Lerngerüste (S. 122–123).
+7. **Entwicklungslogische Planung und Auswertung** (Lektion 5, S. 125–169): Planungsskizze (S. 131) und Standardraster (S. 132–133), sechs Modelle des thematischen Gangs (S. 141–143), Aktivierungspotenzial und Tiefenstruktur (S. 156–161), Strukturiertes Kreisgespräch mit analytischem Dreischritt (S. 163–169).
+8. **Digitalisierungsrahmen** (Lektion 6, S. 170–187): Kernthese (S. 171), Didaktischer Schieberegler (S. 173), SAMR (S. 175), Hatties vier Gelingensbedingungen (S. 179), Medienmündigkeit und 4K (S. 179–180), 12 Prüfsteine (S. 185–187).
+9. **Mikromethodik und Prozessstruktur** (Lektionen 7–8, S. 190–288): Trennung von Operatoren und Inszenierungstechniken, Paradox der Lehrerfrage, Asymmetrie der Körpersprache und 10 Ratschläge zur Kommunikationshygiene (7.6.5, S. 222–225), Reflexionsspirale (S. 229–230) und Neun-Felder-Matrix (S. 232–233), Methodenkreuz (S. 235), zehn Linienführungen (S. 238–239), Grundrhythmus EEE (S. 240–241), sieben Einstiegskriterien (S. 246–249), Funktionen und Qualitätskriterien der Ergebnissicherung (S. 274–277), Scharnierstellen (S. 283–284), Übungsratschläge (S. 285–286).
+10. **Handlungsmuster und Sozialformen** (Lektionen 9–10, S. 289–416): Gesprächsformen nach Lenkungsgrad (S. 303), sechs Kriterien für Arbeitsblätter (S. 321–322), fünf Prinzipien kooperativen Lernens und UDL (S. 323, 327), Merkmale des Spielens (S. 337), Feedbackkultur ohne Zensuren (S. 365–367), Leitmaxime «Keine Sozialform ist an sich gut oder schlecht» (S. 374), vier wechselnde Lehrerrollen (S. 383–384), didaktische Wäscheleine (S. 398; Wäscheklammern S. 411), 5-/6-Punkte-Schema für klare Arbeitsaufträge (S. 401, 409, 413).
 
 ---
 
@@ -220,19 +260,21 @@ Das Register (S. 479 ff.) enthält zusätzlich eine Rubrik-Übersicht der Method
 
 **Abgedeckt**
 - Das gesamte Inhaltsverzeichnis (Vorwort bis Register) mit gedruckten Seitenzahlen, gegen die Seitentexte geprüft.
-- Der Hauptteil des Buches, gedruckte S. 14–454 (Lektionen 1–12 und Fazit), vollständig gelesen in zehn Blöcken; Prüflauf der Fundstellen für alle zehn Blöcke; Abgleich mit dem Sach- und Personenregister.
+- Der Hauptteil des Buches, gedruckte S. 14–454 (Lektionen 1–12 und Fazit), in zehn Blöcken gelesen und nach der Gemini-Prüfung korrigiert und ergänzt; neu: Frontmatter und Vorwort (S. 6–12, `block00a`), Landkarte Nr. 1 (`block00b`) und Landkarte Nr. 2 (`block00c`), die Abbildungen S. 29, 32, 113, 131, 133, 174, 198, 230, 232, 241, 338/339, 380, 395 und 420, die Übersichten (Zehnerkatalog, Sechseck, Sicht-/Tiefenstrukturen, Einstiegskriterien, Funktionen der Ergebnissicherung u. a.).
 - Pro Eintrag: Fundstelle, Typ, Umfang (ausführlich/kurz), Kurzhinweis, Kartenfelder.
-- Vorschlag zur Threadverteilung der Ausarbeitung (Abschnitt 6).
+- Änderungen im Detail: `pruefung/gemini_abgleich/` (Befund pro Meldung) und Änderungsprotokoll am Ende jeder Blockdatei. Wichtigste Änderungen: Fehlzuordnung Portfolioarbeit korrigiert, Wortschöpfung «Verantwortungsarrangements» ersetzt, zwei vermeintliche Buchverweisfehler (S. 230, 241) gestrichen, Fundstellen berichtigt, rund 85 Einstufungen von «ausführlich» auf «kurz» gesetzt, Praxisbeispiele (Muff Potter, UNO-Vollversammlung, Schuluniformen, Plastiken der Gegenwart) den jeweiligen Methoden zugeordnet.
 
 **Nicht abgedeckt oder unsicher**
-- Abbildungen, Grafiken und Bildtabellen sind nicht als Text vorhanden (siehe Abschnitt 0 und 7); Einträge, die nur dort stehen, fehlen, vor allem die Liste der rund 30 Handlungsmuster (Landkarte Nr. 2, S. 43).
-- Alle Seitenzahlen stammen aus der Textebene der PDF-Datei (Versatz minus 2); **die Kontrolle am gedruckten Buch steht aus.**
-- Typangaben und die Einstufung ausführlich/kurz sind teils Einordnungen des Inventars, 90 Grenzfälle sind mit «?» markiert.
-- Randpunkte (Merkregeln, Einzelnennungen) wurden nicht eingefügt, sondern in den Prüfprotokollen gelistet.
-- Literaturverzeichnis (S. 455–478) und Register (S. 479 ff.) wurden nicht inventarisiert; das Register wurde nur als Gegenprobe benutzt. Teile von Lektion 12.1 und 12.3 sowie das Fazit sind nur in der Gliederung geführt.
+- Weiterhin nicht als Bild gelesen: S. 153 (Kastenschema), S. 165 (Auswertungszirkel), S. 219–221, 345, 351, 432, 447 (siehe Abschnitt 0). Die Aussagen von Gemini zu S. 432, 439 und 447 sind nicht nachgeprüft.
+- Alle Seitenzahlen stammen aus der Textebene bzw. dem Bild der PDF-Datei (Versatz minus 2); die Kontrolle am gedruckten Buch steht aus. Stichproben durch Subagenten (rund 390 Zeilen) fanden eine einzige Fundstellen-Abweichung (korrigiert); es sind nicht alle neuen Zeilen einzeln geprüft.
+- Die Landkarten-Tafeln sind dicht und weiss auf schwarz: einzelne Wörter sind unleserlich oder nur vermutet (siehe `block00b` und `block00c`, Unsicherheiten). Die Bedeutung der gepunkteten, dicken und doppelten Rahmen in Landkarte Nr. 2 erklärt das Buch nicht.
+- Typangaben und Einstufung ausführlich/kurz sind teils Einordnungen des Inventars; Grenzfälle sind mit «?» markiert.
+- Das Verzeichnis der Einzelmethoden (S. 6–7) wurde nicht Zeile für Zeile gegen die Blockdateien abgeglichen. Literaturverzeichnis (S. 455–478) und Register (S. 479 ff.) sind nicht inventarisiert (Register nur als Gegenprobe). Teile von Lektion 12 und das Fazit sind nur in der Gliederung geführt.
+- Randpunkte: Industrieschulen/Kasernenhof-Methodik (S. 65–67), Mitmach-Zirkus (S. 427, 449), Schülerbüro und Ruheraum (S. 450) noch nicht eingefügt.
+- Die Zahlen der Tabelle in Abschnitt 4 und die Thread-Aufteilung in Abschnitt 6 (Spalten «Ausführlich», «Kurz mitgeführt») stammen teilweise noch aus der ersten Fassung und müssen vor der Ausarbeitung neu gezählt werden.
 
-**Rückfragen an David**
-1. Sollen die Theorie- und Rahmen-Abschnitte (Lektionen 1–6, T0) in der Ausarbeitung mitlaufen, oder genügt für sie das Ordnungsgerüst für die Methodenlandkarte (M2)?
+**Rückfragen an David** (die vier Fragen des früheren Threads sind weiterhin unbeantwortet)
+1. Sollen die Theorie- und Rahmen-Abschnitte (Lektionen 1–6, T0) in der Ausarbeitung mitlaufen, oder genügt für sie das Ordnungsgerüst für die Methodenlandkarte (M2)? Neu kommen die Modelle aus Abschnitt 9 hinzu.
 2. Soll das «Handwerkszeug» aus Lektion 10 (Klassenführung, Umgangsformen, Rituale, Tafelarbeit, Heftführung) als Methodenkarten ausgearbeitet werden, oder nur als Verweis? Q3 nennt es selbst nicht «Methode».
-3. Einverstanden mit der Aufteilung in T0–T11, oder sollen kleinere Threads (z. B. T6 und T9/T10 weiter geteilt) gebildet werden?
-4. Sollen die Randpunkte aus den Prüfprotokollen vor der Ausarbeitung noch ins Inventar eingefügt werden?
+3. Einverstanden mit der Aufteilung in T0–T11 (nach Neuzählung), oder sollen kleinere Threads gebildet werden?
+4. Die verbliebenen Randpunkte (Industrieschulen, Mitmach-Zirkus, Schülerbüro/Ruheraum): einfügen oder weglassen?
