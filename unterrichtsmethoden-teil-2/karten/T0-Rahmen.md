@@ -34,7 +34,7 @@ Die sieben Handlungsmuster-Familien nennt das Buch am Anfang der Neunten Lektion
 |---|---|
 | Was sind Methoden überhaupt, und warum «Methodentiefe» statt «Methodenvielfalt»? | 1 |
 | Wie ordnet das Buch alle Methoden (Mikro, Meso, Makro, Drei Säulen, Mischwald)? | 2 |
-| Welche Denkwerkzeuge helfen bei der Methodenwahl (Sechseck, Sicht- und Tiefenstruktur, Prinzipien)? | 3 |
+| Welche Denkwerkzeuge und Massstäbe helfen bei der Methodenwahl (Sechseck, Sicht- und Tiefenstruktur, Prinzipien, Didaktische Standards, ethische Massstäbe)? | 3 |
 | Was zeigen die beiden Didaktischen Landkarten? | 4 |
 | Wie lässt sich Methodenkompetenz in Stufen beschreiben? | 5 |
 | Was sind Metaunterricht, die zehn Bausteine und die zehn Lerngerüste? | 6 |
@@ -143,7 +143,7 @@ Die Effektstärken nach Hattie (Mass dafür, wie stark eine Massnahme den Lerner
 
 ---
 
-## 3. Denkwerkzeuge für die Methodenwahl: Sechseck, Sicht- und Tiefenstruktur, vier Prinzipien
+## 3. Denkwerkzeuge für die Methodenwahl: Sechseck, Sicht- und Tiefenstruktur, Prinzipien, Standards, ethische Massstäbe
 
 ### Das Didaktische Sechseck und das Wechselwirkungsgesetz
 
@@ -184,6 +184,37 @@ Die Unterrichtsprinzipien stammen nicht aus einem bestimmten Unterrichtskonzept.
 **Reflexivität stärken.** Der Lernerfolg steigt nach dem Buch erheblich, wenn Schülerinnen und Schüler immer wieder angehalten werden, über ihr eigenes Lernen nachzudenken. Dafür nennt das Buch Handlungsmuster wie Feedback, Lerntagebuch, Reflexionsgespräch und Metaunterricht (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 3.7.1, S. 91).
 
 Das Buch hält fest, dass solche Prinzipien abstrakte Maximen mit hohem Aufforderungscharakter sind. Man kann aus ihnen nicht logisch ableiten, wie der Unterricht am nächsten Morgen aussehen soll. Sie müssen mit Fantasie und Fachverstand auf das eigene Zielkonzept und die Rahmenbedingungen zugeschnitten werden (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 3.7.1, S. 92).
+
+### Sechs Didaktische Standards
+
+Das Buch nennt sechs «Didaktische Standards». Sie haben nichts mit den Bildungsstandards der Kultusministerkonferenz zu tun und messen keine Schülerleistungen. Gemeint sind «opportunity-to-learn-standards» (Standards für qualifizierte Lerngelegenheiten, die es allen, auch den Leistungsschwächeren, ermöglichen, bildende Erfahrungen zu machen). Es sind normative Setzungen (Festlegungen, wie Unterricht sein soll). Sie lassen sich nicht aus Befunden ableiten, aber Befunde können zeigen, dass ihre Umsetzung möglich ist (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 3.7.2, S. 92). Die sechs Standards lauten (Abschnitt 3.7.2, S. 92):
+
+1. Schulische Bildung entfaltet sich in einer Dialektik von Führung und Selbsttätigkeit. Man lässt die Lernenden nicht von Beginn an alles selbst machen.
+2. Übergeordnetes Ziel des Unterrichts ist die Beförderung von Mündigkeit. Sie ist nur erreichbar, wenn die Lernenden lernen, selbstgesteuert zu arbeiten.
+3. Lernen ist immer ein «Lernen mit Kopf, Herz und Hand».
+4. Unterricht hat dialogischen Charakter.
+5. Unterricht ist inhaltsbezogen. Im Zentrum steht ein vorgegebenes oder selbst gesetztes Thema.
+6. Lernen kann jeder nur für sich, aber der individuelle Lernprozess wird durch gemeinschaftliches Arbeiten gestärkt.
+
+Die ersten drei erläutert das Buch an dieser Stelle kurz, die übrigen verweist es in den Theorieband (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 3.7.2, S. 92).
+
+**Standard 1: Führung und Selbsttätigkeit.** Die Formel stammt von Lothar Klingberg. Lehrpersonen bringen Lernende dazu, etwas zu tun, was diese allein nicht oder anders getan hätten, und zwar in der Hoffnung, dass sie dadurch selbstständiger werden. Aus diesem Widerspruch folgt, dass Lehren und Lernen von verschiedener Art sind: Lehren ist seiner Struktur nach systematisch und konservativ (bewahrend, es gibt den Wissensbestand der Gesellschaft weiter), Lernen dagegen anarchisch und revolutionär (es folgt eigenen, oft spontanen Regeln). Darum ist Unterricht ein widersprüchlicher und schöpferischer Prozess, der nur offen geplant werden kann. Der Widerspruch lässt sich nicht auflösen, sondern nur im Unterricht immer wieder neu bearbeiten. Die führende Rolle der Lehrperson gilt vor allem für das Anstossen von Lernprozessen und das Sichern der Ergebnisse; in Erarbeitungsphasen soll sie schrittweise zurückgenommen werden (Abschnitt 3.7.2, S. 92–93). Als Kurzformel hält das Buch fest: «Wer lehrt, lenkt!» (Abschnitt 3.7.2, S. 94).
+
+**Standard 2: Mündigkeit.** Das Ziel stammt aus der Aufklärung des 18. Jahrhunderts. Es gilt grundsätzlich, weil ein Unterricht, der auf Indoktrination abzielt, seine eigenen Ziele verfehlen würde: Es wäre ein Widerspruch, Mündigkeit vorzuschreiben. Das Mündigkeitsprinzip hängt laut Buch mit dem Demokratiegebot zusammen; der Unterricht muss Gelegenheiten bieten, Mündigkeit zu erproben (Abschnitt 3.7.2, S. 94).
+
+**Standard 3: Kopf, Herz und Hand.** Gemeint sind die kognitive (denkende), die emotionale (fühlende) und die motorische (handelnde) Dimension des Lernens. Das Buch räumt ein, dass Schule vor allem in «virtuellen» Handlungen stark ist, also im handlungsentlasteten Vermitteln von Wissen. Unterricht werde immer ein Stück weit «verkopft» sein, die Lernenden sollten aber immer wieder mit allen Sinnen arbeiten können. Deshalb gehören Theaterarbeit, Musik, Tanz, Sport und Textilarbeit in jede allgemeinbildende Schule, und auch in den Hauptfächern soll immer wieder für eine bessere Balance gesorgt werden (Abschnitt 3.7.2, S. 95).
+
+### Ethische Grundlagen methodischen Handelns
+
+Stimmigkeit (siehe Sechseck, oben) reicht als Qualitätsmassstab nicht aus. Das Buch macht das mit einem bewusst überspitzten Beispiel klar: Man könnte einen in sich völlig stimmigen Grundkurs für das Dealen mit Rauschgift entwerfen, der Führung und Selbsttätigkeit sowie Kopf- und Handarbeit ideal verbindet. Das widerspräche aber allem, was man von Unterricht erwartet (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 3.7.3, S. 95). Im Theorieband definiert das Buch acht ethische Massstäbe; fünf davon nennt es schon hier (Abschnitt 3.7.3, S. 96):
+
+1. **Anerkennung und Respekt** als Grundlage der Beziehung zwischen Lehrenden und Lernenden, dazu Aufmerksamkeit und Fürsorge für die besonderen Bedürfnisse, Interessen, Stärken und Schwächen jedes Einzelnen.
+2. **Zugangs- und Teilhabegerechtigkeit:** das Recht, eine Schule eigener Wahl zu besuchen, und die Möglichkeit, das Unterrichtsangebot tatsächlich zu nutzen, trotz unterschiedlicher Herkunft, familiärer Bedingungen, Förderbedarf, Sprachkompetenz oder Migrationshintergrund.
+3. **Freigabe der Lernenden:** die Verpflichtung, sie zum selbstverantwortlichen Denken, Fühlen und Handeln zu ermutigen.
+4. **Ermutigung zum solidarischen Handeln**, weil man nur so lernt, Verantwortung für sich und für andere zu übernehmen.
+5. **Rechenschaftspflicht:** Die Lernenden legen ihr eigenes Lernen und dessen Ergebnisse gegenüber Lehrperson und Mitlernenden offen; die Lehrenden erläutern Motive und Absichten ihres Handelns.
+
+Die drei übrigen Massstäbe nennt das Buch an dieser Stelle nicht. Es folgert: Wer sich an diesen Massstäben orientiert, ist kein «Handlanger des Systems», sondern Fachperson für Lehren und Lernen mit eigenen Standards und einem ethischen Kodex, den sie begründen kann (Abschnitt 3.7.3, S. 96).
 
 ---
 
@@ -813,8 +844,8 @@ Nur Einträge mit einer Methodenkarte («Karte») oder einem Kurzeintrag («Nenn
 | 44 | Sinnstiftend kommunizieren! | 3.7.1, S. 91 | T0 §3 |
 | 45 | Visualisieren! | 3.7.1, S. 91 | T0 §3 |
 | 46 | Reflexivität stärken! (Feedback, Lerntagebuch, Reflexionsgespräche, Metaunterricht … | 3.7.1, S. 91 | T0 §3; vgl. T7 und T0 §6 (Reflexivität) |
-| 47 | Sechs didaktische Standards (1 Dialektik von Führung und Selbsttätigkeit; 2 … | 3.7.2, S. 92 (Standards 1–3 kurz erläutert S. … | nicht Teil der Methodenkarten (Theorie, Empirie oder Geschichte); nur im Inventar (nicht im Rahmenkapitel ausgeführt) |
-| 48 | Fünf ethische Massstäbe methodischen Handelns | 3.7.3, S. 95–96 | nicht Teil der Methodenkarten (Theorie, Empirie oder Geschichte); nur im Inventar (nicht im Rahmenkapitel ausgeführt) |
+| 47 | Sechs didaktische Standards (1 Dialektik von Führung und Selbsttätigkeit; 2 … | 3.7.2, S. 92 (Standards 1–3 kurz erläutert S. … | T0 §3 |
+| 48 | Fünf ethische Massstäbe methodischen Handelns | 3.7.3, S. 95–96 | T0 §3 |
 | 49 | Kompetenzformel «Wissen + Können + Wollen + Haltung» | 4.1, S. 99 | T0 §5 |
 | 50 | Vier Kompetenzbereiche: Sach-, Methoden-, Sozial- und Selbstkompetenz | 4.1, S. 101 | T0 §5 |
 | 51 | Unterrichtskonzepte: Handlungsorientierter Unterricht, Forschendes Lernen, … | 4.2, S. 102 | T0 §5 (Unterrichtskonzepte nur als Aufzählung) |
@@ -1016,20 +1047,19 @@ Nur Einträge mit einer Methodenkarte («Karte») oder einem Kurzeintrag («Nenn
 **Abgedeckt**
 - Mikro-, Meso- und Makromethodik samt Strukturmodell-Grafik (Abschnitt 1.2, S. 28–31), Drei-Säulen-Modell samt Arbeitsformen-Grafik, Unterrichtsentwicklung und «Mischwald statt Monokultur» (Abschnitte 1.3 und 11.1 bis 11.4, S. 31–33, S. 417–441).
 - Methodenverständnis, Arbeitsdefinition, revidierter Zehnerkatalog (Abschnitte 1.1 und 1.4); Didaktische Landkarte Nr. 1 (Abschnitt 1.5) und Nr. 2 (Abschnitt 2.1), beide als Tafel und Abbildung angesehen.
-- Didaktisches Sechseck, Sicht- und Tiefenstruktur, vier methodische Prinzipien (Abschnitte 3.2, 3.3, 3.7.1).
+- Didaktisches Sechseck, Sicht- und Tiefenstruktur, vier methodische Prinzipien, sechs Didaktische Standards und fünf der acht ethischen Massstäbe (Abschnitte 3.2, 3.3, 3.7.1 bis 3.7.3). Die drei übrigen ethischen Massstäbe nennt das Buch in Lektion 3 nicht.
 - Stufenmodelle der Methodenkompetenz (Abschnitt 4.3), Metaunterricht, 10 Bausteine, 10 Lerngerüste (Abschnitte 4.4 bis 4.6).
 - Planungsskizze und Standardraster, Überblick über die Schritte bis zur Verlaufsplanung (Abschnitte 5.1 bis 5.8); Strukturiertes Kreisgespräch mit allen sieben Schritten und dem fakultativen achten (Abschnitt 5.9).
 - Digitalisierung im Ordnungsgerüst und alle 12 Prüfsteine (Abschnitte 6.1 bis 6.3, 6.6).
 - Verweisliste: alle 348 Einträge der Inventar-Blöcke 1 bis 3 haben eine Zuordnung.
 
 **Nicht abgedeckt oder unsicher**
-- **Prüftiefe:** Die Abschnitte wurden von Hilfsprogrammen (KI-Subagenten) anhand der Buchseiten entworfen. Ich habe sie anschliessend gegen Seitentext und Grafiken geprüft, aber nicht jede Aussage. Gegengelesen sind: Strukturmodell und Drei-Säulen-Grafik (S. 29, 31, 420 bis 421, 441), Zehnerkatalog (S. 34), Landkarte Nr. 2 (obere Hälfte und rechter unterer Teil), Sechseck und Prinzipien (S. 76 bis 77, 90), Interview-Stufenmodell (S. 111), Beginn von 4.5 (S. 121), 45-Minuten-Takt und Planungsskizze (S. 126 bis 133, Grafiken S. 131 und 133), Handlungsmusterwahl und Verlaufsplanung (S. 146, 155, 156), Kreisgespräch (S. 164 bis 168), 12 Prüfsteine (S. 185 bis 187), Landkarte-Nr.-1-Passage S. 38. **Nur stichprobenartig oder nicht selbst gegengelesen** sind: die Tafel von Landkarte Nr. 1, der linke untere Teil von Landkarte Nr. 2 (Szenische Spielformen, Erkundungen, Simulationsspiele u. a.), die fünf Beispiele für Kompetenzstufenmodelle (S. 105 bis 109), das Allgemeine Stufenmodell (S. 112 bis 114), Metaunterricht-Beispiele und Lerngerüste (S. 117 bis 124), Lektion 6.1 bis 6.3, Sechseck-Beispiel und Sicht-/Tiefenstruktur im Detail (S. 78 bis 82).
+- **Prüftiefe:** Die Abschnitte wurden von Hilfsprogrammen (KI-Subagenten) anhand der Buchseiten entworfen. Ich habe sie anschliessend gegen Seitentext und Grafiken geprüft, aber nicht jede Aussage. Gegengelesen sind: Strukturmodell und Drei-Säulen-Grafik (S. 29, 31, 420 bis 421, 441), Zehnerkatalog (S. 34), Landkarte Nr. 2 (obere Hälfte und rechter unterer Teil), Sechseck, Prinzipien, Standards und ethische Massstäbe (S. 76 bis 77, 90, 92 bis 96), Interview-Stufenmodell (S. 111), Beginn von 4.5 (S. 121), 45-Minuten-Takt und Planungsskizze (S. 126 bis 133, Grafiken S. 131 und 133), Handlungsmusterwahl und Verlaufsplanung (S. 146, 155, 156), Kreisgespräch (S. 164 bis 168), 12 Prüfsteine (S. 185 bis 187), Landkarte-Nr.-1-Passage S. 38. **Nur stichprobenartig oder nicht selbst gegengelesen** sind: die Tafel von Landkarte Nr. 1, der linke untere Teil von Landkarte Nr. 2 (Szenische Spielformen, Erkundungen, Simulationsspiele u. a.), die fünf Beispiele für Kompetenzstufenmodelle (S. 105 bis 109), das Allgemeine Stufenmodell (S. 112 bis 114), Metaunterricht-Beispiele und Lerngerüste (S. 117 bis 124), Lektion 6.1 bis 6.3, Sechseck-Beispiel und Sicht-/Tiefenstruktur im Detail (S. 78 bis 82).
 - **Landkarten:** Die Tafeln sind dicht und teils weiss auf schwarz. Ein Kästchen in der Feedback-Familie von Landkarte Nr. 2 ist nicht sicher lesbar; die Familientabelle in Abschnitt 4 enthält nur sicher Lesbares. Die Bedeutung der gepunkteten, dicken und doppelten Rahmen erklärt das Buch nicht.
 - **Unstimmigkeiten im Buch** (nicht aufgelöst, in den Abschnitten vermerkt): Zuordnung der Werkstattarbeit (S. 31 gegen S. 420); zwei Formulierungen der drei Zuordnungskriterien der Grundformen (S. 31 gegen S. 421); der Zehnerkatalog nennt Methodentiefe im Text das sechste Merkmal, in der Grafik steht es an fünfter Stelle.
-- **Nicht ausgeführt**, weil nicht in der Auftragsliste: Didaktische Standards und ethische Massstäbe (3.7.2, 3.7.3), Selbstbestimmungstheorie und Methodenkonzepte SOL/EVA (3.5), Lektionen 2.2 bis 2.7 (Empirie, Geschichte), Hattie-Tabelle (3.4), Medienmündigkeit und Fernunterricht im Detail (6.4, 6.5). Sie erscheinen in der Verweisliste als «nicht Teil der Methodenkarten» oder mit Verweis auf Abschnitt 9.
+- **Nicht ausgeführt**, weil nicht in der Auftragsliste: Selbstbestimmungstheorie und Methodenkonzepte SOL/EVA (3.5), Lektionen 2.2 bis 2.7 (Empirie, Geschichte), Hattie-Tabelle (3.4), Medienmündigkeit und Fernunterricht im Detail (6.4, 6.5). Sie erscheinen in der Verweisliste als «nicht Teil der Methodenkarten» oder mit Verweis auf Abschnitt 9.
 - Die Zuordnungen «Karte Tn» und «Nennung Tn» in der Verweisliste beruhen auf dem Aufteilungsvorschlag und den Einstufungen des Inventars. Sie sind nicht vollständig mit den fertigen Dateien von T1 bis T11 abgeglichen, weil diese Threads parallel arbeiten. Eine Stichprobe (Tafelarbeit, Placemat, Fishbowl, Conceptmapping, Brainstorming, Katechisieren, Stationenlernen, Planspiel, Gruppenpuzzle, Erklärvideo, Helfersystem, Schreibkonferenz) ergab Übereinstimmung mit den bereits vorliegenden Dateien T1 bis T6 und T8 bis T10; T7 und T11 lagen noch nicht im Hauptzweig.
 - Seitenzahlen stammen aus der Textebene der PDF-Datei (gedruckte Seite = PDF-Seite minus 2) und wurden, wo oben genannt, gegen die Seite geprüft; ein Abgleich mit dem gedruckten Buch hat nicht stattgefunden.
 
 **Rückfragen an David**
 1. Die Verweisliste nutzt die korrigierte Inventarfassung aus dem Repo (Stand 13.12.2026, nach der Prüfung), nicht die ältere Kopie im Projektordner. Dadurch sind es 348 statt 323 Einträge in den Blöcken 1 bis 3. Ist das so gewünscht?
-2. Sollen die Abschnitte 3.7.2 und 3.7.3 (sechs Didaktische Standards, ethische Massstäbe) im Rahmenkapitel noch ergänzt werden? Sie gelten im Inventar als Rahmenwissen, standen aber nicht in der Auftragsliste.
