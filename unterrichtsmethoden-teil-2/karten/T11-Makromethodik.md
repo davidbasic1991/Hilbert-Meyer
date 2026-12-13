@@ -25,10 +25,13 @@ Das Buch unterscheidet fünf **Grundformen** des Unterrichts (S. 419): vorgelage
 13. Marktplatzarbeit (inkl. Präsentationen nach dem Konzept der gestuften Öffentlichkeit, Profilmarkt, Talentshow)
 14. Unterrichtsentwicklung mit dem Drei-Säulen-Modell: Muster 1–3, offene Aufgabenstellungen, Feedback und Mischwald-Maxime
 15. T.E.A.M.-Schule (teilautonome, entwicklungsorientierte, alternative Marktplatzschule)
-16. Kurzkarten, Teil A: Einrichtungsarbeit, Direkte Instruktion, Individualisierender Unterricht (Runder Tisch, Klassenrat, Sozialtraining, Demokratieerziehung, Lehrgang, Wahlkurse und AGs, Vorlesungs-Mix, Wochenplan-Schienen, Silentium, Praktika, Patenschaften, Sozialformen)
-17. Kurzkarten, Teil B: Kooperativer Unterricht und Marktplatzarbeit (Exkursionen und Klassenfahrten, Herausforderungen, Schülerfirma und Lernbüro, Projektformen, gestufte Öffentlichkeit, Profilmarkt, Talentshow, Wochenmarkt, Kritische Freunde, Zukunftswerkstatt, Metaunterricht)
-18. Verweisliste: Stichwörter der Abbildung S. 420, die das Buch nicht erklärt
-19. Qualitätscheck
+16. Praktika und Berufsfelderkundungen
+17. Exkursionen und Klassenfahrten
+18. Herausforderungen
+19. Kurzkarten, Teil A: Einrichtungsarbeit, Direkte Instruktion, Individualisierender Unterricht (Runder Tisch, Klassenrat, Sozialtraining, Demokratieerziehung, Lehrgang, Wahlkurse und AGs, Vorlesungs-Mix, Wochenplan-Schienen, Silentium, Patenschaften, Sozialformen)
+20. Kurzkarten, Teil B: Kooperativer Unterricht und Marktplatzarbeit (Schülerfirma und Lernbüro, Projektformen, gestufte Öffentlichkeit, Profilmarkt, Talentshow, Wochenmarkt, Kritische Freunde, Zukunftswerkstatt, Metaunterricht)
+21. Verweisliste: Stichwörter der Abbildung S. 420, die das Buch nicht erklärt
+22. Qualitätscheck
 
 ## Wichtiger Befund: Werkstattarbeit ist im Buch widersprüchlich zugeordnet
 
@@ -837,7 +840,7 @@ Unsicher/Auffälligkeiten:
 ### Karte 11: Erkundungen
 
 **1. Name der Methode** (und andere Bezeichnungen im Buch)
-Erkundung. Das Buch nennt sie im Abschnitt «2. Erkundungen» (S. 435) und in der Abbildung (S. 420) als «Erkundung». In der Leseempfehlung (S. 437) steht «Erkundungen und Exkursionen». Exkursionen und Klassenfahrten behandelt das Buch in einem eigenen Abschnitt (S. 435); dafür gibt es eine eigene Kurzkarte.
+Erkundung. Das Buch nennt sie im Abschnitt «2. Erkundungen» (S. 435) und in der Abbildung (S. 420) als «Erkundung». In der Leseempfehlung (S. 437) steht «Erkundungen und Exkursionen». Exkursionen und Klassenfahrten behandelt das Buch in einem eigenen Abschnitt (S. 435); dafür gibt es die Karte «Exkursionen und Klassenfahrten».
 
 **2. Kurz erklärt**: Bei einer Erkundung verlässt die Klasse das Klassenzimmer, um etwas anzuschauen, etwas zu überprüfen oder mit jemandem ins Gespräch zu kommen. Das Buch betont: Eine Erkundung ist kein Freizeitvergnügen, sondern Unterricht (S. 435). Der Reiz liegt in der echten, sinnlich anschaulichen Begegnung mit einem Ort oder einer Sache, zum Beispiel mit einem Denkmal, einer Landschaft oder einem Betrieb (S. 435).
 
@@ -873,7 +876,7 @@ Erkundung. Das Buch nennt sie im Abschnitt «2. Erkundungen» (S. 435) und in de
 - Verschiedene Expertinnen und Experten: Rundfunk- oder Fernsehmoderation, Museumspädagogik, Leitung einer Öko-Station, Mitarbeitende von Nichtregierungsorganisationen (S. 435).
 - Zeitpunkt: Einführung, Vertiefung oder Abschluss (S. 435).
 - Nachbarn im Feld «Kooperativer Unterricht» der Abbildung: Projektwochen, Kooperatives Lernen, Werkstattarbeit, Exkursion (S. 420). Der Text kombiniert diese Methoden nicht ausdrücklich.
-- Exkursion: eigene Kurzkarte, hier nur Abgrenzung. Das Buch fasst Erkundungen und Exkursionen in der Leseempfehlung zusammen (S. 437).
+- Exkursion: eigene Karte «Exkursionen und Klassenfahrten», hier nur Abgrenzung. Das Buch fasst Erkundungen und Exkursionen in der Leseempfehlung zusammen (S. 437).
 - Fachspezifische Leseempfehlungen zu Erkundungen und Exkursionen (S. 437): Biologie (Gropengießer et al., 2020), Politik (Achour et al., 2020, S. 223–230), Geschichte (U. Mayer et al., 2016, S. 389–407).
 
 **11. Beispiel aus dem Buch**: Ein ausgeführtes Unterrichtsbeispiel gibt Q3 für die Erkundung nicht an. Das Buch nennt nur Aufzählungen: mögliche Orte (Denkmäler, Landschaft, Betriebe, Parlamente usw.) und mögliche Expertinnen und Experten (S. 435). Das sind Beispiele für Möglichkeiten, kein durchgeführter Unterricht.
@@ -1233,6 +1236,159 @@ Unsicher/Auffälligkeiten:
 
 ---
 
+### Karte 16: Praktika und Berufsfelderkundungen
+
+**1. Name der Methode** (und andere Bezeichnungen im Buch)
+Praktika und Berufsfelderkundungen (S. 429). In der Abbildung S. 420 steht «Praktikum». In einer Fussnote spricht das Buch von «Praktika und Praxisphasen» der allgemeinbildenden Schulen und von berufspraktischen Ausbildungsanteilen der berufsbildenden Schulen (Fussnote 1, S. 419).
+
+**2. Kurz erklärt**
+Praktika und Berufsfelderkundungen sind Praxisphasen ausserhalb des gewohnten Unterrichts. Sie sind laut Buch durch Erlasse und Verordnungen vorgeschrieben und bekommen im Unterricht der Sekundarstufe I und II ein immer grösseres Gewicht (S. 429). Das Buch erklärt nicht näher, wie ein Praktikum im Einzelnen aussieht. Es nennt vor allem fünf Qualitätskriterien (siehe Feld 8).
+
+**3. Wofür geeignet**
+Eigene Ziele und Kompetenzen nennt das Buch für Praktika nicht: in Q3 nicht angegeben. Aus den Kriterien ergibt sich, worauf es ihm ankommt: den individuellen Lernbedarf erkennen, die Gefühle bei den ersten Praxiserfahrungen begleiten und durchdenken und den Lernerfolg durch Besuche, Rückmeldungen und Auswertungsgespräche verbessern (S. 429).
+
+**4. Einsatz**
+Das Buch ordnet Praktika dem Individualisierenden Unterricht zu (S. 429; Abbildung S. 420, Feld 3). Es hält zugleich fest, dass sie ein «heisser Kandidat» für eine sechste Grundform sind und nur mit Blick auf ihren Stellenwert an allgemeinbildenden Schulen hier zugeordnet werden (Fussnote 1, S. 419). Schulstufe: Sekundarstufe I und II (S. 429). Unterrichtsphase und Sozialform: in Q3 nicht angegeben.
+
+**5. Ablauf Schritt für Schritt**
+Das Buch beschreibt keinen Ablauf. Es nennt fünf Kriterien, die sich als Bausteine lesen lassen (S. 429, die Reihenfolge ist die des Buchs, aber nicht als zeitliche Abfolge gemeint):
+1. Rollenabsprachen zwischen den Praktikumseinrichtungen und den Lehrpersonen klar definieren.
+2. Den individuellen Lernbedarf der Praktikantin bzw. des Praktikanten diagnostizieren (feststellen).
+3. Die Gefühle, die die ersten Praxiserfahrungen auslösen, begleiten und im Auswertungsgespräch durchdenken.
+4. Lehrerbesuche, Feedbackschleifen und Auswertungsgespräche einplanen.
+5. Praktikumsberichte lesen und kommentieren.
+
+**6. Rollen**
+- Lehrperson: Sie spricht die Rollen mit der Praktikumseinrichtung ab, besucht die Praktikantinnen und Praktikanten, gibt Rückmeldungen, führt Auswertungsgespräche und liest und kommentiert die Berichte (S. 429; das Buch nennt die Handelnden nicht immer ausdrücklich).
+- Praktikumseinrichtung: Die Rollenabsprachen betreffen sie ausdrücklich (S. 429). Weitere Aufgaben: in Q3 nicht angegeben.
+- Schülerinnen und Schüler: Sie machen Praxiserfahrungen und verfassen Praktikumsberichte (aus dem fünften Kriterium abgeleitet, S. 429).
+
+**7. Rahmen**
+Zeitbedarf, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. Das Praktikum findet in einer Praktikumseinrichtung statt (S. 429).
+
+**8. Gelingensbedingungen**
+Das Buch übernimmt die fünf Kriterien eines «anspruchsvollen, empirisch basierten Konzepts» zur Gestaltung der Praktika in der Lehrerbildung von Karl-Heinz Arnold et al. (2011) und sagt, sie gälten auch für Praktika von Schülerinnen und Schülern (S. 429): klar definierte Rollenabsprachen; Diagnostik des individuellen Lernbedarfs; Begleitung der ersten Gefühle und Auswertung im Gespräch; Besuche, Feedbackschleifen und Auswertungsgespräche; gelesene und kommentierte Berichte.
+
+**9. Stolpersteine**
+In Q3 nicht angegeben.
+
+**10. Varianten und Kombinationsmöglichkeiten**
+- Berufsfelderkundungen als gleichgestellte Form (S. 429).
+- Praktika neben Planarbeit, Freiarbeit, Werkstattarbeit, Facharbeiten und Lesezeit als Arbeitsformen des Individualisierenden Unterrichts (S. 427).
+- Praktikumsberichte gehören zu den Produkten, die ein Profilmarkt der Marktplatzarbeit zeigen kann (S. 438).
+
+**11. Beispiel aus dem Buch**
+Ein ausgeführtes Unterrichtsbeispiel nennt Q3 nicht. Genannt wird nur, dass Praktikumsberichte auf dem Profilmarkt ausgestellt werden können (S. 438).
+
+**12. Fundstelle in Q3**
+Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.3, S. 429; Fussnote 1, Kapitel 11.1, S. 419; Steckbrief S. 427; Profilmarkt S. 438; Abbildung S. 420.
+
+Unsicher/Auffälligkeiten:
+- Das Buch beschreibt Praktika nur über die fünf Kriterien; Ablauf, Dauer, Ziele und Rollen der Schülerinnen und Schüler sind nicht ausgeführt.
+- Die Rollen der Lehrperson und der Schülerinnen und Schüler sind aus den Kriterien abgeleitet, weil das Buch die Handelnden nicht immer nennt.
+- Die Kriterien stammen laut Buch aus einem Konzept für die Lehrerbildung und werden hier auf Schülerpraktika übertragen; das ist die Aussage des Buchs.
+
+---
+
+### Karte 17: Exkursionen und Klassenfahrten
+
+**1. Name der Methode** (und andere Bezeichnungen im Buch)
+Exkursionen und Klassenfahrten (Abschnitt «3. Exkursionen und Klassenfahrten», S. 435). In der Abbildung S. 420 steht «Exkursion». In der Leseempfehlung heisst es «Erkundungen und Exkursionen» (S. 437).
+
+**2. Kurz erklärt**
+Die Klasse verlässt den Schulort. Die Schülerinnen und Schüler erweitern dabei ihr Sach- und Fachwissen und überprüfen, was sie sich zuvor im Unterricht angeeignet haben. Es geht aber immer auch um das soziale Klima im Klassenverband und um Selbsterfahrung im Umgang mit neuen Situationen (S. 435).
+
+**3. Wofür geeignet**
+- Fach- und Sachwissen erweitern und das im Unterricht Gelernte überprüfen (S. 435).
+- Das soziale Klima der Klasse und die Selbsterfahrung in neuen Situationen stärken (S. 435).
+- Rücksicht aufeinander nehmen, unterschiedliche Interessen abstimmen und Teilverantwortung übernehmen, zum Beispiel bei Zeitplanung und Pünktlichkeit (S. 435).
+
+**4. Einsatz**
+Das Buch führt Exkursionen und Klassenfahrten unter den Arbeitsformen des Kooperativen Unterrichts (S. 435; Abbildung S. 420, Feld 4 «Exkursion»). Weil die Schülerinnen und Schüler etwas überprüfen, was sie zuvor im Unterricht gelernt haben, kommen Exkursionen nach einer Unterrichtsphase der Aneignung; eine feste Unterrichtsphase nennt das Buch nicht (S. 435). Sozialform: in Q3 nicht angegeben.
+
+**5. Ablauf Schritt für Schritt**
+Das Buch beschreibt keinen Ablauf. Es sagt nur, dass man Klassenfahrten selbst planen und die Schülerinnen und Schüler aktiv an allen Entscheidungen sowie an der Vorbereitung beteiligen soll (S. 435).
+
+**6. Rollen**
+- Lehrperson: Sie plant die Klassenfahrt selbst, statt ein fertiges Paket zu buchen (S. 435; das Buch spricht allgemein von «man»).
+- Schülerinnen und Schüler: Sie werden an Entscheidungen und Vorbereitung aktiv beteiligt, nehmen Rücksicht, stimmen Interessen ab und übernehmen Teilverantwortung (S. 435).
+
+**7. Rahmen**
+Zeitbedarf, Material, Raum, Gruppengrösse: in Q3 nicht angegeben.
+
+**8. Gelingensbedingungen**
+- Die Klassenfahrt selbst planen und die Schülerinnen und Schüler aktiv an allen Entscheidungen und der Vorbereitung beteiligen (S. 435).
+- Vorwissen aus dem Unterricht, das vor Ort angewendet und überprüft wird (S. 435).
+
+**9. Stolpersteine**
+Das Buch rät davon ab, für Klassenfahrten das «Rundum-sorglos-Paket» der einschlägigen Anbieter zu buchen (S. 435). Weitere Stolpersteine: in Q3 nicht angegeben.
+
+**10. Varianten und Kombinationsmöglichkeiten**
+- Abgrenzung: Erkundungen sind ein eigener Abschnitt (siehe Karte «Erkundungen»).
+- Leseempfehlungen zu Erkundungen und Exkursionen: in Biologie Gropengiesser et al. (2020), in Politik Achour et al. (2020, S. 223–230), in Geschichte U. Mayer et al. (2016, S. 389–407) (S. 437).
+
+**11. Beispiel aus dem Buch**
+Ein ausgeführtes Beispiel nennt Q3 nicht.
+
+**12. Fundstelle in Q3**
+Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, Arbeitsform «3. Exkursionen und Klassenfahrten», S. 435; Leseempfehlungen S. 437; Abbildung S. 420.
+
+Unsicher/Auffälligkeiten:
+- Der Absatz «Lernpotenzial» auf S. 435 steht nach den Exkursionen, passt aber inhaltlich zur Erkundung; er wurde hier nicht verwendet.
+- Die Einordnung nach einer Unterrichtsphase der Aneignung folgt aus der Formulierung «zuvor im Unterricht angeeignet»; das Buch nennt keine Unterrichtsphase.
+- Die Rollen sind aus dem Text abgeleitet, weil das Buch die Handelnden nicht benennt.
+
+---
+
+### Karte 18: Herausforderungen
+
+**1. Name der Methode** (und andere Bezeichnungen im Buch)
+Herausforderungen (Abschnitt «4. Herausforderungen», S. 436). In der Abbildung S. 420 steht «Herausforderungen; Vorhaben».
+
+**2. Kurz erklärt**
+Die Schülerinnen und Schüler haben ein oder zwei Wochen Zeit, um eine selbst gewählte, anspruchsvolle Aufgabe zu meistern, zum Beispiel mit dem Fahrrad durch alle 16 Bundesländer zu fahren. Die Idee wurde an der Winterhuder Reformschule in Hamburg in reformpädagogischer Tradition (Tradition der Schulreform mit neuen Lernformen) entwickelt und ist inzwischen von anderen Schulen übernommen worden (S. 436).
+
+**3. Wofür geeignet**
+Ziele und Kompetenzen nennt das Buch nicht ausdrücklich: in Q3 nicht angegeben. Die Beispiele zeigen, was die Schülerinnen und Schüler tun: eine Route so planen, dass sie in den Ferien machbar ist, sich bei Bauern für Kost und Logis verdingen, sich an Bord nautische Grundfertigkeiten aneignen (S. 436).
+
+**4. Einsatz**
+Das Buch führt die Herausforderungen unter den Arbeitsformen des Kooperativen Unterrichts (S. 436; Abbildung S. 420, Feld 4). Zeitlich: ein bis zwei Wochen, im Beispiel der Radtour in den Herbstferien (S. 436). Sozialform: Das Beispiel der Alpenwanderung nennt eine Sechsergruppe (S. 436). Unterrichtsphase: in Q3 nicht angegeben.
+
+**5. Ablauf Schritt für Schritt**
+Das Buch beschreibt keinen Ablauf. Die Beispiele zeigen nur Bausteine: eine Herausforderung wählen, die Strecke bzw. Route planen, die Herausforderung in ein bis zwei Wochen bewältigen (S. 436).
+
+**6. Rollen**
+Schülerinnen und Schüler: Sie planen und meistern die Herausforderung (S. 436). Lehrperson: in Q3 nicht angegeben. Bei der «High Seas High School» erhalten die Schülerinnen und Schüler an Bord Unterricht nach gymnasialem Lehrplan (S. 436).
+
+**7. Rahmen**
+- Zeitbedarf: ein bis zwei Wochen; beim Atlantikprojekt mehrere Wochen (S. 436).
+- Gruppengrösse: Sechsergruppe im Beispiel der Alpenwanderung (S. 436); sonst in Q3 nicht angegeben.
+- Material und Raum: in Q3 nicht angegeben. Die Beispiele spielen ausserhalb der Schule (Fahrradroute, Alpen, Segelschiff).
+
+**8. Gelingensbedingungen**
+In Q3 nicht angegeben.
+
+**9. Stolpersteine**
+In Q3 nicht angegeben.
+
+**10. Varianten und Kombinationsmöglichkeiten**
+Das Buch nennt als aufwendigere Form das Projekt «High Seas High School» der Hermann-Lietz-Schule Spiekeroog: Schülerinnen und Schüler aus ganz Europa segeln mehrere Wochen auf einem Grosssegler (grosses Segelschiff) quer über den Atlantik, eignen sich nautische Grundfertigkeiten an und erhalten Unterricht nach gymnasialem Lehrplan (S. 436). Weitere Kombinationen: in Q3 nicht angegeben.
+
+**11. Beispiel aus dem Buch**
+- Radtour durch alle 16 Bundesländer, mit einer Route, die in den Herbstferien machbar ist (S. 436).
+- Wanderung auf Hannibals Spuren zu Fuss über die Alpen in einer Sechsergruppe, ganz ohne Geld; zwischendurch arbeiten die Schülerinnen und Schüler bei Bauern für Kost und Logis auf dem Hof oder auf den Feldern (S. 436).
+- «High Seas High School» (siehe Feld 10).
+
+**12. Fundstelle in Q3**
+Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, Arbeitsform «4. Herausforderungen», S. 436; Abbildung S. 420. Das Buch verweist auf Butt (2011) und die Website der Winterhuder Reformschule (S. 436).
+
+Unsicher/Auffälligkeiten:
+- Ziele, Rollen der Lehrperson, Gelingensbedingungen und Stolpersteine nennt das Buch nicht; die Karte stützt sich auf die drei Beispiele.
+- Das Buch nennt «ein oder zwei Wochen» (S. 436) und beim Atlantikprojekt «mehrere Wochen».
+- Der Quellenverweis auf Butt (2011) wurde nicht ausgewertet.
+
+---
+
 ## Kurzkarten
 
 Kurzkarten verwenden eine Tabelle statt der zwölf Felder. Sie gelten für Einträge, die das Buch nur knapp behandelt.
@@ -1250,9 +1406,8 @@ Kurzkarten verwenden eine Tabelle statt der zwölf Felder. Sie gelten für Eintr
 | 7. Vorlesung mit nachfolgendem individualisierendem und kooperativem Lernen (Roth & Koop; Think-Pair-Share) | Eine Erprobung an einigen Gymnasien: Mehrere Jahrgänge werden zusammengefasst, ein Wochentag wird ausgegliedert, und eine Lehrperson hält eine 45-minütige Vorlesung. Danach wird nach dem Think-Pair-Share-Schema zuerst einzeln, dann in Kleingruppen gearbeitet; in der letzten Stunde werden die Ergebnisse im Plenum präsentiert (S. 425). Die Bedeutung des Namens «Think-Pair-Share» steht im Buch nicht. | Vorlesung (Direkte Instruktion), danach Einzel- und Kleingruppenarbeit, Abschluss im Plenum (S. 425). Zeit: 45 Minuten Vorlesung, letzte Stunde im Plenum; sonst in Q3 nicht angegeben. Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Das Buch spricht von einem Experiment («experimentieren»), zur Wirkung wird nichts gesagt (S. 425). Quelle im Buch: Roth & Koop 2014 (S. 425). | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.2, S. 425 |
 | 8. Wochenplan-Schienen (EVA-Zeiten) | Feste Stundenplan-Zeiten für Planarbeit, in denen ein vereinbartes Lernpensum im eigenen Tempo bearbeitet wird: etwa jeden Tag eine Wochenplanstunde oder alle zwei Tage eine Doppelstunde. An einigen Schulen heissen diese Zeiten EVA-Zeiten (eigenverantwortliches Arbeiten) (S. 428). | Individualisierender Unterricht, Einzelarbeit (S. 428; Abbildung S. 420, Feld 3 «Planarbeit»). Unterrichtsphase: in Q3 nicht angegeben. Zeit: Wochenplanstunde oder Doppelstunde (S. 428). Material: umfangreiche Arbeitsanleitungen und Materialsammlungen, am besten im Lehrerteam erstellt (S. 428). | Für den Individualisierenden Unterricht allgemein beschreibt das Buch die Lehrperson als Lernprozessberaterin (Coach), die sich zurückhält und die Zeit für individuelle Unterstützung nutzt (S. 428). Stolperstein: Wird nur eine Serie Arbeitsblätter ausgefüllt und zu Hause Druck gemacht, ist das eine Fehlform («ein Unding», S. 429). Die Ansprüche an die Lehrperson sind sehr hoch (S. 429). | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.3, S. 428–429 |
 | 9. Silentium, Studienzeit, Arbeits- und Übungsstunden | Geregelter Rahmen, in dem Lernende individuell üben und vertiefen; er wird an immer mehr Ganztagsschulen eingeführt (S. 428). | Individualisierender Unterricht, Einzelarbeit (Abbildung S. 420, Feld 3 «Silentium A&Ü-Stunden»; Zuordnung aus der Abbildung). Sozialform, Zeit, Material: in Q3 nicht angegeben. | Die Spielregeln müssen genau definiert und eine fachkompetente Betreuung sichergestellt werden (S. 428). Beispiele: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.3, S. 428; Abbildung S. 420 |
-| 10. Praktika und Berufsfelderkundungen | Vorgeschriebene Praxisphasen, die in der Sekundarstufe I und II einen immer grösseren Stellenwert haben (S. 429). Das Buch ordnet sie dem Individualisierenden Unterricht zu; in einer Fussnote gilt Praxis als «heisser Kandidat» für eine sechste Grundform (Fussnote 1, S. 419). | Individualisierender Unterricht (S. 429; Abbildung S. 420, Feld 3 «Praktikum»). Sozialform, Zeit, Material: in Q3 nicht angegeben. | Fünf Qualitätskriterien nach Arnold et al. (2011), die auch für Schülerpraktika gelten (S. 429): 1. klar definierte Rollenabsprachen zwischen Praktikumseinrichtung und Lehrperson; 2. Diagnose des individuellen Lernbedarfs; 3. die Gefühle aus den ersten Praxiserfahrungen begleiten und im Auswertungsgespräch durchdenken; 4. Lehrerbesuche, Feedbackschleifen und Auswertungsgespräche; 5. Praktikumsberichte lesen und kommentieren. Beispiel: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.3, S. 429; Fussnote 1: Kapitel 11.1, S. 419 |
-| 11. Patenschaften | Eine Variante des Helfersystems: Eine meist ältere Schülerin oder ein älterer Schüler begleitet und betreut über längere Zeit, etwa ein ganzes Schuljahr, eine jüngere Schülerin oder einen jüngeren Schüler (S. 430). Beim Helfersystem erklären Lernende einander «auf Augenhöhe» (S. 429). | Individualisierender Unterricht (Abbildung S. 420, Feld 3 «Helfersysteme»). Sozialform: in Q3 nicht angegeben. Zeit: z. B. ein ganzes Schuljahr (S. 430). Material, Raum: in Q3 nicht angegeben. | Helfersysteme wirken am meisten als Ergänzung, nicht als Ersatz der Lehrerarbeit (S. 429). Die Helfenden müssen geschult werden, weil Lernende unter Helfen oft das Vorsagen der Lösung verstehen (S. 429). Beispiel (im Abschnitt Lesezeit, S. 430): Domenika Eitzen liess Zwölfjährige für ein Schulhalbjahr den Kindergartenkindern vorlesen, die denselben Schulhof teilten. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.3, S. 429–430 |
-| 12. Sozialformen im Drei-Säulen-Modell (Plenumsunterricht, Einzelarbeit, Tandemarbeit, Gruppenunterricht) | Das Modell ordnet die Sozialformen den Säulen zu: Die Direkte Instruktion besteht zu grossen Teilen aus Plenumsunterricht, in den kurze Einzel- oder Tandemphasen eingeschoben werden können (S. 424). Der Individualisierende Unterricht meint Einzel- und hin und wieder Tandemarbeit (S. 426). Der Kooperative Unterricht arbeitet mit Teamarbeit und Kleingruppen (S. 431). | Plenum (Feld 2), Einzel- und Tandemarbeit (Feld 3), Team- und Kleingruppenarbeit (Feld 4), vgl. Abbildung S. 420. Unterrichtsphase: in Q3 nicht angegeben. Der Plenumsanteil: Eine Senkung von durchschnittlich 75 auf 50 Prozent käme in vielen Schulen «einer kleinen Palastrevolte gleich» (S. 426). | Direkte Instruktion ist nicht einfach mit herkömmlich gestaltetem Fachunterricht gleichzusetzen, denn auch in den anderen Säulen findet fachliches Lernen statt (S. 425). Grundformen kommen nirgends in reiner Gestalt vor (S. 421). | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2 (Einleitung), 11.2.2, 11.2.3, 11.2.4 (Textstellen S. 421, 424, 425, 426, 431); Abbildung S. 420 |
+| 10. Patenschaften | Eine Variante des Helfersystems: Eine meist ältere Schülerin oder ein älterer Schüler begleitet und betreut über längere Zeit, etwa ein ganzes Schuljahr, eine jüngere Schülerin oder einen jüngeren Schüler (S. 430). Beim Helfersystem erklären Lernende einander «auf Augenhöhe» (S. 429). | Individualisierender Unterricht (Abbildung S. 420, Feld 3 «Helfersysteme»). Sozialform: in Q3 nicht angegeben. Zeit: z. B. ein ganzes Schuljahr (S. 430). Material, Raum: in Q3 nicht angegeben. | Helfersysteme wirken am meisten als Ergänzung, nicht als Ersatz der Lehrerarbeit (S. 429). Die Helfenden müssen geschult werden, weil Lernende unter Helfen oft das Vorsagen der Lösung verstehen (S. 429). Beispiel (im Abschnitt Lesezeit, S. 430): Domenika Eitzen liess Zwölfjährige für ein Schulhalbjahr den Kindergartenkindern vorlesen, die denselben Schulhof teilten. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.3, S. 429–430 |
+| 11. Sozialformen im Drei-Säulen-Modell (Plenumsunterricht, Einzelarbeit, Tandemarbeit, Gruppenunterricht) | Das Modell ordnet die Sozialformen den Säulen zu: Die Direkte Instruktion besteht zu grossen Teilen aus Plenumsunterricht, in den kurze Einzel- oder Tandemphasen eingeschoben werden können (S. 424). Der Individualisierende Unterricht meint Einzel- und hin und wieder Tandemarbeit (S. 426). Der Kooperative Unterricht arbeitet mit Teamarbeit und Kleingruppen (S. 431). | Plenum (Feld 2), Einzel- und Tandemarbeit (Feld 3), Team- und Kleingruppenarbeit (Feld 4), vgl. Abbildung S. 420. Unterrichtsphase: in Q3 nicht angegeben. Der Plenumsanteil: Eine Senkung von durchschnittlich 75 auf 50 Prozent käme in vielen Schulen «einer kleinen Palastrevolte gleich» (S. 426). | Direkte Instruktion ist nicht einfach mit herkömmlich gestaltetem Fachunterricht gleichzusetzen, denn auch in den anderen Säulen findet fachliches Lernen statt (S. 425). Grundformen kommen nirgends in reiner Gestalt vor (S. 421). | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2 (Einleitung), 11.2.2, 11.2.3, 11.2.4 (Textstellen S. 421, 424, 425, 426, 431); Abbildung S. 420 |
 
 Unsicher/Auffälligkeiten:
 - Die Zuordnung der Lerngerüste und der Demokratieerziehung (S. 422–423) zu Kapitel 11.2.1 ergibt sich aus der Gliederung.
@@ -1267,22 +1422,20 @@ Unsicher/Auffälligkeiten:
 
 | Name | Was ist das? (1–2 Sätze, Alltagssprache, Fachbegriffe erklärt) | Einsatz und Rahmen (Sozialform, Zeit, Material, nur falls im Buch; sonst «in Q3 nicht angegeben») | Hinweise des Buchs (Gelingensbedingungen, Stolpersteine, Beispiele, nur falls im Buch) | Fundstelle |
 |---|---|---|---|---|
-| 1. Exkursionen und Klassenfahrten | Lernen ausserhalb des Klassenzimmers: Die Klasse geht oder fährt weg, erweitert ihr Sach- und Fachwissen und prüft, was sie im Unterricht gelernt hat (S. 435). Es geht dabei immer auch um das soziale Klima im Klassenverband und um Selbsterfahrung im Umgang mit neuen Situationen (S. 435). | Sozialform, Unterrichtsphase, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Klassenfahrten nicht als «Rundum-sorglos-Paket» bei Anbietern buchen, sondern selbst planen und die Schülerinnen und Schüler an allen Entscheidungen und an der Vorbereitung beteiligen (S. 435). Dabei üben sie Rücksicht, das Abstimmen unterschiedlicher Interessen und Teilverantwortung, etwa bei Zeitplanung und Pünktlichkeit (S. 435). Der Absatz «Lernpotenzial» steht auf S. 435 nach den Exkursionen, passt inhaltlich aber zu den Erkundungen (siehe Karte «Erkundungen»). Beispiele: in Q3 nicht angegeben. Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 435 |
-| 2. Herausforderungen | Die Schülerinnen und Schüler erhalten ein bis zwei Wochen Zeit, um eine anspruchsvolle Aufgabe zu meistern (S. 436). Die Idee stammt laut Buch von der Winterhuder Reformschule in Hamburg, einer Schule in der reformpädagogischen Tradition (Reformpädagogik: Richtung der Schulreform mit neuen Lernformen), und wird inzwischen auch von anderen Schulen übernommen (S. 436). | Zeitrahmen: ein bis zwei Wochen (S. 436). Das Beispiel der Hannibal-Route arbeitet in einer Sechsergruppe (S. 436). Sozialform allgemein, Unterrichtsphase, Material, Raum: in Q3 nicht angegeben. | Beispiele: Radtour durch alle 16 Bundesländer, mit einer Route, die in den Herbstferien machbar ist; Fussmarsch auf Hannibals Spuren über die Alpen in einer Sechsergruppe, ohne Geld, mit Arbeit bei Bauern für Kost und Logis; «High Seas High School» der Hermann-Lietz-Schule Spiekeroog: mehrere Wochen auf einem Grossegler (grosses Segelschiff) quer über den Atlantik, mit nautischen Grundfertigkeiten (Grundkenntnisse der Seefahrt) und Unterricht nach gymnasialem Lehrplan (S. 436). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 436 |
-| 3. Schülerfirma und Lernbüro | Varianten der Werkstattarbeit (Lernen durch Herstellen nach handwerklichen Regeln, S. 436). Das Buch erklärt weder die Schülerfirma noch das Lernbüro näher; als Beispiel nennt es die Honig-Firma (S. 436). | Sozialform: allein oder in Zusammenarbeit mit anderen (Angabe zur Werkstattarbeit, S. 436). Unterrichtsphase, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Die Varianten gehen laut Buch auf Wirtschaftsschulen vor 130 Jahren zurück (S. 436). Beispiel: Die Honig-Firma, die selbst hergestellten Honig gewinnbringend verkauft, ist heute «sehr beliebt» (S. 436). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 436 |
-| 4. Tagesprojekte | Stichwort des Buchs: «Tagesprojekte», also ein Projekt, das an einem einzigen Tag bearbeitet wird (dem Namen nach). Eine eigene Erklärung gibt das Buch hier nicht (S. 433). | Gehört zu den Formen der Projektarbeit, die im Schulalltag «mehr oder weniger fest verankert» sind (S. 433). Unterrichtsphase, Sozialform, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Allgemeine Merkmale der Projektarbeit (Steckbrief, S. 433): Am Anfang steht eine Projektidee (ein «zündender Funke», was dringend angepackt werden sollte); der Arbeitsprozess wird über ein vereinbartes Projektprodukt organisiert; regelmässige Reflexionsphasen begleiten die Arbeit; die Arbeit endet mit einer Präsentation. Das Projektprodukt soll einen Gebrauchs- und Tauschwert haben und auch Dritte ausserhalb der Schule ansprechen (S. 433). Gelingensbedingungen und Stolpersteine speziell für diese Form: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 433 |
-| 5. Mehrtages- oder Wochenprojekte (Projektwochen) | Stichwort des Buchs: «Mehrtages- oder Wochenprojekte», die das Buch mit «Projektwochen» gleichsetzt (S. 433). Gemeint sind Projekte über mehrere Tage oder eine Woche. | Für Projekttage oder -wochen wird der Unterricht nach Stundenplan ausgesetzt (S. 433). Unterrichtsphase, Sozialform, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Allgemeine Merkmale der Projektarbeit: siehe Zeile 4 (S. 433). Gelingensbedingungen und Stolpersteine speziell für diese Form: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 433 |
-| 6. Projektorientierter Fachunterricht | Stichwort des Buchs; es wird nicht weiter erklärt. Das Buch nennt «fliessende Übergänge» zu Arbeitsgemeinschaften (S. 433). | Stichwort in der Aufzählung der Formen, die im Schulalltag verankert sind (S. 433). Unterrichtsphase, Sozialform, Zeit, Material, Raum: in Q3 nicht angegeben. | Allgemeine Merkmale der Projektarbeit: siehe Zeile 4 (S. 433). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 433 |
-| 7. Fächerübergreifende Projektarbeit | Projektarbeit, die mehrere Fächer verbindet. Laut Buch fordert die Themenstellung zum vernetzten Denken und zum interdisziplinären Arbeiten heraus (S. 433). | Stichwort in der Aufzählung der Formen (S. 433). Unterrichtsphase, Sozialform, Zeit, Material, Raum: in Q3 nicht angegeben. | Allgemeine Merkmale der Projektarbeit: siehe Zeile 4 (S. 433). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 433 |
-| 8. Projektarbeit als festes «Fach» im Stundenplan | Projektarbeit wird als eigenes Fach im Stundenplan geführt, für das jede Woche derselbe Zeitumfang vorgesehen ist (S. 433). | Zeitrahmen: jede Woche gleich viel Zeit; der Umfang selbst ist in Q3 nicht angegeben (S. 433). Unterrichtsphase, Sozialform, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Allgemeine Merkmale der Projektarbeit: siehe Zeile 4 (S. 433). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 433 |
-| 9. Grossprojekte | Stichwort des Buchs: «Grossprojekte», mit den Beispielen Ausstellungen, Musikaufführungen und Theaterprojekte (S. 433). Das Buch erklärt diese Form nicht weiter. | Stichwort in der Aufzählung der Formen (S. 433). Unterrichtsphase, Sozialform, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Allgemeine Merkmale der Projektarbeit: siehe Zeile 4 (S. 433). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 433 |
-| 10. Präsentationen nach dem Konzept der gestuften Öffentlichkeit | Die Arbeitsergebnisse werden vor verschiedenen Publikumskreisen gezeigt: zwischen zwei oder mehreren Klassen, am Präsentationstag der Schule (andere Klassen, Eltern, Expertinnen und Experten, Kommunalvertreterinnen und -vertreter), in der Gemeinde (Kommune), bei Bürgerinitiativen und im Internet (S. 438). Teil der Marktplatzarbeit (S. 437). | Unterrichtsphase: in Q3 nicht angegeben. Sozialform, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Typische Tätigkeit der Standbesitzerinnen und Standbesitzer: Präsentieren, Erläutern, Vorspielen, Vorsingen oder Aufführen, real oder virtuell (S. 437). Lernpotenzial: Lob und Anerkennung ermutigen zum Weiterarbeiten; das Hinterfragen durch Dritte fördert Selbstkritik; die Lernmotivation kann schon im Vorfeld steigen, weil die Schülerinnen und Schüler wissen, dass sie den Kritischen Freunden präsentieren müssen (S. 437). Die Teilöffentlichkeit kann begrenzt werden, z. B. auf eine Jahrgangsstufe oder eine Veranstaltung mit oder ohne Eltern (S. 437). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.5, S. 438 |
-| 11. Profilmarkt | Einmal im Jahr stellen einzelne Schülerinnen und Schüler oder Kleingruppen ihre Produkte aus (S. 438). | Zeitrahmen: einmal im Jahr (S. 438). Sozialform: einzeln oder in Kleingruppen (S. 438). Unterrichtsphase, Material, Raum: in Q3 nicht angegeben. Gruppengrösse: nur «Kleingruppen», sonst in Q3 nicht angegeben. | Beispiele aus dem Buch: Portfolios, Praktikumsberichte, gemeinsam verfasste «Bücher», Scrapbooks (gestaltete Erinnerungsalben) auf Englisch von Austauschfahrten, Klassenfahrtenbücher, Kunst- und Technikwerkstücke, Videos von Theater- und Tanzaufführungen (S. 438). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.5, S. 438 |
-| 12. Talentshow | Die Schülerinnen und Schüler zeigen der Schulöffentlichkeit ihre individuellen Stärken, Hobbys und Talente (S. 438). | Zeitrahmen: ein- oder zweimal im Jahr (S. 438). Sozialform: in Q3 nicht ausdrücklich angegeben (es geht um individuelle Stärken und Talente, S. 438). Unterrichtsphase, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Coaching durch die Klassenlehrperson oder die Fachlehrperson; die Vorbereitung findet innerhalb und ausserhalb des Unterrichts statt und braucht genügend Zeit (S. 438). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.5, S. 438 |
-| 13. Wochenmarkt (T.E.A.M.-Schule) | Im Schulmodell «T.E.A.M.-Schule» (teilautonome, entwicklungsorientierte und alternative Marktplatzschule), das das Buch als erträumte, aber nicht utopische Schule beschreibt (S. 447), findet alle vier Wochen auf dem Forum (Marktplatz) ein «Wochenmarkt» statt. Dort präsentieren die Schülerinnen und Schüler, was sie in Planarbeit, Freiarbeit und Projekten erarbeitet haben (S. 449). | Zeitrahmen: alle vier Wochen (S. 449). Raum: Forum bzw. Marktplatz (S. 449). Unterrichtsphase, Sozialform, Material, Gruppengrösse: in Q3 nicht angegeben. | Das Buch beschreibt den Wochenmarkt nur als Teil des Schulmodells; eigene Hinweise zur Durchführung gibt es nicht. Auf demselben Forum tritt der Mitmach-Zirkus auf, ein Standardprojekt, das jedes Halbjahr mehr als doppelt ausgebucht ist (S. 449). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 12.2, S. 449 |
-| 14. Kritische Freunde (Rolle des Publikums und der Lehrpersonen) | Die Rolle des Publikums: Die Marktbesucherinnen und Marktbesucher hören zu, schauen an, applaudieren und diskutieren, und üben sich so in der Rolle der Kritischen Freunde (S. 437). Die Lehrpersonen sind im Hintergrund die Organisatoren und selbst Kritische Freunde. Sie sorgen dafür, dass die «Stars» (die präsentierenden Schülerinnen und Schüler) nicht übermütig werden und alle ihre Stärken zeigen können (S. 438). Verweis: Kritische Freunde auch auf S. 276. | Teil der Marktplatzarbeit (S. 437–438). Sozialform: Publikum im Marktplatz-Format (S. 437). Unterrichtsphase, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Lernpotenzial: Das Publikum fragt das Gelernte kritisch nach und fördert so die Bereitschaft zur Selbstkritik (S. 437). Die Rolle der Schülerinnen und Schüler ist laut Buch «kritische Beobachter» bzw. Publikum und zugleich «Stars», besser noch ein Team von Stars (S. 438). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.5, S. 437–438 |
-| 15. Zukunftswerkstatt | Das Buch nennt die Zukunftswerkstatt nur kurz. Sie besteht laut Buch aus einer Kritik-, Utopie- und Umsetzungsphase (S. 451). Was diese Phasen inhaltlich leisten, steht auf dieser Seite nicht. | Unterrichtsphase, Sozialform, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Das Buch empfiehlt, an der eigenen Schule eine Zukunftswerkstatt zu organisieren und die Kritik-, Utopie- und Umsetzungsphase an die lokale Situation anzupassen, weil der T.E.A.M.-Schultagtraum nicht eins zu eins übertragbar ist (S. 451). Verweis auf S. 363 (nicht ausgewertet). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 12.2, S. 451 |
-| 16. Metaunterricht | Die Lehrperson sorgt dafür, dass die Schülerinnen und Schüler hin und wieder innehalten und über ihren Arbeitsfortschritt und ihren Kompetenzerwerb nachdenken (S. 431). | Baustein im Steckbrief des Kooperativen Unterrichts im weiteren Sinn (S. 431); der Zeitpunkt ist «hin und wieder» während der Arbeit. Unterrichtsphase, Sozialform, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Das Buch zählt Metaunterricht zu den «Lerngerüsten» und verweist dafür auf die Lektionen 4 und 10 (Verweis, S. 430; nicht ausgewertet). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 431 |
+| 1. Schülerfirma und Lernbüro | Varianten der Werkstattarbeit (Lernen durch Herstellen nach handwerklichen Regeln, S. 436). Das Buch erklärt weder die Schülerfirma noch das Lernbüro näher; als Beispiel nennt es die Honig-Firma (S. 436). | Sozialform: allein oder in Zusammenarbeit mit anderen (Angabe zur Werkstattarbeit, S. 436). Unterrichtsphase, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Die Varianten gehen laut Buch auf Wirtschaftsschulen vor 130 Jahren zurück (S. 436). Beispiel: Die Honig-Firma, die selbst hergestellten Honig gewinnbringend verkauft, ist heute «sehr beliebt» (S. 436). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 436 |
+| 2. Tagesprojekte | Stichwort des Buchs: «Tagesprojekte», also ein Projekt, das an einem einzigen Tag bearbeitet wird (dem Namen nach). Eine eigene Erklärung gibt das Buch hier nicht (S. 433). | Gehört zu den Formen der Projektarbeit, die im Schulalltag «mehr oder weniger fest verankert» sind (S. 433). Unterrichtsphase, Sozialform, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Allgemeine Merkmale der Projektarbeit (Steckbrief, S. 433): Am Anfang steht eine Projektidee (ein «zündender Funke», was dringend angepackt werden sollte); der Arbeitsprozess wird über ein vereinbartes Projektprodukt organisiert; regelmässige Reflexionsphasen begleiten die Arbeit; die Arbeit endet mit einer Präsentation. Das Projektprodukt soll einen Gebrauchs- und Tauschwert haben und auch Dritte ausserhalb der Schule ansprechen (S. 433). Gelingensbedingungen und Stolpersteine speziell für diese Form: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 433 |
+| 3. Mehrtages- oder Wochenprojekte (Projektwochen) | Stichwort des Buchs: «Mehrtages- oder Wochenprojekte», die das Buch mit «Projektwochen» gleichsetzt (S. 433). Gemeint sind Projekte über mehrere Tage oder eine Woche. | Für Projekttage oder -wochen wird der Unterricht nach Stundenplan ausgesetzt (S. 433). Unterrichtsphase, Sozialform, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Allgemeine Merkmale der Projektarbeit: siehe Zeile 4 (S. 433). Gelingensbedingungen und Stolpersteine speziell für diese Form: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 433 |
+| 4. Projektorientierter Fachunterricht | Stichwort des Buchs; es wird nicht weiter erklärt. Das Buch nennt «fliessende Übergänge» zu Arbeitsgemeinschaften (S. 433). | Stichwort in der Aufzählung der Formen, die im Schulalltag verankert sind (S. 433). Unterrichtsphase, Sozialform, Zeit, Material, Raum: in Q3 nicht angegeben. | Allgemeine Merkmale der Projektarbeit: siehe Zeile 4 (S. 433). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 433 |
+| 5. Fächerübergreifende Projektarbeit | Projektarbeit, die mehrere Fächer verbindet. Laut Buch fordert die Themenstellung zum vernetzten Denken und zum interdisziplinären Arbeiten heraus (S. 433). | Stichwort in der Aufzählung der Formen (S. 433). Unterrichtsphase, Sozialform, Zeit, Material, Raum: in Q3 nicht angegeben. | Allgemeine Merkmale der Projektarbeit: siehe Zeile 4 (S. 433). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 433 |
+| 6. Projektarbeit als festes «Fach» im Stundenplan | Projektarbeit wird als eigenes Fach im Stundenplan geführt, für das jede Woche derselbe Zeitumfang vorgesehen ist (S. 433). | Zeitrahmen: jede Woche gleich viel Zeit; der Umfang selbst ist in Q3 nicht angegeben (S. 433). Unterrichtsphase, Sozialform, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Allgemeine Merkmale der Projektarbeit: siehe Zeile 4 (S. 433). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 433 |
+| 7. Grossprojekte | Stichwort des Buchs: «Grossprojekte», mit den Beispielen Ausstellungen, Musikaufführungen und Theaterprojekte (S. 433). Das Buch erklärt diese Form nicht weiter. | Stichwort in der Aufzählung der Formen (S. 433). Unterrichtsphase, Sozialform, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Allgemeine Merkmale der Projektarbeit: siehe Zeile 4 (S. 433). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 433 |
+| 8. Präsentationen nach dem Konzept der gestuften Öffentlichkeit | Die Arbeitsergebnisse werden vor verschiedenen Publikumskreisen gezeigt: zwischen zwei oder mehreren Klassen, am Präsentationstag der Schule (andere Klassen, Eltern, Expertinnen und Experten, Kommunalvertreterinnen und -vertreter), in der Gemeinde (Kommune), bei Bürgerinitiativen und im Internet (S. 438). Teil der Marktplatzarbeit (S. 437). | Unterrichtsphase: in Q3 nicht angegeben. Sozialform, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Typische Tätigkeit der Standbesitzerinnen und Standbesitzer: Präsentieren, Erläutern, Vorspielen, Vorsingen oder Aufführen, real oder virtuell (S. 437). Lernpotenzial: Lob und Anerkennung ermutigen zum Weiterarbeiten; das Hinterfragen durch Dritte fördert Selbstkritik; die Lernmotivation kann schon im Vorfeld steigen, weil die Schülerinnen und Schüler wissen, dass sie den Kritischen Freunden präsentieren müssen (S. 437). Die Teilöffentlichkeit kann begrenzt werden, z. B. auf eine Jahrgangsstufe oder eine Veranstaltung mit oder ohne Eltern (S. 437). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.5, S. 438 |
+| 9. Profilmarkt | Einmal im Jahr stellen einzelne Schülerinnen und Schüler oder Kleingruppen ihre Produkte aus (S. 438). | Zeitrahmen: einmal im Jahr (S. 438). Sozialform: einzeln oder in Kleingruppen (S. 438). Unterrichtsphase, Material, Raum: in Q3 nicht angegeben. Gruppengrösse: nur «Kleingruppen», sonst in Q3 nicht angegeben. | Beispiele aus dem Buch: Portfolios, Praktikumsberichte, gemeinsam verfasste «Bücher», Scrapbooks (gestaltete Erinnerungsalben) auf Englisch von Austauschfahrten, Klassenfahrtenbücher, Kunst- und Technikwerkstücke, Videos von Theater- und Tanzaufführungen (S. 438). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.5, S. 438 |
+| 10. Talentshow | Die Schülerinnen und Schüler zeigen der Schulöffentlichkeit ihre individuellen Stärken, Hobbys und Talente (S. 438). | Zeitrahmen: ein- oder zweimal im Jahr (S. 438). Sozialform: in Q3 nicht ausdrücklich angegeben (es geht um individuelle Stärken und Talente, S. 438). Unterrichtsphase, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Coaching durch die Klassenlehrperson oder die Fachlehrperson; die Vorbereitung findet innerhalb und ausserhalb des Unterrichts statt und braucht genügend Zeit (S. 438). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.5, S. 438 |
+| 11. Wochenmarkt (T.E.A.M.-Schule) | Im Schulmodell «T.E.A.M.-Schule» (teilautonome, entwicklungsorientierte und alternative Marktplatzschule), das das Buch als erträumte, aber nicht utopische Schule beschreibt (S. 447), findet alle vier Wochen auf dem Forum (Marktplatz) ein «Wochenmarkt» statt. Dort präsentieren die Schülerinnen und Schüler, was sie in Planarbeit, Freiarbeit und Projekten erarbeitet haben (S. 449). | Zeitrahmen: alle vier Wochen (S. 449). Raum: Forum bzw. Marktplatz (S. 449). Unterrichtsphase, Sozialform, Material, Gruppengrösse: in Q3 nicht angegeben. | Das Buch beschreibt den Wochenmarkt nur als Teil des Schulmodells; eigene Hinweise zur Durchführung gibt es nicht. Auf demselben Forum tritt der Mitmach-Zirkus auf, ein Standardprojekt, das jedes Halbjahr mehr als doppelt ausgebucht ist (S. 449). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 12.2, S. 449 |
+| 12. Kritische Freunde (Rolle des Publikums und der Lehrpersonen) | Die Rolle des Publikums: Die Marktbesucherinnen und Marktbesucher hören zu, schauen an, applaudieren und diskutieren, und üben sich so in der Rolle der Kritischen Freunde (S. 437). Die Lehrpersonen sind im Hintergrund die Organisatoren und selbst Kritische Freunde. Sie sorgen dafür, dass die «Stars» (die präsentierenden Schülerinnen und Schüler) nicht übermütig werden und alle ihre Stärken zeigen können (S. 438). Verweis: Kritische Freunde auch auf S. 276. | Teil der Marktplatzarbeit (S. 437–438). Sozialform: Publikum im Marktplatz-Format (S. 437). Unterrichtsphase, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Lernpotenzial: Das Publikum fragt das Gelernte kritisch nach und fördert so die Bereitschaft zur Selbstkritik (S. 437). Die Rolle der Schülerinnen und Schüler ist laut Buch «kritische Beobachter» bzw. Publikum und zugleich «Stars», besser noch ein Team von Stars (S. 438). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.5, S. 437–438 |
+| 13. Zukunftswerkstatt | Das Buch nennt die Zukunftswerkstatt nur kurz. Sie besteht laut Buch aus einer Kritik-, Utopie- und Umsetzungsphase (S. 451). Was diese Phasen inhaltlich leisten, steht auf dieser Seite nicht. | Unterrichtsphase, Sozialform, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Das Buch empfiehlt, an der eigenen Schule eine Zukunftswerkstatt zu organisieren und die Kritik-, Utopie- und Umsetzungsphase an die lokale Situation anzupassen, weil der T.E.A.M.-Schultagtraum nicht eins zu eins übertragbar ist (S. 451). Verweis auf S. 363 (nicht ausgewertet). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 12.2, S. 451 |
+| 14. Metaunterricht | Die Lehrperson sorgt dafür, dass die Schülerinnen und Schüler hin und wieder innehalten und über ihren Arbeitsfortschritt und ihren Kompetenzerwerb nachdenken (S. 431). | Baustein im Steckbrief des Kooperativen Unterrichts im weiteren Sinn (S. 431); der Zeitpunkt ist «hin und wieder» während der Arbeit. Unterrichtsphase, Sozialform, Zeit, Material, Raum, Gruppengrösse: in Q3 nicht angegeben. | Das Buch zählt Metaunterricht zu den «Lerngerüsten» und verweist dafür auf die Lektionen 4 und 10 (Verweis, S. 430; nicht ausgewertet). Gelingensbedingungen und Stolpersteine: in Q3 nicht angegeben. | Meyer/Junghans, Unterrichtsmethoden II, Kapitel 11.2.4, S. 431 |
 
 Unsicher/Auffälligkeiten:
 - Zeile 2: Das Buch nennt «eine oder zwei Wochen» (S. 436), beim Beispiel «High Seas High School» «mehrere Wochen»; beides bleibt nebeneinander stehen.
@@ -1320,7 +1473,7 @@ Der Hinweis «analog & digital» neben der Marktplatzarbeit ist im Text nicht au
 
 ## Qualitätscheck
 
-**Abgedeckt:** Lektion 11 «Makromethodik» vollständig (S. 417–441): Grundformen und Drei-Säulen-Modell (11.1), Einrichtungsarbeit, Direkte Instruktion, Individualisierender Unterricht mit seinen Arbeitsformen (Planarbeit, Freiarbeit, Helfersystem, Lesezeit, Praktika, Silentium), Kooperativer Unterricht mit seinen Arbeitsformen (Projektarbeit, Erkundungen, Exkursionen, Herausforderungen, Werkstattarbeit, Schülerfirma und Lernbüro), Marktplatzarbeit (11.2), Entwicklungsmuster und Mischwald-Maxime (11.3 und 11.4). Aus Lektion 12 ist das Schulmodell «T.E.A.M.-Schule» (S. 447–451) als Zusatzkarte aufgenommen. Jede Karte wurde gezielt gegen die Buchseiten gegengelesen und korrigiert (Seitenangaben, Zitate, Zuordnungen; die Hinweise der Karten zu Unsicherheiten wurden dabei überprüft). Die Abbildungen S. 420 und S. 432 wurden am Seitenbild gelesen.
+**Abgedeckt:** Lektion 11 «Makromethodik» vollständig (S. 417–441): Grundformen und Drei-Säulen-Modell (11.1), Einrichtungsarbeit, Direkte Instruktion, Individualisierender Unterricht mit seinen Arbeitsformen (Planarbeit, Freiarbeit, Helfersystem, Lesezeit, Praktika, Silentium), Kooperativer Unterricht mit seinen Arbeitsformen (Projektarbeit, Erkundungen, Exkursionen, Herausforderungen, Werkstattarbeit, Schülerfirma und Lernbüro), Marktplatzarbeit (11.2), Entwicklungsmuster und Mischwald-Maxime (11.3 und 11.4). Praktika, Exkursionen und Herausforderungen haben auf Wunsch eigene Karten. Aus Lektion 12 ist das Schulmodell «T.E.A.M.-Schule» (S. 447–451) als Zusatzkarte aufgenommen. Jede Karte wurde gezielt gegen die Buchseiten gegengelesen und korrigiert (Seitenangaben, Zitate, Zuordnungen; die Hinweise der Karten zu Unsicherheiten wurden dabei überprüft). Die Abbildungen S. 420 und S. 432 wurden am Seitenbild gelesen.
 
 **Nicht abgedeckt oder unsicher:**
 - Das Buch beschreibt in dieser Lektion fast nirgends Ablauf, Zeitbedarf, Material oder Stolpersteine einer einzelnen Arbeitsform. Diese Felder sind deshalb auf vielen Karten «in Q3 nicht angegeben» oder enthalten nur das, was das Buch sinngemäss hergibt. Unter «Gelingensbedingungen» und «Stolpersteine» stehen teils Aussagen, die das Buch nicht so benennt, sondern die sich aus Steckbrief, Lernpotenzial oder Entwicklungsbedarf ergeben; die Karten kennzeichnen das.
@@ -1328,10 +1481,8 @@ Der Hinweis «analog & digital» neben der Marktplatzarbeit ist im Text nicht au
 - Der Absatz «Lernpotenzial» auf S. 435 steht nach den Exkursionen, passt inhaltlich aber zu den Erkundungen; es ist nicht sicher, ob er für beide gilt.
 - Die Hattie-Effektstärken (S. 441) sind so wiedergegeben, wie das Buch sie zitiert; die Zeilen der Tabelle sind im Text nicht erläutert, und der Verweis auf Lektion 3.4 wurde nicht ausgewertet.
 - Querverweise des Buchs auf andere Lektionen (z. B. 4, 5.2, 9.5, 10), auf S. 276 (Kritische Freunde) und S. 363 (Zukunftswerkstatt) wurden nur als Verweis genannt, nicht ausgewertet. Leseempfehlungen sind nur als Autor und Jahr genannt.
-- Die Gliederung in Karten und Kurzkarten sowie die Auswahl der ausführlichen Karten ist eine Entscheidung dieser Aufbereitung, nicht des Buchs. Planarbeit, Freiarbeit, Helfersystem und Lesezeit sind im Buch nur knapp behandelt; ihre Karten sind entsprechend kurz.
+- Die Gliederung in Karten und Kurzkarten sowie die Auswahl der ausführlichen Karten ist eine Entscheidung dieser Aufbereitung, nicht des Buchs. Planarbeit, Freiarbeit, Helfersystem, Lesezeit, Praktika, Exkursionen und Herausforderungen sind im Buch nur knapp behandelt; ihre Karten sind entsprechend kurz und enthalten viele Felder mit «in Q3 nicht angegeben».
 - Die Seitenangaben stützen sich auf die gedruckten Seitenzahlen; Abschnittsnummern wie 11.2.4 ergeben sich aus der Gliederung.
 - Die Formulierung «in Q3 nicht angegeben» folgt der Projektvorgabe; die Quelle ist Meyer/Junghans, Unterrichtsmethoden II.
 
-**Rückfragen an David:**
-1. Sollen Praktika, Exkursionen und Herausforderungen im Methodenhandbuch als eigene Karten geführt werden (sie stehen jetzt als Kurzkarten), oder genügt die Kurzform?
-2. Soll die Karte zur T.E.A.M.-Schule im Methodenhandbuch bleiben, obwohl sie ein Schulmodell und keine Methode ist, oder in einen Anhang?
+**Rückfragen an David:** keine offen. Auf deine Antwort hin sind Praktika, Exkursionen und Herausforderungen als eigene Karten aufgenommen und die T.E.A.M.-Schule bleibt im Handbuch.
