@@ -62,3 +62,5 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 ## Zusatzmodul Methodenhandbuch: `unterrichtsmethoden-teil-2/`
 
 Methodeninventar zu Q3 (*Unterrichtsmethoden II*, Praxisband): `Methodeninventar-Q3.md` (Inhaltsverzeichnis, Ordnung der Methoden, Fundstellen, Threadvorschlag, Qualitätscheck), Detailtabellen in `inventar/`, Prüfprotokolle in `pruefung/`. Status: Entwurf zur Kontrolle der Seitenzahlen gegen das gedruckte Buch; keine Ausarbeitung der Methoden gestartet.
+
+- `M2-Methodenlandkarte.md` (Etappe M2): Übersichtstabelle aller 119 Methodenkarten, Ordnung nach Unterrichtsphasen und Zielen, Verwandtschaften und Meyers Grundgedanken zur Methodenwahl; zur Freigabe.
