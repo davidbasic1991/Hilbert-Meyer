@@ -2,7 +2,6 @@
 
 **Zusatzmodul Methodenhandbuch, Block T0 (Rahmenkapitel, keine Methodenkarten)**
 Quelle: Hilbert Meyer / Carola Junghans, *Unterrichtsmethoden II – Praxisband*, Cornelsen (17. komplett überarbeitete Neuauflage), Hauptteil gedruckte S. 14–189 sowie die Grundformen-Lektion S. 417–441.
-Stand: 13.12.2026 · Status: Entwurf zur Kontrolle
 
 ## Lesehilfe
 
@@ -127,7 +126,7 @@ Die Grafik auf S. 420 ordnet typische Arbeitsformen zu. Einrichtungsarbeit umfas
 
 Zur Zählweise: Das Buch spricht durchgehend von fünf Grundformen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 1.3, S. 31; Abschnitt 11.1, S. 419). Auf der Mesoebene unterscheidet es vier Grunddimensionen und fünf Sozialformen, von denen die fünfte der hybride Sozialformenmix ist (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 1.2, S. 30). Als «heissen Kandidaten» für eine sechste Grundform nennt es Praktika und Praxisphasen, ordnet sie aber dem Individualisierenden Unterricht zu (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 11.1, S. 419, Fussnote 1).
 
-Eine Unstimmigkeit löst das Buch nicht auf: Die Werkstattarbeit steht im Text der Ersten Lektion beim Individualisierenden Unterricht (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 1.3, S. 31), in der Grafik auf S. 420 dagegen in der Spalte der Projektarbeit (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 11.1, S. 420). Auch im Winterhuder Beispiel (S. 440) steht sie im individualisierenden Teil des Tages. Einige sehr klein geschriebene Begriffe der Grafik (etwa «Silentium / A&Ü-Stunden» oder «Arbeitsgemeinschaften») sind nur unsicher lesbar.
+Hinweis: Das Buch ordnet die Werkstattarbeit uneinheitlich zu. Im Text der Ersten Lektion steht sie beim Individualisierenden Unterricht (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 1.3, S. 31), in der Grafik auf S. 420 dagegen in der Spalte der Projektarbeit (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 11.1, S. 420). Auch im Winterhuder Beispiel (S. 440) steht sie im individualisierenden Teil des Tages. Einige sehr klein geschriebene Begriffe der Grafik (etwa «Silentium / A&Ü-Stunden» oder «Arbeitsgemeinschaften») sind nur unsicher lesbar.
 
 ### Unterrichtsentwicklung mit dem Drei-Säulen-Modell und «Mischwald statt Monokultur»
 
@@ -139,7 +138,7 @@ Das Buch hält den alten Streit zwischen «traditioneller» und «moderner» Leh
 
 Die Effektstärken nach Hattie (Mass dafür, wie stark eine Massnahme den Lernerfolg hebt) sind im Buch so angegeben: Kooperatives statt individualisiertes Lernen 0,62, Kooperatives Lernen 0,47, Direkte Instruktion 0,45, Individualisierender Unterricht 0,23 (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 11.4, S. 441). Der Individualisierende Unterricht schneidet also am schwächsten ab. Das Buch zieht daraus aber nicht den Schluss, ihn abzuschaffen. Es verweist auf die anspruchsvolle Umsetzung, die noch viel Entwicklungsarbeit braucht (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 11.4, S. 441).
 
-**Nutzung als Landkarte:** Das Modell kann eine Lehrperson fragen lassen, ob eine Grundform in ihrem Unterricht oder im Angebot der ganzen Schule zu kurz kommt. Einzelne Lehrpersonen dürfen Schwerpunkte setzen, im Schulangebot sollten aber alle Grundformen vorkommen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 11.1, S. 421). Berufseinsteigende sollen ihre Vorlieben so einordnen, dass sie zum Gesamtkonzept der Schule passen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 1.3, S. 32). Mehr sagt das Buch an dieser Stelle nicht.
+**Nutzung als Landkarte:** Das Modell kann eine Lehrperson fragen lassen, ob eine Grundform in ihrem Unterricht oder im Angebot der ganzen Schule zu kurz kommt. Einzelne Lehrpersonen dürfen Schwerpunkte setzen, im Schulangebot sollten aber alle Grundformen vorkommen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 11.1, S. 421). Berufseinsteigende sollen ihre Vorlieben so einordnen, dass sie zum Gesamtkonzept der Schule passen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 1.3, S. 32).
 
 ---
 
@@ -261,9 +260,9 @@ Die zweite Landkarte (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 2.1, S. 
 
 ### Wie man die Karten als Orientierung nutzt, soweit das Buch es selbst sagt
 
-Das Buch sagt ausdrücklich, dass die Karten Orientierung geben und keine Rezepte sind. Die erste Karte ist ein Bild-Sprach-Puzzle mit ausdrücklich gesetzten Nähe- und Mauer-Bedeutungen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 1.5, S. 36). Die zweite Karte hält fest, dass sie «in unseren Augen» diejenigen Muster kennzeichnet, die zu oft eingesetzt werden; ihre Lesart ist also eine Wertung der Autoren (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 2.1, S. 43). Mehr zur Nutzung sagen die Abschnitte 1.5 und 2.1 auf den gelesenen Seiten nicht.
+Das Buch sagt ausdrücklich, dass die Karten Orientierung geben und keine Rezepte sind. Die erste Karte ist ein Bild-Sprach-Puzzle mit ausdrücklich gesetzten Nähe- und Mauer-Bedeutungen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 1.5, S. 36). Die zweite Karte hält fest, dass sie «in unseren Augen» diejenigen Muster kennzeichnet, die zu oft eingesetzt werden; ihre Lesart ist also eine Wertung der Autoren (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 2.1, S. 43).
 
-**Tabelle: Handlungsmuster-Familien auf Landkarte Nr. 2** (nur sicher Lesbares; Schreibweise der Karte, Unsicheres ist im Text vermerkt)
+**Tabelle: Handlungsmuster-Familien auf Landkarte Nr. 2** (nur sicher Lesbares; Schreibweise der Karte)
 
 | Familie | Handlungsmuster |
 |---|---|
@@ -398,7 +397,7 @@ Die zehn Bausteine leiten sich aus der im Buch formulierten Arbeitsdefinition f�
 
 ### Die 10 Lerngerüste
 
-Das Buch stellt zehn Lerngerüste für Kompetenzorientierten Unterricht vor. Den Aufbau solcher Gerüste umschreibt die englischsprachige Unterrichtsforschung mit dem Begriff «scaffolding» (wörtlich Gerüstbau). Er stammt aus der konstruktivistischen Unterrichtsforschung, ist heute aber breiter gebräuchlich. In den letzten 30 Jahren sind laut Buch viele Lerngerüste entstanden, einige davon aus anderen Unterrichtskonzepten, die aber auch gut zum KoU passen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 4.6, S. 122). Das Buch gibt keine eigene knappe Definition; die Funktion ergibt sich aus dem Text auf S. 124: Weil die Selbstregulation (das selbstständige Steuern des eigenen Lernens) wachsen soll, sollen Medien und Materialien wie Glossare, Tippkarten oder Erklärvideos vorhanden sein. Sie unterstützen den Lernprozess und entlasten die Lehrperson.
+Das Buch stellt zehn Lerngerüste für Kompetenzorientierten Unterricht vor. Den Aufbau solcher Gerüste umschreibt die englischsprachige Unterrichtsforschung mit dem Begriff «scaffolding» (wörtlich Gerüstbau). Er stammt aus der konstruktivistischen Unterrichtsforschung, ist heute aber breiter gebräuchlich. In den letzten 30 Jahren sind laut Buch viele Lerngerüste entstanden, einige davon aus anderen Unterrichtskonzepten, die aber auch gut zum KoU passen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 4.6, S. 122). Die Funktion ergibt sich aus dem Text auf S. 124: Weil die Selbstregulation (das selbstständige Steuern des eigenen Lernens) wachsen soll, sollen Medien und Materialien wie Glossare, Tippkarten oder Erklärvideos vorhanden sein. Sie unterstützen den Lernprozess und entlasten die Lehrperson.
 
 1. Themenpläne: Wochen- oder Monatspläne, vor allem in der Grundschule. In den Sekundarstufen heisst dies eher Themenplanarbeit oder Planarbeit (S. 122).
 2. Lernlandkarten: Die Schüler*innen zeichnen zu Beginn einer grösseren Einheit selbst Karten, auf denen sie Strukturen, Probleme und Perspektiven sichtbar machen. Daraus leiten sie eigene Lernaufgaben ab, die mit der Lehrperson besprochen werden (S. 122).
@@ -445,12 +444,12 @@ Die Schritte sind eng miteinander verzahnt. Jeder hat eine eigene Funktion (Meye
 
 | Nr. | Schritt (Wortlaut der Grafik) | Unterpunkte laut Grafik |
 |---|---|---|
-| 1 | Ausformulierung der Themenstellung | – |
+| 1 | Ausformulierung der Themenstellung | |
 | 2 | Bedingungsanalyse | Lernausgangslage(n) der Schüler*innen; Lehrkompetenzen |
 | 3 | Didaktische Analyse | Sachanalyse: didaktisches Potenzial des Themas; Zielanalyse: nächste Zone der Entwicklung; Methodische Analyse: Handlungsspielräume |
 | 4 | Didaktische Strukturierung | Aufgabenstellung; Methodische Leitfrage; Aufgabenkonstruktion |
 | 5 | Verlaufsplanung | Einstieg; Erarbeitung; Ergebnissicherung |
-| 6 | Vorüberlegungen zur Auswertung | – |
+| 6 | Vorüberlegungen zur Auswertung | |
 
 Das Standardraster greift die Vorschläge traditioneller Didaktikmodelle von Klafki und Heimann et al. auf und ergänzt sie um die Ansprüche der Kompetenzorientierung. Es wiederholt die fünf Schritte der Planungsskizze in leicht veränderter Form und fügt die Vorüberlegungen zur Auswertung hinzu (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 5.3.2, S. 132–133).
 
@@ -505,7 +504,7 @@ Am Gespräch nehmen die unterrichtende Person, die Beobachtenden und eine Modera
 
 ### Das Strukturierte Kreisgespräch Schritt für Schritt
 
-Die Rahmenbedingungen nennt das Buch so (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 5.9.2, S. 164): Der Zeitbedarf liegt bei etwa 60 bis 90 Minuten. Die empfohlene Gruppengrösse umfasst 4 bis höchstens 20 Personen. Das Material, Karten des inneren und äusseren Rings, lässt sich bei weiteren Kreisgesprächen unverändert wieder verwenden. Dazu kommen farbige Blankokarten (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 5.9.2, S. 166–167). Der Raum ist ein Stuhlkreis, in dessen Mitte auf dem Boden die Karten ausgelegt werden (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 5.9.2, S. 165). Zeitangaben für die einzelnen Schritte: nicht angegeben.
+Die Rahmenbedingungen nennt das Buch so (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 5.9.2, S. 164): Der Zeitbedarf liegt bei etwa 60 bis 90 Minuten. Die empfohlene Gruppengrösse umfasst 4 bis höchstens 20 Personen. Das Material, Karten des inneren und äusseren Rings, lässt sich bei weiteren Kreisgesprächen unverändert wieder verwenden. Dazu kommen farbige Blankokarten (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 5.9.2, S. 166–167). Der Raum ist ein Stuhlkreis, in dessen Mitte auf dem Boden die Karten ausgelegt werden (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 5.9.2, S. 165).
 
 Der Ablauf hat sieben Schritte und einen fakultativen achten.
 
@@ -524,8 +523,6 @@ Der Ablauf hat sieben Schritte und einen fakultativen achten.
 **7. Diskussion von Lösungsmöglichkeiten (S. 167–168).** Die ausgewählten Punkte werden besprochen. Die Fachbegriffe auf den Karten helfen, das Gespräch zu versachlichen. Die Moderation sorgt für eine offene Atmosphäre und stellt Fragen in forschender Haltung. Ursachen werden als Hypothesen im Konjunktiv formuliert, damit auch unbequeme Fragen «gesichtswahrend» bearbeitet werden können. Ziel ist eine persönliche Entwicklungsaufgabe, in die ausdrücklich auch die eigenen Stärken eingehen.
 
 **8. Schritt (fakultativ, S. 168).** Die Teilnehmenden formulieren, was sie für sich und ihren eigenen Unterricht mitnehmen. Das Buch empfiehlt, dies besser ins Lerntagebuch zu schreiben.
-
-Ein eigenes, durchgehendes Praxisbeispiel für das ganze Kreisgespräch gibt das Buch nicht; das Beispiel aus einer 7. Klasse in Schritt 3 ist die einzige ausgeführte Illustration (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 5.9.2, S. 166).
 
 ### Der analytische Dreischritt und die Gütekriterien
 
@@ -593,7 +590,7 @@ Die Lektion endet mit zwölf Prüfsteinen. Das sind Prüffragen, mit denen sich 
 11. **Verlässlichkeit der Administration:** Gibt es eine Administratorin oder einen Administrator, die oder der täglich, ja stündlich erreichbar ist und zügig hilft? (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 6.6, S. 187)
 12. **Nachhaltigkeit der Nutzung:** Nehmen alle Kolleginnen und Kollegen die Medien an und nutzen sie weiter, wenn die Initiativgruppe ihre Arbeit beendet hat? (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 6.6, S. 187)
 
-Angewendet werden die Prüfsteine als Fragenkatalog. Jede Frage verlangt eine ehrliche Antwort über die eigene Praxis, und zwar für den einzelnen Unterricht ebenso wie für die ganze Schule. Die Prüfsteine sind als Ausgangspunkt für eine Analyse gedacht, nicht als Rezept. Das Buch beschreibt auf diesen Seiten kein Punktesystem und kein Auswertungsverfahren. Im Fazit der Lektion heisst es, das Nachdenken über digitale Medien sei ebenso wichtig wie ihre Nutzung, und die Digitalisierung einzelner Teile der Unterrichtsarbeit müsse als kooperative Unterrichtsentwicklung betrieben werden (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 6.6, S. 187). Ein vergleichbarer Katalog mit sechs Leitlinien findet sich bei Holmes et al. (2018), wie das Buch ebenfalls auf S. 187 vermerkt.
+Angewendet werden die Prüfsteine als Fragenkatalog. Jede Frage verlangt eine ehrliche Antwort über die eigene Praxis, und zwar für den einzelnen Unterricht ebenso wie für die ganze Schule. Die Prüfsteine sind als Ausgangspunkt für eine Analyse gedacht, nicht als Rezept. Im Fazit der Lektion heisst es, das Nachdenken über digitale Medien sei ebenso wichtig wie ihre Nutzung, und die Digitalisierung einzelner Teile der Unterrichtsarbeit müsse als kooperative Unterrichtsentwicklung betrieben werden (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 6.6, S. 187). Ein vergleichbarer Katalog mit sechs Leitlinien findet sich bei Holmes et al. (2018), wie das Buch ebenfalls auf S. 187 vermerkt.
 
 ---
 
@@ -608,7 +605,7 @@ Die Lektionen 1 bis 6 sind überwiegend Theorie. Methoden werden dort nur beilä
 - **vgl. Tn**: verwandtes Thema in Block Tn.
 - **nicht Teil der Methodenkarten**: Theorie, Empirie, Geschichte oder Beispiel; steht nur im Inventar. Die Einträge wurden damit nicht gelöscht, sondern bewusst nicht in ein Block-Thema übernommen.
 
-**Grundlage der Zuordnung:** die Aufteilung der Ausarbeitung auf die Blöcke T1 bis T11 in Abschnitt 6 des Methodeninventars (Repo-Fassung nach der Prüfung vom 13.12.2026) und die Einstufung der Einträge in den Blockdateien 4 bis 10. Die Seitenangaben der Spalte «Fundstelle» stammen unverändert aus dem Inventar.
+**Grundlage der Zuordnung:** die Aufteilung der Ausarbeitung auf die Blöcke T1 bis T11 in Abschnitt 6 des Methodeninventars und die Einstufung der Einträge in den Blockdateien 4 bis 10. Die Seitenangaben der Spalte «Fundstelle» stammen unverändert aus dem Inventar.
 
 ### 10.1 Block-Themen und Dateien
 
@@ -620,11 +617,11 @@ Die Lektionen 1 bis 6 sind überwiegend Theorie. Methoden werden dort nur beilä
 | T4 | Vortrags- und Gesprächsformen | `karten/T4-Vortrags-und-Gespraechsformen.md` |
 | T5 | Arbeitsblätter und Kooperative Lernformen | `karten/T5-Arbeitsblaetter-und-Kooperatives-Lernen.md` |
 | T6 | Spielformen und Komplexmethoden | `karten/T6-Spielformen-und-Komplexmethoden.md` |
-| T7 | Feedback- und Reflexionsverfahren | `karten/T7-Feedback-und-Reflexion.md` (Stand der Prüfung noch nicht im Hauptzweig) |
+| T7 | Feedback- und Reflexionsverfahren | `karten/T7-Feedback-und-Reflexion.md` |
 | T8 | Plenumsunterricht | `karten/T8-Plenumsunterricht.md` |
 | T9 | Gruppenunterricht und hybrider Mix | `karten/T9-Gruppenunterricht-und-hybrider-Mix.md` |
 | T10 | Tandemarbeit und Einzelarbeit | `karten/T10-Tandem-und-Einzelarbeit.md` |
-| T11 | Makromethodik | noch offen (Dateiname steht noch nicht fest) |
+| T11 | Makromethodik | |
 | T0 | Rahmenkapitel (dieses Dokument) | `karten/T0-Rahmen.md` |
 
 ### 10.2 Umgekehrte Sicht: Was aus den Lektionen 1 bis 6 landet in welchem Block?
@@ -665,7 +662,6 @@ Nur Einträge mit einer Methodenkarte («Karte») oder einem Kurzeintrag («Nenn
 
 **T9 Gruppenunterricht und hybrider Mix**
 - Karte: Gruppenunterricht; Hybrider Sozialformenmix; Digitales Lernen als «fünfte Sozialform»
-- Nennung: –
 
 **T10 Tandemarbeit und Einzelarbeit**
 - Karte: Tandemarbeit; Einzelarbeit; Einzel- und Tandemarbeit
@@ -809,7 +805,7 @@ Nur Einträge mit einer Methodenkarte («Karte») oder einem Kurzeintrag («Nenn
 | 9 | Didaktisches Sechseck: sechs Grunddimensionen Ziel-, Inhalts-, Zeit-, Handlungs-, … | 3.2, S. 76–77 | T0 §3 |
 | 10 | Handlungslogik der Grunddimensionen | 3.2, S. 78 | T0 §3 |
 | 11 | Wechselwirkungsgesetz | 3.2, S. 78–79 | T0 §3 |
-| 12 | Stimmigkeit als Qualitätskriterium (Q3 nennt auch «Adaptivität», «Passung») | 3.2, S. 79 | T0 §3 |
+| 12 | Stimmigkeit als Qualitätskriterium (das Buch nennt auch «Adaptivität», «Passung») | 3.2, S. 79 | T0 §3 |
 | 13 | Planspiel (Kommunalparlament-Sitzung, Mittelmeerinsel) | 3.2, S. 78–79 | Karte T6 (Planspiel); T0 §3 (Beispiel Wechselwirkungsgesetz) |
 | 14 | Handlungsmuster, Sozialformen, Medien, Verbal-/Körpersprache, Gesprächstechniken, … | 3.3, S. 81 | T0 §3; Sichtstruktur-Elemente stehen in T1 bis T10 |
 | 15 | Sicht- und Tiefenstrukturen (sichtbare Performanz an der Oberfläche, nicht sichtbare … | 3.3, S. 80–81 | T0 §3 |
@@ -1046,7 +1042,7 @@ Nur Einträge mit einer Methodenkarte («Karte») oder einem Kurzeintrag («Nenn
 
 **Abgedeckt**
 - Mikro-, Meso- und Makromethodik samt Strukturmodell-Grafik (Abschnitt 1.2, S. 28–31), Drei-Säulen-Modell samt Arbeitsformen-Grafik, Unterrichtsentwicklung und «Mischwald statt Monokultur» (Abschnitte 1.3 und 11.1 bis 11.4, S. 31–33, S. 417–441).
-- Methodenverständnis, Arbeitsdefinition, revidierter Zehnerkatalog (Abschnitte 1.1 und 1.4); Didaktische Landkarte Nr. 1 (Abschnitt 1.5) und Nr. 2 (Abschnitt 2.1), beide als Tafel und Abbildung angesehen.
+- Methodenverständnis, Arbeitsdefinition, revidierter Zehnerkatalog (Abschnitte 1.1 und 1.4); Didaktische Landkarte Nr. 1 (Abschnitt 1.5) und Nr. 2 (Abschnitt 2.1), beide samt Tafel und Abbildung.
 - Didaktisches Sechseck, Sicht- und Tiefenstruktur, vier methodische Prinzipien, sechs Didaktische Standards und fünf der acht ethischen Massstäbe (Abschnitte 3.2, 3.3, 3.7.1 bis 3.7.3). Die drei übrigen ethischen Massstäbe nennt das Buch in Lektion 3 nicht.
 - Stufenmodelle der Methodenkompetenz (Abschnitt 4.3), Metaunterricht, 10 Bausteine, 10 Lerngerüste (Abschnitte 4.4 bis 4.6).
 - Planungsskizze und Standardraster, Überblick über die Schritte bis zur Verlaufsplanung (Abschnitte 5.1 bis 5.8); Strukturiertes Kreisgespräch mit allen sieben Schritten und dem fakultativen achten (Abschnitt 5.9).
@@ -1054,12 +1050,13 @@ Nur Einträge mit einer Methodenkarte («Karte») oder einem Kurzeintrag («Nenn
 - Verweisliste: alle 348 Einträge der Inventar-Blöcke 1 bis 3 haben eine Zuordnung.
 
 **Nicht abgedeckt oder unsicher**
-- **Prüftiefe:** Die Abschnitte wurden von Hilfsprogrammen (KI-Subagenten) anhand der Buchseiten entworfen. Ich habe sie anschliessend gegen Seitentext und Grafiken geprüft, aber nicht jede Aussage. Gegengelesen sind: Strukturmodell und Drei-Säulen-Grafik (S. 29, 31, 420 bis 421, 441), Zehnerkatalog (S. 34), Landkarte Nr. 2 (obere Hälfte und rechter unterer Teil), Sechseck, Prinzipien, Standards und ethische Massstäbe (S. 76 bis 77, 90, 92 bis 96), Interview-Stufenmodell (S. 111), Beginn von 4.5 (S. 121), 45-Minuten-Takt und Planungsskizze (S. 126 bis 133, Grafiken S. 131 und 133), Handlungsmusterwahl und Verlaufsplanung (S. 146, 155, 156), Kreisgespräch (S. 164 bis 168), 12 Prüfsteine (S. 185 bis 187), Landkarte-Nr.-1-Passage S. 38. **Nur stichprobenartig oder nicht selbst gegengelesen** sind: die Tafel von Landkarte Nr. 1, der linke untere Teil von Landkarte Nr. 2 (Szenische Spielformen, Erkundungen, Simulationsspiele u. a.), die fünf Beispiele für Kompetenzstufenmodelle (S. 105 bis 109), das Allgemeine Stufenmodell (S. 112 bis 114), Metaunterricht-Beispiele und Lerngerüste (S. 117 bis 124), Lektion 6.1 bis 6.3, Sechseck-Beispiel und Sicht-/Tiefenstruktur im Detail (S. 78 bis 82).
+- **Prüftiefe:** Nicht jede Aussage ist gegen Seitentext und Grafiken abgeglichen. **Nur stichprobenartig oder nicht abgeglichen** sind: die Tafel von Landkarte Nr. 1, der linke untere Teil von Landkarte Nr. 2 (Szenische Spielformen, Erkundungen, Simulationsspiele u. a.), die fünf Beispiele für Kompetenzstufenmodelle (S. 105 bis 109), das Allgemeine Stufenmodell (S. 112 bis 114), Metaunterricht-Beispiele und Lerngerüste (S. 117 bis 124), Lektion 6.1 bis 6.3, Sechseck-Beispiel und Sicht-/Tiefenstruktur im Detail (S. 78 bis 82).
 - **Landkarten:** Die Tafeln sind dicht und teils weiss auf schwarz. Ein Kästchen in der Feedback-Familie von Landkarte Nr. 2 ist nicht sicher lesbar; die Familientabelle in Abschnitt 4 enthält nur sicher Lesbares. Die Bedeutung der gepunkteten, dicken und doppelten Rahmen erklärt das Buch nicht.
-- **Unstimmigkeiten im Buch** (nicht aufgelöst, in den Abschnitten vermerkt): Zuordnung der Werkstattarbeit (S. 31 gegen S. 420); zwei Formulierungen der drei Zuordnungskriterien der Grundformen (S. 31 gegen S. 421); der Zehnerkatalog nennt Methodentiefe im Text das sechste Merkmal, in der Grafik steht es an fünfter Stelle.
-- **Nicht ausgeführt**, weil nicht in der Auftragsliste: Selbstbestimmungstheorie und Methodenkonzepte SOL/EVA (3.5), Lektionen 2.2 bis 2.7 (Empirie, Geschichte), Hattie-Tabelle (3.4), Medienmündigkeit und Fernunterricht im Detail (6.4, 6.5). Sie erscheinen in der Verweisliste als «nicht Teil der Methodenkarten» oder mit Verweis auf Abschnitt 9.
-- Die Zuordnungen «Karte Tn» und «Nennung Tn» in der Verweisliste beruhen auf dem Aufteilungsvorschlag und den Einstufungen des Inventars. Sie sind nicht vollständig mit den fertigen Dateien von T1 bis T11 abgeglichen, weil diese Threads parallel arbeiten. Eine Stichprobe (Tafelarbeit, Placemat, Fishbowl, Conceptmapping, Brainstorming, Katechisieren, Stationenlernen, Planspiel, Gruppenpuzzle, Erklärvideo, Helfersystem, Schreibkonferenz) ergab Übereinstimmung mit den bereits vorliegenden Dateien T1 bis T6 und T8 bis T10; T7 und T11 lagen noch nicht im Hauptzweig.
-- Seitenzahlen stammen aus der Textebene der PDF-Datei (gedruckte Seite = PDF-Seite minus 2) und wurden, wo oben genannt, gegen die Seite geprüft; ein Abgleich mit dem gedruckten Buch hat nicht stattgefunden.
+- **Unstimmigkeiten im Buch** (in den Abschnitten vermerkt): Zuordnung der Werkstattarbeit (S. 31 gegen S. 420); zwei Formulierungen der drei Zuordnungskriterien der Grundformen (S. 31 gegen S. 421); der Zehnerkatalog nennt Methodentiefe im Text das sechste Merkmal, in der Grafik steht es an fünfter Stelle.
+- **Nicht ausgeführt:** Selbstbestimmungstheorie und Methodenkonzepte SOL/EVA (3.5), Lektionen 2.2 bis 2.7 (Empirie, Geschichte), Hattie-Tabelle (3.4), Medienmündigkeit und Fernunterricht im Detail (6.4, 6.5). Sie erscheinen in der Verweisliste als «nicht Teil der Methodenkarten» oder mit Verweis auf Abschnitt 9.
+- Die Zuordnungen «Karte Tn» und «Nennung Tn» in der Verweisliste beruhen auf dem Aufteilungsvorschlag und den Einstufungen des Inventars. Sie sind nicht vollständig mit den Dateien T1 bis T11 abgeglichen. Eine Stichprobe (Tafelarbeit, Placemat, Fishbowl, Conceptmapping, Brainstorming, Katechisieren, Stationenlernen, Planspiel, Gruppenpuzzle, Erklärvideo, Helfersystem, Schreibkonferenz) ergab Übereinstimmung mit T1 bis T6 und T8 bis T10; T7 und T11 sind nicht abgeglichen.
+- Seitenzahlen stammen aus der Textebene der PDF-Datei (gedruckte Seite = PDF-Seite minus 2); ein Abgleich mit dem gedruckten Buch hat nicht stattgefunden.
+- Felder, zu denen das Buch nichts sagt, wurden weggelassen.
 
-**Rückfragen an David**
-1. Die Verweisliste nutzt die korrigierte Inventarfassung aus dem Repo (Stand 13.12.2026, nach der Prüfung), nicht die ältere Kopie im Projektordner. Dadurch sind es 348 statt 323 Einträge in den Blöcken 1 bis 3. Ist das so gewünscht?
+**Rückfragen**
+keine
