@@ -139,7 +139,7 @@ Das Buch hält den alten Streit zwischen «traditioneller» und «moderner» Leh
 
 Die Effektstärken nach Hattie (Mass dafür, wie stark eine Massnahme den Lernerfolg hebt) sind im Buch so angegeben: Kooperatives statt individualisiertes Lernen 0,62, Kooperatives Lernen 0,47, Direkte Instruktion 0,45, Individualisierender Unterricht 0,23 (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 11.4, S. 441). Der Individualisierende Unterricht schneidet also am schwächsten ab. Das Buch zieht daraus aber nicht den Schluss, ihn abzuschaffen. Es verweist auf die anspruchsvolle Umsetzung, die noch viel Entwicklungsarbeit braucht (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 11.4, S. 441).
 
-**Nutzung als Landkarte:** Das Modell kann eine Lehrperson fragen lassen, ob eine Grundform in ihrem Unterricht oder im Angebot der ganzen Schule zu kurz kommt. Einzelne Lehrpersonen dürfen Schwerpunkte setzen, im Schulangebot sollten aber alle Grundformen vorkommen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 11.1, S. 421). Berufseinsteigende sollen ihre Vorlieben so einordnen, dass sie zum Gesamtkonzept der Schule passen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 1.3, S. 32).
+**Nutzung als Landkarte:** Das Modell kann eine Lehrperson fragen lassen, ob eine Grundform in ihrem Unterricht oder im Angebot der ganzen Schule zu kurz kommt. Einzelne Lehrpersonen dürfen Schwerpunkte setzen, im Schulangebot sollten aber alle Grundformen vorkommen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 11.1, S. 421). Berufseinsteigende sollen ihre Vorlieben so einordnen, dass sie zum Gesamtkonzept der Schule passen (Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 1.3, S. 33).
 
 ---
 
