@@ -2,15 +2,15 @@
 
 **Zusatzmodul Methodenhandbuch, Etappe M3** · Grundlage: Methodenkarten (N7), Methodenlandkarte (N8, `M2-Methodenlandkarte.md`), Unterrichtsleitfaden (N6, `etappe-3/Unterrichtsleitfaden.md`) und die Notizen N1 bis N5. Seitenangaben beziehen sich, wo nicht anders genannt, auf Meyer/Junghans, *Unterrichtsmethoden II – Praxisband* (Q3), gedruckte Seiten.
 
-**Stand:** Teile 0 bis 2 sind ausgearbeitet. Teile 3 bis 7 folgen nach Freigabe von Teil 1 und 2.
+**Stand:** Teile 0 bis 4 sind ausgearbeitet. Teile 5 bis 7 folgen.
 
 ## Inhalt
 
 0. [So nutzt du diese Etappe](#0-so-nutzt-du-diese-etappe)
 1. [Entscheidungshilfe Methodenwahl](#1-entscheidungshilfe-methodenwahl)
 2. [Einbettung in den Unterrichtsleitfaden](#2-einbettung-in-den-unterrichtsleitfaden)
-3. Bezug zu Q4 *(folgt)*
-4. Qualitätskriterien im Methodeneinsatz *(folgt)*
+3. [Bezug zu Q4](#3-bezug-zu-q4-unterrichtsplanung)
+4. [Qualitätskriterien im Methodeneinsatz](#4-qualitätskriterien-im-methodeneinsatz)
 5. Drei Beispielplanungen *(folgt)*
 6. Methoden-Checkliste *(folgt)*
 7. Qualitätscheck *(folgt)*
@@ -33,7 +33,7 @@
 
 Meyer geht von der Stimmigkeit aus: Die Methode muss zu Ziel, Inhalt, Gang, Sozialform und Raum passen (Didaktisches Sechseck, S. 76–80). Abwechslung ist kein Auswahlgrund. Wer Methoden nur wechselt, damit es bunt wird, bleibt bei der Methodenvielfalt stehen und verfehlt die Methodentiefe (S. 33–35).
 
-Für die Wahl eines Handlungsmusters nennt Meyer vier Leitfragen (S. 146): **Stimmigkeit, Motivation, Kompetenz, Zeit.** Am Ende sollen zwei oder drei Handlungsmuster in der engeren Wahl stehen. Die sieben Schritte unten sind eine **eigene Ausarbeitung** dieser vier Fragen. Sie ergänzen sie um Phase, Sozialform und Aufwand, damit du mit den Filtern der Landkarte arbeiten kannst.
+Für die Wahl eines Handlungsmusters nennt Meyer vier Leitfragen (S. 146): **Stimmigkeit, Motivation, Kompetenz, Zeit.** Am Ende sollen zwei oder drei Handlungsmuster in der engeren Wahl stehen. (Die Checkliste in Q4, Lektion 7, Abschn. 3.3, nennt zusätzlich als erste Frage die didaktischen Funktionen: Was ist Haupt- und was Nebenfunktion des Handlungsmusters? Siehe Teil 3.) Die sieben Schritte unten sind eine **eigene Ausarbeitung** dieser vier Fragen. Sie ergänzen sie um Phase, Sozialform und Aufwand, damit du mit den Filtern der Landkarte arbeiten kannst.
 
 ### 1.2 Der Weg in sieben Schritten
 
@@ -164,4 +164,84 @@ Die Tabelle ordnet jedem Schritt des Leitfadens (N6, Schritt 0 bis 10) Methoden 
 
 ---
 
-*Ende des Stands von Teil 0 bis 2. Weiter mit Teil 3 und 4 nach deinem Feedback.*
+## 3. Bezug zu Q4 (Unterrichtsplanung)
+
+Q4 ist das Planungsbuch hinter dem Leitfaden. Die Verweise stützen sich auf die Extraktion N4 (`etappe-1/N4-unterrichtsplanung.md`). Dort stehen die Lektionen 5 bis 8 mit Abschnittsangaben. Wo N4 Seitenzahlen nennt, stehen sie hier. Sonst gebe ich Lektion und Abschnitt an. **Welche Methode zu welcher Q4-Anforderung passt, ist meine Zuordnung** *(eigene Einordnung)*. Die Anforderungen selbst stammen aus Q4.
+
+### 3.1 Die Anforderungen von Q4 und die passenden Methoden
+
+| Anforderung in Q4 | Was Q4 verlangt | Passende Methoden | Warum sie passen |
+|---|---|---|---|
+| **Handlungsmuster begründet wählen** (Lekt. 7, Abschn. 3.3) | Die Wahl wird im Entwurf anhand der Checkliste Handlungsmusterwahl begründet: didaktische Funktionen, Stimmigkeit, Motivation, Kompetenz, Zeit | alle Methoden aus Teil 1 dieser Etappe, besonders die Faustregeln (1.5) | Die sieben Schritte in Teil 1 führen zu genau den Angaben, die die Checkliste verlangt. Die Spalten «Wofür geeignet» der Karten liefern die Hauptfunktion. |
+| **Stimmigkeit im Sechseck** (Lekt. 7, Abschn. 1.2; Gütekriterium «Stimmigkeit», S. 127–128) | Ziel, Inhalt, Gang, Methode, Sozialform und Raum passen zusammen. Entscheidungen in einer Ecke wirken auf die fünf anderen zurück (These 7.4) | Methoden mit klarem Handlungsbogen: T2-12 → T4-05 → T3-04 (informierender Einstieg, gelenktes Gespräch, Zusammenfassung); T5-03 Think-Pair-Share; T10-01 Tandemarbeit | Ein Handlungsmuster hat einen markierten Anfang, einen Spannungsbogen und einen Schluss (Q4, Lekt. 7, Abschn. 3.3, Definition 7.6). Es lässt sich daher gut an Ziel und Inhalt anpassen. |
+| **Aktivierende Aufgabenstellung** (Lekt. 7, Abschn. 2) | Die Aufgabenstellung legt fest, was die Lernenden konkret tun. Sie schliesst schon Ziel-, Inhalts- und Methodenentscheidungen ein | T6-01 Standbildbauen · T5-06 Partnerpuzzle · T10-01 Tandemarbeit mit Material · T3-02 Conceptmapping | Diese Methoden geben der Aufgabe eine eindeutige Handlung («ausprobieren», «erklären», «ordnen»). Das Beispiel in Q4 (Kombinatorik, Tandems mit Materialkiste) arbeitet genau so. |
+| **Methodische Linienführungen** (Lekt. 7, Abschn. 3.4) | Die Stunde hat mehrere verwobene Linien, u. a. konkret–abstrakt, Lenkungslinie (hohe Lehrerdominanz → hohe Schüleraktivität oder umgekehrt), Vertrautheitslinie | Lenkungslinie «von Lehrer zu Schüler»: T2-12 / T4-01 → T4-05 → T5-03 / T10-01 → T3-05 · Lenkungslinie «von Schüler zu Lehrer»: T2-04 / T5-03 → T4-05 → T8-6 Tafelbild | Die Reihenfolge der Methoden *ist* die Lenkungslinie. Wer die Linie bewusst wählt, wählt auch die Folge der Sozialformen. |
+| **Sichtstruktur und Tiefenstruktur** (Lekt. 7, Abschn. 1.2, 4. Merkmal einer Grunddimension; Leitfaden Schritt 4) | Hinter dem sichtbaren Ablauf liegt eine Tiefenstruktur (Aktivierung, Sinnstiftung), die erst fachkundige Fragen sichtbar machen | T5-03 Think-Pair-Share · T8-9 Tuschelrunde · T3-02 Conceptmapping · T6-01 Standbildbauen | Hier arbeiten alle Lernenden kognitiv mit, nicht nur die, die sich melden. Das gehört zur Tiefenstruktur. |
+| **Offenheit** (Gütekriterium, S. 127–128) | Die Lernenden werden als aktive Mit- oder Gegenspieler erfasst. Planungsalternativen werden durchdacht | T2-03 Meinungslinie · T2-04 Brainstorming · T2-07 Themenbörse · T4-07 Schülerdiskussion · T11-05 Planarbeit · Teil 1.3, Schritt 7: Ausweichlösung | Diese Methoden holen Vorerfahrungen und Interessen herein. Die Ausweichlösung zeigt, dass Alternativen bedacht wurden. |
+| **Bedingungsanalyse, Sparsamkeitsregel** (Lekt. 6, Abschn. 1.1 und 3) | Nur klären, was für die Planung nötig ist. Dazu gehören auch die Lernkompetenzen und die Methodenkompetenz der Klasse | Alltagsstunden: Methoden mit geringem Aufwand und bekannter Form (T2-12, T4-05, T5-03, T10-01, T7-03) · Methodenkompetenz klären: Kompetenzstufen (siehe 4.2, Merkmal 4) | Wer die Klasse kennt, wählt Methoden, die sie schon beherrscht, und plant für neue Methoden Einführungszeit ein. |
+| **Verlaufsplanung** (Lekt. 5, Abschn. 1–3) | Zeit auf Einstieg, Erarbeitung, Sicherung verteilen. Kurz- oder Langentwurf | Zeitwerte aus M2 (Teil 1) · Teil 1.3, Zeitklassen · Teil 5 (Beispielplanungen) | Die Zeitwerte erlauben, Minuten realistisch zu planen. Das ist Teil des Gütekriteriums «Stimmigkeit» (Ist der methodische Gang plausibel?). |
+| **Auswertung** (Lekt. 5, Station 5; Lekt. 8) | Praktikertheorie («Wenn ich x tue, dann müsste y folgen»), höchstens drei Auswertungsschwerpunkte, Beobachtungsbögen | T7-01 Schülerfeedback · T7-02 Sprechsteinrunde · T7-05 Karteikartenabfrage · T1-09 Reflexionsspirale | Die Methode wird zur Hypothese: Du formulierst vorab, was sie bewirken soll, und prüfst es nachher. |
+
+### 3.2 Beobachtungsbögen aus Q4 und die Methoden dazu
+
+Q4, Lektion 8 (Abschn. 3, S. 227–236), enthält drei Beobachtungsbögen. Jeder passt zu einer Gruppe von Methoden:
+
+| Bogen (Seiten) | Wofür | Methoden, bei denen er sich besonders eignet *(eigene Einordnung)* |
+|---|---|---|
+| **1: Führen** (S. 230–231) | Klassenführung, Rollen, Regeln | Plenum und Direkte Instruktion: T4-01, T4-05, T8-4, T8-5, T11-03 |
+| **2: Fördern** (S. 232–233) | Umgang mit Heterogenität | T5-08 Lerntempoduett, T10-01 Tandemarbeit, T5-01 Arbeitsblätter, T11-05 Planarbeit |
+| **3: Selbstständiges Arbeiten in offenen Unterrichtsformen** (S. 234–235) | Selbststeuerung, Lernprozess | T6-05 Stationenlernen, T10-04 Lerntheke, T11-05 Planarbeit, T11-10 Projektarbeit |
+
+Praktisch: Wer eine neue Methode das erste Mal einsetzt, bittet die Beobachterin oder den Beobachter, den passenden Bogen zu nutzen. Das passt zur Q4-Empfehlung, die Auswertungsschwerpunkte vorher zu wählen (höchstens drei; Leitfaden Schritt 5 und 10).
+
+### 3.3 Zwei Hinweise zu Q4
+
+- **Die Checkliste in Q4 hat fünf Punkte, nicht vier.** Meyer nennt in Q4 (Lekt. 7, Abschn. 3.3) *Didaktische Funktionen, Stimmigkeit, Motivation, Kompetenz, Zeit*. In Q3 (S. 146) und in M2 stehen die letzten vier. Für den Entwurf nach Q4 nimmst du die erste Frage dazu: Was ist Haupt-, was Nebenfunktion der Methode? Die Karten geben dafür «Wofür geeignet».
+- **Stufenmodell der Methodenkompetenz:** Q1 (S. 114–115) zählt die Stufen von 0 bis 3, Q4 (Lekt. 6, Abschn. 3) von 1 bis 4. Gemeint ist dieselbe Abfolge: nachmachen, nach Vorgabe handeln, nach Einsicht handeln, selbstständig steuern. Q1 nennt Stufe 2 «Reflektieren und Handeln nach Einsicht»; Q4 nennt Stufe 3 «kapiert, wie eine Methode funktioniert». Achte beim Zitieren darauf, welche Zählung du verwendest.
+
+---
+
+## 4. Qualitätskriterien im Methodeneinsatz
+
+Woran erkennst du, dass eine Methode gut eingesetzt ist? Die neun Kriterien unten sind eine **eigene Auswahl und Gruppierung** aus Meyers Merkmalen guten Unterrichts (Q1, «Zehnerkatalog») und den Gütekriterien der Planung (Q4). Jedes Kriterium hat ein Erkennungszeichen, das du in der Stunde beobachten kannst, und eine Quelle. Die Formulierungen der Erkennungszeichen sind meine Zusammenfassung. Die Indikatoren, auf die ich mich stütze, stehen in Q1 wörtlich.
+
+**Quellen:** Q1 = Meyer, *Was ist guter Unterricht?* (N1), Q3 = *Unterrichtsmethoden II* (über M2), Q4 = *Unterrichtsplanung* (N4). Q2 (*Unterrichtsmethoden I*) habe ich für diesen Teil nicht ausgewertet.
+
+### 4.1 Die neun Kriterien
+
+| Nr. | Kriterium | Du erkennst es daran, dass … | Quelle |
+|---|---|---|---|
+| **1** | **Stimmigkeit von Ziel, Inhalt und Methode** | die Methode den Inhalt erschliesst und die Klasse weiterführt. Es gibt keinen Bruch zwischen dem, was geübt wird, und dem, was am Ende geprüft oder gesichert wird | Q1, Merkmal 6, Indikator «Methoden stimmig zu den Ziel- und Inhaltsentscheidungen ausgewählt» (S. 119); Wechselwirkungsgesetz (S. 28); Q4, Gütekriterium «Stimmigkeit» mit vier Prüffragen (S. 127–128); Q3, Leitfrage Stimmigkeit (S. 146) |
+| **2** | **Echte Aktivierung der Lernenden** | die Mehrzahl der Lernenden aktiv bei der Sache ist und nicht nur zuschaut. Die Aufgabe fordert nicht nur kognitiv, sondern auch methodisch und sozial heraus | Q1, Merkmal 1, Indikator «Aufgaben … nicht nur kognitiv, sondern auch methodisch und sozial aktivierend» (S. 58); Merkmal 2, Indikator «Mehrzahl … aktiv bei der Sache» (S. 74); Q3, Prüffragen zur Aufgabenkonstruktion (S. 154, über Leitfaden Schritt 3) |
+| **3** | **Klare Rollen und Regeln** | alle wissen, wer was wann tut. Die Spielregeln sind bekannt und werden eingehalten, bei Bedarf nur kurz in Erinnerung gerufen | Q1, Merkmal 1, Indikator «Rollen … klar definiert und werden eingehalten» (S. 58); Merkmal 2, Indikator «Verfahrensregeln … nur kurz in Erinnerung gerufen» (S. 74); Q1, Merkmal 6, Teilfunktion «feste Strukturierung des Arbeitsprozesses» (S. 112); Q3, Karte T9-07 (Spielregeln und Rollen) |
+| **4** | **Klare Aufgabenstellung und Arbeitsauftrag** | die Lernenden erläutern jederzeit, was sie tun und warum. Der Auftrag ist verständlich formuliert, das Material liegt bereit | Q1, Merkmal 1, Indikatoren «Aufgabenstellung klar und verständlich formuliert» (S. 58), «Schüler:innen … erläutern … was sie tun und warum» (S. 59); Merkmal 2, «Arbeitsaufträge … verständlich, Materialien zur Hand» (S. 74); Q3, Karte T9-05 |
+| **5** | **Passung zur Klasse (Kompetenz, Tempo, Heterogenität)** | die Klasse die Methode schon kennt oder geübt einführen konnte. Die Aufgabe lässt sich auf unterschiedlichen Anspruchsniveaus bearbeiten, das Tempo passt | Q1, Merkmal 6, Kompetenzstufenmodell (S. 114–115); Merkmal 1, Indikator «auf unterschiedlichen Anspruchsniveaus bearbeitet» (S. 58); Merkmal 2, «Tempo … angepasst» (S. 75); Q4, Lekt. 7, Checkliste «Kompetenz» |
+| **6** | **Echte Lernzeit, reibungslose Übergänge** | Organisatorisches weitgehend ausgelagert ist, die Schritte deutlich markiert sind und Wechsel der Sozialform schnell gehen. Es herrscht keine Langeweile | Q1, Merkmal 2, Indikatoren «Organisatorisches ausgelagert», «keine Langeweile» (S. 74); Merkmal 1, «Übergänge reibungslos» (S. 58); Leitfaden Schritt 8 (Organisationskram auslagern, Scharnierstellen) |
+| **7** | **Methodentiefe statt Methodenaktionismus** | die Klasse einen festen Grundstock an Methoden sicher beherrscht, Routinen und Reflexion entwickelt und schrittweise mehr in eigener Regie einsetzt | Q1, Merkmal 6, Teilmerkmale 1 und 2 (S. 113–115); Indikatoren (S. 119); Warnung vor dem «Giesskannenprinzip» (S. 110–111), vor dem «Methoden-Feuerwerk» (S. 119) und vor isoliertem Methodentraining (S. 121–122) |
+| **8** | **Ausgewogene Mischung der Grundformen** | über mehrere Stunden Direkte Instruktion, Individualisierender und Kooperativer Unterricht vorkommen und lehrer- und schüleraktive Phasen sich abwechseln | Q1, Merkmal 6, Teilmerkmal 5 (S. 117); Merkmal 1, «lehreraktive und schüleraktive Phasen wechseln» (S. 58); Q3, Drei-Säulen-Modell, «Mischwald statt Monokultur» (S. 417–421, 440–441) |
+| **9** | **Sicherung und Reflexion** | die Ergebnisse festgehalten werden, die Lernenden die Bewertungsmassstäbe kennen und das Arbeitsergebnis gemeinsam reflektiert wird | Q1, Merkmal 4, Teilmerkmal 3 (S. 94–95) und Indikatoren «Unterrichtsergebnisse … verbindlich festgehalten» (S. 95); Merkmal 1, «Schüler:innen wissen, nach welchen Massstäben … bewertet» (S. 59); Q4, Lekt. 8 (Auswertung) |
+
+### 4.2 Zusätzlich: Gütekriterien der Planung (Q4, S. 127–128)
+
+Q4 beurteilt nicht die Stunde, sondern den **Entwurf**. Vier Hauptkriterien betreffen auch die Methodenwahl:
+
+- **Authentizität:** Passt die Methode zu dir als Person, oder kopierst du ein Konzept, das du selbst nicht vertrittst? Eine Methode, die du nicht überzeugend führen kannst, wird in der Stunde schwach.
+- **Stimmigkeit:** vier Prüffragen: Sind die Konsequenzen aus der Bedingungsanalyse plausibel? Passen Ziel-, Inhalts- und Methodenentscheidungen zusammen? Ist der methodische Gang plausibel? Wird geprüft, was im Zentrum der Stunde stand?
+- **Offenheit:** Sind die Lernenden Mit- oder Gegenspieler? Hast du Planungsalternativen durchdacht?
+- **Fachliche Korrektheit:** Stimmen die Annahmen? Du musst nicht jede Aussage selbst prüfen und darfst dich auf Fachdidaktik, Richtlinien und Schulbücher verlassen.
+
+### 4.3 Warnzeichen *(Zusammenfassung aus Q1)*
+
+| Warnzeichen | Bedeutung | Quelle |
+|---|---|---|
+| **Methodenmonotonie** | immer gleiche Methoden für sehr verschiedene Inhalte. Meyer nennt sie den Hauptgrund, warum viele Lernende Unterricht langweilig finden | Q1, S. 119 |
+| **Methoden-Feuerwerk** | viele wechselnde Methoden ohne Tiefe. Nach der MARKUS-Studie (Helmke) kippt die Kurve früher als erwartet | Q1, S. 119–120 |
+| **Plenum als einzige Form** | Nicht das Plenum ist schlecht (Q1, S. 120: besser als sein Ruf), sondern seine Alleinherrschaft. Das gelenkte Gespräch bleibt das häufigste Handlungsmuster, die Vielfalt wird zu wenig genutzt | Q4, Lekt. 7, Abschn. 3.3; Q1, S. 120; Q3, S. 375 |
+| **Gruppenarbeit ohne Spielregeln** | typischer Fehler laut Leitfaden Schritt 3 (N3, Lekt. 5.6, S. 147) | N6, Schritt 3 |
+| **Offene Formen ohne Lerngerüst** | Wer viel Freiraum lässt, muss die Lerngerüste umso genauer gestalten | Q1, S. 121 |
+
+### 4.4 So benutzt du die Kriterien
+
+- **Vor der Stunde:** Gehe Kriterium 1, 5 und 7 durch (Stimmigkeit, Passung, Tiefe). Die Methoden-Checkliste in Teil 6 fasst sie zusammen.
+- **In der Stunde:** Achte auf 2, 3, 4 und 6. Sie zeigen sich sofort: Arbeiten alle? Wissen alle, was zu tun ist?
+- **Nach der Stunde:** Wähle höchstens ein bis zwei Kriterien als Auswertungsschwerpunkt (Q4, Lekt. 8; Leitfaden Schritt 10), z. B. mit dem passenden Beobachtungsbogen (3.2).
