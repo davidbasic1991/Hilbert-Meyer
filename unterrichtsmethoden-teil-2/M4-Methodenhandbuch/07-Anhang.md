@@ -13,11 +13,11 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 | Advance Organizer | T2-15 | 4.1 | |
 | Aktiv zuhören | T1-30 | 4.7 | |
 | Ampelfeedback | T7-03 | 4.5 | |
-| Analyserahmen zum Umgang mit Unterrichtsstörungen | T1-08 | 4.0 | |
-| Arbeitsauftrag für die Gruppenarbeit | T9-05 | 4.0 | |
+| Analyserahmen Unterrichtsstörungen (L) | T1-08 | 4.0 | |
+| Arbeitsauftrag für die Gruppenarbeit (L) | T9-05 | 4.0 | |
 | Arbeitsblätter (und Arbeitshefte) | T5-01 | 4.2 | |
 | Arbeitstechniken (Abschnitt 8.3.3) | T3-11 | 4.7 | |
-| Ausblendexperiment (Gespräch Rücken an Rücken) | T1-06 | 4.5 | |
+| Ausblendexperiment (Rücken an Rücken) | T1-06 | 4.5 | |
 
 **B**
 
@@ -34,7 +34,7 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 
 | Methode | Karte | Abschnitt | Seite |
 |---|---|---|---|
-| Conceptmapping (Beispiel Sek. II «Klimawandel») | T3-02 | 4.2 | |
+| Conceptmapping | T3-02 | 4.2 | |
 
 **D**
 
@@ -43,15 +43,15 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 | Das Kreuz mit dem Organisationskram | T3-22 | 4.7 | |
 | Den Schüler*innen Fragerechte einräumen | T1-27 | 4.7 | |
 | Die gesamte Unterrichtseinheit in den Blick nehmen | T3-20 | 4.7 | |
-| Direkte Instruktion | T11-03 | 4.0 | |
+| Direkte Instruktion (G) | T11-03 | 4.0 | |
 
 **E**
 
 | Methode | Karte | Abschnitt | Seite |
 |---|---|---|---|
 | Einen Widerspruch konstruieren | T1-23 | 4.7 | |
-| Einrichtungsarbeit | T11-02 | 4.0 | |
-| Einzelarbeit (herkömmliche, in den Plenumsunterricht eingebundene Form) | T10-02 | 4.2 | |
+| Einrichtungsarbeit (G) | T11-02 | 4.0 | |
+| Einzelarbeit (herkömmlich) | T10-02 | 4.2 | |
 | Einzelarbeit: Form 3 «Einzelarbeit im offenen Unterricht, in Plan- und Freiarbeit» | T10-10 | 4.7 | |
 | Einzelarbeit: Form 4 «Einzelarbeit als erster Schritt in kooperativen Lernformen» | T10-11 | 4.7 | |
 | Einzelarbeit: Form 5 «Einzelarbeit in Arbeits- und Übungsstunden» | T10-12 | 4.7 | |
@@ -82,11 +82,11 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 | Methode | Karte | Abschnitt | Seite |
 |---|---|---|---|
 | Galeriegang | T3-05 | 4.4 | |
-| Gelenktes Unterrichtsgespräch (Lehrgespräch) | T4-05 | 4.2 | |
+| Gelenktes Unterrichtsgespräch | T4-05 | 4.2 | |
 | Geschichtenerzählen | T4-04 | 4.1 | |
 | Grosse Maschine | T2-09 | 4.1 | |
-| Grundformen des Unterrichts und das Drei-Säulen-Modell (Orientierungsrahmen der Makromethodik) | T11-01 | 4.0 | |
-| Gruppenbildung im Gruppenunterricht | T9-04 | 4.0 | |
+| Grundformen und Drei-Säulen-Modell (R) | T11-01 | 4.0 | |
+| Gruppenbildung (L) | T9-04 | 4.0 | |
 | Gruppenpuzzle | T5-09 | 4.2 | |
 | Gruppenrallye (und Gruppenturnier) | T5-10 | 4.3 | |
 
@@ -95,22 +95,23 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 | Methode | Karte | Abschnitt | Seite |
 |---|---|---|---|
 | Handeln in der Störungssituation | T1-42 | 4.7 | |
-| Handlungssituation | T1-01 | 4.0 | |
+| Handlungssituation (R) | T1-01 | 4.0 | |
 | Hausaufgabenkontrolle | T2-14 | 4.1 | |
 | Hearing | T4-15 | 4.7 | |
-| Heft- und Mappenführung (analog und digital, Portfolio) | T8-8 | 4.4 | |
+| Heft- und Mappenführung | T8-8 | 4.4 | |
 | Helfersystem | T10-13 | 4.7 | |
-| Helfersystem (Schülerinnen und Schüler helfen Schülerinnen und Schülern) inkl. Patenschaften | T11-07 | 4.3 | |
+| Helfersystem (inkl. Patenschaften) | T11-07 | 4.3 | |
 | Herausforderungen | T11-18 | 4.6 | |
+| Hybrider Sozialformen-Mix | T9-09 | 4.2 | |
 
 **I**
 
 | Methode | Karte | Abschnitt | Seite |
 |---|---|---|---|
 | Ideenkiste für Arbeitsergebnisse (Abschnitt 8.3.5) | T3-13 | 4.7 | |
-| Individualisierender Unterricht (Grundform, Säule 3) | T11-04 | 4.0 | |
+| Individualisierender Unterricht (G) | T11-04 | 4.0 | |
 | Informierender Unterrichtseinstieg | T2-12 | 4.1 | |
-| Inszenierungstechniken (Oberbegriff, acht Familien) | T1-03 | 4.0 | |
+| Inszenierungstechniken (R, acht Familien) | T1-03 | 4.0 | |
 | Internetrecherche (ja bitte!) | T3-10 | 4.7 | |
 | Interview (andere Bezeichnungen: Partnerinterview, Drei-Schritt-Interview, Kreuzverhör) | T4-10 | 4.7 | |
 
@@ -120,16 +121,16 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 |---|---|---|---|
 | Karteikartenabfrage | T7-05 | 4.5 | |
 | Katechisieren | T4-12 | 4.7 | |
-| Klassenführung (leadership, classroom management) | T8-4 | 4.0 | |
+| Klassenführung (L) | T8-4 | 4.0 | |
 | Klassenstunde mit Metaunterricht | T1-38 | 4.7 | |
 | Kleines Experiment: Blickkontakt beim Kopfrechnen | T1-34 | 4.7 | |
 | Kleines Experiment: Stunde ohne ein Wort der Lehrperson | T1-33 | 4.7 | |
-| Kommunikationshygiene: 10 Ratschläge für das Klassenzimmer | T1-07 | 4.0 | |
+| Kommunikationshygiene: 10 Ratschläge (L) | T1-07 | 4.0 | |
 | Konfliktregulierung verschieben (in die Pause) | T1-43 | 4.7 | |
 | Kontrastieren und Vergleichen | T1-20 | 4.7 | |
-| Konventioneller Gruppenunterricht (Grundform 1 des Gruppenunterrichts, mit dem «Strickmuster» einer Gruppenarbeitsstunde) | T9-01 | 4.2 | |
-| Kooperativer Unterricht (Grundform, Säule 4; im weiteren Sinn) | T11-09 | 4.0 | |
-| Kooperatives Lernen (Rahmen) | T5-02 | 4.0 | |
+| Konventioneller Gruppenunterricht | T9-01 | 4.2 | |
+| Kooperativer Unterricht (G) | T11-09 | 4.0 | |
+| Kooperatives Lernen (R) | T5-02 | 4.0 | |
 | Kopfstandmethode | T7-08 | 4.5 | |
 | Kritische Freunde (konstruktive Kritik in drei Schritten) | T3-15 | 4.7 | |
 
@@ -137,11 +138,10 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 
 | Methode | Karte | Abschnitt | Seite |
 |---|---|---|---|
-| Learn-Present-Share (LPS-Methode) | T5-05 | 4.1 | |
-| Lehren und Lernen im hybriden Sozialformen-Mix | T9-09 | 4.2 | |
+| Learn-Present-Share (LPS) | T5-05 | 4.1 | |
 | Lehrerfrage und Gesprächsführung | T1-04 | 4.0 | |
 | Lehrervortrag | T4-01 | 4.2 | |
-| Lerngerüste für den Plenumsunterricht | T8-9 | 4.2 | |
+| Lerngerüste für den Plenumsunterricht (u. a. Tuschelrunde) | T8-9 | 4.2 | |
 | Lernstrategien (Abschnitt 8.3.4) | T3-12 | 4.7 | |
 | Lerntagebuch / Lernjournal | T7-09 | 4.5 | |
 | Lerntempoduett | T5-08 | 4.2 | |
@@ -153,21 +153,21 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 
 | Methode | Karte | Abschnitt | Seite |
 |---|---|---|---|
-| Marktplatzarbeit (inkl. Präsentationen nach dem Konzept der gestuften Öffentlichkeit, Profilmarkt, Talentshow) | T11-13 | 4.4 | |
+| Marktplatzarbeit (G) | T11-13 | 4.4 | |
 | Meinungslinie – analog und digital | T2-03 | 4.1 | |
 | Methodisches Provozieren | T2-05 | 4.1 | |
-| Mindmapping (Mindmap) | T3-01 | 4.2 | |
+| Mindmapping | T3-01 | 4.2 | |
 | Montieren | T1-18 | 4.7 | |
 | Morgenkreis / Stuhlkreis | T2-10 | 4.1 | |
 | Mündliche Zusammenfassung | T3-04 | 4.4 | |
-| Mündliches Abfragen mit oder ohne Tafelanschrieb | T2-16 | 4.1 | |
+| Mündliches Abfragen (mit/ohne Tafelanschrieb) | T2-16 | 4.1 | |
 
 **N**
 
 | Methode | Karte | Abschnitt | Seite |
 |---|---|---|---|
 | Nachsorge: Sitzordnung ändern und Arbeitsbündnis präzisieren | T1-39 | 4.7 | |
-| Neun-Felder-Matrix (Handlungsebenen × Zeitpunkt der Intervention) | T1-10 | 4.0 | |
+| Neun-Felder-Matrix (L) | T1-10 | 4.0 | |
 | Neunerfeld | T2-06 | 4.1 | |
 
 **O**
@@ -175,7 +175,7 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 | Methode | Karte | Abschnitt | Seite |
 |---|---|---|---|
 | Offener Unterrichtsbeginn | T2-11 | 4.1 | |
-| Operatoren | T1-02 | 4.0 | |
+| Operatoren (R) | T1-02 | 4.0 | |
 
 **P**
 
@@ -184,11 +184,11 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 | Partnerinterview | T5-07 | 4.3 | |
 | Partnerpuzzle | T5-06 | 4.2 | |
 | Placemat | T3-03 | 4.2 | |
-| Planarbeit (Arbeitsplan-, Wochenplan-, Themenplanarbeit) inkl. Wochenplan-Schienen | T11-05 | 4.2 | |
+| Planarbeit (Wochen-, Themenplan) | T11-05 | 4.2 | |
 | Planspiel | T6-06 | 4.3 | |
 | Planungsgespräch | T4-13 | 4.7 | |
-| Plenumsunterricht (früher Frontalunterricht) | T8-1 | 4.0 | |
-| Postkartenpuzzle (Methode zur Gruppenbildung) | T9-06 | 4.2 | |
+| Plenumsunterricht (R) | T8-1 | 4.0 | |
+| Postkartenpuzzle | T9-06 | 4.2 | |
 | Praktika und Berufsfelderkundungen | T11-16 | 4.6 | |
 | Prävention: früher im Klassenraum erscheinen und mehr innere Differenzierung | T1-40 | 4.7 | |
 | Pro-und-Kontra-Debatte | T4-08 | 4.4 | |
@@ -201,7 +201,7 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 |---|---|---|---|
 | Rat einholen | T1-36 | 4.7 | |
 | Reflexionsphasen einschieben (inkl. Reflexionsrunde) | T3-19 | 4.7 | |
-| Reflexionsspirale | T1-09 | 4.0 | |
+| Reflexionsspirale (L) | T1-09 | 4.0 | |
 | Rollenspiel | T6-04 | 4.2 | |
 | Rückmeldung zur eigenen Körpersprache | T1-35 | 4.7 | |
 
@@ -212,21 +212,21 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 | Scharnierstellen der Einzelstunde beachten | T3-18 | 4.7 | |
 | Schrotschuss-Einstieg | T2-01 | 4.1 | |
 | Schülerdiskussion | T4-07 | 4.4 | |
-| Schülerfeedback (Grundverfahren mit sechs Schritten) | T7-01 | 4.5 | |
+| Schülerfeedback (Grundverfahren, sechs Schritte) | T7-01 | 4.5 | |
 | Schülerreferat | T4-03 | 4.2 | |
 | Schweigen der Lehrperson | T1-31 | 4.7 | |
 | Schweigen der Schüler*innen | T1-32 | 4.7 | |
-| Sechs Vorschläge zur Belebung des Plenumsunterrichts | T8-10 | 4.0 | |
-| Sich melden, Zuhören und Drankommen (Regulierung des Drankommens) | T1-05 | 4.0 | |
+| Sechs Vorschläge zur Belebung des Plenums (L) | T8-10 | 4.0 | |
+| Sich melden, Zuhören, Drankommen | T1-05 | 4.0 | |
 | SOFT-Analyse | T7-11 | 4.5 | |
-| Spielregeln und Rollenverteilung in der Gruppenarbeit | T9-07 | 4.0 | |
+| Spielregeln und Rollenverteilung | T9-07 | 4.0 | |
 | Sprechmühle | T4-09 | 4.1 | |
 | Sprechsteinrunde | T2-17 | 4.1 | |
 | Sprechsteinrunde (Blitzlicht) | T7-02 | 4.5 | |
 | Stadtspaziergang | T2-20 | 4.1 | |
 | Standbildbauen | T6-01 | 4.2 | |
-| Stärken und Stolpersteine des Gruppenunterrichts (SOFT-Analyse) | T9-08 | 4.0 | |
-| Stärken-Schwächen-Analyse mit dem Zehnerkatalog | T7-12 | 4.5 | |
+| Stärken und Stolpersteine des Gruppenunterrichts (R) | T9-08 | 4.0 | |
+| Stärken-Schwächen-Analyse (Zehnerkatalog) | T7-12 | 4.5 | |
 | Stationenlernen | T6-05 | 4.3 | |
 | Statuentheater | T6-02 | 4.2 | |
 | Steckkarten | T10-14 | 4.7 | |
@@ -238,10 +238,10 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 
 | Methode | Karte | Abschnitt | Seite |
 |---|---|---|---|
-| T.E.A.M.-Schule (teilautonome, entwicklungsorientierte, alternative Marktplatzschule) | T11-15 | 4.0 | |
-| Tafelarbeit (Wandtafel, Whiteboard, Tafelbild) | T8-6 | 4.2 | |
+| T.E.A.M.-Schule (R) | T11-15 | 4.0 | |
+| Tafelarbeit | T8-6 | 4.2 | |
 | Talkshow (andere Bezeichnung: Thementalk) | T4-16 | 4.7 | |
-| Tandemarbeit (im herkömmlichen Sinn) | T10-01 | 4.2 | |
+| Tandemarbeit | T10-01 | 4.2 | |
 | Tandemarbeit: Form 2 «Tandemarbeit als kooperative Lernform» | T10-06 | 4.7 | |
 | Tandemarbeit: Form 3 «Tandemarbeit beim gemeinsamen Präsentieren im Plenum» | T10-07 | 4.7 | |
 | Tandemarbeit: Form 4 «Tandemarbeit in digitalen Settings» | T10-08 | 4.7 | |
@@ -249,7 +249,7 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 | Technikbündel: Der ausgestopfte Igel | T1-25 | 4.7 | |
 | Textarbeit | T8-7 | 4.2 | |
 | Texttheater | T6-03 | 4.2 | |
-| Thematisch differenzierender Gruppenunterricht (Bild der «didaktischen Wäscheleine» und «Wäscheklammer») | T9-03 | 4.2 | |
+| Thematisch differenzierender Gruppenunterricht | T9-03 | 4.2 | |
 | Themenbezogene Selbstdarstellung | T2-18 | 4.1 | |
 | Themenbörse | T2-07 | 4.1 | |
 | Themengleicher Gruppenunterricht | T9-02 | 4.2 | |
@@ -264,10 +264,10 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 | Üben: Ziele | T3-24 | 4.7 | |
 | Übende Wiederholung | T2-13 | 4.1 | |
 | Überblick über die Handlungsmuster der Erarbeitung | T3-09 | 4.7 | |
-| Umgangsformen im Plenumsunterricht | T8-3 | 4.0 | |
+| Umgangsformen im Plenumsunterricht (L) | T8-3 | 4.0 | |
 | Unterhaltung | T4-18 | 4.7 | |
-| Unterrichtsentwicklung mit dem Drei-Säulen-Modell: Muster 1–3, offene Aufgabenstellungen, Feedback und Mischwald-Maxime | T11-14 | 4.0 | |
-| Unterrichtsrituale (Herrschaftsrituale und demokratische Rituale) | T8-5 | 4.1 | |
+| Unterrichtsentwicklung: Muster 1–3, Mischwald (R) | T11-14 | 4.0 | |
+| Unterrichtsrituale | T8-5 | 4.1 | |
 
 **V**
 
@@ -276,7 +276,7 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 | Verfremden | T1-21 | 4.7 | |
 | Vergrössern und Verkleinern | T1-16 | 4.7 | |
 | Verknüpfungen zu anderen Fächern herstellen (Beispiel Jeans) | T3-21 | 4.7 | |
-| Verlangsamung von Lernprozessen (Entschleunigung) | T8-2 | 4.0 | |
+| Verlangsamung von Lernprozessen (R) | T8-2 | 4.0 | |
 | Verrätseln | T1-22 | 4.7 | |
 | Vertretungsstunden | T3-23 | 4.7 | |
 | Vier-Ecken-Gespräch | T3-06 | 4.4 | |
@@ -288,7 +288,7 @@ Alphabetisch. Die Spalte «Karte» nennt die Kennung (T-Nummer) und den Abschnit
 | Methode | Karte | Abschnitt | Seite |
 |---|---|---|---|
 | Welcome Diversity | T2-08 | 4.1 | |
-| Werkstattarbeit (inkl. Varianten Schülerfirma und Lernbüro) | T11-12 | 4.2 | |
+| Werkstattarbeit (inkl. Schülerfirma, Lernbüro) | T11-12 | 4.2 | |
 | Werkzeugfeedback | T7-10 | 4.5 | |
 | World Café | T4-17 | 4.7 | |
 

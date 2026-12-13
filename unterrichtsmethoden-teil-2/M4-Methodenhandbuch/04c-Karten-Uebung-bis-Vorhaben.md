@@ -300,9 +300,11 @@ Hinweis: Die Regeln sind laut Fussnote 23 (S. 361) aus der Erinnerung notiert un
 
 <div class="pagebreak"></div>
 
-### T11-07 – Helfersystem (Schülerinnen und Schüler helfen Schülerinnen und Schülern) inkl. Patenschaften
+### T11-07 – Helfersystem (inkl. Patenschaften)
 
 > **Im Unterrichtsleitfaden:** ≈ Schritt 9 – Sichern, Üben, Ausstieg
+>
+> **Titel im Buch:** Helfersystem (Schülerinnen und Schüler helfen Schülerinnen und Schülern) inkl. Patenschaften
 
 **Auch genannt:** Das Buch nennt es auch «Schüler*innen helfen Schüler*innen» (S. 429), «Helfersysteme» (Abbildung, S. 420) und «peer tutoring» (Hattie, Fussnote 6, S. 429). Als Variante behandelt das Buch die Patenschaften (S. 430). Sie sind deshalb auf dieser Karte mitbeschrieben.
 
@@ -810,9 +812,11 @@ Das Ablaufschema verteilt die Rollen nicht ausdrücklich. Das Beispiel (S. 362�
 
 <div class="pagebreak"></div>
 
-### T8-8 – Heft- und Mappenführung (analog und digital, Portfolio)
+### T8-8 – Heft- und Mappenführung
 
 > **Im Unterrichtsleitfaden:** Schritt 9 – Sichern, Üben, Ausstieg
+>
+> **Titel im Buch:** Heft- und Mappenführung (analog und digital, Portfolio)
 
 **Auch genannt:** Das Buch nennt daneben die Anlage eines analogen oder digitalen Portfolios, also einer Sammelmappe, in der Arbeiten geordnet aufbewahrt werden (Meyer/Junghans, Unterrichtsmethoden II, 10.1.6, S. 389).
 
@@ -862,9 +866,11 @@ Das Ablaufschema verteilt die Rollen nicht ausdrücklich. Das Beispiel (S. 362�
 
 <div class="pagebreak"></div>
 
-### T11-13 – Marktplatzarbeit (inkl. Präsentationen nach dem Konzept der gestuften Öffentlichkeit, Profilmarkt, Talentshow)
+### T11-13 – Marktplatzarbeit (G)
 
 > **Im Unterrichtsleitfaden:** ≈ Schritt 9 – Sichern, Üben, Ausstieg
+>
+> **Titel im Buch:** Marktplatzarbeit (inkl. Präsentationen nach dem Konzept der gestuften Öffentlichkeit, Profilmarkt, Talentshow)
 
 **Auch genannt:** Das Buch nennt ausserdem den «Marktplatz» als Symbol für die schulinterne Öffentlichkeit (S. 437) und den «Wochenmarkt», der im Schulmodell alle vier Wochen auf dem Marktplatz stattfindet (S. 449). Ob der Wochenmarkt ein eigenes Format oder eine Bezeichnung für dasselbe ist, sagt das Buch nicht. Er wird dort nur als Hinweis genannt.
 
@@ -940,9 +946,11 @@ Im Text werden zwei Risiken angesprochen (abgeleitet, nicht wörtlich im Buch, S
 Reflexion heisst: zurückschauen, rückmelden, Konsequenzen ziehen. Im Unterrichtsleitfaden ist das Schritt 10. Die ersten Karten sind schnell und alltagstauglich (Ampelfeedback, Sprechsteinrunde), die späteren gründlich (SOFT-Analyse, Stärken-Schwächen-Analyse). Das Ausblendexperiment (T1-06) dient der Reflexion deines eigenen Auftretens.
 <div class="pagebreak"></div>
 
-### T1-06 – Ausblendexperiment (Gespräch Rücken an Rücken)
+### T1-06 – Ausblendexperiment (Rücken an Rücken)
 
 > **Im Unterrichtsleitfaden:** Schritt 10 – Reflektieren, Feedback, Konsequenzen
+>
+> **Titel im Buch:** Ausblendexperiment (Gespräch Rücken an Rücken)
 
 **Kurz erklärt:** Die Teilnehmer*innen sitzen Rücken an Rücken und führen ein Gespräch, ohne sich zu sehen. Es gibt keine Gesprächsleitung. Danach werten sie aus, was sich am Gespräch verändert hat, etwa bei den Sprechpausen, beim Ins-Wort-Fallen oder beim Rederecht (7.6.1, S. 212). Das Experiment macht spürbar, was der Körper beim Sprechen sonst leistet (7.6.1, S. 213).
 
@@ -983,9 +991,11 @@ Reflexion heisst: zurückschauen, rückmelden, Konsequenzen ziehen. Im Unterrich
 
 <div class="pagebreak"></div>
 
-### T7-01 – Schülerfeedback (Grundverfahren mit sechs Schritten)
+### T7-01 – Schülerfeedback (Grundverfahren, sechs Schritte)
 
 > **Im Unterrichtsleitfaden:** Schritt 5 und 10 – Auswertung und Erfolgskontrolle vorbereiten / Reflektieren, Feedback, Konsequenzen
+>
+> **Titel im Buch:** Schülerfeedback (Grundverfahren mit sechs Schritten)
 
 **Auch genannt:** Das Buch verwendet auch «Feedback» (hier: Rückmeldung der Schülerinnen und Schüler an die Lehrperson) und «Feedbackkultur» (dauerhaft eingeübtes, regelmässiges Rückmelden). «Feedbackverfahren» ist die Kapitelüberschrift für den gesamten Abschnitt 9.8 (S. 365–372). Die Einzelverfahren stehen unter 9.8.2 «Beispiele» (S. 368). Das Wort «Feedback» bedeutet wörtlich «Rückfütterung»: Die Lehrperson soll davon «satt» werden, also auf solider Datenbasis die Informationen erhalten, die sie für die Verbesserung braucht (S. 365).
 
@@ -1452,9 +1462,11 @@ Optional: Ist es vorher verabredet, kann die Lehrperson schriftliche Anmerkungen
 
 <div class="pagebreak"></div>
 
-### T7-12 – Stärken-Schwächen-Analyse mit dem Zehnerkatalog
+### T7-12 – Stärken-Schwächen-Analyse (Zehnerkatalog)
 
 > **Im Unterrichtsleitfaden:** Schritt 10 – Reflektieren, Feedback, Konsequenzen
+>
+> **Titel im Buch:** Stärken-Schwächen-Analyse mit dem Zehnerkatalog
 
 **Auch genannt:** Im Ablaufschema heisst sie kürzer «Stärken-Schwächen-Analyse» (S. 372).
 

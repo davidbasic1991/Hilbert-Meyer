@@ -9,6 +9,19 @@ Jede Karte beschreibt eine Methode auf einer eigenen Seite: wofür sie taugt, wi
 - **(R)** Rahmenkarte, **(G)** Grundform, **(L)** Werkzeug der Lehrperson.
 - Felder ohne Inhalt sind weggelassen, wenn das Buch dazu nichts sagt.
 
+**Wo eine Karte steht und wo die Landkarte sie nennt**
+
+Bei sieben Karten steht der Kartenabschnitt nicht in derselben Phase, in der die Landkarte (2.2) die Methode führt. Die Karte steht dort, wo sie sich am besten nachschlagen lässt:
+
+| Karte | Kartenabschnitt | Landkarte 2.2 |
+|---|---|---|
+| T1-09 Reflexionsspirale | 4.0 Rahmen und Handwerk (Werkzeug zur Analyse von Störungen, ausserhalb des Unterrichts) | Reflexion, «Reflexion der Lehrperson» |
+| T8-2 Verlangsamung | 4.0 (Rahmenkarte, gilt für alle Phasen) | Übung |
+| T9-08 Stärken und Stolpersteine des Gruppenunterrichts | 4.0 (Werkzeug für die Planung) | Reflexion |
+| T5-04 Freiflug | 4.1 Einstieg (Teambildung in neuen Klassen) | Phasenübergreifend |
+| T4-01 Lehrervortrag, T4-03 Schülerreferat | 4.2 Erarbeitung (Vermitteln) | Einstieg, Sicherung |
+| T9-06 Postkartenpuzzle | 4.2 Erarbeitung (Übergang zur Gruppenarbeit) | Phasenübergreifend |
+
 **Übersicht der Abschnitte**
 
 | Abschnitt | Inhalt | Karten |
@@ -29,7 +42,7 @@ Jede Karte beschreibt eine Methode auf einer eigenen Seite: wofür sie taugt, wi
 Diese Karten gelten für jede Phase: Mikromethodik, Grundformen des Unterrichts, Werkzeuge der Lehrperson und Hilfen für die Gruppenarbeit. Du nutzt sie vor allem bei der Planung (Schritte 3 und 4 des Unterrichtsleitfadens) und beim Führen der Klasse (Schritt 8).
 <div class="pagebreak"></div>
 
-### T1-01 – Handlungssituation
+### T1-01 – Handlungssituation (R)
 
 > **Im Unterrichtsleitfaden:** Schritt 1 – Thema und Aufgabenstellung
 
@@ -72,7 +85,7 @@ Zur Machtfrage im Beispiel: Die Lehrperson besteht auf den Spielregeln, will abe
 
 <div class="pagebreak"></div>
 
-### T1-02 – Operatoren
+### T1-02 – Operatoren (R)
 
 > **Im Unterrichtsleitfaden:** Schritt 1 – Thema und Aufgabenstellung
 
@@ -142,9 +155,11 @@ Kombination: Operatoren beschreiben, was Schüler*innen können sollen. Inszenie
 
 <div class="pagebreak"></div>
 
-### T1-03 – Inszenierungstechniken (Oberbegriff, acht Familien)
+### T1-03 – Inszenierungstechniken (R, acht Familien)
 
 > **Im Unterrichtsleitfaden:** Schritt 3 – Didaktische Strukturierung
+>
+> **Titel im Buch:** Inszenierungstechniken (Oberbegriff, acht Familien)
 
 **Auch genannt:** Inszenierungstechniken ist ein Oberbegriff: Einzelne Techniken wie «Etwas zeigen» oder «Vormachen» gehören darunter. Das Buch beschreibt den Begriff selbst als wenig gebräuchlich und umschreibt ihn mit «Kniffe, Gesten und Drehs» (7.3, S. 196). Die Techniken gelten im Buch als wichtigster Baustein der Lektion 7 «Mikromethodik» (7.3, S. 196).
 
@@ -263,9 +278,11 @@ Dieses Muster ist ein Befund über den Unterricht, keine Anleitung. Der Fachbegr
 
 <div class="pagebreak"></div>
 
-### T1-05 – Sich melden, Zuhören und Drankommen (Regulierung des Drankommens)
+### T1-05 – Sich melden, Zuhören, Drankommen
 
 > **Im Unterrichtsleitfaden:** Schritt 8 – Unterricht führen und steuern
+>
+> **Titel im Buch:** Sich melden, Zuhören und Drankommen (Regulierung des Drankommens)
 
 **Auch genannt:** Das Buch nennt ausserdem die «Drankommrituale» (ritualisierte, also feste Regeln, damit die Lehrperson sich den Fragen und dem Beratungsbedarf der Schüler*innen mit Ruhe widmen kann). Zuhören gehört zu den drei elementaren Inszenierungstechniken (Kniffe, mit denen Lehrer*innen und Schüler*innen Inhalte erarbeiten), neben Fragen stellen und Antworten (S. 199; 7.5, S. 208).
 
@@ -311,9 +328,11 @@ Die Forscher Brophy & Good deuten dies als Teil des «heimlichen Lehrplans» (un
 
 <div class="pagebreak"></div>
 
-### T1-07 – Kommunikationshygiene: 10 Ratschläge für das Klassenzimmer
+### T1-07 – Kommunikationshygiene: 10 Ratschläge (L)
 
 > **Im Unterrichtsleitfaden:** Schritt 8 – Unterricht führen und steuern
+>
+> **Titel im Buch:** Kommunikationshygiene: 10 Ratschläge für das Klassenzimmer
 
 **Auch genannt:** Den Begriff «Kommunikationshygiene» nennt Heinz Rosenbusch laut Buch das Bewusstmachen der Wirkung der eigenen Körpersprache und ihrer Konsequenzen für die Unterrichtsführung (7.6, S. 211; 7.6.5, S. 222).
 
@@ -372,9 +391,11 @@ Vorab nennt das Buch zwei Schritte (S. 222): Erstens die eigene Wirkung bewusst 
 
 <div class="pagebreak"></div>
 
-### T1-08 – Analyserahmen zum Umgang mit Unterrichtsstörungen
+### T1-08 – Analyserahmen Unterrichtsstörungen (L)
 
 > **Im Unterrichtsleitfaden:** Schritt 8 – Unterricht führen und steuern
+>
+> **Titel im Buch:** Analyserahmen zum Umgang mit Unterrichtsstörungen
 
 **Auch genannt:** Der Abschnitt, in dem der Analyserahmen entwickelt wird, trägt den Titel «Exkurs zum Umgang mit Unterrichtsstörungen» (7.7, S. 225–229).
 
@@ -437,7 +458,7 @@ Die Abfolge der Reflexionsspirale (S. 229–230) und die Neun-Felder-Matrix werd
 
 <div class="pagebreak"></div>
 
-### T1-09 – Reflexionsspirale
+### T1-09 – Reflexionsspirale (L)
 
 > **Im Unterrichtsleitfaden:** ≈ Schritt 10 – Reflektieren, Feedback, Konsequenzen
 
@@ -494,9 +515,11 @@ Die Abfolge der Reflexionsspirale (S. 229–230) und die Neun-Felder-Matrix werd
 
 <div class="pagebreak"></div>
 
-### T1-10 – Neun-Felder-Matrix (Handlungsebenen × Zeitpunkt der Intervention)
+### T1-10 – Neun-Felder-Matrix (L)
 
 > **Im Unterrichtsleitfaden:** Schritt 8 – Unterricht führen und steuern
+>
+> **Titel im Buch:** Neun-Felder-Matrix (Handlungsebenen × Zeitpunkt der Intervention)
 
 **Auch genannt:** Der Text sagt auch «die folgende Tabelle» (7.7, S. 232). Die Neun-Felder-Matrix ist ein Planungsinstrument für den Umgang mit Unterrichtsstörungen. Die Lehrperson nutzt sie, bevor sie eine Massnahme (gezieltes Eingreifen, im Buch «Intervention» genannt) festlegt.
 
@@ -564,9 +587,11 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.7 (Exkurs zum Umgang mit Unterrichtsstörungen, Lektion 7 «Mikromethodik»), S. 231–233. Tabelle auf S. 232.
 <div class="pagebreak"></div>
 
-### T5-02 – Kooperatives Lernen (Rahmen)
+### T5-02 – Kooperatives Lernen (R)
 
 > **Im Unterrichtsleitfaden:** ≈ Schritt 3 – Didaktische Strukturierung
+>
+> **Titel im Buch:** Kooperatives Lernen (Rahmen)
 
 **Auch genannt:** «Lernen durch Lehren» oder «Wechselseitiges Lehren und Lernen». Im Englischen heisst es peer learning (Lernen unter Gleichaltrigen) oder reciprocal teaching (wechselseitiges Lehren). Das Buch versteht es als Unterrichtskonzept, das in den USA seit 40 Jahren propagiert wird und im deutschsprachigen Raum breit aufgenommen wurde (S. 322). Es ist also eher ein Rahmen für viele Unterrichtsformen als eine einzelne Methode.
 
@@ -623,9 +648,11 @@ Ausserdem nennt das Buch einen Lerneffekt: Wer einer Partnerin oder einer Gruppe
 
 <div class="pagebreak"></div>
 
-### T8-1 – Plenumsunterricht (früher Frontalunterricht)
+### T8-1 – Plenumsunterricht (R)
 
 > **Im Unterrichtsleitfaden:** ≈ Schritt 3 – Didaktische Strukturierung
+>
+> **Titel im Buch:** Plenumsunterricht (früher Frontalunterricht)
 
 **Auch genannt:** Früher sprach man von Frontalunterricht. Das Buch verwendet den neutralen und zugleich präziseren Begriff Plenumsunterricht (der Unterricht, bei dem der ganze Lernverband gemeinsam unterrichtet wird). Das Wort «frontal» hat einen negativen Klang, der an Fron, Front oder «frontal vor die Wand» erinnert (Meyer/Junghans, Unterrichtsmethoden II, 10.1, S. 374).
 
@@ -696,9 +723,11 @@ Ausserdem nennt das Buch einen Lerneffekt: Wer einer Partnerin oder einer Gruppe
 
 <div class="pagebreak"></div>
 
-### T8-2 – Verlangsamung von Lernprozessen (Entschleunigung)
+### T8-2 – Verlangsamung von Lernprozessen (R)
 
 > **Im Unterrichtsleitfaden:** Schritt 9 – Sichern, Üben, Ausstieg
+>
+> **Titel im Buch:** Verlangsamung von Lernprozessen (Entschleunigung)
 
 **Auch genannt:** Das Buch spricht auch von der «methodischen Inszenierung von Langsamkeit» (Meyer/Junghans, Unterrichtsmethoden II, 10.1.1, S. 376). Als Beleg für die «Entschleunigung der Lernprozesse» nennt es Hartmut Rosa mit seiner Resonanzpädagogik (ebd.).
 
@@ -749,7 +778,7 @@ Das Buch nennt nur Stichworte, keine ausgearbeiteten Unterrichtsbeispiele (S. 37
 
 <div class="pagebreak"></div>
 
-### T8-3 – Umgangsformen im Plenumsunterricht
+### T8-3 – Umgangsformen im Plenumsunterricht (L)
 
 > **Im Unterrichtsleitfaden:** Schritt 8 – Unterricht führen und steuern
 
@@ -798,9 +827,11 @@ Das Buch gibt kein ausgearbeitetes Unterrichtsbeispiel, nennt aber Beispielsätz
 
 <div class="pagebreak"></div>
 
-### T8-4 – Klassenführung (leadership, classroom management)
+### T8-4 – Klassenführung (L)
 
 > **Im Unterrichtsleitfaden:** Schritt 0 und 8 – Lernumgebung, Klima und Grundordnung / Unterricht führen und steuern
+>
+> **Titel im Buch:** Klassenführung (leadership, classroom management)
 
 **Auch genannt:** Das Buch nennt die englischen Begriffe «leadership» (Führung) und «classroom management» (wörtlich etwa «Management des Klassenzimmers»). Der Begriff «Führung» wurde durch die Nationalsozialisten in Verruf gebracht. In der deutschen Pädagogik war er in Ost und West lange verpönt (unbeliebt), wird inzwischen aber wieder verwendet. Das Buch bemerkt dazu, die englischen Begriffe klängen irgendwie sympathischer (Meyer/Junghans, Unterrichtsmethoden II, 10.1.4, S. 383).
 
@@ -870,9 +901,11 @@ Das Buch gibt kein ausgearbeitetes Unterrichtsbeispiel, nennt aber Beispielsätz
 
 <div class="pagebreak"></div>
 
-### T8-10 – Sechs Vorschläge zur Belebung des Plenumsunterrichts
+### T8-10 – Sechs Vorschläge zur Belebung des Plenums (L)
 
 > **Im Unterrichtsleitfaden:** Schritt 8 – Unterricht führen und steuern
+>
+> **Titel im Buch:** Sechs Vorschläge zur Belebung des Plenumsunterrichts
 
 **Kurz erklärt:** Meyer/Junghans zeigen sechs Wege, wie der Unterricht in der ganzen Klasse lebendiger werden kann. Die sechs nummerierten Punkte sind eine Ideensammlung ohne feste Reihenfolge. Dazu gehören ein schön gestalteter Klassenraum und das eigene Auftreten, weniger Gespräche, die die Lehrperson lenkt, mehr Geschichtenerzählen und eine gute Vorbereitung, damit weniger Organisatorisches im Plenum anfällt. Der Text betont, dass auch scheinbare Äusserlichkeiten grossen Einfluss darauf haben, wie gut diese Sozialform zum Lernen genutzt wird (Meyer/Junghans, Unterrichtsmethoden II, 10.1.8, S. 391).
 
@@ -918,9 +951,11 @@ Die Vorschläge zielen auf ein lernförderliches Plenum. Aus den einzelnen Vorsc
 
 <div class="pagebreak"></div>
 
-### T9-04 – Gruppenbildung im Gruppenunterricht
+### T9-04 – Gruppenbildung (L)
 
 > **Im Unterrichtsleitfaden:** Schritt 4 – Stundenverlauf skizzieren
+>
+> **Titel im Buch:** Gruppenbildung im Gruppenunterricht
 
 **Auch genannt:** Im Buch auch «Gruppeneinteilung» genannt. Gemeint ist die Frage, wie Schüler*innen in Arbeitsgruppen zusammenkommen: leistungshomogen (Gruppen mit ähnlichem Leistungsstand), leistungsheterogen (Gruppen mit gemischtem Leistungsstand), durch Abzählen, nach Sitzplatz, durch selbst zuteilen oder durch das Zufallsverfahren des Postkartenpuzzles. (Meyer/Junghans, Unterrichtsmethoden II, Zehnte Lektion, S. 399, 401, 402, 405)
 
@@ -979,7 +1014,7 @@ Die Vorschläge zielen auf ein lernförderliches Plenum. Aus den einzelnen Vorsc
 
 <div class="pagebreak"></div>
 
-### T9-05 – Arbeitsauftrag für die Gruppenarbeit
+### T9-05 – Arbeitsauftrag für die Gruppenarbeit (L)
 
 > **Im Unterrichtsleitfaden:** Schritt 1 – Thema und Aufgabenstellung
 
@@ -1031,9 +1066,11 @@ Die Vorschläge zielen auf ein lernförderliches Plenum. Aus den einzelnen Vorsc
 
 <div class="pagebreak"></div>
 
-### T9-07 – Spielregeln und Rollenverteilung in der Gruppenarbeit
+### T9-07 – Spielregeln und Rollenverteilung
 
 > **Im Unterrichtsleitfaden:** Schritt 0 – Lernumgebung, Klima und Grundordnung
+>
+> **Titel im Buch:** Spielregeln und Rollenverteilung in der Gruppenarbeit
 
 **Auch genannt:** Das Buch spricht von den «Spielregeln» (Meyer/Junghans, Unterrichtsmethoden II, Kapitel 10, S. 402) und von den «Rollen» der Gruppenarbeit (Meyer/Junghans, Unterrichtsmethoden II, Kapitel 10, S. 399).
 
@@ -1095,9 +1132,11 @@ Hinweis: Das Buch verwendet für die leitende Person in den Spielregeln «Gruppe
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Kapitel 10 (Zehnte Lektion, Sozialformen), S. 398–405. Zentrale Stellen: Rollen S. 399, Spielregeln S. 402–403, Risiken S. 405.
 <div class="pagebreak"></div>
 
-### T9-08 – Stärken und Stolpersteine des Gruppenunterrichts (SOFT-Analyse)
+### T9-08 – Stärken und Stolpersteine des Gruppenunterrichts (R)
 
 > **Im Unterrichtsleitfaden:** Schritt 3 – Didaktische Strukturierung
+>
+> **Titel im Buch:** Stärken und Stolpersteine des Gruppenunterrichts (SOFT-Analyse)
 
 **Auch genannt:** SOFT-Analyse (Stärken – Möglichkeiten – Probleme – Gefahren). Das Buch führt den Abschnitt unter dem Titel «Stärken und Stolpersteine» (Meyer/Junghans, Unterrichtsmethoden II, 10.2.4, S. 404).
 
@@ -1137,9 +1176,11 @@ Ein Nachteil, der aber keine Schwäche ist: Der Vorbereitungsaufwand für Gruppe
 
 <div class="pagebreak"></div>
 
-### T11-01 – Grundformen des Unterrichts und das Drei-Säulen-Modell (Orientierungsrahmen der Makromethodik)
+### T11-01 – Grundformen und Drei-Säulen-Modell (R)
 
 > **Im Unterrichtsleitfaden:** Schritt 3 – Didaktische Strukturierung
+>
+> **Titel im Buch:** Grundformen des Unterrichts und das Drei-Säulen-Modell (Orientierungsrahmen der Makromethodik)
 
 **Auch genannt:** «Grundformen methodischen Handelns» (S. 417). Das Drei-Säulen-Modell ist die grafische Darstellung dieser Grundformen mit Arbeitsformen (S. 419–421). Achtung: Dies ist keine Einzelmethode, sondern ein Ordnungsmodell, mit dem sich Lehr-Lernarrangements einordnen lassen.
 
@@ -1208,7 +1249,7 @@ Hinweis: Die Abbildung (S. 420) und der Abschnitt zum Kooperativen Unterricht (S
 
 <div class="pagebreak"></div>
 
-### T11-02 – Einrichtungsarbeit
+### T11-02 – Einrichtungsarbeit (G)
 
 > **Im Unterrichtsleitfaden:** Schritt 0 – Lernumgebung, Klima und Grundordnung
 
@@ -1284,7 +1325,7 @@ Ein weiteres genanntes Beispiel sind die Klassenämter (S. 423): die Wahl einer 
 
 <div class="pagebreak"></div>
 
-### T11-03 – Direkte Instruktion
+### T11-03 – Direkte Instruktion (G)
 
 > **Im Unterrichtsleitfaden:** Schritt 3 und 7 – Didaktische Strukturierung / Erarbeitung
 
@@ -1353,9 +1394,11 @@ Kein eigener Abschnitt im Buch. Die Punkte sind aus verschiedenen Stellen zusamm
 
 <div class="pagebreak"></div>
 
-### T11-04 – Individualisierender Unterricht (Grundform, Säule 3)
+### T11-04 – Individualisierender Unterricht (G)
 
 > **Im Unterrichtsleitfaden:** Schritt 2 und 3 – Bedingungsanalyse / Didaktische Strukturierung
+>
+> **Titel im Buch:** Individualisierender Unterricht (Grundform, Säule 3)
 
 **Auch genannt:** Individualisierender Unterricht. Das Buch nennt ihn eine der fünf Grundformen des Unterrichts und die dritte Säule des Drei-Säulen-Modells (S. 419, S. 427). In der Abbildung trägt die Säule den Titelkasten «Planarbeit» (S. 420). Der Begriff ist enger als «individuelles Fördern». Individuelles Fördern soll in jeder der fünf Grundformen stattfinden, auch in der Direkten Instruktion (S. 426). Das Buch unterscheidet zwei Hauptformen: den radikal Individualisierenden und den moderat Individualisierenden Unterricht (S. 426). Der Steckbrief des Buchs bezieht sich auf die radikale Variante (S. 426). Ob die Aussagen zu Rollen und Lernpotenzial nur für diese gelten, sagt der Text nicht ausdrücklich.
 
@@ -1413,9 +1456,11 @@ Das Buch beschreibt keinen festen Ablauf dieser Grundform. Genannt werden die fo
 
 <div class="pagebreak"></div>
 
-### T11-09 – Kooperativer Unterricht (Grundform, Säule 4; im weiteren Sinn)
+### T11-09 – Kooperativer Unterricht (G)
 
 > **Im Unterrichtsleitfaden:** Schritt 3 – Didaktische Strukturierung
+>
+> **Titel im Buch:** Kooperativer Unterricht (Grundform, Säule 4; im weiteren Sinn)
 
 **Auch genannt:** Das Buch nennt den Begriff «Kooperativer Unterricht» ein «modisches Schlagwort». Es werde seit einigen Jahren inflationär gebraucht und sei dadurch unscharf geworden (S. 431). Deshalb unterscheidet das Buch zwei Bedeutungen. Im engeren Sinn sind die kooperativen Lernformen gemeint, die in Lektion 9.5 beschrieben werden (Verweis auf Lektion 9.5). Im weiteren Sinn, um den es auf dieser Karte geht, führt der Kooperative Unterricht die Tradition des Handlungsorientierten Unterrichts und der Projektarbeit fort, die in den 1980er-Jahren begann (S. 431). Im Drei-Säulen-Modell trägt die Säule den Titel «Projektarbeit» (Abbildung S. 420).
 
@@ -1482,9 +1527,11 @@ Leseempfehlungen (kurz, S. 437): Hänsel (1997) und Frey (2010) zur Projektarbei
 
 <div class="pagebreak"></div>
 
-### T11-14 – Unterrichtsentwicklung mit dem Drei-Säulen-Modell: Muster 1–3, offene Aufgabenstellungen, Feedback und Mischwald-Maxime
+### T11-14 – Unterrichtsentwicklung: Muster 1–3, Mischwald (R)
 
 > **Im Unterrichtsleitfaden:** ≈ Schritt 3 – Didaktische Strukturierung
+>
+> **Titel im Buch:** Unterrichtsentwicklung mit dem Drei-Säulen-Modell: Muster 1–3, offene Aufgabenstellungen, Feedback und Mischwald-Maxime
 
 **Auch genannt:** Im Buch auch «Drei-Säulen-Modell» (S. 420), «Grundformen-Modell» (S. 421), «Entwicklungsstrategien» für die drei Muster (S. 438) und «Mischwald ist besser als Monokultur» bzw. «these» (S. 440–441). Es ist kein Unterrichtsverfahren für eine Stunde, sondern ein Planungs- und Entwicklungsmodell für Schulen.
 
@@ -1580,9 +1627,11 @@ Weitere Schulen (Laborschule Bielefeld, Wartburg-Grundschule Münster) werden nu
 
 <div class="pagebreak"></div>
 
-### T11-15 – T.E.A.M.-Schule (teilautonome, entwicklungsorientierte, alternative Marktplatzschule)
+### T11-15 – T.E.A.M.-Schule (R)
 
 > **Im Unterrichtsleitfaden:** ≈ Schritt 3 – Didaktische Strukturierung
+>
+> **Titel im Buch:** T.E.A.M.-Schule (teilautonome, entwicklungsorientierte, alternative Marktplatzschule)
 
 *Zusatzkarte. Kein Unterrichtsverfahren, sondern ein im Buch beschriebenes Traumschulmodell (ein Leitbild für Schulentwicklung).*
 
@@ -2227,9 +2276,11 @@ Weitere Fachbeispiele (S. 259):
 
 <div class="pagebreak"></div>
 
-### T2-16 – Mündliches Abfragen mit oder ohne Tafelanschrieb
+### T2-16 – Mündliches Abfragen (mit/ohne Tafelanschrieb)
 
 > **Im Unterrichtsleitfaden:** Schritt 2 – Bedingungsanalyse
+>
+> **Titel im Buch:** Mündliches Abfragen mit oder ohne Tafelanschrieb
 
 **Kurz erklärt:** Die Lehrperson erfragt, was die Schülerinnen und Schüler schon zum neuen Thema wissen (ihr Vorverständnis, also ihre Vorkenntnisse und Vorstellungen). Sie sortiert die Antworten inhaltlich, hält sie in Stichworten an der Tafel fest und versieht sie mit Überschriften (S. 254). Bei der Variante «Schüler-Lehrer» übernimmt eine vorher bestimmte Schülerin oder ein Schüler das Abfragen (S. 254).
 
@@ -2601,9 +2652,11 @@ Einführung: Die Moderationsleitung verteilt an jede Person ein weisses DIN-A4-B
 
 <div class="pagebreak"></div>
 
-### T5-05 – Learn-Present-Share (LPS-Methode)
+### T5-05 – Learn-Present-Share (LPS)
 
 > **Im Unterrichtsleitfaden:** ≈ Schritt 6 – Einstieg
+>
+> **Titel im Buch:** Learn-Present-Share (LPS-Methode)
 
 **Auch genannt:** Kurz LPS, auch «LPS-Methode» genannt. Das Buch stellt sie unter die Überschrift «Think-Pair-Share digital und vernetzt». Es sieht sie also als digitale Form des Grundmusters Think-Pair-Share (S. 327). Es beschreibt sie als eine im Anschluss an die US-Amerikanerin Catlin Tucker weiterentwickelte Methode. Hauke Pölert (Gymnasiallehrer und Autor aus Göttingen) bietet sie auf seiner Website «unterrichten.digital» an (S. 327).
 
@@ -2664,9 +2717,11 @@ Den Rahmen bildet der Universal-Design-for-Learning-Ansatz (Universal Design for
 
 <div class="pagebreak"></div>
 
-### T8-5 – Unterrichtsrituale (Herrschaftsrituale und demokratische Rituale)
+### T8-5 – Unterrichtsrituale
 
 > **Im Unterrichtsleitfaden:** Schritt 0 und 4 – Lernumgebung, Klima und Grundordnung / Stundenverlauf skizzieren
+>
+> **Titel im Buch:** Unterrichtsrituale (Herrschaftsrituale und demokratische Rituale)
 
 **Auch genannt:** Das Buch unterscheidet zwei Gruppen: herrschaftssichernde Rituale (Herrschaftsrituale) und demokratische Rituale (Meyer/Junghans, Unterrichtsmethoden II, 10.1.4, S. 384–385).
 

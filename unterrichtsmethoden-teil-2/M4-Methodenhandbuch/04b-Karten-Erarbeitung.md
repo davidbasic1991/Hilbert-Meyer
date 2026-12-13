@@ -6,9 +6,11 @@
 In der Erarbeitung setzen sich die Lernenden mit dem neuen Stoff auseinander. Im Unterrichtsleitfaden ist das Schritt 7. Meyer verlangt dort eine Balance der drei Säulen: Direkte Instruktion, Kooperativer Unterricht und Individualisierender Unterricht (Teil 1). Die Karten sind nach diesen Wegen gruppiert: Ordnen und Vermitteln im Plenum (T3, T4), Arbeiten allein oder zu zweit (T5-01, T8-7, T10), kooperativ erarbeiten (T5, T9), szenisch deuten (T6) und offen über längere Zeit (T11).
 <div class="pagebreak"></div>
 
-### T3-01 – Mindmapping (Mindmap)
+### T3-01 – Mindmapping
 
 > **Im Unterrichtsleitfaden:** Schritt 7 – Erarbeitung
+>
+> **Titel im Buch:** Mindmapping (Mindmap)
 
 **Auch genannt:** Mindmap. Das Buch nennt Mindmaps «selbst hergestellte Gedankenlandkarten» (S. 264).
 
@@ -55,9 +57,11 @@ Hinweis des Buchs: Man kann vorgeben, welche Äste auftauchen sollen, oder den Z
 
 <div class="pagebreak"></div>
 
-### T3-02 – Conceptmapping (Beispiel Sek. II «Klimawandel»)
+### T3-02 – Conceptmapping
 
 > **Im Unterrichtsleitfaden:** Schritt 7 – Erarbeitung
+>
+> **Titel im Buch:** Conceptmapping (Beispiel Sek. II «Klimawandel»)
 
 **Auch genannt:** Das Ergebnis heisst «Conceptmap» (S. 265).
 
@@ -313,9 +317,11 @@ Hinweis des Buchs: Man kann vorgeben, welche Äste auftauchen sollen, oder den Z
 
 <div class="pagebreak"></div>
 
-### T4-05 – Gelenktes Unterrichtsgespräch (Lehrgespräch)
+### T4-05 – Gelenktes Unterrichtsgespräch
 
 > **Im Unterrichtsleitfaden:** Schritt 7 – Erarbeitung
+>
+> **Titel im Buch:** Gelenktes Unterrichtsgespräch (Lehrgespräch)
 
 **Auch genannt:** «Lehrgespräch» (S. 305). Im Überblick steht es unter den Gesprächsformen mit hoher Lehrerlenkung (S. 303). Das Buch ordnet gelenkte Gespräche zudem als Bestandteil der «Direkten Instruktion» ein (S. 307).
 
@@ -1064,9 +1070,11 @@ Hinweis: Der Text verweist für Kompetenzstufenmodelle und Metaunterricht auf «
 
 <div class="pagebreak"></div>
 
-### T8-6 – Tafelarbeit (Wandtafel, Whiteboard, Tafelbild)
+### T8-6 – Tafelarbeit
 
 > **Im Unterrichtsleitfaden:** Schritt 9 – Sichern, Üben, Ausstieg
+>
+> **Titel im Buch:** Tafelarbeit (Wandtafel, Whiteboard, Tafelbild)
 
 **Auch genannt:** Das Buch nennt auch Wandtafel, Whiteboard, Tafelbild, Seitentafel (zweite Tafel im Klassenraum) und Magnettafel (Tafel, an der sich vorbereitete Medien magnetisch befestigen lassen). Die Überlegungen gelten laut Buch für Wandtafel und Whiteboard gleichermassen (Meyer/Junghans, Unterrichtsmethoden II, 10.1.5, S. 386).
 
@@ -1176,9 +1184,11 @@ Gefördert werden damit:
 
 <div class="pagebreak"></div>
 
-### T8-9 – Lerngerüste für den Plenumsunterricht
+### T8-9 – Lerngerüste für den Plenumsunterricht (u. a. Tuschelrunde)
 
 > **Im Unterrichtsleitfaden:** Schritt 8 – Unterricht führen und steuern
+>
+> **Titel im Buch:** Lerngerüste für den Plenumsunterricht
 
 **Kurz erklärt:** Lerngerüste sind Hilfen, die den Schülerinnen und Schülern zeigen, was ihre nächste Zone der Entwicklung ist (der Bereich, den sie mit Unterstützung als Nächstes schaffen können). Sie stärken die Reflexivität im Lernprozess (das Nachdenken über das eigene Lernen). Für den Plenumsunterricht (die ganze Klasse arbeitet gemeinsam im Gespräch) kommen vier Lerngerüste hinzu, die das Buch ausdrücklich nennt (Meyer/Junghans, Unterrichtsmethoden II, 10.1.7, S. 390–391).
 Hinweis: Der Satz zur Zone der nächsten Entwicklung und zur Reflexivität steht auf S. 391 ohne Aufzählungszeichen, direkt vor 10.1.8. Ob er für alle Lerngerüste gilt oder nur als Zusammenfassung dient, lässt der Text offen.
@@ -1232,9 +1242,11 @@ Zusätzlich verweist das Buch auf zehn Lerngerüste für kompetenzorientierten U
 
 <div class="pagebreak"></div>
 
-### T9-01 – Konventioneller Gruppenunterricht (Grundform 1 des Gruppenunterrichts, mit dem «Strickmuster» einer Gruppenarbeitsstunde)
+### T9-01 – Konventioneller Gruppenunterricht
 
 > **Im Unterrichtsleitfaden:** Schritt 7 – Erarbeitung
+>
+> **Titel im Buch:** Konventioneller Gruppenunterricht (Grundform 1 des Gruppenunterrichts, mit dem «Strickmuster» einer Gruppenarbeitsstunde)
 
 **Auch genannt:** Im Text ist allgemein auch von «Gruppenarbeit» die Rede. Das Buch nennt den konventionellen Gruppenunterricht die erste Grundform des Gruppenunterrichts (Meyer/Junghans, Unterrichtsmethoden II, 10.2.1, S. 392–393).
 
@@ -1363,9 +1375,11 @@ Innerhalb der Grundform 1 lassen sich themengleiche und themendifferenzierte Arb
 
 <div class="pagebreak"></div>
 
-### T9-03 – Thematisch differenzierender Gruppenunterricht (Bild der «didaktischen Wäscheleine» und «Wäscheklammer»)
+### T9-03 – Thematisch differenzierender Gruppenunterricht
 
 > **Im Unterrichtsleitfaden:** Schritt 7 – Erarbeitung
+>
+> **Titel im Buch:** Thematisch differenzierender Gruppenunterricht (Bild der «didaktischen Wäscheleine» und «Wäscheklammer»)
 
 **Auch genannt:** Das Buch spricht von «themendifferenziert» und stellt diese Form dem «themengleichen» Gruppenunterricht gegenüber (Meyer/Junghans, Unterrichtsmethoden II, 10.2.2, S. 397). Als Bild dient die «didaktische Wäscheleine» mit den «Wäscheklammern» (Meyer/Junghans, Unterrichtsmethoden II, 10.2.2, S. 398).
 
@@ -1425,9 +1439,11 @@ Das Buch ordnet den vier Aufträgen die Kompetenzstufen 1 bis 3 zu. Es erklärt 
 
 <div class="pagebreak"></div>
 
-### T9-06 – Postkartenpuzzle (Methode zur Gruppenbildung)
+### T9-06 – Postkartenpuzzle
 
 > **Im Unterrichtsleitfaden:** Schritt 4 – Stundenverlauf skizzieren
+>
+> **Titel im Buch:** Postkartenpuzzle (Methode zur Gruppenbildung)
 
 **Kurz erklärt:** Das Postkartenpuzzle ist eine spielerische Technik, um eine Klasse in Gruppen aufzuteilen. Bildkarten werden unregelmässig zerschnitten, und die Schnipsel werden nach Zufallsprinzip verteilt. Wer die Schnipsel zu einem gemeinsamen Bild zusammenlegt, bildet eine Gruppe (Meyer/Junghans, Unterrichtsmethoden II, 10.2, S. 401–402).
 
@@ -1467,9 +1483,11 @@ Das Buch ordnet den vier Aufträgen die Kompetenzstufen 1 bis 3 zu. Es erklärt 
 
 <div class="pagebreak"></div>
 
-### T9-09 – Lehren und Lernen im hybriden Sozialformen-Mix
+### T9-09 – Hybrider Sozialformen-Mix
 
 > **Im Unterrichtsleitfaden:** Schritt 7 – Erarbeitung
+>
+> **Titel im Buch:** Lehren und Lernen im hybriden Sozialformen-Mix
 
 **Auch genannt:** digitaler Sozialformen-Mix (Einleitung Lektion 10, S. 374), «fünfte Sozialform» (S. 374, 414). Das Buch sagt selbst, dass es für diese fünfte Sozialform noch keinen etablierten Fachbegriff gibt. Deshalb wählt es die «komplizierte» Umschreibung «Sozialformen-Mix» (Meyer/Junghans, Unterrichtsmethoden II, Einleitung Lektion 10, S. 374; 10.5, S. 414).
 
@@ -1519,9 +1537,11 @@ Das Buch ordnet den vier Aufträgen die Kompetenzstufen 1 bis 3 zu. Es erklärt 
 
 <div class="pagebreak"></div>
 
-### T10-01 – Tandemarbeit (im herkömmlichen Sinn)
+### T10-01 – Tandemarbeit
 
 > **Im Unterrichtsleitfaden:** Schritt 7 und 9 – Erarbeitung / Sichern, Üben, Ausstieg
+>
+> **Titel im Buch:** Tandemarbeit (im herkömmlichen Sinn)
 
 **Auch genannt:** Tandemarbeit im herkömmlichen Sinn ist die erste von fünf Formen der Tandemarbeit (Meyer/Junghans, Unterrichtsmethoden II, Kap. 10.3.1, S. 406). Der ältere Name ist «Partnerarbeit». Er wurde nach dem Zweiten Weltkrieg aus den USA übernommen, als demokratische Alternative zum Drill und zum blinden Gehorsam der HJ-Zeit (Zeit der Hitlerjugend). Meyer/Junghans bevorzugen den weniger belasteten Begriff «Tandemarbeit» (Meyer/Junghans, Unterrichtsmethoden II, Kap. 10.3.1, S. 406). In Fussnote 21 merkt Hilbert Meyer dazu als historischen Kontext an, dass er als Schüler in den 1950er-Jahren diese Sozialform in 13 Schuljahren kein einziges Mal erlebt hat (S. 406, Fussnote 21).
 
@@ -1606,9 +1626,11 @@ Meyer/Junghans unterscheiden bei der Tandemarbeit zwei Stufen der Selbstregulati
 
 <div class="pagebreak"></div>
 
-### T10-02 – Einzelarbeit (herkömmliche, in den Plenumsunterricht eingebundene Form)
+### T10-02 – Einzelarbeit (herkömmlich)
 
 > **Im Unterrichtsleitfaden:** Schritt 7 und 9 – Erarbeitung / Sichern, Üben, Ausstieg
+>
+> **Titel im Buch:** Einzelarbeit (herkömmliche, in den Plenumsunterricht eingebundene Form)
 
 **Auch genannt:** Einzelunterricht, Einzellernen, Allein- oder Stillarbeit (Meyer/Junghans, Unterrichtsmethoden II, Kap. 10.4.1, S. 410). Meyer/Junghans merken an, dass einige Lehrpersonen diese Sozialform bis heute «Stillarbeit» nennen, weil die Atmosphäre oft sehr entspannt ist (Meyer/Junghans, Unterrichtsmethoden II, Kap. 10.4.1, S. 412).
 
@@ -1802,9 +1824,11 @@ Das Buch hält Folgendes fest:
 
 <div class="pagebreak"></div>
 
-### T11-05 – Planarbeit (Arbeitsplan-, Wochenplan-, Themenplanarbeit) inkl. Wochenplan-Schienen
+### T11-05 – Planarbeit (Wochen-, Themenplan)
 
 > **Im Unterrichtsleitfaden:** Schritt 7 – Erarbeitung
+>
+> **Titel im Buch:** Planarbeit (Arbeitsplan-, Wochenplan-, Themenplanarbeit) inkl. Wochenplan-Schienen
 
 **Auch genannt:** Planarbeit, als Arbeitsplan-, Wochenplan- oder Themenplanarbeit (S. 428). Für die Wochenplan-Schienen nennt das Buch zusätzlich die Bezeichnung EVA-Zeiten, kurz für «eigenverantwortliches Arbeiten» (S. 428).
 
@@ -1993,9 +2017,11 @@ Das Buch nennt diese Bausteine, ohne feste Reihenfolge (abgeleitet, nicht wörtl
 
 <div class="pagebreak"></div>
 
-### T11-12 – Werkstattarbeit (inkl. Varianten Schülerfirma und Lernbüro)
+### T11-12 – Werkstattarbeit (inkl. Schülerfirma, Lernbüro)
 
 > **Im Unterrichtsleitfaden:** ≈ Schritt 3 und 7 – Didaktische Strukturierung / Erarbeitung
+>
+> **Titel im Buch:** Werkstattarbeit (inkl. Varianten Schülerfirma und Lernbüro)
 
 **Auch genannt:** Im Buch ausserdem «Lernwerkstätten». Dieser Begriff steht speziell für ausserschulische, auf Kinder und Jugendliche zugeschnittene Angebote ausserhalb der Schule (z. B. in Öko-Stationen, in Museen mit Museumspädagoginnen und -pädagogen oder an Universitäten, S. 436). Als Varianten der Werkstattarbeit nennt das Buch die Schülerfirma und das Lernbüro (S. 436).
 

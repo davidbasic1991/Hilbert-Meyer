@@ -40,9 +40,9 @@ Für die Wahl eines Handlungsmusters nennt Meyer vier Leitfragen (S. 146): **Sti
 |---|---|
 | bis ca. 5 Minuten | T2-02 Stundeneröffnungsritual · T7-03 Ampelfeedback · T8-9 Tuschelrunde (3–4 Min., S. 390) · T9-06 Postkartenpuzzle · T2-12 Informierender Unterrichtseinstieg |
 | ca. 5–15 Minuten | T4-01 Lehrervortrag (5 bis max. 10 Min. in der Sek. I, S. 293) · T7-02 Sprechsteinrunde · T7-05 Karteikartenabfrage · T2-03 Meinungslinie · T3-04 Mündliche Zusammenfassung (pro Gruppe) · T10-01 Tandemarbeit (durchschnittlich 5–15 Min., S. 409) |
-| ca. 15–30 Minuten | T5-03 Think-Pair-Share · T3-01 Mindmapping · T3-03 Placemat · T3-05 Galeriegang (15–25 Min., S. 279) · T5-06 Partnerpuzzle · T4-05 Gelenktes Gespräch · T4-06 Fragend-entwickelndes Gespräch · T4-09 Sprechmühle (15 bis max. 20 Min., S. 317) · T8-7 Textarbeit (≈ 15–45 Min.) |
+| ca. 15–30 Minuten | T5-03 Think-Pair-Share · T3-01 Mindmapping · T3-03 Placemat · T3-05 Galeriegang (15–25 Min., S. 279) · T5-06 Partnerpuzzle · T4-05 Gelenktes Unterrichtsgespräch · T4-06 Fragend-entwickelndes Gespräch · T4-09 Sprechmühle (15 bis max. 20 Min., S. 317) · T8-7 Textarbeit (≈ 15–45 Min.) |
 | ca. 45–75 Minuten | T4-08 Pro-und-Kontra-Debatte (45–60 Min., S. 314) · T5-04 Freiflug (45–75 Min., S. 325) · T5-09 Gruppenpuzzle (≈ 50–65 Min.) |
-| eine Lektion und mehr | T6-05 Stationenlernen (60–120 Min., S. 357) · T5-10 Gruppenrallye · T5-05 Learn-Present-Share · T10-04 Lerntheke · T9-09 Hybrider Mix |
+| eine Lektion und mehr | T6-05 Stationenlernen (60–120 Min., S. 357) · T5-10 Gruppenrallye · T5-05 Learn-Present-Share · T10-04 Lerntheke · T9-09 Hybrider Sozialformen-Mix |
 | Tage bis Wochen | T11-05 Planarbeit · T11-10 Projektarbeit · T11-12 Werkstattarbeit · T10-05 Facharbeit · T7-09 Lerntagebuch (laufend) |
 
 Methoden mit weiter Spanne stehen in der Klasse ihres typischen Werts: T5-03, T4-05 und T4-06 reichen mit ≈ 10–20 Min. auch in die Klasse darüber, T10-01 geht im Ganztag bis 30 oder 45 Min. (S. 409). Plane die Zeit für Anleitung, Wechsel der Sozialform und Sicherung mit ein. Die Werte in der Landkarte (2.1) nennen oft nur die Kernphase.
@@ -92,7 +92,7 @@ Die Zuordnungen stützen sich auf die Kartenfelder «Wofür geeignet» und die W
 | **Üben, Klasse ist heterogen** | T5-01 Arbeitsblätter (nach Lernstandsanalyse) · T5-08 Lerntempoduett · T6-05 Stationenlernen · T11-05 Planarbeit | eigenes Tempo, abgestufte Aufgaben |
 | **Üben, wenig Vorbereitungszeit** | T10-01 Tandemarbeit · T2-13 Übende Wiederholung · T5-07 Partnerinterview (Wiederholung) | geringer Aufwand, bekannte Formen |
 | **Ergebnisse sichern, Gruppenarbeit lief** | T3-04 Mündliche Zusammenfassung · T3-05 Galeriegang · T3-06 Vier-Ecken-Gespräch | Ergebnisse sichtbar machen und würdigen |
-| **Ergebnisse sichern, Plenum** | T8-6 Tafelarbeit (Tafelbild) · T4-05 Gelenktes Gespräch · T3-04 Zusammenfassung | gemeinsam bündeln und festhalten |
+| **Ergebnisse sichern, Plenum** | T8-6 Tafelarbeit (Tafelbild) · T4-05 Gelenktes Unterrichtsgespräch · T3-04 Zusammenfassung | gemeinsam bündeln und festhalten |
 | **Klasse arbeitet noch nicht gut im Team** | T5-03 Think-Pair-Share · T10-01 Tandemarbeit · T9-07 Spielregeln und Rollen · T9-04 Gruppenbildung · T5-04 Freiflug (neue Klasse) | erst Kooperation einüben, dann grössere Formen |
 | **Selbstständigkeit aufbauen** | T11-05 Planarbeit · T5-05 Learn-Present-Share · T10-04 Lerntheke · T7-09 Lerntagebuch | schrittweise mehr Verantwortung |
 | **Gespräch über Meinungen und Haltungen** | T4-07 Schülerdiskussion · T4-08 Pro-und-Kontra-Debatte · T3-07 Fishbowl | Standpunkte begründen |
