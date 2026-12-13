@@ -2,7 +2,7 @@
 
 **Zusatzmodul Methodenhandbuch, Etappe M3** · Grundlage: Methodenkarten (N7), Methodenlandkarte (N8, `M2-Methodenlandkarte.md`), Unterrichtsleitfaden (N6, `etappe-3/Unterrichtsleitfaden.md`) und die Notizen N1 bis N5. Seitenangaben beziehen sich, wo nicht anders genannt, auf Meyer/Junghans, *Unterrichtsmethoden II – Praxisband* (Q3), gedruckte Seiten.
 
-**Stand:** Teile 0 bis 4 sind ausgearbeitet. Teile 5 bis 7 folgen.
+**Stand:** Teile 0 bis 6 sind ausgearbeitet. Teil 7 (Qualitätscheck) folgt nach der Prüfung.
 
 ## Inhalt
 
@@ -11,8 +11,8 @@
 2. [Einbettung in den Unterrichtsleitfaden](#2-einbettung-in-den-unterrichtsleitfaden)
 3. [Bezug zu Q4](#3-bezug-zu-q4-unterrichtsplanung)
 4. [Qualitätskriterien im Methodeneinsatz](#4-qualitätskriterien-im-methodeneinsatz)
-5. Drei Beispielplanungen *(folgt)*
-6. Methoden-Checkliste *(folgt)*
+5. [Drei Beispielplanungen](#5-drei-beispielplanungen)
+6. [Methoden-Checkliste](#6-methoden-checkliste)
 7. Qualitätscheck *(folgt)*
 
 ---
@@ -245,3 +245,102 @@ Q4 beurteilt nicht die Stunde, sondern den **Entwurf**. Vier Hauptkriterien betr
 - **Vor der Stunde:** Gehe Kriterium 1, 5 und 7 durch (Stimmigkeit, Passung, Tiefe). Die Methoden-Checkliste in Teil 6 fasst sie zusammen.
 - **In der Stunde:** Achte auf 2, 3, 4 und 6. Sie zeigen sich sofort: Arbeiten alle? Wissen alle, was zu tun ist?
 - **Nach der Stunde:** Wähle höchstens ein bis zwei Kriterien als Auswertungsschwerpunkt (Q4, Lekt. 8; Leitfaden Schritt 10), z. B. mit dem passenden Beobachtungsbogen (3.2).
+
+---
+
+## 5. Drei Beispielplanungen
+
+**Rahmen der Beispiele:** Berufskundeunterricht 1 für Lernende Fachperson Betreuung (FaBe) an der Berufsfachschule Basel. Die Inhalte stammen aus den Lernsituationen LS 1.01 (Berufliche Identität und Berufsrolle), LS 1.03 (Datenschutz) und LS 1.04 (Partizipation, Migration, Sozialraum) samt ihren Fallbeispielen. Die Fälle sind jeweils für die Fachrichtungen **Kinderbetreuung** und **Menschen mit Beeinträchtigung** vorhanden, damit beide Gruppen am Alltag ihres Betriebs arbeiten.
+
+**Annahmen**, die du an deine Klasse anpasst:
+- Eine Lektion dauert 45 Minuten, die Doppellektion 90 Minuten.
+- Die Klasse hat 16 bis 20 Lernende und ist an Tandem- und Plenumsarbeit gewöhnt. Gruppenarbeit mit Rollen wurde schon geübt (Beispiel 3 setzt das voraus).
+- Zeitangaben mit **≈** sind meine Planung. Die Werte aus den Karten stehen in M2, Teil 1.
+- Die Planungen sind **Vorschläge zur Illustration**, nicht Teil von Meyers Büchern. Die Methoden und ihre Eignung stützen sich auf die Karten, die Verbindung zu den Lernsituationen ist meine Zuordnung.
+
+Jede Planung folgt dem Grundrhythmus Einstieg – Erarbeitung – Ergebnissicherung (S. 241) und endet mit einer kurzen Reflexion. Nach der Tabelle steht, wie die sieben Schritte aus Teil 1 zur Wahl geführt haben.
+
+### 5.1 Neues Thema einführen: Rollenkonflikte (LS 1.01, 45 Minuten)
+
+**Lernziel:** Die Lernenden unterscheiden Intrarollenkonflikt, Interrollenkonflikt und Rollen-Selbstbild-Konflikt und ordnen Situationen aus der Praxis zu (LS 1.01, Abschnitt 4.4).
+**Vorwissen:** Sie kennen den Begriff «Berufsrolle» (LS 1.01, 4.3) aus der Lektion zuvor.
+
+| Zeit | Phase | Methode (Karte) | Sozialform | Was geschieht | Begründung |
+|---|---|---|---|---|---|
+| 0–3 | Einstieg | T2-12 Informierender Einstieg | PL | Lernziel, Ablauf und Ergebnis der Stunde nennen | Transparenz: Die Lernenden wissen, wohin es geht (Leitfaden Schritt 6). |
+| 3–13 | Einstieg | T2-03 Meinungslinie (≈ 10 Min.) | PL (6–8 vorn) | Aussage: «Als Lernende soll ich jede Aufgabe sofort übernehmen, die man mir gibt.» Linie von «stimme zu» bis «stimme nicht zu» | Das Vorverständnis wird sichtbar. Die Frage knüpft an die Erfahrung im Lehrbetrieb an (Fall «Christiane soll die Aufsicht übernehmen»). |
+| 13–18 | Erarbeitung | T4-01 Lehrervortrag (5 Min., S. 293) | PL | Die drei Konfliktformen mit je einem Satz Definition und einem Beispiel | Neue Begriffe brauchen eine klare Struktur, bevor die Lernenden selbst arbeiten (Lenkungslinie: erst Lehrperson, dann Lernende). |
+| 18–33 | Erarbeitung | T5-03 Think-Pair-Share (≈ 15 Min.) | EA → TA → PL | Je ein Fall pro Tandem (Kind: Michael Bianchi, Sara Binelli · MmB: Thilo Faust, Selbstbestimmung vs. Fremdbestimmung). Alleine zuordnen, zu zweit klären, im Plenum vergleichen | Alle denken zuerst selbst, dann wird erklärt. Die Fälle sind in der Lernsituation vorhanden und lassen sich nach Fachrichtung zuteilen. |
+| 33–41 | Ergebnissicherung | T8-6 Tafelarbeit (Tafelbild) mit T4-05 Gelenktes Gespräch (≈ 8 Min.) | PL | Tabelle «Form – Merkmal – Beispiel» gemeinsam ergänzen | Das Ergebnis wird verbindlich festgehalten (Q1, Merkmal 4, S. 95). |
+| 41–45 | Reflexion | T7-03 Ampelfeedback | PL | Rot, gelb, grün: «Ich kann die drei Formen unterscheiden.» Hinweis auf den Selbsttest LS 1.01 | Ein schneller Überblick, wer noch Übung braucht. Er fliesst in die nächste Stunde ein. |
+
+**Lenkungslinie:** Lehrperson führt (Einstieg, Vortrag) → Lernende arbeiten (Think-Pair-Share) → gemeinsame Sicherung.
+**Vorbereitung (≈):** Linie und Karten für die Meinungslinie, vier Fallkarten, vorbereitetes Tafelbild. Aufwand gering bis mittel.
+**Ausweichlösung:** Bleibt wenig Zeit, entfällt die Meinungslinie. Der Einstieg wird dann ein einzelner Fall im Plenum (T4-05).
+
+### 5.2 Üben: Datenschutz anwenden (LS 1.03, 45 Minuten)
+
+**Lernziel:** Die Lernenden beurteilen Alltagssituationen nach den Regeln zu Dritten, Einwilligung und Meldepflicht (LS 1.03, Abschnitte 2.3, 2.5, 2.7 und 2.10).
+**Vorwissen:** Die Inhalte der LS 1.03 wurden eingeführt. Die Übungsstunde soll sie festigen und anwenden, nicht neu erklären.
+
+| Zeit | Phase | Methode (Karte) | Sozialform | Was geschieht | Begründung |
+|---|---|---|---|---|---|
+| 0–6 | Einstieg | T2-13 Übende Wiederholung mit T1-04 Lehrerfrage | PL | Fünf Kurzfragen: Wer ist Dritter? Wann darf Auskunft gegeben werden? | Aktiviert das Gelernte und zeigt der Lehrperson den Lernstand (kurz halten, S. 252). |
+| 6–10 | Übung | T1-02 Operatoren, Arbeitsauftrag | PL | «Beurteilen Sie», «Begründen Sie», dazu Zeitrahmen und Ergebnisform | Ein klarer Auftrag spart Rückfragen (Q1, Merkmal 1, S. 58). |
+| 10–32 | Übung | T10-01 Tandemarbeit mit T5-01 Arbeitsblatt (≈ 22 Min.) | TA | Je drei Fälle pro Tandem, nach Fachrichtung (Kind: Fotos fürs Portfolio, Hinweise auf Gewalt zu Hause · MmB: Schwiegersohn fragt nach, falscher Eintrag in der Akte). Beurteilen, begründen, notieren | Üben zu zweit: Wer erklärt, muss verstehen. Das Plenum taugt zum Üben kaum (Leitfaden Schritt 3). Die Fälle haben abgestufte Antwortmöglichkeiten. |
+| 32–41 | Ergebnissicherung | T4-05 Gelenktes Gespräch | PL | Ein Tandem pro Fall stellt die Lösung vor, die Klasse ergänzt. Fehler werden geklärt | Rückmeldung zu den Lösungen. Die Lernenden hören die Begründungen der anderen. |
+| 41–45 | Reflexion | T7-02 Sprechsteinrunde (≈ 4 Min.) | PL | Jede Person: «Das nehme ich mit» in einem Satz | Jede Person kommt zu Wort. Ein Satz pro Person hält es kurz. |
+
+**Differenzierung:** Tandems, die früh fertig sind, erhalten einen Zusatzfall. Tandems, die Hilfe brauchen, holen sich eine Hilfekarte mit den drei Bedingungen für die Bekanntgabe (gesetzliche Grundlage, überwiegendes Interesse, Einwilligung).
+**Vorbereitung (≈):** Arbeitsblatt mit sechs bis acht Fällen, Hilfekarte. Aufwand mittel (einmalig), später wieder verwendbar.
+**Ausweichlösung:** Reicht die Zeit nicht, bleibt die Sicherung bei zwei Fällen. Die übrigen gehen als Hausaufgabe an den Selbsttest.
+
+### 5.3 Projektphase: Partizipation im Betrieb (LS 1.04, Doppellektion 90 Minuten)
+
+**Lernziel:** Die Lernenden entwickeln in Gruppen einen Vorschlag, wie in ihrem Betrieb Mitbestimmung ermöglicht werden kann (Stufen nach Kühn, Voraussetzungen für Partizipation, LS 1.04, Abschnitte 2.1 und 9.2).
+**Situation:** Dies ist die mittlere Doppellektion eines mehrwöchigen Projekts. Die Gruppen (je vier Personen, nach Fachrichtung gebildet) haben das Thema gewählt und eine erste Skizze. Die Rollen (Moderation, Zeit, Protokoll, Material) sind schon verteilt.
+
+| Zeit | Phase | Methode (Karte) | Sozialform | Was geschieht | Begründung |
+|---|---|---|---|---|---|
+| 0–7 | Einstieg | T8-5 Ritual (Stundenbeginn) mit T2-12 Informierender Einstieg | PL | Stand des Projekts, Ziel dieser Doppellektion, Zeitplan auf der Tafel | Die Gruppen starten ohne Reibungsverluste (Q1, Merkmal 2, S. 74). |
+| 7–12 | Erarbeitung | T9-05 Arbeitsauftrag | PL | Auftrag schriftlich und mündlich: Vorschlag mit Stufe nach Kühn, Begründung, erster Schritt. Poster als Ergebnisform | Ein klarer Auftrag ist die Grundlage der Gruppenarbeit (Leitfaden Schritt 7). |
+| 12–52 | Erarbeitung | T11-10 Projektarbeit mit T9-07 Spielregeln und Rollen (≈ 40 Min.) | GA | Die Gruppen arbeiten am Poster. Die Lehrperson beobachtet und hilft im Vorbeigehen | Hohe Selbstständigkeit. Die Rollen halten den Prozess zusammen. Die Lehrperson beobachtet mit Bogen 3 aus Q4 (S. 234–235). |
+| 52–72 | Ergebnissicherung | T3-05 Galeriegang (15–25 Min., S. 279) mit Kritischen Freunden (T3-15) | PL | Die Poster hängen. Die Klasse geht von Poster zu Poster. Die Verfasser kommentieren. Rückmeldung in drei Schritten: Was fällt positiv auf? Was ist noch unklar? Was lässt sich verbessern? | Die Ergebnisse werden sichtbar, gewürdigt und kritisiert. Das schärft den Blick fürs eigene Poster. |
+| 72–90 | Reflexion | T7-10 Werkzeugfeedback (≈ 15–20 Min.) | GA → PL | Jedes Team wählt ein Werkzeug, das zur eigenen Teamarbeit passt, und begründet die Wahl | Feste Teams reflektieren ihre Zusammenarbeit (T7-10 setzt feste Teams voraus). |
+
+**Lenkungslinie:** Lehrperson führt kurz an → Gruppen arbeiten selbstständig (lange Phase) → gemeinsame Sicherung.
+**Vorbereitung (≈):** Poster, Stifte, Klebepunkte, Werkzeuge für das Feedback (z. B. Kneifzange, Holzhammer, Säge, Schmirgelpapier; S. 371), vorbereitete Beobachtungshilfe. Aufwand mittel bis hoch.
+**Voraussetzung:** Die Klasse kennt die Gruppenarbeit mit Rollen. Wenn nicht, plane vorher eine Stunde mit T5-03 und T10-01 und führe T9-07 getrennt ein (siehe Teil 1.3, Schritt 3).
+**Ausweichlösung:** Läuft die Arbeitsphase zu langsam, fällt das Werkzeugfeedback weg. Die Gruppen bekommen dann zehn Minuten mehr, und das Feedback folgt in der nächsten Lektion.
+
+### 5.4 Wie die drei Planungen mit der Entscheidungshilfe zusammenhängen
+
+| Schritt aus Teil 1 | 5.1 Einführung | 5.2 Übung | 5.3 Projektphase |
+|---|---|---|---|
+| 1 Ziel | Verstehen (Konfliktformen unterscheiden) | Anwenden (Fälle beurteilen) | Zusammenarbeit, Selbstständigkeit |
+| 2 Phase | Einstieg, Erarbeitung, Sicherung | Übung | Erarbeitung, Sicherung, Reflexion |
+| 3 Kompetenz der Klasse | bekannte, einfache Formen | Tandem vertraut | Gruppenrollen müssen geübt sein |
+| 4 Zeit | 45 Min. | 45 Min. | 90 Min. |
+| 5 Sozialform | PL → EA/TA → PL | PL → TA → PL | PL → GA → PL |
+| 6 Selbstständigkeit | gering bis mittel | mittel | hoch |
+| 7 Balance der Säulen | vor allem Direkte Instruktion, dazu Kooperatives | Individualisierend/Kooperativ (Tandem) | Kooperativ, Projekt |
+
+Über die drei Stunden hinweg kommen alle drei Säulen vor. Das entspricht dem «Mischwald statt Monokultur» (Q3, S. 441).
+
+---
+
+## 6. Methoden-Checkliste
+
+Sieben Fragen vor jedem Methodeneinsatz. Sie fassen Teil 1 (Entscheidung) und Teil 4 (Qualitätskriterien) zusammen. Wenn du eine Frage mit «nein» beantwortest, ändere die Methode oder die Planung.
+
+| Nr. | Frage | Hintergrund |
+|---|---|---|
+| 1 | **Stimmigkeit:** Erschliesst die Methode den Inhalt und führt sie die Klasse zum Ziel dieser Stunde? | Meyers Frage «Stimmigkeit» (Q3, S. 146); Q4, Gütekriterium Stimmigkeit |
+| 2 | **Kompetenz:** Kennt die Klasse die Methode oder kann ich sie in der verfügbaren Zeit einführen? | Q3, S. 146; Methodentiefe (Q1, S. 113–115) |
+| 3 | **Motivation:** Stehen die Lernenden der Methode positiv oder wenigstens offen gegenüber? | Q3, S. 146; Q4, Checkliste Handlungsmusterwahl |
+| 4 | **Zeit:** Reicht die Zeit für Anleitung, Durchführung, Wechsel und Sicherung? | Q3, S. 146; Zeitwerte in M2 |
+| 5 | **Aktivierung und Rollen:** Arbeiten alle mit, und ist klar, wer was tut? Sind Auftrag, Material und Spielregeln bereit? | Q1, Merkmal 1 und 2 (S. 58, 74); T9-05, T9-07 |
+| 6 | **Balance:** Welche Grundform bediene ich, und welche kam zuletzt zu kurz? | Q1, S. 117; Q3, S. 417–421, 440–441 |
+| 7 | **Sicherung und Rückmeldung:** Wie halte ich das Ergebnis fest, und woran sehe ich, ob es gewirkt hat? Habe ich eine Ausweichlösung? | Q1, S. 94–95; Q4, Auswertung (Praktikertheorie); Teil 1.3, Schritt 7 |
+
+**Kurzform für die Hosentasche:** *Passt es? Kennen sie es? Wollen sie es? Reicht die Zeit? Arbeiten alle? Ist die Mischung ausgewogen? Sehe ich, ob es gewirkt hat?*
