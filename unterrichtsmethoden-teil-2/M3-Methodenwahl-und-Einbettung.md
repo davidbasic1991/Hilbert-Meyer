@@ -2,7 +2,7 @@
 
 **Zusatzmodul Methodenhandbuch, Etappe M3** · Grundlage: Methodenkarten (N7), Methodenlandkarte (N8, `M2-Methodenlandkarte.md`), Unterrichtsleitfaden (N6, `etappe-3/Unterrichtsleitfaden.md`) und die Notizen N1 bis N5. Seitenangaben beziehen sich, wo nicht anders genannt, auf Meyer/Junghans, *Unterrichtsmethoden II – Praxisband* (Q3), gedruckte Seiten.
 
-**Stand:** Teile 0 bis 6 sind ausgearbeitet. Teil 7 (Qualitätscheck) folgt nach der Prüfung.
+**Stand:** Alle Teile sind ausgearbeitet und nach der Teilprüfung (Teil 7) überarbeitet. Offen ist die Freigabe.
 
 ## Inhalt
 
@@ -13,7 +13,7 @@
 4. [Qualitätskriterien im Methodeneinsatz](#4-qualitätskriterien-im-methodeneinsatz)
 5. [Drei Beispielplanungen](#5-drei-beispielplanungen)
 6. [Methoden-Checkliste](#6-methoden-checkliste)
-7. Qualitätscheck *(folgt)*
+7. [Qualitätscheck](#7-qualitätscheck)
 
 ---
 
@@ -31,7 +31,7 @@
 
 ### 1.1 Das Grundprinzip
 
-Meyer geht von der Stimmigkeit aus: Die Methode muss zu Ziel, Inhalt, Gang, Sozialform und Raum passen (Didaktisches Sechseck, S. 76–80). Abwechslung ist kein Auswahlgrund. Wer Methoden nur wechselt, damit es bunt wird, bleibt bei der Methodenvielfalt stehen und verfehlt die Methodentiefe (S. 33–35).
+Meyer geht von der Stimmigkeit aus: Die Methode muss zu Ziel, Inhalt, Gang, Sozialform und Raum passen (Didaktisches Sechseck, S. 76–80). Meyer hält Methodenvielfalt für wertlos, wenn sie keinen Inhalt erschliesst (S. 35). Abwechslung allein ist deshalb kein guter Auswahlgrund *(eigene Zuspitzung)*. Wer Methoden nur wechselt, damit es bunt wird, bleibt bei der Methodenvielfalt stehen und verfehlt die Methodentiefe (S. 33–35).
 
 Für die Wahl eines Handlungsmusters nennt Meyer vier Leitfragen (S. 146): **Stimmigkeit, Motivation, Kompetenz, Zeit.** Am Ende sollen zwei oder drei Handlungsmuster in der engeren Wahl stehen. (Die Checkliste in Q4, Lektion 7, Abschn. 3.3, nennt zusätzlich als erste Frage die didaktischen Funktionen: Was ist Haupt- und was Nebenfunktion des Handlungsmusters? Siehe Teil 3.) Die sieben Schritte unten sind eine **eigene Ausarbeitung** dieser vier Fragen. Sie ergänzen sie um Phase, Sozialform und Aufwand, damit du mit den Filtern der Landkarte arbeiten kannst.
 
@@ -53,26 +53,26 @@ Für die Wahl eines Handlungsmusters nennt Meyer vier Leitfragen (S. 146): **Sti
 
 **Zu Schritt 2 (Phase) – wer führt?** Am Anfang führt meist die Lehrperson ins Thema, in der Mitte arbeiten die Lernenden selbst, am Schluss wird das Ergebnis möglichst gemeinsam gesichert (S. 241). Die Lehrperson führt vor allem beim Anstossen und beim Sichern, in der Erarbeitung nimmt sie sich zurück (S. 92–94).
 
-**Zu Schritt 3 (Kompetenz) – Methodentiefe.** Eine neue Methode kostet beim ersten Einsatz Zeit und Nerven. Meyer rät dazu, einen festen Grundstock an Methoden aufzubauen, deren Eignung für unterschiedliche Aufgaben die Klasse durchschaut (S. 33–35, vgl. M2 Teil 5.1). Fehlt die Übung, wähle eine einfachere Vorstufe: Wer Gruppenarbeit noch nicht kennt, startet besser mit Tandem- und Einzelarbeit (T10-01, T5-03), statt gleich ein Gruppenpuzzle (T5-09) anzusetzen. Gruppenarbeit ohne geübte Spielregeln gilt als typischer Fehler (Leitfaden Schritt 3, mit Verweis auf N3, Lekt. 5.6, S. 147); die Regeln stehen auf T9-07.
+**Zu Schritt 3 (Kompetenz) – Methodentiefe.** Eine neue Methode kostet beim ersten Einsatz mehr Zeit *(eigene Erfahrungsregel)*. Meyer rät dazu, einen festen Grundstock an Methoden aufzubauen, deren Eignung für unterschiedliche Aufgaben die Klasse durchschaut (S. 33–35, vgl. M2 Teil 5.1). Fehlt die Übung, wähle eine einfachere Vorstufe: Wer Gruppenarbeit noch nicht kennt, startet besser mit Tandem- und Einzelarbeit (T10-01, T5-03), statt gleich ein Gruppenpuzzle (T5-09) anzusetzen. Gruppenarbeit ohne geübte Spielregeln gilt als typischer Fehler (Leitfaden Schritt 3, mit Verweis auf N3, Lekt. 5.6, S. 147); die Regeln stehen auf T9-07.
 
 **Zu Schritt 4 (Zeit) – grobe Zeitklassen** *(eigene Einordnung, abgeleitet aus den Werten in M2, Teil 1)*:
 
 | Zeitklasse | Passende Methoden (Auswahl) |
 |---|---|
-| bis ca. 5 Minuten | T2-02 Stundeneröffnungsritual · T7-03 Ampelfeedback · T8-9 Tuschelrunde (3–4 Min., S. 390) · T9-06 Postkartenpuzzle · T2-12 Informierender Einstieg |
-| ca. 5–15 Minuten | T4-01 Lehrervortrag (5 bis max. 10 Min., S. 293) · T7-02 Sprechsteinrunde · T7-05 Karteikartenabfrage · T2-03 Meinungslinie · T3-04 Mündliche Zusammenfassung (pro Gruppe) · T10-01 Tandemarbeit (durchschnittlich 5–15 Min., S. 409) · T4-09 Sprechmühle (15 bis max. 20 Min., S. 317) |
-| ca. 15–30 Minuten | T5-03 Think-Pair-Share · T3-01 Mindmapping · T3-03 Placemat · T3-05 Galeriegang (15–25 Min., S. 279) · T5-06 Partnerpuzzle · T4-05 und T4-06 Unterrichtsgespräch · T8-7 Textarbeit |
-| ca. 45–60 Minuten | T4-08 Pro-und-Kontra-Debatte (45–60 Min., S. 314) · T5-04 Freiflug (45–75 Min., S. 325) · T5-09 Gruppenpuzzle (≈ 50–65 Min.) |
+| bis ca. 5 Minuten | T2-02 Stundeneröffnungsritual · T7-03 Ampelfeedback · T8-9 Tuschelrunde (3–4 Min., S. 390) · T9-06 Postkartenpuzzle · T2-12 Informierender Unterrichtseinstieg |
+| ca. 5–15 Minuten | T4-01 Lehrervortrag (5 bis max. 10 Min. in der Sek. I, S. 293) · T7-02 Sprechsteinrunde · T7-05 Karteikartenabfrage · T2-03 Meinungslinie · T3-04 Mündliche Zusammenfassung (pro Gruppe) · T10-01 Tandemarbeit (durchschnittlich 5–15 Min., S. 409) |
+| ca. 15–30 Minuten | T5-03 Think-Pair-Share · T3-01 Mindmapping · T3-03 Placemat · T3-05 Galeriegang (15–25 Min., S. 279) · T5-06 Partnerpuzzle · T4-05 Gelenktes Gespräch · T4-06 Fragend-entwickelndes Gespräch · T4-09 Sprechmühle (15 bis max. 20 Min., S. 317) · T8-7 Textarbeit (≈ 15–45 Min.) |
+| ca. 45–75 Minuten | T4-08 Pro-und-Kontra-Debatte (45–60 Min., S. 314) · T5-04 Freiflug (45–75 Min., S. 325) · T5-09 Gruppenpuzzle (≈ 50–65 Min.) |
 | eine Lektion und mehr | T6-05 Stationenlernen (60–120 Min., S. 357) · T5-10 Gruppenrallye · T5-05 Learn-Present-Share · T10-04 Lerntheke · T9-09 Hybrider Mix |
 | Tage bis Wochen | T11-05 Planarbeit · T11-10 Projektarbeit · T11-12 Werkstattarbeit · T10-05 Facharbeit · T7-09 Lerntagebuch (laufend) |
 
-Plane die Zeit für Anleitung, Wechsel der Sozialform und Sicherung mit ein. Die Werte in M2 nennen oft nur die Kernphase.
+Methoden mit weiter Spanne stehen in der Klasse ihres typischen Werts: T5-03, T4-05 und T4-06 reichen mit ≈ 10–20 Min. auch in die Klasse darüber, T10-01 geht im Ganztag bis 30 oder 45 Min. (S. 409). Plane die Zeit für Anleitung, Wechsel der Sozialform und Sicherung mit ein. Die Werte in M2 nennen oft nur die Kernphase.
 
 **Zu Schritt 5 (Sozialform).** Das Plenum passt zu Einstieg, Instruktion und Präsentation. Fürs Üben und für Selbstständigkeit taugt es kaum, das ist ein typischer Fehler (Leitfaden Schritt 3). Meyers Maxime lautet: nicht mehr Plenumsunterricht als nötig, aber wenn nötig, dann ohne schlechtes Gewissen (S. 375). Prüfe auch den Raum: Methoden mit Bewegung (T2-03 Meinungslinie, T4-09 Sprechmühle, T3-05 Galeriegang) brauchen freie Fläche. *(Dieser Raumhinweis ist eine eigene Ableitung aus den Ablaufbeschreibungen der Karten.)*
 
 **Zu Schritt 6 (Selbstständigkeit und Aufwand).** Die Selbstständigkeit der Lernenden ist keine Eigenschaft der Methode allein, sondern hängt von der Klasse ab. Meyer stuft diese Merkmale nicht ein, die Spalten in M2 sind *eigene Einordnung*. Lies sie als Richtwert: Je höher die Selbstständigkeit, desto mehr Vorbereitung, Material und Übung braucht die Klasse. Methoden mit «hoch» in beiden Spalten (z. B. T6-05 Stationenlernen, T11-10 Projektarbeit) lohnen sich vor allem, wenn du sie über längere Zeit einsetzt (Methodentiefe).
 
-**Zu Schritt 7 (Entscheidung).** Formuliere deine Wahl als Satz nach dem Muster aus dem Leitfaden (Schritt 3): *«Ich könnte doch … (Methode), weil … (Ziel, Klasse, Zeit)».* Prüfe die Balance der Säulen: Welche Grundform bedienst du in dieser Stunde, welche kam in den letzten Wochen zu kurz (S. 417–421, 440–441)? Meyers Leitbild ist der «Mischwald statt Monokultur» (S. 441, M2 Teil 5.4). Halte eine Ausweichlösung bereit, falls die Klasse schneller oder langsamer arbeitet als erwartet (Leitfaden Schritt 4).
+**Zu Schritt 7 (Entscheidung).** Formuliere deine Wahl als Satz nach dem Muster aus dem Leitfaden (Schritt 3): *«Ich könnte doch … (Methode), weil … (Ziel, Klasse, Zeit)».* Prüfe die Balance der Säulen: Welche Grundform bedienst du in dieser Stunde, welche kam in den letzten Wochen zu kurz? *(eigene Prüffrage; Meyer bezieht die Balance auf das Unterrichtsangebot, S. 417–421, 440–441)* Seine These lautet: «Mischwald ist besser als Monokultur» (S. 441, M2 Teil 5.4). Halte eine Ausweichlösung bereit, falls die Klasse schneller oder langsamer arbeitet als erwartet (Leitfaden Schritt 4).
 
 ### 1.4 Ablaufschema
 
@@ -104,19 +104,19 @@ Die Zuordnungen stützen sich auf die Kartenfelder «Wofür geeignet» und die W
 
 | Situation | Kandidaten | Warum |
 |---|---|---|
-| **Neues Thema, die Klasse weiss wenig** | T2-12 Informierender Einstieg · T2-15 Advance Organizer · T4-01 Lehrervortrag · T4-04 Geschichtenerzählen | Transparenz und Struktur geben, bevor die Klasse selbst arbeitet |
+| **Neues Thema, die Klasse weiss wenig** | T2-12 Informierender Unterrichtseinstieg · T2-15 Advance Organizer · T4-01 Lehrervortrag · T4-04 Geschichtenerzählen | Transparenz und Struktur geben, bevor die Klasse selbst arbeitet |
 | **Neues Thema, Vorwissen unterschiedlich** | T2-03 Meinungslinie · T2-04 Brainstorming mit Karteikarten · T5-03 Think-Pair-Share · T3-08 Stummes Schreibgespräch | Vorverständnis sichtbar machen, bevor es losgeht |
 | **Viel Stoff, wenig Zeit** | T11-03 Direkte Instruktion · T4-01 Lehrervortrag · T2-15 Advance Organizer · T8-6 Tafelarbeit | kompakt, lehrerzentriert, mit sichtbarer Struktur |
 | **Verstehen vertiefen, Zusammenhänge sehen** | T3-02 Conceptmapping · T4-06 Fragend-entwickelndes Gespräch · T5-06 Partnerpuzzle · T6-01 Standbildbauen | Denken und Erklären aktivieren |
 | **Üben, Klasse ist heterogen** | T5-01 Arbeitsblätter (nach Lernstandsanalyse) · T5-08 Lerntempoduett · T6-05 Stationenlernen · T11-05 Planarbeit | eigenes Tempo, abgestufte Aufgaben |
-| **Üben, wenig Vorbereitungszeit** | T10-01 Tandemarbeit · T5-10 Gruppenrallye (ab Routine) · T2-13 Übende Wiederholung | geringer Aufwand, bekannte Formen |
+| **Üben, wenig Vorbereitungszeit** | T10-01 Tandemarbeit · T2-13 Übende Wiederholung · T5-07 Partnerinterview (Wiederholung) | geringer Aufwand, bekannte Formen |
 | **Ergebnisse sichern, Gruppenarbeit lief** | T3-04 Mündliche Zusammenfassung · T3-05 Galeriegang · T3-06 Vier-Ecken-Gespräch | Ergebnisse sichtbar machen und würdigen |
-| **Ergebnisse sichern, Plenum** | T8-6 Tafelbild · T4-05 Gelenktes Gespräch · T3-04 Zusammenfassung | gemeinsam bündeln und festhalten |
+| **Ergebnisse sichern, Plenum** | T8-6 Tafelarbeit (Tafelbild) · T4-05 Gelenktes Gespräch · T3-04 Zusammenfassung | gemeinsam bündeln und festhalten |
 | **Klasse arbeitet noch nicht gut im Team** | T5-03 Think-Pair-Share · T10-01 Tandemarbeit · T9-07 Spielregeln und Rollen · T9-04 Gruppenbildung · T5-04 Freiflug (neue Klasse) | erst Kooperation einüben, dann grössere Formen |
 | **Selbstständigkeit aufbauen** | T11-05 Planarbeit · T5-05 Learn-Present-Share · T10-04 Lerntheke · T7-09 Lerntagebuch | schrittweise mehr Verantwortung |
 | **Gespräch über Meinungen und Haltungen** | T4-07 Schülerdiskussion · T4-08 Pro-und-Kontra-Debatte · T3-07 Fishbowl | Standpunkte begründen |
 | **Schnell Rückmeldung holen** | T7-03 Ampelfeedback · T7-02 Sprechsteinrunde · T7-05 Karteikartenabfrage | wenige Minuten, für alle |
-| **Eigene Arbeit gründlich auswerten** | T7-01 Schülerfeedback · T7-12 Stärken-Schwächen-Analyse · T1-09 Reflexionsspirale | systematisch, mit Konsequenzen |
+| **Eigene Arbeit gründlich auswerten** | T7-01 Schülerfeedback · T7-12 Stärken-Schwächen-Analyse · T7-11 SOFT-Analyse | systematisch, mit Konsequenzen |
 
 ---
 
@@ -136,24 +136,24 @@ Die Tabelle ordnet jedem Schritt des Leitfadens (N6, Schritt 0 bis 10) Methoden 
 |---|---|---|
 | **1 – Thema und Aufgabenstellung** | T1-02 Operatoren (R) · T1-01 Handlungssituation (R) · T9-05 Arbeitsauftrag für die Gruppenarbeit (L) | Die Aufgabenstellung legt fest, was die Lernenden tun. Operatoren helfen, den Auftrag mit klaren Tätigkeitsverben zu formulieren. |
 | **2 – Bedingungsanalyse** | T2-03 Meinungslinie · T2-04 Brainstorming mit Karteikarten · T2-16 Mündliches Abfragen · T11-04 Individualisierender Unterricht (G) | Die Bedingungsanalyse fragt nach Lernvoraussetzungen und Kompetenzen. Einstiegsmethoden machen Vorverständnis sichtbar und liefern der Analyse Material *(Verwendung als Diagnose ist eigene Zuordnung)*. Die Grundform zeigt, wie stark du differenzieren kannst. |
-| **3 – Didaktische Strukturierung** | T11-01 Drei-Säulen-Modell (R) · T11-03 Direkte Instruktion (G) · T11-04 Individualisierender Unterricht (G) · T11-09 Kooperativer Unterricht (G) · T9-08 Stärken und Stolpersteine des Gruppenunterrichts (R) · T1-03 Inszenierungstechniken (R) · Entscheidungshilfe in Teil 1 | Hier fällt die Wahl der Makroform und der Handlungsmuster. Der Leitfaden nennt dafür die Checkliste Handlungsmusterwahl (Stimmigkeit, Motivation, Kompetenz, Zeit; *Leitfaden*, S. 146). Die Grundformen und die SOFT-Analyse des Gruppenunterrichts helfen bei der Entscheidung. |
-| **4 – Stundenverlauf skizzieren** | Grundrhythmus Einstieg – Erarbeitung – Ergebnissicherung (S. 241) mit je einer Methode aus M2, Teil 2 · T9-06 Postkartenpuzzle und T9-04 Gruppenbildung für Übergänge · T8-5 Rituale für Scharnierstellen | Der Verlauf setzt die gewählten Methoden in eine Zeitfolge. Die Zeitwerte aus M2, Teil 1 helfen, die Minuten zu verteilen. Puffer und Scharnierstellen verlangen Übergangsroutinen. |
-| **5 – Auswertung und Erfolgskontrolle vorbereiten** | T7-01 Schülerfeedback (Grundverfahren) · T7-03 Ampelfeedback · T7-02 Sprechsteinrunde · T3-14 Funktionen und Qualitätskriterien der Ergebnissicherung (Kurzkarte) · T1-09 Reflexionsspirale (L) | Wer die Auswertung vorab plant, wählt das Feedbackverfahren schon bei der Planung. Der Leitfaden nennt Schülerfeedback als Auswertungsform (Schritt 5). Die Reflexionsspirale stützt die eigene Praktikertheorie. |
+| **3 – Didaktische Strukturierung** | T11-01 Drei-Säulen-Modell (R) · T11-03 Direkte Instruktion (G) · T11-04 Individualisierender Unterricht (G) · T11-09 Kooperativer Unterricht (G) · T9-08 Stärken und Stolpersteine des Gruppenunterrichts (R) · T1-03 Inszenierungstechniken (R) · Entscheidungshilfe in Teil 1 | Hier fällt die Wahl der Makroform und der Handlungsmuster. Der Leitfaden nennt dafür die Checkliste Handlungsmusterwahl (Stimmigkeit, Motivation, Kompetenz, Zeit; Leitfaden Schritt 3 mit Verweis auf Q3, S. 146). Die Grundformen und die SOFT-Analyse des Gruppenunterrichts helfen bei der Entscheidung. |
+| **4 – Stundenverlauf skizzieren** | Grundrhythmus Einstieg – Erarbeitung – Ergebnissicherung (S. 241) mit je einer Methode aus M2, Teil 2 · T9-06 Postkartenpuzzle und T9-04 Gruppenbildung für den Übergang zur Gruppenarbeit · T8-5 Rituale für Scharnierstellen | Der Verlauf setzt die gewählten Methoden in eine Zeitfolge. Die Zeitwerte aus M2, Teil 1 helfen, die Minuten zu verteilen. Puffer und Scharnierstellen verlangen Übergangsroutinen. |
+| **5 – Auswertung und Erfolgskontrolle vorbereiten** | T7-01 Schülerfeedback (Grundverfahren) · T7-03 Ampelfeedback · T7-02 Sprechsteinrunde · T7-05 Karteikartenabfrage | Wer die Auswertung vorab plant, wählt das Feedbackverfahren schon bei der Planung. Der Leitfaden nennt Schülerfeedback als Auswertungsform (Schritt 5). Die eigene Praktikertheorie («Wenn ich x tue, dann müsste y folgen») hältst du schriftlich fest (Leitfaden Schritt 5). Sie sagt dir, woran du die Wirkung der Methode erkennst. |
 
 ### Phase III: Unterricht durchführen
 
 | Schritt | Methoden | Warum |
 |---|---|---|
-| **6 – Einstieg** | *Orientierung und Transparenz:* T2-12 Informierender Einstieg *(Leitfaden)* · T2-15 Advance Organizer *(Leitfaden)* · *Ankommen:* T2-02 · T2-10 · T2-11 *(Leitfaden)* · *Vorwissen:* T2-03 Meinungslinie · T2-17 Sprechsteinrunde · T5-03 Think-Pair-Share · T2-04 Brainstorming *(Leitfaden)* · *kurze Wiederholung:* T2-13 | Der Einstieg stellt Arbeitsfähigkeit her, aktiviert Vorwissen und macht Ziel und Ablauf sichtbar (Leitfaden Schritt 6). Welche Methode passt, hängt davon ab, ob die Klasse Orientierung (Neues) oder Vorverständnis (Vertrautes) braucht. Offener Beginn setzt hohe Selbstständigkeit der Klasse voraus (Leitfaden). |
-| **7 – Erarbeitung** | *Direkte Instruktion:* T11-03 · T4-01 · T4-05 · T4-06 · *Individualisierend:* T5-01 · T10-01 · T10-02 · T11-05 · T5-08 · *Kooperativ:* T5-03 · T5-06 · T5-09 · T9-01 bis T9-03 · T3-01 bis T3-03 · *Medien und Produkte:* T3-13 Ideenkiste für Arbeitsergebnisse (Kurzkarte) · T9-09 Hybrider Mix | Der Leitfaden verlangt, alle drei Säulen zu balancieren: Direkte Instruktion, Kooperativer Unterricht und Individualisierender Unterricht (Schritt 7). Je nach Ziel (M2, Teil 3) und Kompetenz der Klasse wählst du eine Methode aus einer Säule als Schwerpunkt. |
-| **8 – Unterricht führen und steuern** | T8-4 Klassenführung (L) · T1-04 Lehrerfrage und Gesprächsführung · T1-05 Sich melden, Zuhören, Drankommen · T1-07 Kommunikationshygiene (Kurzkarte) · T1-08 bis T1-10 Umgang mit Störungen (Kurzkarten) · T8-3 Umgangsformen · T8-10 Belebung des Plenums · T8-9 Lerngerüste (Tuschelrunde) | Schritt 8 handelt von Haltung und Handwerk, nicht von einer Methode. Die Karten zur Mikromethodik und zur Klassenführung geben das Handwerk: Fragen stellen, Beteiligung regeln, Störungen im Vorbeigehen klären. Die Tuschelrunde prüft in 3–4 Minuten, ob die Klasse folgt (S. 390). |
-| **9 – Sichern, Üben, Ausstieg** | *Sichern, präsentieren:* T3-04 · T3-05 · T3-06 · T4-03 · *Sichern, festhalten:* T8-6 Tafelbild · T8-8 Heft- und Mappenführung · T5-09 (Test oder Produkt) · *Kritische Freunde:* T3-15 (Kurzkarte, *Leitfaden*) · *Üben:* T5-10 Gruppenrallye · T6-05 Stationenlernen · T10-01 · T10-02 · T2-13 · T8-2 Verlangsamung · *Ausstieg:* T2-02 (auch zum Stundenschluss) · T7-02 Sprechsteinrunde | Ergebnisse sichtbar festhalten, solidarisch auswerten und üben, ohne die Stunde im Trubel enden zu lassen (Leitfaden Schritt 9). Die Wahl hängt vom Übungszweck ab: speichern, anwenden, vertiefen oder übertragen (Leitfaden). |
+| **6 – Einstieg** | *Orientierung und Transparenz:* T2-12 Informierender Unterrichtseinstieg *(Leitfaden)* · T2-15 Advance Organizer *(Leitfaden)* · *Ankommen:* T2-02 · T2-10 · T2-11 *(Leitfaden)* · *Vorwissen:* T2-03 Meinungslinie · T2-17 Sprechsteinrunde · T5-03 Think-Pair-Share · T2-04 Brainstorming *(Leitfaden)* · *kurze Wiederholung:* T2-13 | Der Einstieg stellt Arbeitsfähigkeit her, aktiviert Vorwissen und macht Ziel und Ablauf sichtbar (Leitfaden Schritt 6). Welche Methode passt, hängt davon ab, ob die Klasse Orientierung (Neues) oder Vorverständnis (Vertrautes) braucht. Offener Beginn setzt hohe Selbstständigkeit der Klasse voraus (Leitfaden). |
+| **7 – Erarbeitung** | *Direkte Instruktion:* T11-03 · T4-05 · T4-06 (T4-01 Lehrervortrag passt eher zu Einstieg und Sicherung) · *Individualisierend:* T5-01 · T10-01 · T10-02 · T11-05 · T5-08 · *Kooperativ:* T5-03 · T5-06 · T5-09 · T9-01 bis T9-03 · T3-01 bis T3-03 · *Medien und Produkte:* T3-13 Ideenkiste für Arbeitsergebnisse (Kurzkarte) · T9-09 Hybrider Mix | Der Leitfaden verlangt, alle drei Säulen zu balancieren: Direkte Instruktion, Kooperativer Unterricht und Individualisierender Unterricht (Schritt 7). Je nach Ziel (M2, Teil 3) und Kompetenz der Klasse wählst du eine Methode aus einer Säule als Schwerpunkt. |
+| **8 – Unterricht führen und steuern** | T8-4 Klassenführung (L) · T1-04 Lehrerfrage und Gesprächsführung · T1-05 Sich melden, Zuhören, Drankommen · T1-07 Kommunikationshygiene (L) · T1-08 Analyserahmen Unterrichtsstörungen (L) · T1-10 Neun-Felder-Matrix (L) · T8-3 Umgangsformen · T8-10 Belebung des Plenums · T8-9 Lerngerüste (Tuschelrunde) | Schritt 8 handelt von Haltung und Handwerk, nicht von einer Methode. Die Karten zur Mikromethodik und zur Klassenführung geben das Handwerk: Fragen stellen, Beteiligung regeln, Körpersprache und Kommunikation verbessern. Störungen regelt der Leitfaden im Vorbeigehen, T1-08 und T1-10 helfen bei der Analyse ausserhalb des Unterrichts. Die Tuschelrunde (3–4 Min., S. 390) lässt zu zweit klären, was noch unklar ist, und bereitet Fragen vor. Sie gehört in längere Plenumsphasen. |
+| **9 – Sichern, Üben, Ausstieg** | *Sichern, präsentieren:* T3-04 · T3-05 · T3-06 · T4-03 · *Sichern, festhalten:* T8-6 Tafelarbeit (Tafelbild) · T8-8 Heft- und Mappenführung · T5-09 (Test oder Produkt) · *Kritische Freunde:* T3-15 (Kurzkarte, *Leitfaden*) · *Üben:* T5-10 Gruppenrallye · T6-05 Stationenlernen · T10-01 · T10-02 · T2-13 · T8-2 Verlangsamung · *Ausstieg:* T2-02 (auch zum Stundenschluss) · T7-02 Sprechsteinrunde | Ergebnisse sichtbar festhalten, solidarisch auswerten und üben, ohne die Stunde im Trubel enden zu lassen (Leitfaden Schritt 9). Die Wahl hängt vom Übungszweck ab: speichern, anwenden, vertiefen oder übertragen (Leitfaden). |
 
 ### Phase IV: Unterricht auswerten
 
 | Schritt | Methoden | Warum |
 |---|---|---|
-| **10 – Reflektieren, Feedback, Konsequenzen** | *Schnell:* T7-03 · T7-02 · T7-05 · *Strukturiert:* T7-01 Schülerfeedback · T7-04 Feedbackscheibe · T7-06 Fragebögen · *Gründlich:* T7-11 SOFT-Analyse · T7-12 Stärken-Schwächen-Analyse · *Lernweg der Lernenden:* T7-09 Lerntagebuch *(Leitfaden)* · *Eigene Entwicklung:* T1-09 Reflexionsspirale (L) · T1-06 Ausblendexperiment | Der Leitfaden nennt Kartenabfrage, Feedbackscheibe, Ampelfeedback, Blitzlicht und Lerntagebuch als Reflexionswerkzeuge (Schritt 10). Einfache Verfahren eignen sich für den Alltag, gründliche für die Klärung grösserer Fragen. Du wählst höchstens drei Auswertungsschwerpunkte (Leitfaden). |
+| **10 – Reflektieren, Feedback, Konsequenzen** | *Schnell:* T7-03 · T7-02 · T7-05 · *Strukturiert:* T7-01 Schülerfeedback · T7-04 Feedbackscheibe · T7-06 Fragebögen · *Gründlich:* T7-11 SOFT-Analyse · T7-12 Stärken-Schwächen-Analyse · *Lernweg der Lernenden:* T7-09 Lerntagebuch *(Leitfaden)* · *Eigene Entwicklung:* T1-06 Ausblendexperiment | Der Leitfaden nennt Kartenabfrage, Feedbackscheibe, Ampelfeedback, Blitzlicht und Lerntagebuch als Reflexionswerkzeuge (Schritt 10). Einfache Verfahren eignen sich für den Alltag, gründliche für die Klärung grösserer Fragen. Du wählst höchstens drei Auswertungsschwerpunkte (Leitfaden). |
 
 ### Wie du die Tabelle liest
 
@@ -174,13 +174,13 @@ Q4 ist das Planungsbuch hinter dem Leitfaden. Die Verweise stützen sich auf die
 |---|---|---|---|
 | **Handlungsmuster begründet wählen** (Lekt. 7, Abschn. 3.3) | Die Wahl wird im Entwurf anhand der Checkliste Handlungsmusterwahl begründet: didaktische Funktionen, Stimmigkeit, Motivation, Kompetenz, Zeit | alle Methoden aus Teil 1 dieser Etappe, besonders die Faustregeln (1.5) | Die sieben Schritte in Teil 1 führen zu genau den Angaben, die die Checkliste verlangt. Die Spalten «Wofür geeignet» der Karten liefern die Hauptfunktion. |
 | **Stimmigkeit im Sechseck** (Lekt. 7, Abschn. 1.2; Gütekriterium «Stimmigkeit», S. 127–128) | Ziel, Inhalt, Gang, Methode, Sozialform und Raum passen zusammen. Entscheidungen in einer Ecke wirken auf die fünf anderen zurück (These 7.4) | Methoden mit klarem Handlungsbogen: T2-12 → T4-05 → T3-04 (informierender Einstieg, gelenktes Gespräch, Zusammenfassung); T5-03 Think-Pair-Share; T10-01 Tandemarbeit | Ein Handlungsmuster hat einen markierten Anfang, einen Spannungsbogen und einen Schluss (Q4, Lekt. 7, Abschn. 3.3, Definition 7.6). Es lässt sich daher gut an Ziel und Inhalt anpassen. |
-| **Aktivierende Aufgabenstellung** (Lekt. 7, Abschn. 2) | Die Aufgabenstellung legt fest, was die Lernenden konkret tun. Sie schliesst schon Ziel-, Inhalts- und Methodenentscheidungen ein | T6-01 Standbildbauen · T5-06 Partnerpuzzle · T10-01 Tandemarbeit mit Material · T3-02 Conceptmapping | Diese Methoden geben der Aufgabe eine eindeutige Handlung («ausprobieren», «erklären», «ordnen»). Das Beispiel in Q4 (Kombinatorik, Tandems mit Materialkiste) arbeitet genau so. |
-| **Methodische Linienführungen** (Lekt. 7, Abschn. 3.4) | Die Stunde hat mehrere verwobene Linien, u. a. konkret–abstrakt, Lenkungslinie (hohe Lehrerdominanz → hohe Schüleraktivität oder umgekehrt), Vertrautheitslinie | Lenkungslinie «von Lehrer zu Schüler»: T2-12 / T4-01 → T4-05 → T5-03 / T10-01 → T3-05 · Lenkungslinie «von Schüler zu Lehrer»: T2-04 / T5-03 → T4-05 → T8-6 Tafelbild | Die Reihenfolge der Methoden *ist* die Lenkungslinie. Wer die Linie bewusst wählt, wählt auch die Folge der Sozialformen. |
+| **Aktivierende Aufgabenstellung** (Lekt. 7, Abschn. 2 und 3) | Die Aufgabenstellung legt fest, was die Lernenden konkret tun. Sie schliesst schon Ziel-, Inhalts- und Methodenentscheidungen ein | T6-01 Standbildbauen · T5-06 Partnerpuzzle · T10-01 Tandemarbeit mit Material · T3-02 Conceptmapping | Diese Methoden geben der Aufgabe eine eindeutige Handlung («ausprobieren», «erklären», «ordnen»). Das Beispiel in Q4 (Kombinatorik, Tandems mit Materialkiste) arbeitet genau so. |
+| **Methodische Linienführungen** (Lekt. 7, Abschn. 3.4) | Die Stunde hat mehrere verwobene Linien, u. a. konkret–abstrakt, Lenkungslinie (hohe Lehrerdominanz → hohe Schüleraktivität oder umgekehrt), Vertrautheitslinie | Lenkungslinie «von Lehrer zu Schüler»: T2-12 / T4-01 → T4-05 → T5-03 / T10-01 → T3-05 · Lenkungslinie «von Schüler zu Lehrer»: T2-04 / T5-03 → T4-05 → T8-6 Tafelarbeit (Tafelbild) | Die Reihenfolge der Methoden *ist* die Lenkungslinie. Wer die Linie bewusst wählt, wählt auch die Folge der Sozialformen. |
 | **Sichtstruktur und Tiefenstruktur** (Lekt. 7, Abschn. 1.2, 4. Merkmal einer Grunddimension; Leitfaden Schritt 4) | Hinter dem sichtbaren Ablauf liegt eine Tiefenstruktur (Aktivierung, Sinnstiftung), die erst fachkundige Fragen sichtbar machen | T5-03 Think-Pair-Share · T8-9 Tuschelrunde · T3-02 Conceptmapping · T6-01 Standbildbauen | Hier arbeiten alle Lernenden kognitiv mit, nicht nur die, die sich melden. Das gehört zur Tiefenstruktur. |
 | **Offenheit** (Gütekriterium, S. 127–128) | Die Lernenden werden als aktive Mit- oder Gegenspieler erfasst. Planungsalternativen werden durchdacht | T2-03 Meinungslinie · T2-04 Brainstorming · T2-07 Themenbörse · T4-07 Schülerdiskussion · T11-05 Planarbeit · Teil 1.3, Schritt 7: Ausweichlösung | Diese Methoden holen Vorerfahrungen und Interessen herein. Die Ausweichlösung zeigt, dass Alternativen bedacht wurden. |
-| **Bedingungsanalyse, Sparsamkeitsregel** (Lekt. 6, Abschn. 1.1 und 3) | Nur klären, was für die Planung nötig ist. Dazu gehören auch die Lernkompetenzen und die Methodenkompetenz der Klasse | Alltagsstunden: Methoden mit geringem Aufwand und bekannter Form (T2-12, T4-05, T5-03, T10-01, T7-03) · Methodenkompetenz klären: Kompetenzstufen (siehe 4.2, Merkmal 4) | Wer die Klasse kennt, wählt Methoden, die sie schon beherrscht, und plant für neue Methoden Einführungszeit ein. |
+| **Bedingungsanalyse, Sparsamkeitsregel** (Lekt. 6, Abschn. 1.1 und 3) | Nur klären, was für die Planung nötig ist. Dazu gehören auch die Lernkompetenzen und die Methodenkompetenz der Klasse | Alltagsstunden: Methoden mit geringem Aufwand und bekannter Form (T2-12, T4-05, T5-03, T10-01, T7-03) · Methodenkompetenz klären: Kompetenzstufen (siehe 4.1, Kriterium 5) | Wer die Klasse kennt, wählt Methoden, die sie schon beherrscht, und plant für neue Methoden Einführungszeit ein. |
 | **Verlaufsplanung** (Lekt. 5, Abschn. 1–3) | Zeit auf Einstieg, Erarbeitung, Sicherung verteilen. Kurz- oder Langentwurf | Zeitwerte aus M2 (Teil 1) · Teil 1.3, Zeitklassen · Teil 5 (Beispielplanungen) | Die Zeitwerte erlauben, Minuten realistisch zu planen. Das ist Teil des Gütekriteriums «Stimmigkeit» (Ist der methodische Gang plausibel?). |
-| **Auswertung** (Lekt. 5, Station 5; Lekt. 8) | Praktikertheorie («Wenn ich x tue, dann müsste y folgen»), höchstens drei Auswertungsschwerpunkte, Beobachtungsbögen | T7-01 Schülerfeedback · T7-02 Sprechsteinrunde · T7-05 Karteikartenabfrage · T1-09 Reflexionsspirale | Die Methode wird zur Hypothese: Du formulierst vorab, was sie bewirken soll, und prüfst es nachher. |
+| **Auswertung** (Lekt. 5, Station 5; Lekt. 8) | Praktikertheorie («Wenn ich x tue, dann müsste y folgen»), höchstens drei Auswertungsschwerpunkte, Beobachtungsbögen | T7-01 Schülerfeedback · T7-02 Sprechsteinrunde · T7-05 Karteikartenabfrage | Die Methode wird zur Hypothese: Du formulierst vorab, was sie bewirken soll, und prüfst es nachher. |
 
 ### 3.2 Beobachtungsbögen aus Q4 und die Methoden dazu
 
@@ -188,8 +188,8 @@ Q4, Lektion 8 (Abschn. 3, S. 227–236), enthält drei Beobachtungsbögen. Jeder
 
 | Bogen (Seiten) | Wofür | Methoden, bei denen er sich besonders eignet *(eigene Einordnung)* |
 |---|---|---|
-| **1: Führen** (S. 230–231) | Klassenführung, Rollen, Regeln | Plenum und Direkte Instruktion: T4-01, T4-05, T8-4, T8-5, T11-03 |
-| **2: Fördern** (S. 232–233) | Umgang mit Heterogenität | T5-08 Lerntempoduett, T10-01 Tandemarbeit, T5-01 Arbeitsblätter, T11-05 Planarbeit |
+| **1: Führen** (S. 230–231) | Zehnerkatalog-Merkmale 1 bis 5 (u. a. Strukturierung, Lernzeit, inhaltliche Klarheit) und Methodentiefe | Plenum und Direkte Instruktion: T4-01, T4-05, T8-4, T8-5, T11-03 |
+| **2: Fördern** (S. 232–233) | u. a. Klima, Kommunizieren, Fördern, Üben (Heterogenität ist nur ein Teil) | T5-08 Lerntempoduett, T10-01 Tandemarbeit, T5-01 Arbeitsblätter, T11-05 Planarbeit |
 | **3: Selbstständiges Arbeiten in offenen Unterrichtsformen** (S. 234–235) | Selbststeuerung, Lernprozess | T6-05 Stationenlernen, T10-04 Lerntheke, T11-05 Planarbeit, T11-10 Projektarbeit |
 
 Praktisch: Wer eine neue Methode das erste Mal einsetzt, bittet die Beobachterin oder den Beobachter, den passenden Bogen zu nutzen. Das passt zur Q4-Empfehlung, die Auswertungsschwerpunkte vorher zu wählen (höchstens drei; Leitfaden Schritt 5 und 10).
@@ -197,7 +197,7 @@ Praktisch: Wer eine neue Methode das erste Mal einsetzt, bittet die Beobachterin
 ### 3.3 Zwei Hinweise zu Q4
 
 - **Die Checkliste in Q4 hat fünf Punkte, nicht vier.** Meyer nennt in Q4 (Lekt. 7, Abschn. 3.3) *Didaktische Funktionen, Stimmigkeit, Motivation, Kompetenz, Zeit*. In Q3 (S. 146) und in M2 stehen die letzten vier. Für den Entwurf nach Q4 nimmst du die erste Frage dazu: Was ist Haupt-, was Nebenfunktion der Methode? Die Karten geben dafür «Wofür geeignet».
-- **Stufenmodell der Methodenkompetenz:** Q1 (S. 114–115) zählt die Stufen von 0 bis 3, Q4 (Lekt. 6, Abschn. 3) von 1 bis 4. Gemeint ist dieselbe Abfolge: nachmachen, nach Vorgabe handeln, nach Einsicht handeln, selbstständig steuern. Q1 nennt Stufe 2 «Reflektieren und Handeln nach Einsicht»; Q4 nennt Stufe 3 «kapiert, wie eine Methode funktioniert». Achte beim Zitieren darauf, welche Zählung du verwendest.
+- **Stufenmodell der Methodenkompetenz:** Q1 (S. 114–115) zählt die Stufen von 0 bis 3, Q4 (Lekt. 6, Abschn. 3.4) von 0 bis 4 (Stufe 0: noch keine Kompetenz nachweisbar). Die Q4-Stufen 1 bis 4 entsprechen den Q1-Stufen 0 bis 3, gemeint ist dieselbe Abfolge: nachmachen, nach Vorgabe handeln, nach Einsicht handeln, selbstständig steuern. Q1 nennt Stufe 2 «Reflektieren und Handeln nach Einsicht»; Q4 nennt Stufe 3 «kapiert, wie eine Methode funktioniert». Achte beim Zitieren darauf, welche Zählung du verwendest.
 
 ---
 
@@ -244,7 +244,7 @@ Q4 beurteilt nicht die Stunde, sondern den **Entwurf**. Vier Hauptkriterien betr
 
 - **Vor der Stunde:** Gehe Kriterium 1, 5 und 7 durch (Stimmigkeit, Passung, Tiefe). Die Methoden-Checkliste in Teil 6 fasst sie zusammen.
 - **In der Stunde:** Achte auf 2, 3, 4 und 6. Sie zeigen sich sofort: Arbeiten alle? Wissen alle, was zu tun ist?
-- **Nach der Stunde:** Wähle höchstens ein bis zwei Kriterien als Auswertungsschwerpunkt (Q4, Lekt. 8; Leitfaden Schritt 10), z. B. mit dem passenden Beobachtungsbogen (3.2).
+- **Nach der Stunde:** Wähle höchstens drei Kriterien als Auswertungsschwerpunkt (Q4, Lekt. 8; Leitfaden Schritt 10), z. B. mit dem passenden Beobachtungsbogen (3.2).
 
 ---
 
@@ -267,15 +267,15 @@ Jede Planung folgt dem Grundrhythmus Einstieg – Erarbeitung – Ergebnissicher
 
 | Zeit | Phase | Methode (Karte) | Sozialform | Was geschieht | Begründung |
 |---|---|---|---|---|---|
-| 0–3 | Einstieg | T2-12 Informierender Einstieg | PL | Lernziel, Ablauf und Ergebnis der Stunde nennen | Transparenz: Die Lernenden wissen, wohin es geht (Leitfaden Schritt 6). |
+| 0–3 | Einstieg | T2-12 Informierender Unterrichtseinstieg | PL | Lernziel, Ablauf und Ergebnis der Stunde nennen | Transparenz: Die Lernenden wissen, wohin es geht (Leitfaden Schritt 6). |
 | 3–13 | Einstieg | T2-03 Meinungslinie (≈ 10 Min.) | PL (6–8 vorn) | Aussage: «Als Lernende soll ich jede Aufgabe sofort übernehmen, die man mir gibt.» Linie von «stimme zu» bis «stimme nicht zu» | Das Vorverständnis wird sichtbar. Die Frage knüpft an die Erfahrung im Lehrbetrieb an (Fall «Christiane soll die Aufsicht übernehmen»). |
 | 13–18 | Erarbeitung | T4-01 Lehrervortrag (5 Min., S. 293) | PL | Die drei Konfliktformen mit je einem Satz Definition und einem Beispiel | Neue Begriffe brauchen eine klare Struktur, bevor die Lernenden selbst arbeiten (Lenkungslinie: erst Lehrperson, dann Lernende). |
-| 18–33 | Erarbeitung | T5-03 Think-Pair-Share (≈ 15 Min.) | EA → TA → PL | Je ein Fall pro Tandem (Kind: Michael Bianchi, Sara Binelli · MmB: Thilo Faust, Selbstbestimmung vs. Fremdbestimmung). Alleine zuordnen, zu zweit klären, im Plenum vergleichen | Alle denken zuerst selbst, dann wird erklärt. Die Fälle sind in der Lernsituation vorhanden und lassen sich nach Fachrichtung zuteilen. |
+| 18–33 | Erarbeitung | T5-03 Think-Pair-Share (≈ 15 Min.) | EA → TA → PL | Je ein Fall pro Tandem aus Selbsttest und Quiz LS 1.01 (Kind: Michael Bianchi = Interrolle, Sara Binelli = Rollen-Selbstbild · MmB: Thilo Faust = Interrolle, Quizfrage «Selbstbestimmung zulassen und institutionellen Rahmen umsetzen» = Intrarolle). Alleine zuordnen, zu zweit klären, im Plenum vergleichen | Alle denken zuerst selbst, dann wird erklärt. Die Fälle stammen aus der Lernsituation und lassen sich nach Fachrichtung zuteilen. Für die Kinderbetreuung fehlt dort ein Intrarollenfall, den du selbst ergänzt. |
 | 33–41 | Ergebnissicherung | T8-6 Tafelarbeit (Tafelbild) mit T4-05 Gelenktes Gespräch (≈ 8 Min.) | PL | Tabelle «Form – Merkmal – Beispiel» gemeinsam ergänzen | Das Ergebnis wird verbindlich festgehalten (Q1, Merkmal 4, S. 95). |
 | 41–45 | Reflexion | T7-03 Ampelfeedback | PL | Rot, gelb, grün: «Ich kann die drei Formen unterscheiden.» Hinweis auf den Selbsttest LS 1.01 | Ein schneller Überblick, wer noch Übung braucht. Er fliesst in die nächste Stunde ein. |
 
 **Lenkungslinie:** Lehrperson führt (Einstieg, Vortrag) → Lernende arbeiten (Think-Pair-Share) → gemeinsame Sicherung.
-**Vorbereitung (≈):** Linie und Karten für die Meinungslinie, vier Fallkarten, vorbereitetes Tafelbild. Aufwand gering bis mittel.
+**Vorbereitung (≈):** Linie und Karten für die Meinungslinie, sechs bis acht Fallkarten (davon ein selbst ergänzter Intrarollenfall für Kind), vorbereitetes Tafelbild. Aufwand gering bis mittel.
 **Ausweichlösung:** Bleibt wenig Zeit, entfällt die Meinungslinie. Der Einstieg wird dann ein einzelner Fall im Plenum (T4-05).
 
 ### 5.2 Üben: Datenschutz anwenden (LS 1.03, 45 Minuten)
@@ -287,26 +287,26 @@ Jede Planung folgt dem Grundrhythmus Einstieg – Erarbeitung – Ergebnissicher
 |---|---|---|---|---|---|
 | 0–6 | Einstieg | T2-13 Übende Wiederholung mit T1-04 Lehrerfrage | PL | Fünf Kurzfragen: Wer ist Dritter? Wann darf Auskunft gegeben werden? | Aktiviert das Gelernte und zeigt der Lehrperson den Lernstand (kurz halten, S. 252). |
 | 6–10 | Übung | T1-02 Operatoren, Arbeitsauftrag | PL | «Beurteilen Sie», «Begründen Sie», dazu Zeitrahmen und Ergebnisform | Ein klarer Auftrag spart Rückfragen (Q1, Merkmal 1, S. 58). |
-| 10–32 | Übung | T10-01 Tandemarbeit mit T5-01 Arbeitsblatt (≈ 22 Min.) | TA | Je drei Fälle pro Tandem, nach Fachrichtung (Kind: Fotos fürs Portfolio, Hinweise auf Gewalt zu Hause · MmB: Schwiegersohn fragt nach, falscher Eintrag in der Akte). Beurteilen, begründen, notieren | Üben zu zweit: Wer erklärt, muss verstehen. Das Plenum taugt zum Üben kaum (Leitfaden Schritt 3). Die Fälle haben abgestufte Antwortmöglichkeiten. |
-| 32–41 | Ergebnissicherung | T4-05 Gelenktes Gespräch | PL | Ein Tandem pro Fall stellt die Lösung vor, die Klasse ergänzt. Fehler werden geklärt | Rückmeldung zu den Lösungen. Die Lernenden hören die Begründungen der anderen. |
-| 41–45 | Reflexion | T7-02 Sprechsteinrunde (≈ 4 Min.) | PL | Jede Person: «Das nehme ich mit» in einem Satz | Jede Person kommt zu Wort. Ein Satz pro Person hält es kurz. |
+| 10–32 | Übung | T10-01 Tandemarbeit mit T5-01 Arbeitsblatt (≈ 22 Min., Ganztag bis 30 oder 45 Min., S. 409) | TA | Je zwei bis drei Fälle pro Tandem, nach Fachrichtung (Kind: Fotos fürs Portfolio, Hinweise auf Gewalt zu Hause · MmB: Schwiegersohn fragt nach, falscher Eintrag in der Akte). Beurteilen, begründen, notieren | Üben zu zweit: Wer erklärt, muss verstehen. Das Plenum taugt zum Üben kaum (Leitfaden Schritt 3). Die Fälle haben abgestufte Antwortmöglichkeiten. |
+| 32–40 | Ergebnissicherung | T4-05 Gelenktes Gespräch | PL | Ein Tandem pro Fall stellt die Lösung vor, die Klasse ergänzt. Fehler werden geklärt | Rückmeldung zu den Lösungen. Die Lernenden hören die Begründungen der anderen. |
+| 40–45 | Reflexion | T7-02 Sprechsteinrunde (≈ 5 Min.) | PL | Im Stuhl- oder Stehkreis: «Das nehme ich mit» in einem Satz | Jede Person kommt zu Wort. Ein Satz pro Person hält es kurz (die Karte verlangt einen Kreis, S. 256). |
 
 **Differenzierung:** Tandems, die früh fertig sind, erhalten einen Zusatzfall. Tandems, die Hilfe brauchen, holen sich eine Hilfekarte mit den drei Bedingungen für die Bekanntgabe (gesetzliche Grundlage, überwiegendes Interesse, Einwilligung).
-**Vorbereitung (≈):** Arbeitsblatt mit sechs bis acht Fällen, Hilfekarte. Aufwand mittel (einmalig), später wieder verwendbar.
+**Vorbereitung (≈):** Arbeitsblatt mit den vier Fällen aus LS 1.03 (je zwei pro Fachrichtung), ergänzt um zwei bis vier Fälle aus Selbsttest und Quiz oder eigene Fälle, dazu Hilfekarte. Aufwand mittel (einmalig), später wieder verwendbar.
 **Ausweichlösung:** Reicht die Zeit nicht, bleibt die Sicherung bei zwei Fällen. Die übrigen gehen als Hausaufgabe an den Selbsttest.
 
 ### 5.3 Projektphase: Partizipation im Betrieb (LS 1.04, Doppellektion 90 Minuten)
 
 **Lernziel:** Die Lernenden entwickeln in Gruppen einen Vorschlag, wie in ihrem Betrieb Mitbestimmung ermöglicht werden kann (Stufen nach Kühn, Voraussetzungen für Partizipation, LS 1.04, Abschnitte 2.1 und 9.2).
-**Situation:** Dies ist die mittlere Doppellektion eines mehrwöchigen Projekts. Die Gruppen (je vier Personen, nach Fachrichtung gebildet) haben das Thema gewählt und eine erste Skizze. Die Rollen (Moderation, Zeit, Protokoll, Material) sind schon verteilt.
+**Situation:** Dies ist die letzte Doppellektion der Arbeitsphase eines mehrwöchigen Projekts (die Präsentationen folgen später). Die Gruppen (je vier Personen, nach Fachrichtung gebildet) haben das Thema gewählt und eine erste Skizze. Die Rollen aus T9-07 (Gruppensprecher*in, Zeitwächter*in, Protokollant*in, Präsentierende; S. 399) sind schon verteilt.
 
 | Zeit | Phase | Methode (Karte) | Sozialform | Was geschieht | Begründung |
 |---|---|---|---|---|---|
-| 0–7 | Einstieg | T8-5 Ritual (Stundenbeginn) mit T2-12 Informierender Einstieg | PL | Stand des Projekts, Ziel dieser Doppellektion, Zeitplan auf der Tafel | Die Gruppen starten ohne Reibungsverluste (Q1, Merkmal 2, S. 74). |
+| 0–7 | Einstieg | T8-5 Ritual (Stundenbeginn) mit T2-12 Informierender Unterrichtseinstieg | PL | Stand des Projekts, Ziel dieser Doppellektion, Zeitplan auf der Tafel | Die Gruppen starten ohne Reibungsverluste (Q1, Merkmal 2, S. 74). |
 | 7–12 | Erarbeitung | T9-05 Arbeitsauftrag | PL | Auftrag schriftlich und mündlich: Vorschlag mit Stufe nach Kühn, Begründung, erster Schritt. Poster als Ergebnisform | Ein klarer Auftrag ist die Grundlage der Gruppenarbeit (Leitfaden Schritt 7). |
 | 12–52 | Erarbeitung | T11-10 Projektarbeit mit T9-07 Spielregeln und Rollen (≈ 40 Min.) | GA | Die Gruppen arbeiten am Poster. Die Lehrperson beobachtet und hilft im Vorbeigehen | Hohe Selbstständigkeit. Die Rollen halten den Prozess zusammen. Die Lehrperson beobachtet mit Bogen 3 aus Q4 (S. 234–235). |
 | 52–72 | Ergebnissicherung | T3-05 Galeriegang (15–25 Min., S. 279) mit Kritischen Freunden (T3-15) | PL | Die Poster hängen. Die Klasse geht von Poster zu Poster. Die Verfasser kommentieren. Rückmeldung in drei Schritten: Was fällt positiv auf? Was ist noch unklar? Was lässt sich verbessern? | Die Ergebnisse werden sichtbar, gewürdigt und kritisiert. Das schärft den Blick fürs eigene Poster. |
-| 72–90 | Reflexion | T7-10 Werkzeugfeedback (≈ 15–20 Min.) | GA → PL | Jedes Team wählt ein Werkzeug, das zur eigenen Teamarbeit passt, und begründet die Wahl | Feste Teams reflektieren ihre Zusammenarbeit (T7-10 setzt feste Teams voraus). |
+| 72–90 | Reflexion | T7-10 Werkzeugfeedback (≈ 15–20 Min.) | GA → PL | Jedes Team wählt ein Werkzeug, das zur eigenen Teamarbeit passt, und begründet die Wahl | Feste Teams reflektieren ihre Zusammenarbeit. Die Karte sieht T7-10 am Ende einer Einheit vor, hier am Ende der Arbeitsphase *(eigene Anpassung)*. |
 
 **Lenkungslinie:** Lehrperson führt kurz an → Gruppen arbeiten selbstständig (lange Phase) → gemeinsame Sicherung.
 **Vorbereitung (≈):** Poster, Stifte, Klebepunkte, Werkzeuge für das Feedback (z. B. Kneifzange, Holzhammer, Säge, Schmirgelpapier; S. 371), vorbereitete Beobachtungshilfe. Aufwand mittel bis hoch.
@@ -323,9 +323,9 @@ Jede Planung folgt dem Grundrhythmus Einstieg – Erarbeitung – Ergebnissicher
 | 4 Zeit | 45 Min. | 45 Min. | 90 Min. |
 | 5 Sozialform | PL → EA/TA → PL | PL → TA → PL | PL → GA → PL |
 | 6 Selbstständigkeit | gering bis mittel | mittel | hoch |
-| 7 Balance der Säulen | vor allem Direkte Instruktion, dazu Kooperatives | Individualisierend/Kooperativ (Tandem) | Kooperativ, Projekt |
+| 7 Balance der Säulen | vor allem Direkte Instruktion, dazu Kooperatives | Tandemarbeit (Säule nicht eindeutig, eigene Einordnung: Mischform) | Kooperativ, Projekt |
 
-Über die drei Stunden hinweg kommen alle drei Säulen vor. Das entspricht dem «Mischwald statt Monokultur» (Q3, S. 441).
+Über die drei Stunden hinweg kommen alle drei Säulen vor. Das passt zu Meyers These «Mischwald ist besser als Monokultur» (Q3, S. 441), die er auf das Unterrichtsangebot insgesamt bezieht.
 
 ---
 
@@ -340,7 +340,41 @@ Sieben Fragen vor jedem Methodeneinsatz. Sie fassen Teil 1 (Entscheidung) und Te
 | 3 | **Motivation:** Stehen die Lernenden der Methode positiv oder wenigstens offen gegenüber? | Q3, S. 146; Q4, Checkliste Handlungsmusterwahl |
 | 4 | **Zeit:** Reicht die Zeit für Anleitung, Durchführung, Wechsel und Sicherung? | Q3, S. 146; Zeitwerte in M2 |
 | 5 | **Aktivierung und Rollen:** Arbeiten alle mit, und ist klar, wer was tut? Sind Auftrag, Material und Spielregeln bereit? | Q1, Merkmal 1 und 2 (S. 58, 74); T9-05, T9-07 |
-| 6 | **Balance:** Welche Grundform bediene ich, und welche kam zuletzt zu kurz? | Q1, S. 117; Q3, S. 417–421, 440–441 |
+| 6 | **Balance:** Welche Grundform bediene ich, und welche kam zuletzt zu kurz? | Q1, S. 117; Q3, S. 417–421, 440–441 (Anwendung auf die einzelne Stunde: eigene Einordnung) |
 | 7 | **Sicherung und Rückmeldung:** Wie halte ich das Ergebnis fest, und woran sehe ich, ob es gewirkt hat? Habe ich eine Ausweichlösung? | Q1, S. 94–95; Q4, Auswertung (Praktikertheorie); Teil 1.3, Schritt 7 |
 
+*Beim Entwurf nach Q4 kommt als erste Frage hinzu: Welche Haupt- und Nebenfunktion hat die Methode (Checkliste Handlungsmusterwahl, Lekt. 7, Abschn. 3.3)?*
+
 **Kurzform für die Hosentasche:** *Passt es? Kennen sie es? Wollen sie es? Reicht die Zeit? Arbeiten alle? Ist die Mischung ausgewogen? Sehe ich, ob es gewirkt hat?*
+
+---
+
+## 7. Qualitätscheck
+
+**Vorgehen.** Drei Teilprüfungen, jeweils nur lesend: ein mechanischer Check (Haiku: Karten-IDs, Namen, Anker, Zeitsummen) und zwei Belegprüfungen (Sonnet: Teil 0 bis 2 gegen M2, Karten, Leitfaden und Q3; Teil 3 bis 6 gegen N1, N4, Karten und Lernsituationen). Die Befunde habe ich am Material nachgeprüft, soweit sie die Karten betrafen, und eingearbeitet.
+
+**Ergebnis.**
+- **Bestätigt:** Alle Karten-IDs stehen in M2. Die Inhaltsverzeichnis-Anker funktionieren. Die Zeitspalten der drei Beispielplanungen gehen auf (45, 45 und 90 Minuten). Die Meyer-Belege (Q3 S. 33–35, 92–94, 146, 241, 375, 417–421, 440–441) und die Q1- und Q4-Seitenangaben stimmen. Die Beobachtungsbögen (S. 230–235) und die Q4-Gütekriterien (S. 127–128) sind richtig wiedergegeben.
+- **Korrigiert (sachlich falsch):**
+  - Die Sprechmühle stand in der falschen Zeitklasse.
+  - Die Gruppenrallye war als «geringer Aufwand» geführt (M2: hoch).
+  - Die Reflexionsspirale (T1-09) diente laut Karte der Analyse von Unterrichtsstörungen, nicht der Praktikertheorie oder der eigenen Entwicklung. Ich habe sie an allen vier Stellen entfernt oder ersetzt.
+  - Die Beispielfälle in 5.1 waren falsch zugeordnet: Thilo Faust ist ein Interrollenkonflikt. Ein Intrarollenfall stammt aus dem Quiz, für Kind fehlt er und ist selbst zu ergänzen.
+  - In 4.4 stand «höchstens ein bis zwei» Auswertungsschwerpunkte, die Quellen sagen «höchstens drei».
+- **Korrigiert (ungenau):**
+  - Zeitklassen mit weiter Spanne sind nun erklärt.
+  - Die Tuschelrunde ist nach ihrer Karte beschrieben.
+  - Für T1-07 bis T1-10 sind die Kartennamen richtig und sie sind keine Kurzkarten.
+  - Die Stufenzählung in Q4 (0 bis 4) ist ergänzt.
+  - Die Fallzahlen in 5.2 stimmen mit der Lernsituation überein.
+  - Das Werkzeugfeedback in 5.3 ist als Anpassung gekennzeichnet.
+  - Die Rollen stammen aus T9-07.
+  - Verweise auf S. 146 nennen jetzt Q3 und nicht den Leitfaden.
+- **Gekennzeichnet (eigene Einordnung statt Meyer):** «Abwechslung ist kein Auswahlgrund», «neue Methode kostet mehr Zeit», die Anwendung der Balance der Grundformen auf einzelne Stunden (Meyer meint das Angebot der Schule), die Säulenzuordnung der Tandemarbeit. «Mischwald» ist als Meyers These «Mischwald ist besser als Monokultur» zitiert, nicht als Überschrift.
+- **Ergänzt:** Die fünfte Frage der Q4-Checkliste (Didaktische Funktionen) steht in Teil 6.
+
+**Nicht geprüft oder offen:**
+- Q2 (*Unterrichtsmethoden I*) ist für Teil 4 nicht ausgewertet.
+- Die Fälle in 5.1 bis 5.3 stützen sich auf die Lernsituations-Dateien LS 1.01, 1.03 und 1.04. Ich habe sie nicht gegen die Originalzusammenfassungen geprüft.
+- Die Beispielplanungen gehen von 45-Minuten-Lektionen und einer Klasse aus, die Tandem- und Gruppenarbeit mit Rollen kennt. Passe das an deine Klasse an.
+- Die Zuordnungen in Teil 1.5 und Teil 2 sind eigene Einordnungen und nicht von Meyer. Sie sind so gekennzeichnet.
