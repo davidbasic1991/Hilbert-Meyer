@@ -1,8 +1,58 @@
 # Methodenkarten T2: Einstiegsmethoden
 
-**Zusatzmodul Methodenhandbuch, Ausarbeitung Gruppe T2** · Quelle: Meyer/Junghans, *Unterrichtsmethoden II – Praxisband*, Kapitel 8.2 «Einstieg», S. 243–262 (gedruckte Seitenzahlen)
+**Zusatzmodul Methodenhandbuch, Ausarbeitung Gruppe T2** · Quelle: Meyer/Junghans, *Unterrichtsmethoden II – Praxisband*, Kapitel 8.1 «Theorieschub: Prozessstruktur des Unterrichts» (S. 234–243) und Kapitel 8.2 «Einstieg» (S. 243–262), gedruckte Seitenzahlen.
 
 Felder, zu denen das Buch nichts sagt, wurden weggelassen. Wo eine Angabe nur indirekt aus dem Text hervorgeht, steht «sinngemäss». Seitenangaben in Klammern, z. B. «(S. 255)», sind gedruckte Buchseiten.
+
+## Rahmen aus 8.1: Prozessstruktur des Unterrichts (S. 234–243)
+
+Lektion 8 behandelt als erste und wichtigste Dimension der Mesomethodik die Prozess- bzw. Zeitstruktur des Unterrichts: Unterricht soll einen gegliederten, einsichtigen und auch für die Schülerinnen und Schüler nachvollziehbaren Verlauf haben (S. 234). Abschnitt 8.1 führt dafür die zentralen Planungsbegriffe Prozessstruktur, methodischer Gang, methodische Linienführung, methodischer Grundrhythmus und Phasenschema ein (S. 235).
+
+**Methodenkreuz und Variationen (8.1.1, S. 235–237):**
+
+Für die schriftliche Verlaufsplanung (fünfter Schritt des Planungsrasters aus Lektion 5.8, S. 133) werden zwei Achsen zu einem «Methodenkreuz» kombiniert (S. 235):
+
+- **Zeitachse (senkrecht):** hält die zeitliche Abfolge der einzelnen Unterrichtsschritte fest (S. 235).
+- **Handlungs- oder Interaktionsachse (waagerecht):** notiert, was Lehrperson und Schülerinnen und Schüler tun und lassen sollen (S. 235).
+
+Bei der Planung werden beide «Bretter» gedanklich so lange hin- und hergeschoben, bis eine plausible Kombination von Unterrichtsschritten und Handlungsmustern entsteht. Dabei gibt es typische, aber keine zwingenden Verbindungen: So stehen Lehrervortrag, Wiederholung und Hausaufgabenkontrolle üblicherweise am Anfang, doch kann ein Lehrervortrag auch mittendrin, am Schluss oder in einer Kleingruppe sinnvoll sein; umgekehrt können Streitgespräch oder Rollenspiel sowohl am Anfang (Problembewusstsein wecken) als auch am Schluss (anspruchsvolle Ergebnissicherung) eingesetzt werden (S. 235–236). Weil in Verlaufsrastern die Grunddimensionen des didaktischen Sechsecks (Lektion 3) zusammenlaufen – kompetenzbezogene Ziele bzw. die «nächste Zone der Entwicklung», Thema, Unterrichtsschritte, Handlungsmuster, Sozialformen und Raumbedingungen –, besitzt das Methodenkreuz organisierende Kraft für die Gesamtplanung (S. 236). Berufsanfängerinnen und -anfänger haben dabei oft noch Mühe, während sich bei routinierten Lehrpersonen «Dellen» einschleifen können, an denen auch fehlerhafte Achsenkombinationen reflexionslos einrasten («Das hab ich schon immer so gemacht», S. 236).
+
+*Variationen (S. 236–237):* Das Methodenkreuz bildet idealtypisch den inhaltlichen Neuanfang zu Stundenbeginn ab. In der Praxis beginnt eine Stunde jedoch oft nicht mit einem Einstieg in ein neues Thema, sondern mit der Ergebnissicherung vom Vortag oder mitten in der Erarbeitungsphase, indem zu Beginn kurz der Arbeitsstand aus der letzten Stunde in Erinnerung gerufen wird (S. 236–237).
+
+**Methodischer Gang und methodische Linienführungen (8.1.2, S. 237–240):**
+
+Im Anschluss an Lothar Klingberg (1989, S. 258; in der Fachliteratur auch «Artikulation» nach Herbart, Fussnote 1, S. 237) beschreibt der **methodische Gang** die Prozessstruktur des Unterrichts, die sich aus der Wechselwirkung zwischen dem methodischen Handeln der Lehrperson und dem der Schülerinnen und Schüler ergibt (S. 237). Er hat zwei Seiten (S. 237):
+
+- **Sichtstruktur:** die in Sekunden und Minuten messbaren Arbeitsschritte und Zeitintervalle.
+- **Tiefenstruktur:** die innere Folgerichtigkeit der Schritte – ob der nächste Schritt plausibel aus dem vorigen hervorgeht (der «rote Faden», S. 81).
+
+Die Suche nach einer für alle Fächer und Aufgaben gültigen «natürlichen Methode» (Comenius, Pestalozzi, Herbart) wurde seit Mitte des 20. Jahrhunderts eingestellt (S. 237). Stattdessen finden sich in jeder Stunde mehrere aufsteigende, absteigende, ineinander verwobene oder wellenförmige **methodische Linienführungen** in zehn Grundformen (S. 237–239):
+
+- **Vier Inhaltslinien:** konkret – abstrakt; einfach – komplex (wobei das logisch Einfache nicht zwingend das lernpsychologisch Einfache ist); analytisch (das Ganze zergliedernd) – synthetisch (Teile zu einem Ganzen zusammensetzend); eindeutig – mehrdeutig.
+- **Drei Prozesslinien:** lehrergesteuert – schülergesteuert – gemeinsam; deduktiv (von grundsätzlicher Klärung zu Beispielen) – induktiv (von Einzelheiten zu allgemeinen Strukturen); theoretisch – praktisch (entspricht Bruners enaktiver, ikonischer und symbolischer Repräsentation, Fussnote 2, S. 239).
+- **Drei Gefühlslinien:** fremd – vertraut; intuitiv – reflexiv; provokativ – aufklärend.
+
+Welche Linienführungen gewählt werden, lässt sich nur auf Basis einer genauen Sachstrukturanalyse, der Lernausgangslage und der Bestimmung der nächsten Zone der Entwicklung entscheiden (S. 239). Das **Beispiel «Schreibgeheimnisse»** (4. Klasse, Lektion 5.8.2, S. 239–240) zeigt mindestens drei verwobene Linien: *intuitiv – reflexiv* (von intuitiver Deutung sprachlicher Mittel hin zu bewusstem Erkennen und Nutzen), *abstrakt – konkret – abstrakt* (Wellenbewegung: abstrakte Leitfrage zu Rosies Neugier und schlechtem Gewissen → konkrete Arbeit am Textauszug «Der Brief, den Rosie fand» → wieder abstrakte Reflexion) sowie *lehrergesteuert – schülergesteuert – gemeinsam* (lehrerzentrierte Eingangsphase → schüleraktive Textarbeit und Erproben → gemeinsame Reflexion auf Basis der Schülererkenntnisse; weiteres Beispiel «Freiflug» in Abschnitt 9.5.3).
+
+**Methodischer Grundrhythmus (EEE), Phasenschemata, Schleifen und Offener Unterricht (8.1.3, S. 240–243):**
+
+Einzelne Unterrichtsschritte werden oft zu festen **Phasenschemata** verknüpft; das Buch führt sieben Beispiele aus Geschichte und Gegenwart auf (S. 240):
+
+1. Herbart (1806/1997, S. 77, «Mutter aller Phasenschemata»): Vertiefung – Besinnung.
+2. Stundenentwurf in Lektion 5.8: Einstieg – Hinführung – Erarbeitung – Präsentation und Reflexion.
+3. Rein (1878 / 1903, Bd. 1, S. 126): Zielangabe – Darbietung – Verknüpfung – Anwendung und Übung.
+4. Scheller (1981, Erfahrungsbezogener Unterricht): Aneignung von Erfahrungen – Verarbeitung von Erfahrungen – Veröffentlichung von Erfahrungen.
+5. Achour et al. (2020, S. 43–49, Politikunterricht): Einstieg – Information – Analyse – Sicherung und Anwendung – Beurteilung und Problematisierung – Metakognition.
+6. **AVIVA-Modell** (Städeli et al. 2021, kompetenzorientiertes Unterrichten und Prüfen): Ankommen – Vorwissen aktivieren – Informieren – Verarbeiten – Auswerten.
+7. Dewey und Kilpatrick (Projektarbeit, Lektion 11.2.4): purposing – planning – executing – judging.
+
+Alle diese Modelle lassen sich auf den Dreischritt **Einstieg – Erarbeitung – Ergebnissicherung (EEE)** zurückführen, den **methodischen Grundrhythmus** des Unterrichts (S. 241):
+
+1. **Einstieg:** Die Aufgabenstellung wird angenommen und eine gemeinsame Orientierungsgrundlage für den Sach-, Sinn- oder Problemzusammenhang hergestellt. Dies legt oft eine führende Rolle der Lehrperson nahe (nicht gleichzusetzen mit lehrerzentriertem Unterricht); bei hoher Methodenkompetenz, spannenden Entdeckungen oder eigenen Erfahrungen können auch Schülerinnen und Schüler die Führung übernehmen (S. 241–242).
+2. **Erarbeitung:** Die Schülerinnen und Schüler arbeiten sich vertiefend ein – ohne ein hohes Mass an Selbsttätigkeit nicht zu schaffen, weshalb sie hier die führende Rolle erhalten, abgestuft nach Motivation und Kompetenzen (S. 242).
+3. **Ergebnissicherung:** Gemeinsame, möglichst nüchterne Ergebnisanalyse sowie Üben, Vertiefen und Anwenden des neu Erworbenen unter gemeinsamer Unterrichtsführung von Lehrperson und Schülerinnen und Schülern (S. 242).
+
+Für die Dauer der drei Phasen gibt es keine gesetzmässigen Vorgaben: Ein Einstieg kann fünf Minuten gelingen, eine Erarbeitung eine Woche dauern und eine Ergebnissicherung eine Doppelstunde beanspruchen; im Schulalltag wird die Ergebnissicherung jedoch oft zusammengestrichen oder ganz weggelassen (S. 242). **Schleifen im Rhythmus (S. 242–243):** In ganzen Unterrichtseinheiten wiederholt sich das EEE-Schema verschachtelt in Einstiegs- und Erarbeitungsschritten. Verlieren die Lernenden dabei den Überblick, helfen Aufmerksamkeit auf die Scharnierstellen (Abschnitt 8.5) und eingeschobene Reflexionsrunden (S. 242–243). **Offener Unterricht (S. 243):** Auch bei Wochenplan- oder Freiarbeit mit flexibilisierten Aufgaben, Kooperationsformen, Inhalten und Zeiten bleibt die Prozesslogik von Einstieg, Erarbeitung und Ergebnissicherung weitgehend erhalten – nur die Rollen verändern sich zugunsten der Selbstregulation des Lernens (S. 243). Im Zwischenfazit betont das Buch, dass das eigentliche Problem nicht im optimalen Verlaufsschema liegt, sondern darin, Ruhe und Musse für einen von den Schülerinnen und Schülern mitbestimmten, ihren Lernrhythmen entgegenkommenden und auf die nächste Entwicklungszone gerichteten Arbeitsprozess zu sichern (S. 243).
 
 ## Einordnung: Was Kapitel 8.2 über Einstiege sagt
 
@@ -34,26 +84,26 @@ Die Beispiele für Einstiegsmethoden ordnet das Buch «in sieben Blöcken» nach
 
 | Nr. | Methode | Block | Seiten | Art der Karte |
 |---|---|---|---|---|
-| 1 | Schrotschuss-Einstieg | (8.2.1, Beispiel Sportstunde) | 243–246 | ausführlich |
-| 2 | Stundeneröffnungsritual | I | 249–250 | ausführlich |
-| 3 | Meinungslinie – analog und digital | IV | 254–255 | ausführlich |
-| 4 | Brainstorming mit Karteikarten | IV | 255–256 | ausführlich |
-| 5 | Methodisches Provozieren | V | 258 | ausführlich |
-| 6 | Neunerfeld | VI | 258–259 | ausführlich |
-| 7 | Themenbörse | VI | 260 | ausführlich |
-| 8 | «Welcome Diversity» | VII | 260–261 | ausführlich |
-| 9 | «Grosse Maschine» | VII | 261–262 | ausführlich |
-| 10 | Morgenkreis / Stuhlkreis | I | 250 | Kurzkarte |
-| 11 | Offener Unterrichtsbeginn | I | 250 | Kurzkarte |
-| 12 | Informierender Unterrichtseinstieg | I | 251 | Kurzkarte |
-| 13 | Übende Wiederholung | II | 252 | Kurzkarte |
-| 14 | Hausaufgabenkontrolle | II | 252 | Kurzkarte |
-| 15 | Advance Organizer | III | 253 | Kurzkarte |
-| 16 | Mündliches Abfragen mit oder ohne Tafelanschrieb | IV | 254 | Kurzkarte |
-| 17 | Sprechsteinrunde | IV | 256 | Kurzkarte |
-| 18 | Themenbezogene Selbstdarstellung | V | 256–257 | Kurzkarte |
-| 19 | Fantasiereise | V | 257 | Kurzkarte |
-| 20 | Stadtspaziergang | VII | 260, 262 | Kurzkarte |
+| T2-01 | Schrotschuss-Einstieg | (8.2.1, Beispiel Sportstunde) | 243–246 | ausführlich |
+| T2-02 | Stundeneröffnungsritual | I | 249–250 | ausführlich |
+| T2-03 | Meinungslinie – analog und digital | IV | 254–255 | ausführlich |
+| T2-04 | Brainstorming mit Karteikarten | IV | 255–256 | ausführlich |
+| T2-05 | Methodisches Provozieren | V | 258 | ausführlich |
+| T2-06 | Neunerfeld | VI | 258–259 | ausführlich |
+| T2-07 | Themenbörse | VI | 260 | ausführlich |
+| T2-08 | «Welcome Diversity» | VII | 260–261 | ausführlich |
+| T2-09 | «Grosse Maschine» | VII | 261–262 | ausführlich |
+| T2-10 | Morgenkreis / Stuhlkreis | I | 250 | Kurzkarte |
+| T2-11 | Offener Unterrichtsbeginn | I | 250 | Kurzkarte |
+| T2-12 | Informierender Unterrichtseinstieg | I | 251 | Kurzkarte |
+| T2-13 | Übende Wiederholung | II | 252 | Kurzkarte |
+| T2-14 | Hausaufgabenkontrolle | II | 252 | Kurzkarte |
+| T2-15 | Advance Organizer | III | 253 | Kurzkarte |
+| T2-16 | Mündliches Abfragen mit oder ohne Tafelanschrieb | IV | 254 | Kurzkarte |
+| T2-17 | Sprechsteinrunde | IV | 256 | Kurzkarte |
+| T2-18 | Themenbezogene Selbstdarstellung | V | 256–257 | Kurzkarte |
+| T2-19 | Fantasiereise | V | 257 | Kurzkarte |
+| T2-20 | Stadtspaziergang | VII | 260, 262 | Kurzkarte |
 
 «Ausführlich» heisst: Das Buch behandelt die Methode mit Ablaufschema-Kasten oder mit einem ausgeführten Beispiel. «Kurzkarte» heisst: Das Buch beschreibt die Methode nur im Fliesstext (rund eine drittel bis eine halbe Seite).
 
@@ -61,7 +111,7 @@ Die Beispiele für Einstiegsmethoden ordnet das Buch «in sieben Blöcken» nach
 
 ## Teil A: Ausführlich behandelte Methoden
 
-### Karte 1: Schrotschuss-Einstieg
+### Karte T2-01: Schrotschuss-Einstieg
 
 **Auch genannt:** Im Buch auch im Plural «Schrotschuss-Einstiege». Das Buch ordnet das Sportbeispiel zusätzlich dem «Stundeneröffnungsritual» zu (S. 249).
 
@@ -71,7 +121,7 @@ Die Beispiele für Einstiegsmethoden ordnet das Buch «in sieben Blöcken» nach
 
 **Einsatz:** Unterrichtsphase: Einstieg (das Buch nennt als Aufgabe des Einstiegs, das Thema zu erschliessen; der Schrotschuss-Einstieg tut dies vor allem emotional und unspezifisch, S. 243–245) · Sozialform: Klassenverband (sinngemäss, aus dem Beispiel S. 244: alle gemeinsam, danach ein Kreis um die Lehrperson).
 
-**Ablauf Schritt für Schritt** (aus dem Text abgeleitet, S. 244):
+**Ablauf Schritt für Schritt:** (aus dem Text abgeleitet, S. 244)
 1. Die Klasse wartet vor der Turnhalle und zieht sich danach in den Umkleideräumen um.
 2. Die Lehrperson holt Trillerpfeife und drei oder vier Bälle aus dem Lehrerraum und gibt sie den ersten Schülerinnen und Schülern, die in die Halle kommen.
 3. Die ganze Klasse rennt und tobt durch die Halle, wirft und fängt die Bälle oder rennt einfach herum. Einige klettern durch das Geräteabteil, um verschossene Bälle zu holen.
@@ -101,7 +151,7 @@ Die Beispiele für Einstiegsmethoden ordnet das Buch «in sieben Blöcken» nach
 
 ---
 
-### Karte 2: Stundeneröffnungsritual
+### Karte T2-02: Stundeneröffnungsritual
 
 **Auch genannt:** Im Buch auch «Stundeneröffnung». Historische Formen des Rituals: Morgengebet mit Kirchenlied, «Guten Morgen, liebe Kinder!», Kurzeröffnungen.
 
@@ -111,7 +161,9 @@ Die Beispiele für Einstiegsmethoden ordnet das Buch «in sieben Blöcken» nach
 
 **Einsatz:** Unterrichtsphase: Einstieg, also der Beginn der Stunde (sinngemäss; das Kapitel 8.2 behandelt den Einstieg, S. 249). Sozialform: Plenum (sinngemäss; die ganze Klasse ist beteiligt, etwa reihum sprechend und im Chor antwortend).
 
-**Ablauf Schritt für Schritt** (aus dem Text abgeleitet, aus den zwei Beispielen S. 244 und S. 249). Sportbeispiel (S. 244):
+**Ablauf Schritt für Schritt:** (aus dem Text abgeleitet, aus den zwei Beispielen S. 244 und S. 249)
+
+Sportbeispiel (S. 244):
 1. Die Klasse drängt sich schon in der Pause vor der Turnhalle.
 2. Die Lehrperson schliesst die Halle auf und ermahnt einzelne Kinder, ohne Wirkung.
 3. Die Klasse stürmt in die Umkleideräume und danach in die Halle. Die Lehrperson bringt Trillerpfeife und Bälle.
@@ -155,13 +207,13 @@ Zweites Beispiel: Eine Klasse vereinbart, wer in welcher Sprache «Guten Morgen�
 
 ---
 
-### Karte 3: Meinungslinie – analog und digital
+### Karte T2-03: Meinungslinie – analog und digital
 
-**Auch genannt:** Meinungsdreieck oder Meinungsviereck (S. 254). Die digitale Form ersetzt die Aufstellung durch ein Umfragetool (S. 255).
+**Auch genannt:** Für Themen mit drei oder vier Positionen gibt es die Varianten «Meinungsdreieck» oder «Meinungsviereck» (S. 254). Bei der digitalen Variante wird die Aufstellung durch ein Umfragetool auf einer Skala von 1 bis 10 ersetzt (S. 255).
 
 **Kurz erklärt:** Bei der Meinungslinie werden die Standpunkte zu einer Frage körperlich sichtbar. Die ausgewählten Personen stellen sich auf einer Linie auf, die auf dem Boden gedacht oder mit Kreppband markiert ist, und zwar an der Stelle, die ihrer eigenen Einstellung entspricht. Sie kommt nur bei Themen mit zwei klaren Polen infrage; lässt sich ein Thema in drei oder vier Positionen gliedern, eignet sich ein Meinungsdreieck oder -viereck (S. 254).
 
-**Wofür geeignet:** Die Methode macht die Standpunkte der Lerngruppe sichtbar und erzeugt ein Meinungsbild der ganzen Lerngruppe (S. 255).
+**Wofür geeignet:** Die Methode gehört zu Block IV «Klärung des Vorverständnisses» (S. 254). Sie macht zunächst die Standpunkte von sechs bis acht ausgewählten Personen körperlich sichtbar, sodass durch ihre Begründungen sofort ein Meinungsbild der ganzen Lerngruppe entsteht (S. 254–255).
 
 **Einsatz:** Unterrichtsphase: Einstieg (sinngemäss: der Ablaufschema-Kasten steht im Abschnitt «Einstieg», S. 255; die Methode gehört zum Block IV «Klärung des Vorverständnisses», S. 254) · Sozialform: sinngemäss Plenum. Einige Personen stehen vor der ganzen Lerngruppe, die das Meinungsbild verfolgt (S. 255).
 
@@ -170,17 +222,17 @@ Zweites Beispiel: Eine Klasse vereinbart, wer in welcher Sprache «Guten Morgen�
 2. Sechs bis acht Teilnehmende werden nach vorn gebeten (S. 255).
 3. Die Moderation nennt möglichst präzise die Fragestellung, zu der die Meinungslinie entstehen soll (S. 255).
 4. An beiden Enden der Linie werden vorbereitete Pappen oder Blätter (DIN A4 oder grösser) auf den Boden gelegt. Darauf stehen die zwei Positionen in zwei oder drei Wörtern, zum Beispiel «pro/kontra» oder «eher dafür/vielleicht/eher dagegen» (S. 255).
-5. Auf ein Zeichen der Moderation stellen sich die Teilnehmenden an der Stelle der Linie auf, die ihrer subjektiven Einstellung entspricht (S. 255).
+5. Auf ein Zeichen der Moderationsleitung stellen sich die Teilnehmenden an der Stelle der Linie auf, die ihrer subjektiven Einstellung entspricht (S. 255).
 6. Zusatzaufgabe: Die Teilnehmenden nehmen eine Körperhaltung ein, die zu ihrer Position passt (S. 255).
 7. Die Moderation befragt alle Teilnehmenden nacheinander: «Warum stehst du an dieser Stelle?» Jede Person antwortet mit einem oder zwei Sätzen (S. 255).
 
 **Rollen:**
-- Lehrperson: Die Moderation formuliert die Fragestellung möglichst präzise, legt die Erinnerungsstützen aus, gibt das Zeichen zum Aufstellen und befragt alle nacheinander (S. 255). Im Buch wird die Rolle als «Moderatorin bzw. Moderator» bezeichnet; sinngemäss übernimmt sie die Lehrperson.
-- Schülerinnen und Schüler: Die ausgewählten Teilnehmenden stellen sich auf der Linie nach ihrer eigenen Einstellung auf, nehmen die passende Körperhaltung ein und begründen ihre Position in ein bis zwei Sätzen (S. 255).
+- Lehrperson (im Buch «Moderatorin bzw. Moderator» / «Moderationsleitung», sinngemäss die Lehrperson): teilt die Fragestellung möglichst präzise mit, gibt als Moderationsleitung das Zeichen zum Aufstellen und befragt alle Teilnehmenden nacheinander (S. 255). Das Aufkleben der Linie und das Auslegen der vorbereiteten Pappen oder Blätter stehen im Ablaufschema passiv (S. 255).
+- Schülerinnen und Schüler: Sechs bis acht ausgewählte Teilnehmende («Mitspieler*innen» bzw. «Spieler*innen») treten nach vorn, stellen sich auf der Linie gemäss ihrer subjektiven Einstellung auf, nehmen die passende Körperhaltung ein und begründen ihre Position in ein bis zwei Sätzen (S. 255). Die übrige Lerngruppe verfolgt die Positionierung und Begründungen vor aller Augen, sodass ein Meinungsbild der ganzen Lerngruppe entsteht (S. 255, sinngemäss).
 
-**Rahmen:** Material: eine Rolle Kreppband, vorbereitete Pappen oder Blätter (DIN A4 oder grösser) mit den beiden Positionen (S. 255) · Raum: Fussboden mit Platz für eine etwa sechs Meter lange Linie (S. 255); alternativ eine gedachte Linie (S. 254) · Gruppengrösse: sechs bis acht Teilnehmende vorn; die übrige Lerngruppe beobachtet (S. 255).
+**Rahmen:** Material: eine Rolle Kreppband, vorbereitete Pappen oder Blätter (DIN A4 oder grösser) mit den beiden Positionen (S. 255); in der digitalen Variante ein Umfragetool (S. 255) · Raum: Fussboden mit Platz für eine etwa sechs Meter lange Linie (S. 255); alternativ eine gedachte Linie (S. 254) · Gruppengrösse: sechs bis acht Teilnehmende vorn; die übrige Lerngruppe verfolgt das Geschehen, vor aller Augen (S. 255).
 
-**Gelingensbedingungen:** Die Fragestellung muss möglichst präzise sein (S. 255). Das Thema braucht zwei klare Pole (S. 254). Vor dem Einsatz muss die Lehrperson geklärt haben, warum die Erfahrungssicherung (das gezielte Sammeln und Festhalten dessen, was die Lernenden schon erlebt und wissen) bei diesem Thema wichtig ist und wie und wo die aufbereiteten Schülererfahrungen in der Erarbeitungs- und Ergebnissicherungsphase genutzt werden (S. 254; das gilt laut Buch für alle Handlungsmuster des Blocks). Warum die Methode zumeist gut funktioniert: Wer vor aller Augen eine Position beziehen muss, entwickelt einen Erzähldrang und will begründen, warum er dort steht. Dadurch entsteht sofort ein Meinungsbild der ganzen Lerngruppe (S. 255).
+**Gelingensbedingungen:** Die Fragestellung muss möglichst präzise sein (S. 255). Das Thema braucht zwei klare Pole (S. 254). Vor dem Einsatz muss die Lehrperson geklärt haben, warum die Erfahrungssicherung (laut S. 256 die intensive Beschäftigung mit selbst gemachten Erfahrungen und ihre Verarbeitung) bei diesem Thema wichtig ist und wie und wo die aufbereiteten Schülererfahrungen in der Erarbeitungs- und Ergebnissicherungsphase genutzt werden (S. 254; das gilt laut Buch für alle Handlungsmuster des Blocks). Warum die Methode zumeist gut funktioniert: Wer vor aller Augen eine Position beziehen muss, entwickelt einen Erzähldrang und will begründen, warum er dort steht. Dadurch entsteht sofort ein Meinungsbild der ganzen Lerngruppe (S. 255).
 
 **Stolpersteine:** Eine Grenze der Methode: Die Linie passt nur zu Themen mit zwei klaren Polen. Lässt sich ein Thema nicht so eingrenzen, wird ein Meinungsdreieck oder -viereck aufgebaut (S. 254).
 
@@ -192,7 +244,7 @@ Zweites Beispiel: Eine Klasse vereinbart, wer in welcher Sprache «Guten Morgen�
 
 ---
 
-### Karte 4: Brainstorming mit Karteikarten
+### Karte T2-04: Brainstorming mit Karteikarten
 
 **Auch genannt:** Das Ablaufschema im Buch trägt den kürzeren Namen «Brainstorming».
 
@@ -228,7 +280,7 @@ Zweites Beispiel: Eine Klasse vereinbart, wer in welcher Sprache «Guten Morgen�
 
 ---
 
-### Karte 5: Methodisches Provozieren
+### Karte T2-05: Methodisches Provozieren
 
 **Kurz erklärt:** Die Lehrperson beginnt mit einer gezielten Provokation (einer bewusst zugespitzten Behauptung, die die Klasse herausfordert; S. 258). Das Provozieren dient der Verfremdung (eine vertraute Sache so zeigen, dass sie fremd und neu wirkt und man sie anders betrachtet) der selbst gemachten Erfahrungen (S. 258). Verfremdet werden also nicht der Inhalt und nicht die Art, wie man ihn sich aneignet, sondern die Schülerinnen und Schüler selbst (S. 258).
 
@@ -236,7 +288,7 @@ Zweites Beispiel: Eine Klasse vereinbart, wer in welcher Sprache «Guten Morgen�
 
 **Einsatz:** Unterrichtsphase: Einstieg (das Buch nennt Provozieren und Bluffen «riskante Einstiege», S. 258) · Sozialform: im Beispiel zuerst Unterrichtsgespräch im Plenum, danach Gruppenarbeit in fünf Arbeitsgruppen (sinngemäss, S. 258).
 
-**Ablauf Schritt für Schritt** (aus dem Text abgeleitet, S. 258):
+**Ablauf Schritt für Schritt:** (aus dem Text abgeleitet, S. 258)
 1. Die Lehrperson macht eine gezielte Provokation: Sie behauptet etwas Zugespitztes über einzelne Schülerinnen und Schüler.
 2. Die Klasse reagiert mit Unruhe und Widerspruch. Die Lehrperson lässt die Debatte weiterlaufen.
 3. Die Lehrperson legt einen Beleg vor, zuerst eine Ausschnittvergrösserung, auf der nur die namentlich Genannten zu sehen sind.
@@ -262,27 +314,31 @@ Zweites Beispiel: Eine Klasse vereinbart, wer in welcher Sprache «Guten Morgen�
 
 ---
 
-### Karte 6: Neunerfeld
+### Karte T2-06: Neunerfeld
 
-**Kurz erklärt:** Beim Neunerfeld wird ein grosser Bogen Packpapier mit neun freien Flächen auf den Boden oder einen grossen Tisch gelegt. Jede Fläche wird mit einem fachlichen Inhalt gefüllt, zum Beispiel mit Zahlen, Notenkarten, Postkarten oder Fotos (S. 259). Durch Würfeln oder Werfen (eines Würfels, einer Münze oder eines Steins) wird per Zufall bestimmt, welchen Inhalt eine Schülerin oder ein Schüler bearbeitet (S. 259). Die Methode hat sich die Oldenburger Grundschullehrerin Christel Wopp ausgedacht (S. 258).
+**Auch genannt:** Im Buch nur «Neunerfeld»; erfunden hat sich die Methode die Oldenburger Grundschullehrerin Christel Wopp (S. 258).
+
+**Kurz erklärt:** Beim Neunerfeld wird ein grosser Bogen Packpapier mit neun freien Flächen auf den Boden oder einen grossen Tisch gelegt. Jede Fläche wird mit einem fachlichen Inhalt gefüllt, zum Beispiel mit Zahlen, Notenkarten, Postkarten oder Fotos (S. 259). Durch Werfen (einer Münze oder eines flachen Steins) oder Würfeln (mit einem Würfel) wird per Zufall bestimmt, welchen Inhalt eine Schülerin oder ein Schüler bearbeitet (S. 259).
 
 **Wofür geeignet:** Die Methode gehört zum Block «Zufallsgenerator und Themenbörse», in dem Arbeitsaufgaben nach Zufallsprinzip oder nach individueller Wahl strukturiert und zugewiesen werden können (S. 258). Das Buch hält fest, dass es einigen Schülerinnen und Schülern offensichtlich leichter fällt, den Ansagen eines Zufallsgenerators (eines Verfahrens, das per Zufall auswählt) zu folgen als denen einer Lehrperson (S. 258).
 
-**Einsatz:** Unterrichtsphase: Einstieg (Kapitelüberschrift und Ablaufschema-Kasten, S. 259).
+**Einsatz:** Unterrichtsphase: Einstieg (Kapitelüberschrift und Ablaufschema-Kasten, S. 259) · Sozialform: sinngemäss Einzelarbeit am Zufallsgenerator bzw. im Klassenverband (alle Schülerinnen und Schüler erwürfeln oder erwerfen sich einzeln ihre Aufgabe, S. 259).
 
-**Ablauf Schritt für Schritt:**
+**Ablauf Schritt für Schritt:** (aus dem Text abgeleitet, S. 259)
 1. Auf einem grossen Bogen Packpapier werden neun freie Flächen hergestellt (S. 259).
 2. Der Bogen wird auf dem Fussboden oder einem grossen Tisch ausgelegt (S. 259).
 3. Die neun Flächen werden mit unterschiedlichen fachlichen Inhalten gefüllt, je nach Fach (S. 259).
-4. Per Zufall wird ein Feld bestimmt: Je nach Fach wird mit Münzen oder flachen Steinen geworfen oder mit einem Würfel gewürfelt (S. 259).
-5. Der Inhalt des getroffenen Feldes wird zur Arbeitsaufgabe. Beispiele: zwei Zahlen für eine Plus-Minus-Aufgabe, fünf Noten für ein Musikstück, zwei Figuren für eine Geschichte oder ein Tier für eine Recherche (S. 259).
+4. Per Zufall wird ein Feld bzw. werden mehrere Felder bestimmt: In Mathe wird mit ein oder zwei Zwei-Euro-Münzen oder kleinen, flachen Steinen aus sportlicher Entfernung geworfen; in Musik, Deutsch und Sachunterricht wird mit einem (grossen) Würfel gewürfelt (S. 259). *(Praxishinweis: Q3 gibt für das Würfeln auf neun Felder nicht an, wie ein sechsseitiger Würfel auf neun Felder abgebildet wird.)*
+5. Die Inhalte der getroffenen Felder werden zur Arbeitsaufgabe (Mehrfach- oder Einzelauswahl je nach Fach): in Mathe zwei Steine für zwei Zahlen (Plus-Minus- oder Multiplikationsaufgaben) bzw. ein Stein für eine Zahl (Primzahl-Multiplikation), in Musik fünf Würfe für fünf Noten eines kleinen Musikstücks, in Deutsch zwei Würfe für zwei Tiere oder Märchenfiguren einer selbst ausgedachten Geschichte und im Sachunterricht ein Wurf für ein Tier, über das möglichst viele Informationen beschafft werden sollen (S. 259).
 6. Optional: Die Karten werden mit der Rückseite nach oben ausgelegt und erst aufgedeckt, wenn ein Würfel oder Stein darauf gelandet ist (S. 259).
 
 **Rollen:**
-- Lehrperson: Sie legt das Neunerfeld mit den Inhalten aus, etwa die Notenkarten (Musik) oder die Postkarten (Deutsch). In der Musik-Variante lässt sie mit einem grossen Würfel würfeln (S. 259).
-- Schülerinnen und Schüler: Sie werfen beziehungsweise würfeln, ermitteln so ihren Inhalt und bearbeiten ihn. Im Musikbeispiel komponieren sie mit den fünf Noten ein kleines Musikstück. Im Deutschbeispiel würfeln sie zweimal und schreiben eine eigene Geschichte, in der die zwei ausgewürfelten Tiere oder Märchenfiguren vorkommen müssen (S. 259).
+- Lehrperson: legt das Neunerfeld mit den Inhalten aus, etwa die Notenkarten (Musik) oder die Postkarten (Deutsch), lässt in Musik mit einem grossen Würfel würfeln und stellt im Sachunterricht den Arbeitsauftrag, möglichst viele Informationen über das eigene Tier zu beschaffen (S. 259).
+- Schülerinnen und Schüler: werfen Münzen bzw. flache Steine oder würfeln, ermitteln so ihre Inhalte und bearbeiten die Aufgabe. In Mathe bilden sie Plus-Minus- oder Multiplikationsaufgaben bzw. suchen Multiplikationsaufgaben mit Primzahlen; in Musik komponieren sie mit fünf ermittelten Noten ein kleines Musikstück; in Deutsch würfeln sie zweimal und schreiben eine selbst ausgedachte Geschichte mit den zwei Tieren oder Märchenfiguren; im Sachunterricht erwürfeln sie sich jeweils ein Tier und beschaffen dazu möglichst viele Informationen (S. 259).
 
-**Rahmen:** Material: grosser Bogen Packpapier; Zwei-Euro-Münzen zum Werfen aus sportlicher Entfernung oder kleine, flache Steine (Mathe); ein grosser Würfel (Musik); Karten mit Noten (Musik); Postkarten mit Tierfotos oder Märchenfiguren (Deutsch); neun Fotos von Tieren (Sachunterricht) · Raum: Fussboden oder grosser Tisch (S. 259).
+**Rahmen:** Material: grosser Bogen Packpapier; ein oder zwei Zwei-Euro-Münzen zum Werfen aus sportlicher Entfernung oder kleine, flache Steine (Mathe); ein grosser Würfel (Musik); Karten mit Noten (Musik); Postkarten mit Tierfotos oder Märchenfiguren (Deutsch); neun Fotos von Tieren (Sachunterricht) · Raum: Fussboden oder grosser Tisch (S. 259).
+
+**Gelingensbedingungen:** Einigen Schülerinnen und Schülern fällt es offensichtlich leichter, den Ansagen eines Zufallsgenerators zu folgen als denen einer Lehrperson (S. 258). Die Spannung lässt sich zusätzlich erhöhen, indem die Karten mit der Rückseite nach oben ausgelegt und erst aufgedeckt werden, wenn ein Würfel oder Stein darauf gelandet ist (S. 259).
 
 **Varianten und Kombinationsmöglichkeiten:**
 - Inhalte: Das Feld lässt sich mit unterschiedlichen fachlichen Inhalten füllen und für ganz verschiedene Aufgaben nutzen (S. 259). Das Buch nennt Mathe, Musik, Deutsch und Sachunterricht.
@@ -290,10 +346,10 @@ Zweites Beispiel: Eine Klasse vereinbart, wer in welcher Sprache «Guten Morgen�
 - Spannung: Die Karten werden verdeckt ausgelegt und erst aufgedeckt, wenn der Würfel oder Stein darauf gelandet ist (S. 259).
 - Sekundarstufe I: Die Schülerinnen und Schüler müssen nicht selbst würfeln. Sie könnten sich auch einen digitalen Zufallsgenerator bauen (S. 258).
 
-**Beispiel aus dem Buch:** Ausführlich wird das Projekt «Lebensraum Wald – Nahrungsketten» im Sachunterricht beschrieben (S. 259). Neun Fotos werden ausgelegt: Spitzmaus, Käfer, Regenwurm, Eichhörnchen, Kaninchen, Taube, Spatz, Maulwurf und Frosch. Alle Schülerinnen und Schüler würfeln sich jeweils ein Tier aus. Danach wird der Arbeitsauftrag gestellt: so viele Informationen wie möglich über das eigene Tier beschaffen (S. 259).
+**Beispiel aus dem Buch:** Im Sachunterricht wird das Projekt «Lebensraum Wald – Nahrungsketten» beschrieben (S. 259). Neun Fotos werden ausgelegt: Spitzmaus, Käfer, Regenwurm, Eichhörnchen, Kaninchen, Taube, Spatz, Maulwurf und Frosch. Alle Schülerinnen und Schüler erwürfeln sich jeweils ein Tier. Danach wird der Arbeitsauftrag gestellt: so viele Informationen wie möglich über das eigene Tier beschaffen (S. 259).
 
-Weitere kurze Fachbeispiele (S. 259):
-- Mathe: Mit zwei Steinen werden zwei Zahlen aus den Ziffern 80, 200, 70, 290, 50, 510, 420, 350 und 90 ermittelt, und daraus wird eine Plus-Minus-Aufgabe gebildet. Mit einem Stein wird eine Zahl aus einer Reihe (zum Beispiel 63, 35, 92, 54, 81, 71, 43, 11, 24) gezogen, zu der Multiplikationsaufgaben mit Primzahlen (Zahlen, die nur durch 1 und sich selbst teilbar sind) gesucht werden.
+Weitere Fachbeispiele (S. 259):
+- Mathe: Mit zwei Steinen werden zwei Zahlen aus den Ziffern 80, 200, 70, 290, 50, 510, 420, 350 und 90 ermittelt, und daraus werden Plus-Minus-Aufgaben gebildet. Multiplikationsaufgaben bilden (zwei Steine): 0, 5, 7, 3, 8, 4, 9, 6, 10. Multiplikationsaufgaben mit Primzahlen (Zahlen, die nur durch 1 und sich selbst teilbar sind) suchen (ein Stein): 63, 35, 92, 54, 81, 71, 43, 11, 24.
 - Musik: Mit einem grossen Würfel werden fünfmal nacheinander Noten (aus Karten mit a, h, c, d, e, f usw.) ermittelt. Mit diesen fünf Noten entsteht ein kleines Musikstück.
 - Deutsch: Zweimal würfeln bestimmt zwei Tiere oder Märchenfiguren, die in einer selbst ausgedachten Geschichte vorkommen müssen.
 
@@ -301,7 +357,7 @@ Weitere kurze Fachbeispiele (S. 259):
 
 ---
 
-### Karte 7: Themenbörse
+### Karte T2-07: Themenbörse
 
 **Kurz erklärt:** Die Lehrperson will bestimmte Themen als Schülerreferate (Vorträge, die eine Schülerin oder ein Schüler zu einem Thema hält), Erkundungsaufträge (Aufträge, bei denen die Schülerinnen und Schüler etwas selbst erkunden) oder freiwillige Hausaufgaben vergeben. Sie bündelt diese Arbeitsalternativen und stellt sie gemeinsam zur Auswahl bereit, sodass die Schülerinnen und Schüler sich ihre Aufgabe aussuchen können (S. 260).
 
@@ -318,7 +374,7 @@ Weitere kurze Fachbeispiele (S. 259):
 - Lehrperson: Sie legt die Themen fest, bündelt die Arbeitsalternativen, notiert die Karteikarten, stellt sie aus oder zeigt sie digital und beantwortet Rückfragen (S. 260).
 - Schülerinnen und Schüler: Sie wählen in Ruhe ein Thema aus, können Rückfragen stellen und entscheiden, ob sie allein oder in einer Gruppe arbeiten (S. 260).
 
-**Rahmen:** Material: Karteikarten, Stichworte und Lesehilfen auf den Karten; Wand oder digitales Whiteboard zum Zeigen (S. 260).
+**Rahmen:** Material: Karteikarten, Stichworte und Lesehilfen auf den Karten; Wand oder digitales Whiteboard zum Zeigen (S. 260) · Gruppengrösse: Einzelarbeit oder Gruppenarbeit nach Wahl (S. 260).
 
 **Varianten und Kombinationsmöglichkeiten:** Die Karteikarten können an die Wand gepinnt oder digital auf dem Whiteboard gezeigt werden (S. 260). Das Buch verweist auf Planarbeit: Die Themenbörse ist ein gutes Handlungsmuster für deren Einführung (vgl. S. 428).
 
@@ -326,9 +382,9 @@ Weitere kurze Fachbeispiele (S. 259):
 
 ---
 
-### Karte 8: Welcome Diversity
+### Karte T2-08: Welcome Diversity
 
-**Name und Herkunft:** Herkunft laut Buch: Hilbert Meyer hat die Übung in der IG-Metall-Bildungsarbeit kennengelernt (S. 260). Die Methode gehört zum Block VII «Aufwärmmethoden» (Warm-ups, also körperbezogene Einstiege in die Unterrichtsarbeit; S. 260).
+**Auch genannt:** Im Buch «Welcome Diversity»; Hilbert Meyer hat die Übung in der IG-Metall-Bildungsarbeit kennengelernt (S. 260). Die Methode gehört zum Block VII «Aufwärmmethoden» (Warm-ups, also körperbezogene Einstiege in die Unterrichtsarbeit; S. 260).
 
 **Kurz erklärt:** Alle stellen sich in einem grossen Kreis auf. Die Moderation (im Buch: Moderatorin oder Moderator) nennt ein Merkmal, etwa «Alle, die schon einmal einen Streik mitorganisiert haben». Wer darauf zutrifft, tritt in die Kreismitte, lässt sich anschauen und geht wortlos in den Kreis zurück, während die übrigen applaudieren dürfen (S. 260).
 
@@ -362,9 +418,9 @@ Weitere kurze Fachbeispiele (S. 259):
 
 ---
 
-### Karte 9: Grosse Maschine
+### Karte T2-09: Grosse Maschine
 
-**Name und Herkunft:** Die Methode wird im Buch als Begrüssungsritual bezeichnet (S. 261). Das Buch nennt als Herkunft Dorothea Vogt, ehemalige Leiterin der Deutschen Schule Paris (S. 261, Fussnote 21).
+**Auch genannt:** Die Methode wird im Buch als Begrüssungsritual bezeichnet (S. 261). Das Buch nennt als Herkunft Dorothea Vogt, ehemalige Leiterin der Deutschen Schule Paris (S. 261, Fussnote 21).
 
 **Kurz erklärt:** Bei der Grossen Maschine formt die Gruppe aus den eigenen Körpern eine «Maschine». Die Spielleitung (im Buch «Regisseur*in», sinngemäss die Lehrperson) wählt Schritt für Schritt Personen aus, die sich in der Mitte je mit einer immer gleich wiederholten Bewegung und einem Geräusch einfügen, bis alle Teil des Gebildes sind (S. 261). Zum Schluss wird die Lautstärke bis zum Orkan gesteigert, dem sogenannten «finale furioso» (ein wilder, fulminanter Schlussteil) (S. 261). Die Methode gehört zu den Aufwärmmethoden (Warm-ups, also körperbezogenen Einstiegen, bei denen die ganze Person mitmacht) (S. 260).
 
@@ -402,7 +458,7 @@ Weitere kurze Fachbeispiele (S. 259):
 
 ## Teil B: Kurzkarten (im Buch nur im Fliesstext beschrieben)
 
-### Karte 10: Morgenkreis / Stuhlkreis
+### Karte T2-10: Morgenkreis / Stuhlkreis
 
 **Auch genannt:** Für die Sekundarstufe spricht das Buch von «Kreisgesprächen» (S. 250).
 
@@ -435,7 +491,7 @@ Weitere kurze Fachbeispiele (S. 259):
 
 ---
 
-### Karte 11: Offener Unterrichtsbeginn
+### Karte T2-11: Offener Unterrichtsbeginn
 
 **Kurz erklärt:** Schon früh am Morgen, bevor der gemeinsame Unterricht offiziell beginnt, sitzen mehr oder weniger viele Schülerinnen und Schüler an ihren Plätzen, kramen in ihren Sachen, reden miteinander oder arbeiten bereits an ihrem Wochenplan (einer Liste von Aufgaben für die Woche). Die Lehrperson kommt dazu und nimmt sich in den ersten Minuten Zeit für die kleinen Gespräche und Kontakte, bevor der gemeinsame Start folgt (S. 250).
 
@@ -464,9 +520,9 @@ Weitere kurze Fachbeispiele (S. 259):
 
 ---
 
-### Karte 12: Informierender Unterrichtseinstieg
+### Karte T2-12: Informierender Unterrichtseinstieg
 
-**Name und Herkunft:** Den Begriff haben Jochen und Monika Grell geprägt (1980, S. 134–171, so im Buch zitiert).
+**Auch genannt:** Den Begriff haben Jochen und Monika Grell geprägt (1980, S. 134–171, so im Buch zitiert; S. 251).
 
 **Kurz erklärt:** Die Lehrperson erläutert zu Beginn einer Stunde, Doppelstunde oder Unterrichtseinheit die konkrete Aufgabenstellung und die daraus folgenden Arbeitsschritte. Sie kommt zügig zur Sache und sagt ohne Schnörkel, was das Ziel ist, um welche Inhalte es geht und wie gearbeitet werden soll (S. 251). Damit wird Transparenz (Durchschaubarkeit für die Lernenden) hergestellt; das geht über die allgemeine Informationspflicht (die rechtlich festgelegte Pflicht der Lehrperson, die Lernenden zu informieren) hinaus (S. 251).
 
@@ -474,8 +530,7 @@ Weitere kurze Fachbeispiele (S. 259):
 
 **Einsatz:** Unterrichtsphase: Einstieg (Kapitel 8.2.3, BLOCK I) · Sozialform: Das Buch nennt den Einstieg «lehrerzentriert» (S. 251).
 
-**Ablauf Schritt für Schritt:**
-(aus dem Text abgeleitet, S. 251)
+**Ablauf Schritt für Schritt:** (aus dem Text abgeleitet, S. 251)
 1. Die Lehrperson kommt zügig zur Sache und verzichtet auf «Motivationsschnickschnack».
 2. Sie erläutert zu Beginn der Stunde, Doppelstunde oder Unterrichtseinheit die konkrete Aufgabenstellung und die sich daraus ergebenden Arbeitsschritte.
 3. Sie sagt ohne Schnörkel, was das Ziel der Stunde ist (die nächste Zone der Entwicklung, also der nächste Lernschritt), um welche Inhalte es geht und wie gearbeitet werden soll.
@@ -500,7 +555,7 @@ Weitere kurze Fachbeispiele (S. 259):
 
 ---
 
-### Karte 13: Übende Wiederholung
+### Karte T2-13: Übende Wiederholung
 
 **Auch genannt:** übendes Wiederholen, Wiederholungsphase
 
@@ -510,7 +565,7 @@ Weitere kurze Fachbeispiele (S. 259):
 
 **Einsatz:** Unterrichtsphase: Einstieg (S. 245 und S. 252) · Sozialform: sinngemäss Plenum, da die Lehrperson einzelne Schülerinnen und Schüler aufruft (S. 252)
 
-**Ablauf Schritt für Schritt** (aus dem Text abgeleitet, S. 252):
+**Ablauf Schritt für Schritt:** (aus dem Text abgeleitet, S. 252)
 1. Die Lehrperson gibt eine kurze Information über den bisherigen Verlauf.
 2. Sie hält die Wiederholungsphase möglichst kurz.
 3. Sie gibt der Wiederholung hin und wieder einen konstruktiven Dreh: Statt das Vortägige stur zu wiederholen, bringt sie eine neue Perspektive ein, etwa durch einen Wechsel der Symbolisierungsform.
@@ -536,13 +591,17 @@ Weitere kurze Fachbeispiele (S. 259):
 
 ---
 
-### Karte 14: Hausaufgabenkontrolle
+### Karte T2-14: Hausaufgabenkontrolle
 
 **Kurz erklärt:** Bei der Hausaufgabenkontrolle prüft die Lehrperson im Unterricht, was die Schülerinnen und Schüler zu Hause erledigt haben. Bei vielen berufserfahrenen Lehrpersonen gehört sie zum Standardrepertoire des Unterrichtseinstiegs (S. 252). Das Buch warnt, dass sie nicht nur Probleme löst, sondern auch neue schafft (S. 252).
 
 **Wofür geeignet:** Die Bedingung, unter der die Kontrolle sinnvoll ist, steht bei den Gelingensbedingungen.
 
 **Einsatz:** Unterrichtsphase: Einstieg (S. 252) · Sozialform: Plenum (der Text nennt die Kontrolle «Teil des Plenumsunterrichts», S. 252).
+
+**Rollen:**
+- Lehrperson: kontrolliert im Plenum, wenn die Hausaufgaben direkt auf das neue Stundenziel hinführen, oder ausserhalb der Unterrichtsstunde (auch mithilfe digitaler Medien), und überprüft in Ruhe den Leistungsstand (S. 252, Fussnote 16).
+- Schülerinnen und Schüler: fertigen die Hausaufgaben an und lernen bei konsequenter Kontrolle, dass die Lehrperson Hausaufgaben ernst nimmt und es sich auszahlt, sie verlässlich anzufertigen (S. 252, Fussnote 16).
 
 **Gelingensbedingungen:** Die Autorinnen und Autoren formulieren ihre Meinung in Fussnote 16 (S. 252). Als Teil des Plenums ist die Kontrolle nur sinnvoll, wenn die Hausaufgaben so gestellt wurden, dass sie ohne Umwege auf das neue Stundenziel hinführen (S. 252). Hausaufgaben ohne unmittelbaren Bezug zum neuen Thema sollten ausserhalb der Unterrichtsstunde kontrolliert werden (S. 252). Der Mehraufwand lohnt sich laut Buch fast immer: Die Lehrperson kann in Ruhe den Leistungsstand prüfen, und die Schülerinnen und Schüler erfahren, dass Hausaufgaben ernst genommen werden (S. 252).
 
@@ -556,39 +615,39 @@ Weitere kurze Fachbeispiele (S. 259):
 
 ---
 
-### Karte 15: Advance Organizer
+### Karte T2-15: Advance Organizer
 
 **Auch genannt:** Organizer; locker übersetzt: Vorwärts-Aufklärer. Der Begriff stammt von David Ausubel (1918–2008), einem US-amerikanischen Kognitionspsychologen (Forscher, der untersucht, wie Menschen denken und lernen) (S. 253).
 
-**Kurz erklärt:** Ein Advance Organizer ist eine allgemeine gedankliche Struktur, die die Lehrperson den Schülerinnen und Schülern zu Beginn eines neuen Unterrichtsblocks vorgibt (S. 253). Sie soll eine Brücke zum schon vorhandenen Wissen schlagen. Die darin angebotenen Begriffe und Kategorien werden mit dem Vorwissen vernetzt und so zu «Ankerideen», auf die sich die Lernenden im weiteren Verlauf beziehen können (S. 253).
+**Kurz erklärt:** Ein Advance Organizer ist eine allgemeine gedankliche Struktur, die die Lehrperson den Schülerinnen und Schülern beim Start eines neuen Unterrichtsblocks vorgibt (S. 253). Er soll eine Brücke zum schon vorhandenen Wissen schlagen. Die darin angebotenen Begriffe, Kategorien und Strukturen werden untereinander und mit dem Vorwissen vernetzt und so zu «Ankerideen», auf die sich die Lernenden im weiteren Verlauf gedanklich beziehen können (S. 253).
 
-**Wofür geeignet:** Neuen Stoff an das Vorwissen anknüpfen und Begriffe, Kategorien und Strukturen vernetzen (S. 253). Laut Fussnote 17 (S. 253) erleichtert der Organizer leistungsstarken Schülerinnen und Schülern das Behalten des Gelernten.
+**Wofür geeignet:** Beim Start eines neuen Unterrichtsblocks eine Brücke zum schon vorhandenen Wissen schlagen und die angebotenen Begriffe, Kategorien und Strukturen untereinander sowie mit dem Vorwissen vernetzen (S. 253). Laut Hattie (2013, S. 199, zitiert in Fussnote 17, S. 253) erleichtert der Advance Organizer leistungsstarken Schülerinnen und Schülern das Behalten des Gelernten.
 
-**Einsatz:** Unterrichtsphase: Einstieg, zum Start eines neuen Unterrichtsblocks (S. 253).
+**Einsatz:** Unterrichtsphase: Einstieg, beim Start eines neuen Unterrichtsblocks (S. 253) · Sozialform: sinngemäss Plenum / lehrergesteuerter Einstieg, da die Lehrperson den Schülerinnen und Schülern die Struktur vorgibt (S. 253).
 
-**Ablauf Schritt für Schritt** (aus dem Text abgeleitet, S. 253):
-1. Die Lehrperson gibt zu Beginn eines neuen Unterrichtsblocks eine allgemeine gedankliche Struktur (den Organizer) vor.
-2. Der Organizer bietet Begriffe, Kategorien und Strukturen an, die eine Brücke zum Vorwissen schlagen.
-3. Diese werden untereinander und mit dem Vorwissen vernetzt (sinngemäss durch die Schülerinnen und Schüler). So entstehen «Ankerideen».
-4. Es bietet sich an, den Organizer visuell darzustellen, z. B. als Conceptmap (Begriffsnetz).
+**Ablauf Schritt für Schritt:** (aus dem Text abgeleitet, S. 253)
+1. Die Lehrperson gibt beim Start eines neuen Unterrichtsblocks eine allgemeine gedankliche Struktur (den Organizer) vor; dabei bietet es sich an, den Advance Organizer visuell darzustellen, z. B. mit einer Conceptmap (Begriffsnetz).
+2. Der Organizer bietet Begriffe, Kategorien und Strukturen an, die eine Brücke zum schon vorhandenen Wissen schlagen.
+3. Diese Begriffe, Kategorien und Strukturen werden untereinander und mit dem Vorwissen vernetzt (sinngemäss durch die Schülerinnen und Schüler). So entstehen «Ankerideen».
+4. Im weiteren Verlauf beziehen sich die Schülerinnen und Schüler gedanklich auf diese Ankerideen.
 
 **Rollen:**
-- Lehrperson: Gibt die Struktur (den Organizer) zu Beginn des Blocks vor (S. 253).
-- Schülerinnen und Schüler: Vernetzen die Begriffe mit ihrem Vorwissen (sinngemäss) und beziehen sich im weiteren Verlauf auf die Ankerideen (S. 253).
+- Lehrperson: Gibt die Struktur (den Organizer) beim Start eines neuen Unterrichtsblocks vor (S. 253).
+- Schülerinnen und Schüler: Vernetzen die angebotenen Begriffe, Kategorien und Strukturen untereinander und mit ihrem Vorwissen (sinngemäss) und beziehen sich im weiteren Verlauf gedanklich auf die Ankerideen (S. 253).
 
-**Rahmen:** Material: eine visuelle Darstellung, z. B. als Conceptmap, ist vorgesehen (S. 253).
+**Rahmen:** Material: Eine visuelle Darstellung, z. B. mit einer Conceptmap, bietet sich an (S. 253).
 
-**Gelingensbedingungen:** Der Organizer muss eine Brücke zum vorhandenen Wissen schlagen, und die angebotenen Begriffe, Kategorien und Strukturen müssen mit diesem Vorwissen vernetzt werden (S. 253).
+**Gelingensbedingungen:** Der Organizer muss eine Brücke zum schon vorhandenen Wissen schlagen, und die angebotenen Begriffe, Kategorien und Strukturen müssen untereinander und mit diesem Vorwissen vernetzt werden (S. 253).
 
-**Stolpersteine:** Laut Fussnote 17 (S. 253) gibt es auseinanderdriftende Forschungsbefunde zum Lernerfolg. Leistungsschwächere Schülerinnen und Schüler, denen der Umgang mit den abstrakten Kategorien schwerfällt, haben wenig davon (S. 253).
+**Stolpersteine:** Laut Hattie (2013, S. 199, Fussnote 17, S. 253) gibt es auseinanderdriftende Forschungsbefunde zum Lernerfolg. Leistungsschwächere Schülerinnen und Schüler, denen der Umgang mit den abstrakten Kategorien schwerfällt, haben wenig davon (S. 253).
 
-**Varianten und Kombinationsmöglichkeiten:** Visuelle Darstellung des Organizers, z. B. als Conceptmap (S. 253).
+**Varianten und Kombinationsmöglichkeiten:** Visuelle Darstellung des Advance Organizers, z. B. mit einer Conceptmap (S. 253).
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Kapitel 8.2.3 (BLOCK III), S. 253
 
 ---
 
-### Karte 16: Mündliches Abfragen mit oder ohne Tafelanschrieb
+### Karte T2-16: Mündliches Abfragen mit oder ohne Tafelanschrieb
 
 **Kurz erklärt:** Die Lehrperson erfragt, was die Schülerinnen und Schüler schon zum neuen Thema wissen (ihr Vorverständnis, also ihre Vorkenntnisse und Vorstellungen). Sie sortiert die Antworten inhaltlich, hält sie in Stichworten an der Tafel fest und versieht sie mit Überschriften (S. 254). Bei der Variante «Schüler-Lehrer» übernimmt eine vorher bestimmte Schülerin oder ein Schüler das Abfragen (S. 254).
 
@@ -624,7 +683,7 @@ Variante «Schüler-Lehrer» (sinngemäss, aus S. 254):
 
 ---
 
-### Karte 17: Sprechsteinrunde
+### Karte T2-17: Sprechsteinrunde
 
 **Kurz erklärt:** Die Sprechsteinrunde ist eine ritualisierte (nach festen, immer gleichen Regeln ablaufende) Alternative zum mündlichen Abfragen. Ein Gegenstand, der Sprechstein, wird herumgereicht, und nur wer ihn in der Hand hält, darf sprechen (S. 256). Das mündliche Abfragen dagegen verläuft oft stark lehrerzentriert, weil die Lehrperson beim Ordnen der Stichworte an der Tafel dominiert (S. 254).
 
@@ -653,7 +712,7 @@ Variante «Schüler-Lehrer» (sinngemäss, aus S. 254):
 
 ---
 
-### Karte 18: Themenbezogene Selbstdarstellung
+### Karte T2-18: Themenbezogene Selbstdarstellung
 
 **Kurz erklärt:** Die Schülerinnen und Schüler machen vor Beginn der Arbeit an einem Thema sichtbar, was sie dazu schon denken. Diese Einstellungen sind meist unvollständig, oft auch vorurteilsbehaftet (S. 257). Sie sollen unverzerrt auf den Tisch kommen und so festgehalten werden, dass man von dort aus die «nächste Zone der Entwicklung» (den nächsten Lernschritt) ansteuern kann (S. 257).
 
@@ -661,7 +720,7 @@ Variante «Schüler-Lehrer» (sinngemäss, aus S. 254):
 
 **Einsatz:** Unterrichtsphase: Einstieg (S. 257) · Sozialform (sinngemäss): Die Beiträge stammen von einzelnen Lernenden; der Galeriegang ist ein Gang der ganzen Klasse (S. 257).
 
-**Ablauf Schritt für Schritt** (aus dem Text abgeleitet, S. 257): Das Buch beschreibt drei Ausdrucksformen.
+**Ablauf Schritt für Schritt:** (aus dem Text abgeleitet, S. 257; das Buch beschreibt drei Ausdrucksformen)
 1. Die Lehrperson gibt den Auftrag zu einem vorgegebenen Thema (sinngemäss, S. 257).
 2. Die Lernenden stellen ihre Einstellung in einer der drei Formen dar:
    - Mündlich: Sie stellen sich vor und erläutern kurz ihre Interessen, Wissensdefizite oder Abneigungen zum Thema (S. 257).
@@ -687,7 +746,7 @@ Variante «Schüler-Lehrer» (sinngemäss, aus S. 254):
 
 ---
 
-### Karte 19: Fantasiereise
+### Karte T2-19: Fantasiereise
 
 **Kurz erklärt:** Die Fantasiereise ist eine einfache Meditationstechnik (ein Verfahren zur inneren Sammlung und Entspannung), die auch im Schulunterricht eingesetzt werden kann. Die Lehrperson erzählt eine geschickt gestaltete «Reisegeschichte». Lassen sich die Schülerinnen und Schüler darauf ein, tauchen sie tief entspannt in das Thema ein und bauen innere Bilder (Imaginationen) auf (S. 257).
 
@@ -695,7 +754,7 @@ Variante «Schüler-Lehrer» (sinngemäss, aus S. 254):
 
 **Einsatz:** Unterrichtsphase: Einstieg (Kapitel 8.2.3, S. 257)
 
-**Ablauf Schritt für Schritt** (aus dem Text abgeleitet, S. 257):
+**Ablauf Schritt für Schritt:** (aus dem Text abgeleitet, S. 257)
 1. Die Lehrperson erzählt eine «Reisegeschichte», die die Schülerinnen und Schüler in das Thema führt.
 2. Dabei werden bestimmte Regeln eingehalten (welche, nennt das Buch nicht), auf die Atemtechnik geachtet und der eigene Körper bewusst wahrgenommen (das Buch sagt nicht, wer dafür jeweils zuständig ist).
 3. Nach der Reise werden die persönlichen Imaginationen behutsam in den Unterrichtsfortgang integriert.
@@ -714,7 +773,7 @@ Variante «Schüler-Lehrer» (sinngemäss, aus S. 254):
 
 ---
 
-### Karte 20: Stadtspaziergang
+### Karte T2-20: Stadtspaziergang
 
 **Kurz erklärt:** Der Stadtspaziergang ist eine Aufwärmmethode (Warm-up: eine körperbezogene Einstiegsübung, bei der sich alle bewegen). Die ganze Klasse «geht» gedanklich gemeinsam durch eine Stadt. Die Lehrperson erzählt von erdachten Begegnungen, und die Schülerinnen und Schüler reagieren darauf jeweils mit einer eigenen Körperhaltung (S. 262).
 
@@ -736,6 +795,8 @@ Variante «Schüler-Lehrer» (sinngemäss, aus S. 254):
 
 **Rahmen:** Raum: Spielfläche von sechs mal sechs Metern, besser noch etwas grösser (S. 262); als Beispiele für Aufwärmmethoden nennt das Buch die Mitte eines u-förmigen Klassenraums oder den Flur vor dem Klassenzimmer (S. 260) · Gruppengrösse: die ganze Klasse (S. 262).
 
+**Gelingensbedingungen:** Erforderlich ist eine Spielfläche von mindestens sechs mal sechs Metern, besser noch etwas grösser (S. 262; allgemein für Aufwärmmethoden S. 260).
+
 **Beispiel aus dem Buch:** Die Lehrperson stellt sich in die Mitte der Spielfläche und erzählt: Die Klasse spaziert durch die Stadt. Auf dem Marktplatz sieht sie den Wochenmarkt und schaut sich an einem Stand an, welche Früchte angeboten werden. Dann steht ein Strassenmusikant da, und es fängt kräftig an zu regnen, sodass alle über die Pfützen springen. Zuletzt begegnen sie der Schulleiterin, dem Bürgermeister und einer angehimmelten Freundin, die nichts von einem wissen will (S. 262). Zu jeder dieser Situationen nehmen die Schülerinnen und Schüler eine eigene Haltung ein.
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Kapitel 8.2.3 (BLOCK VII: Aufwärmmethoden), S. 260–262
@@ -748,24 +809,25 @@ Diese Einträge behandelt das Buch nur in einem oder wenigen Sätzen oder nennt 
 
 | Eintrag | Was das Buch dazu sagt | Fundstelle (Meyer/Junghans, Unterrichtsmethoden II, Kapitel 8.2) | Siehe |
 |---|---|---|---|
-| Kopfrechnen, Vokabel- und Geschichtszahlenabfragen, Liedersingen zu Stundenbeginn | Vergleichbare «Schrotschuss-Einstiege» in anderen Fächern: Sie stellen die Klasse mental auf das Fach um. | 8.2.1, S. 245 | Karte 1 |
-| Morgengebet/Kirchenlied, Nationalhymne, «Guten Morgen, liebe Kinder!», Kurzeröffnungen | Frühere und heutige Formen der Stundeneröffnung, die den Wechsel zur sachbezogenen Arbeit signalisieren. | 8.2.3, Block I, S. 249–250 | Karte 2 |
-| Anwesenheitskontrolle | Gehört oft zur Stundeneröffnung; eine lästige Aufgabe, die man so schnell wie möglich hinter sich bringen sollte. | 8.2.3, Block I, S. 250 | Karte 2 |
-| Stundenabschlussritual | Empfohlen wird ein festes Abschlussritual, und sei es nur ein freundlicher Satz. | 8.2.3, Block I, S. 250 | Karte 2 |
-| Informationspflicht | In den meisten Schulgesetzen (Deutschland, Österreich, Schweiz) festgeschrieben; der Zeitpunkt ist nicht vorgeschrieben, in aller Regel wird zu Beginn einer Einheit über Ziele, Inhalte und Methoden gesprochen. | 8.2.3, Block I, S. 251 | Karte 12 |
-| Lernlandkarten | Die Schülerinnen und Schüler halten selbst Thema, Zeitablauf, Arbeitsmittel, Ziele und Lernkontrolle auf einer Karte fest; sinnvoll bei viel individualisierendem Unterricht. | 8.2.3, Block I, S. 251 | Karte 12 |
-| Visualisierung der Arbeitsplanung | Tafelanschrieb zum geplanten Stundenverlauf (Aufgabe, Arbeitsschritte, Ergebnisse); das Buch verweist auf Lektion 5.8.3. | 8.2.3, Block I, S. 251 | Karte 12 |
+| Kopfrechnen, Vokabel- und Geschichtszahlenabfragen, Liedersingen zu Stundenbeginn | Vergleichbare «Schrotschuss-Einstiege» in anderen Fächern: Sie stellen die Klasse mental auf das Fach um. | 8.2.1, S. 245 | Karte T2-01 |
+| Morgengebet/Kirchenlied, Nationalhymne, «Guten Morgen, liebe Kinder!», Kurzeröffnungen | Frühere und heutige Formen der Stundeneröffnung, die den Wechsel zur sachbezogenen Arbeit signalisieren. | 8.2.3, Block I, S. 249–250 | Karte T2-02 |
+| Anwesenheitskontrolle | Gehört oft zur Stundeneröffnung; eine lästige Aufgabe, die man so schnell wie möglich hinter sich bringen sollte. | 8.2.3, Block I, S. 250 | Karte T2-02 |
+| Stundenabschlussritual | Empfohlen wird ein festes Abschlussritual, und sei es nur ein freundlicher Satz. | 8.2.3, Block I, S. 250 | Karte T2-02 |
+| Informationspflicht | In den meisten Schulgesetzen (Deutschland, Österreich, Schweiz) festgeschrieben; der Zeitpunkt ist nicht vorgeschrieben, in aller Regel wird zu Beginn einer Einheit über Ziele, Inhalte und Methoden gesprochen. | 8.2.3, Block I, S. 251 | Karte T2-12 |
+| Lernlandkarten | Die Schülerinnen und Schüler halten selbst Thema, Zeitablauf, Arbeitsmittel, Ziele und Lernkontrolle auf einer Karte fest; sinnvoll bei viel individualisierendem Unterricht. | 8.2.3, Block I, S. 251 | Karte T2-12 |
+| Visualisierung der Arbeitsplanung | Tafelanschrieb zum geplanten Stundenverlauf (Aufgabe, Arbeitsschritte, Ergebnisse); das Buch verweist auf Lektion 5.8.3. | 8.2.3, Block I, S. 251 | Karte T2-12 |
 | Lehrervortrag; Interview, Erklärvideo, Geschichtenerzählen, Schülerreferat | Als Einstieg möglich; das Buch behandelt sie ausführlich erst in der Neunten Lektion. | 8.2.3, Block III, S. 252 | Das Buch verweist auf Lektion 9 |
 | Bildbetrachtung | Bildimpuls (Foto, Comic, Cartoon, Karikatur, auch Lieder) bringt ein Problem komprimiert auf den Punkt; verweist auf den Stundenentwurf der Fünften Lektion. | 8.2.3, Block III, S. 253 | |
 | Thematische Landkarte | Gezeichnete Karte zum Thema; die zwei Didaktischen Landkarten des Buchs sind Beispiele dafür. | 8.2.3, Block III, S. 253 | |
 | Internetrecherche – nein danke! | Als Einstieg kaum geeignet; sinnvoll nur, wenn vorher konkrete Fragen erarbeitet wurden, sonst droht Informationsflut. | 8.2.3, Block III, S. 253 | |
-| Handlungsmuster «Schüler-Lehrer» | Variante des mündlichen Abfragens: Eine vorbereitete Schülerin oder ein Schüler stellt die Fragen. | 8.2.3, Block IV, S. 254 | Karte 16 |
-| Vorverständnis-Abfrage mit digitalen Tools (z. B. Padlet, Mentimeter, Flinga) | Erweitert die Karteikartenabfrage; entscheidend ist die didaktische Zielperspektive, nicht der Ersatz der Karteikarten. | 8.2.3, Block IV, S. 256 | Karte 4 |
+| Handlungsmuster «Schüler-Lehrer» | Variante des mündlichen Abfragens: Eine vorbereitete Schülerin oder ein Schüler stellt die Fragen. | 8.2.3, Block IV, S. 254 | Karte T2-16 |
+| Vorverständnis-Abfrage mit digitalen Tools (z. B. Padlet, Mentimeter, Flinga) | Erweitert die Karteikartenabfrage; entscheidend ist die didaktische Zielperspektive, nicht der Ersatz der Karteikarten. | 8.2.3, Block IV, S. 256 | Karte T2-04 |
 | Think-Pair-Share | Strukturiert nicht nur den Einstieg, sondern führt direkt in die Erarbeitung; das Buch stellt es in Lektion 9.5.1 vor. | 8.2.3, Block IV, S. 256 | Das Buch verweist auf Lektion 9.5.1 |
 | Standbild, Rollenspiel | Eignen sich, um anhand einer imaginierten Szene über Einstellungen und Erfahrungen zu sprechen; das Standbild beschreibt das Buch in Lektion 9.6.2. | 8.2.3, Block V, S. 257 | Das Buch verweist auf Lektion 9.6.2 |
-| Galeriegang | Bildnerische Selbstdarstellungsbögen werden an die Wand gepinnt und betrachtet; das Buch verweist auf Abschnitt 8.4.3. | 8.2.3, Block V, S. 257 | Karte 18 |
-| Zufallsgenerator (Würfeln, digitaler Zufallsgenerator) | Arbeitsaufgaben können nach Zufallsprinzip zugewiesen werden; Schülerinnen und Schüler der Sekundarstufe I könnten sich einen digitalen Zufallsgenerator bauen. | 8.2.3, Block VI, S. 258 | Karte 6 |
-| Aufwärmmethoden (Warm-ups) | Oberbegriff für körperbezogene, ganzheitliche Einstiege; dienen dem Begrüssen, Kennenlernen und gelegentlich der thematischen Einführung; brauchen eine Spielfläche. | 8.2.3, Block VII, S. 260 | Karten 8, 9, 20 |
+| Galeriegang | Bildnerische Selbstdarstellungsbögen werden an die Wand gepinnt und betrachtet; das Buch verweist auf Abschnitt 8.4.3. | 8.2.3, Block V, S. 257 | Karte T2-18 |
+| Bluffen | Zusammen mit dem Provozieren als riskanter Einstieg genannt; das Buch beschreibt dafür kein eigenes Vorgehen und fordert nach dem Einsatz eine sofortige Aufklärung. | 8.2.3, Block V, S. 258 | Karte T2-05 |
+| Zufallsgenerator (Würfeln, digitaler Zufallsgenerator) | Arbeitsaufgaben können nach Zufallsprinzip zugewiesen werden; Schülerinnen und Schüler der Sekundarstufe I könnten sich einen digitalen Zufallsgenerator bauen. | 8.2.3, Block VI, S. 258 | Karte T2-06 |
+| Aufwärmmethoden (Warm-ups) | Oberbegriff für körperbezogene, ganzheitliche Einstiege; dienen dem Begrüssen, Kennenlernen und gelegentlich der thematischen Einführung; brauchen eine Spielfläche. | 8.2.3, Block VII, S. 260 | Karten T2-08, T2-09, T2-20 |
 
 Literaturhinweise des Buchs zu den Einstiegsmethoden: Greving & Paradies (2018), «Unterrichtseinstiege»; Mattes (2011, S. 100–113); für Deutsch Althoff (2018); weitere Warm-ups unter anderen Namen bei Brenner & Brenner (2014, S. 86–98) (S. 262).
 
@@ -773,19 +835,21 @@ Literaturhinweise des Buchs zu den Einstiegsmethoden: Greving & Paradies (2018),
 
 ## Qualitätscheck
 
-**Abgedeckt**
+**Abgedeckt:**
+- Kapitel 8.1 «Theorieschub: Prozessstruktur des Unterrichts», S. 234–243: Methodenkreuz und Variationen (8.1.1), Methodischer Gang mit Sicht-/Tiefenstruktur und den zehn methodischen Linienführungen inkl. Beispiel «Schreibgeheimnisse» (8.1.2) sowie Phasenschemata (u. a. Herbart, Rein, Scheller, Achour, AVIVA-Modell, Dewey/Kilpatrick), Methodischer Grundrhythmus (EEE), Schleifen im Rhythmus und Offener Unterricht (8.1.3).
 - Kapitel 8.2 «Einstieg», S. 243–262: das Einstiegsbeispiel Sportstunde (8.2.1), die sieben Qualitätskriterien (8.2.2, als Einordnung oben) und alle sieben Blöcke der Beispiele für Einstiegsmethoden (8.2.3, Block I–VII).
-- 20 Methodenkarten im festen Zwölferschema (9 ausführliche, 11 Kurzkarten) plus Verweisliste für die kurz erwähnten Einträge. Damit entspricht die Aufteilung der Einstufung im Methodeninventar (ausführlich = Ablaufschema-Kasten oder ausgeführtes Beispiel).
+- 20 Methodenkarten im einheitlichen schlanken Format (9 ausführliche Karten T2-01 bis T2-09, 11 Kurzkarten T2-10 bis T2-20; Felder ohne Buchaussage entfallen ohne Platzhalter) plus Verweisliste für die kurz erwähnten Einträge (inkl. Bluffen). Damit entspricht die Aufteilung der Einstufung im Methodeninventar (ausführlich = Ablaufschema-Kasten oder ausgeführtes Beispiel).
 - Seitenzahlen sind die gedruckten Seitenzahlen (gedruckte Seite = PDF-Seite minus 2).
 
-**Nicht abgedeckt oder unsicher**
-- Felder, zu denen das Buch nichts sagt, wurden weggelassen. Das betrifft vor allem Zeitbedarf, gezielte Kompetenzen, Stolpersteine und Kombinationsmöglichkeiten: Das Buch beschreibt die Einstiegsmethoden knapp (meist eine halbe bis eine Seite) und nennt selten Zeiten oder Fehler.
+**Nicht abgedeckt oder unsicher:**
+- Felder, zu denen das Buch nichts sagt, wurden weggelassen. Das betrifft vor allem Zeitbedarf, Stolpersteine und Kombinationsmöglichkeiten: Das Buch beschreibt die Einstiegsmethoden knapp (meist eine halbe bis eine Seite) und nennt selten Zeiten oder Fehler.
 - Phase und Sozialform sind bei vielen Methoden nur «sinngemäss» angegeben, weil das Buch sie nicht ausdrücklich nennt. Alle Einstiegsmethoden stehen im Buch unter «Einstieg»; eine genauere Phase nennt es nicht.
-- Bei Methoden ohne Ablaufschema (Karten 2, 5, 10–20) sind die Schritte aus Beschreibung oder Beispiel zusammengefasst und entsprechend gekennzeichnet. Das ist eine Ableitung, nicht der Wortlaut des Buches.
-- Die Rollenbezeichnungen im Buch lauten teils «Moderatorin/Moderator» (Meinungslinie, Welcome Diversity) oder «Regisseurin/Spielleitung» (Grosse Maschine); die Karten setzen dafür sinngemäss die Lehrperson ein und sagen das.
-- Abbildungen: Die Seitenbilder zu S. 246, 250, 255, 256, 259 und 261 wurden angesehen; die Illustrationen enthalten dort keine zusätzlichen Methodeninformationen (ausser den Kriterien auf S. 246, die im Text stehen). Die übrigen Illustrationen (z. B. S. 252, 253, 258, 260) wurden nicht einzeln ausgewertet.
-- Querverweise des Buchs auf andere Stellen (Lektion 5.8.3, S. 151, S. 191, S. 428, 8.4.3, 9.5.1, 9.6.2) sind nur als Verweise genannt, die Zielstellen wurden hier nicht gelesen.
+- Bei Methoden ohne Ablaufschema (Karten T2-02, T2-05, T2-06, T2-10 bis T2-20) sind die Schritte aus Beschreibung oder Beispiel abgeleitet und entsprechend gekennzeichnet.
+- Sonderfall Neunerfeld (Karte T2-06): Q3 (S. 259) nennt für Musik, Deutsch und Sachunterricht einen (grossen) Würfel auf neun Feldern, gibt aber nicht an, wie ein sechsseitiger Würfel auf neun Felder abgebildet wird.
+- Die Rollenbezeichnungen im Buch lauten teils «Moderatorin/Moderator» bzw. «Moderationsleitung» (Meinungslinie, Welcome Diversity) oder «Regisseurin/Spielleitung» (Grosse Maschine); die Karten setzen dafür sinngemäss die Lehrperson ein und machen dies kenntlich.
+- Abbildungen: Die Seitenbilder zu S. 246, 250, 255, 256, 259 und 261 wurden laut Inventar angesehen; die Illustrationen enthalten dort keine zusätzlichen Methodeninformationen (ausser den sieben Kriterien auf S. 246, die im Text stehen). Die übrigen Illustrationen (z. B. S. 252, 253, 258, 260) wurden nicht einzeln ausgewertet.
+- Querverweise des Buchs auf andere Stellen (Lektion 5.8.3, S. 151, S. 191, S. 428, 8.4.3, 9.5.1, 9.6.2) sind nur als Verweise genannt, die Zielstellen wurden hier nicht ausgewertet.
 
-**Rückfragen**
+**Rückfragen:**
 - Sollen die 11 Kurzkarten im Methodenhandbuch als eigene Karten stehen bleiben oder in der Methodenlandkarte (M2) als Kurzeinträge mit Verweis geführt werden? Das Buch hat zu ihnen jeweils weniger als eine halbe Seite.
-- Soll die Karte 1 (Schrotschuss-Einstieg) als Methode geführt werden? Das Buch stellt sie als Beispiel für einen unspezifischen, ritualisierten Einstieg vor und verwendet sie auch als Kontrast zu den Qualitätskriterien.
+- Soll die Karte T2-01 (Schrotschuss-Einstieg) als Methode geführt werden? Das Buch stellt sie als Beispiel für einen unspezifischen, ritualisierten Einstieg vor und verwendet sie auch als Kontrast zu den Qualitätskriterien.

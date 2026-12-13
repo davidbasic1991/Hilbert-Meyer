@@ -12,40 +12,40 @@
 - Wenn das Buch keine fertige Schrittfolge liefert, sondern nur Ratschläge, ist das im Feld «Ablauf» mit «aus dem Text abgeleitet» vermerkt.
 - Zitate sind selten und höchstens ein Satz. Alles andere ist in eigenen Worten wiedergegeben.
 
-**Übersicht der Karten**
+**Übersicht der Karten:**
 
 | Karte | Abschnitt im Buch | Seiten |
 |---|---|---|
-| Lehrervortrag | 9.2.1 | 292–294 |
-| Zettelreferat | 9.2.2 | 294–295 |
-| Schülerreferat (mit Dialogreferat und Powerpoint-Präsentation) | 9.2.3 | 296–297 |
-| Geschichtenerzählen (mit Schüler-Geschichten) | 9.2.4 | 297–301 |
-| Gelenktes Unterrichtsgespräch (Lehrgespräch) | 9.3.2 | 305–308 |
-| Fragend-entwickelndes Gespräch | 9.3.3 | 308–309 |
-| Schülerdiskussion | 9.3.4 | 309–311 |
-| Pro-und-Kontra-Debatte (mit Mikrodebatte) | 9.3.5 | 312–316 |
-| Sprechmühle (mit Kugellager) | 9.3.6 | 316–320 |
-| Kurzkarten: Interview, Erklärvideo und Podcast, Katechisieren, Planungsgespräch, Prüfungsgespräch, Hearing, Talkshow, World Café, Unterhaltung | 9.2.5, 9.2.6, 9.3.1 | 301–305 |
+| Karte T4-01: Lehrervortrag | 9.2.1 | 292–294 |
+| Karte T4-02: Zettelreferat | 9.2.2 | 294–295 |
+| Karte T4-03: Schülerreferat (mit Dialogreferat und Powerpoint-Präsentation) | 9.2.3 | 296–297 |
+| Karte T4-04: Geschichtenerzählen (mit Schüler-Geschichten) | 9.2.4 | 297–301 |
+| Karte T4-05: Gelenktes Unterrichtsgespräch (Lehrgespräch) | 9.3.2 | 305–308 |
+| Karte T4-06: Fragend-entwickelndes Gespräch | 9.3.3 | 308–309 |
+| Karte T4-07: Schülerdiskussion | 9.3.4 | 309–311 |
+| Karte T4-08: Pro-und-Kontra-Debatte (mit Mikrodebatte) | 9.3.5 | 312–316 |
+| Karte T4-09: Sprechmühle (mit Kugellager) | 9.3.6 | 316–320 |
+| Kurzkarten T4-10 bis T4-18: Interview, Erklärvideo und Podcast, Katechisieren, Planungsgespräch, Prüfungsgespräch, Hearing, Talkshow, World Café, Unterhaltung | 9.2.5, 9.2.6, 9.3.1 | 301–304 |
 
 ---
 
 ## Teil A: Vortragsformen (Familie 1)
 
-### Lehrervortrag
+### Karte T4-01: Lehrervortrag
 
 **Auch genannt:** Das Buch spricht auch vom «Vortragen» und vom «direkten Informationsinput» (S. 294).
 
-**Kurz erklärt:** Die Lehrperson legt einen Sach-, Sinn- oder Problemzusammenhang aus ihrer Sicht kompakt und klar gegliedert dar (S. 292). Das Buch sieht den Vortrag als «kleine, in sich geschlossene Kunstform», die nicht mit einem gelenkten Unterrichtsgespräch (einem von der Lehrperson gesteuerten Gespräch) vermengt werden soll (S. 293). Er gehört seit jeher zu den häufigsten Handlungsmustern, also zu den eingespielten Verfahren, mit denen Unterrichtsinhalte erschlossen werden (S. 290, S. 292).
+**Kurz erklärt:** Die Lehrperson legt einen Sach-, Sinn- oder Problemzusammenhang aus ihrer Sicht kompakt und klar gegliedert dar (S. 292–293). Das Buch sieht den Vortrag als «kleine, in sich geschlossene Kunstform», die nicht mit einem gelenkten Unterrichtsgespräch (einem von der Lehrperson gesteuerten Gespräch) vermengt werden soll (S. 293). Er gehört seit jeher zu den häufigsten Handlungsmustern, also zu den eingespielten Verfahren, mit denen Unterrichtsinhalte erschlossen werden (S. 289, S. 292–293).
 
-**Wofür geeignet:** Das Buch nennt als Stärke, dass sich ein Sach-, Sinn- oder Problemzusammenhang damit kompakt und klar strukturiert darlegen lässt (S. 292). Es nennt drei didaktische Funktionen: einen kompakten Einstieg in ein neues Thema, eine zusammenfassende Ergebnissicherung (das Festhalten dessen, was erarbeitet wurde) oder die Hilfe, den Arbeitsauftrag zu verstehen (S. 293). Ein Vortrag kann zudem der ersten Präsentation eines neu anzueignenden Inhalts dienen (S. 291).
+**Wofür geeignet:** Das Buch nennt als Stärke, dass sich ein Sach-, Sinn- oder Problemzusammenhang damit kompakt und klar strukturiert darlegen lässt (S. 292–293). Es nennt drei didaktische Funktionen: einen kompakten Einstieg in ein neues Thema, eine zusammenfassende Ergebnissicherung (das Festhalten dessen, was erarbeitet wurde) oder die Hilfe, den Arbeitsauftrag zu verstehen (S. 293). Ein Vortrag kann zudem der ersten Präsentation eines neu anzueignenden Inhalts dienen (S. 291).
 
 **Einsatz:** Unterrichtsphase: Einstieg in ein neues Thema, Ergebnissicherung oder Klärung des Arbeitsauftrags, je nach didaktischer Funktion (S. 293). Das Buch beschreibt, dass die Lehrperson vorträgt und die Schülerinnen und Schüler zuhören, Notizen machen und Fragen erst nachher stellen (S. 293).
 
 **Ablauf Schritt für Schritt:** (aus dem Text abgeleitet, S. 293–294)
 1. Didaktische Funktion klären: Soll der Vortrag einstimmen, zusammenfassen oder beim Arbeitsauftrag helfen? (S. 293)
 2. Ergebnissicherung vorher planen: mündlich, mit Tafeltext (mit oder ohne Abschreiben) oder mit einem Handout (Textblatt zum Mitnehmen), das in die Portfolio-Mappe (Sammelmappe der Lernprodukte) gelegt oder auf dem Server eingestellt wird (S. 294).
-3. Vortrag erarbeiten und üben: Stichworte, Zahlen und Gliederung auf einem Spickzettel oder in einer Mindmap (Stichwortnetz) festhalten, den Vortrag halbwegs auswendig lernen und zu Hause üben (S. 294).
-4. Gliederung festlegen: klarer Anfang, zwei oder drei Hauptpunkte, deutliches Ende (S. 293).
+3. Gliederung festlegen: klarer Anfang, zwei oder drei Hauptpunkte, deutliches Ende (S. 293).
+4. Vortrag erarbeiten und üben (Tipp speziell für Berufseinsteiger*innen, S. 294): Stichworte, Zahlen und Gliederung auf einem Spickzettel oder in einer Mindmap (Stichwortnetz) festhalten, den Vortrag halbwegs auswendig lernen und zu Hause üben.
 5. Hörauftrag geben, eventuell mit der Aufforderung, nach dem Vortrag allein oder im Tandem (Zweiergruppe) eine Frage für das Auswertungsgespräch zu formulieren (S. 293).
 6. Kurz und lebendig vortragen, mit Blickkontakt und passender Körpersprache. Zwischen- und Verständnisfragen werden nicht zugelassen (S. 293).
 7. Auswertungsgespräch: Die Schülerinnen und Schüler stellen ihre Fragen (S. 293).
@@ -55,7 +55,7 @@
 - Lehrperson: Klärt die Funktion des Vortrags, bereitet ihn vor und übt ihn, gibt den Hörauftrag, trägt lebendig, kurz und klar gegliedert vor, achtet auf Blickkontakt und verknüpft den Vortrag mit dem nächsten Schritt (S. 293–294).
 - Schülerinnen und Schüler: Hören zu, machen sich Notizen, formulieren gegebenenfalls eine Frage (allein oder im Tandem) und stellen ihre Fragen im Auswertungsgespräch (S. 293).
 
-**Rahmen:** Zeitbedarf: 5 bis maximal 10 Minuten in der Sekundarstufe I (Schulstufe nach der Primarschule, im Buch nicht näher erklärt), eventuell etwas länger in der Sekundarstufe II (S. 293) · Material: Spickzettel oder Mindmap (S. 294); für die Ergebnissicherung Tafeltext oder Handout (S. 294)
+**Rahmen:** Zeitbedarf: 5 bis maximal 10 Minuten in der Sekundarstufe I (Schulstufe nach der Primarschule, im Buch nicht näher erklärt), eventuell etwas länger in der Sekundarstufe II (S. 293) · Material: Spickzettel oder Mindmap (S. 294); für die Ergebnissicherung Tafeltext oder Handout (S. 294) · Raum: Klassenraum (S. 294) · Sozialform: Plenum (S. 292–293)
 
 **Gelingensbedingungen:** Was das Buch als Rat formuliert (S. 293–294):
 - Klare didaktische Funktion vorher festlegen (S. 293).
@@ -64,11 +64,11 @@
 - Einen Hörauftrag geben (S. 293).
 - Blickkontakt halten, um zu spüren, ob man die Klasse erreicht oder über- bzw. unterfordert (S. 293).
 - Die Verknüpfung mit dem nächsten Unterrichtsschritt deutlich machen (S. 293).
-- Die «L-K-K-Regel» (Kasten): Der Vortrag soll lebendig sein, kurz bleiben und klar gegliedert sein (S. 293).
+- Merkkasten (ohne eigenen Titel): Der Vortrag soll lebendig vorgetragen werden, kurz bleiben und klar gegliedert sein (S. 293).
 - Für Berufseinsteiger*innen: Spickzettel nutzen, halbwegs auswendig lernen, zu Hause üben und die Ergebnissicherung vorher planen (S. 294).
 
 **Stolpersteine:** Was das Buch als Fehler oder Gefahr benennt:
-- Der Vortrag wird zu lang oder ist nicht zu Ende gedacht. Das Buch nennt nichts Ärgerlicheres als einen «nicht zu Ende und auf den Punkt gebrachten» Vortrag (S. 294). Vermeiden: kurz bleiben, Gliederung festlegen (S. 293).
+- Der Vortrag wird zu lang oder ist nicht zu Ende und auf den Punkt gebracht. Das Buch nennt kaum etwas Ärgerlicheres als einen «nicht zu Ende und auf den Punkt gebrachten» Vortrag (S. 294). Vermeiden: kurz bleiben, Gliederung festlegen (S. 293).
 - Der Vortrag wird mit dem gelenkten Unterrichtsgespräch vermengt (S. 293). Vermeiden: den Vortrag als eigenständige Form halten.
 - Zwischenfragen und Verständnisfragen während des Vortrags zulassen (S. 293). Vermeiden: Fragen auf das Auswertungsgespräch verschieben.
 - Die Lehrperson weicht aus, indem sie sich in ausschweifende Gespräche verwickeln lässt oder Medien einsetzt. Das Buch gibt hier die Beobachtung von Grell/Grell wieder: Viele Lehrpersonen hätten eine «merkwürdige Scheu», ihr Wissen vorzuführen, weil das Vortragen als rückschrittlich gelte. Meyer/Junghans halten die Ursachenfrage für strittig, teilen aber die Bewertung, dass ein nicht zu Ende gebrachter Vortrag besonders ärgerlich ist (S. 294).
@@ -77,7 +77,10 @@
 - Die Ergebnissicherung wird nicht vorher überlegt (S. 294).
 
 **Varianten und Kombinationsmöglichkeiten:**
-- Zettelreferat: Das Buch nennt es eine «hin und wieder lohnende Alternative» zum Vortrag. Die Lehrperson schreibt die wichtigsten Begriffe, Hauptbotschaften, Daten und Formeln auf (einfarbige oder farbige) Karteikarten, und die Schülerinnen und Schüler kommen im Stuhlhalbkreis zusammen (S. 294). Das Buch beschreibt es als eigene Methode (9.2.2, S. 294); hier nur als Verweis.
+- Zettelreferat: Das Buch nennt es eine «hin und wieder lohnende Alternative» zum Vortrag. Die Lehrperson schreibt die wichtigsten Begriffe, Hauptbotschaften, Daten und Formeln auf (einfarbige oder farbige) Karteikarten, und die Schülerinnen und Schüler kommen im Stuhlhalbkreis zusammen (S. 294). Das Buch beschreibt es als eigene Methode (9.2.2, S. 294; Karte T4-02).
+- Schülerreferat (S. 296): Das Buch nennt es eine «gute Alternative zum Lehrervortrag» mit derselben didaktischen Funktion (eigene Methode 9.2.3, Karte T4-03).
+- Interview (S. 301): «eine interessante und schüleraktivierende Variante des Vortrags» (9.2.5, Kurzkarte T4-10).
+- Erklärvideo und Podcast (S. 302): digitale Formate, die in vielen Klassen «an die Stelle des herkömmlichen Lehrervortrags» treten (9.2.6, Kurzkarte T4-11).
 - Länge nach Schulstufe: etwas länger in der Sekundarstufe II (S. 293).
 - Kombination mit Hörauftrag, Tandemfrage und Auswertungsgespräch (S. 293).
 - Ergebnissicherung nach Wahl: mündlich, mit Tafeltext (mit oder ohne Abschreiben) oder mit Handout (S. 294).
@@ -89,7 +92,7 @@
 
 ---
 
-### Zettelreferat
+### Karte T4-02: Zettelreferat
 
 **Kurz erklärt:** Das Zettelreferat ist eine Alternative zum herkömmlichen Vortrag, bei dem die Lehrperson vorne spricht. Sie schreibt die wichtigsten Begriffe, Hauptbotschaften (Kernaussagen), Daten und Formeln vorab auf Karteikarten (kleine Papierkarten) (S. 294). Beim Vortragen legt sie die Karten Blatt für Blatt vor den Augen der Klasse aus und ordnet sie dabei sichtbar auf dem Boden, gruppiert sie und ergänzt sie mit Überschriften, Bildern, Formeln oder Grafiken (S. 295). Das Buch nennt die Methode «sozusagen der Vorläufer einer Powerpoint-Präsentation» (Folienvortrag am Computer) (S. 294).
 
@@ -125,7 +128,7 @@
 
 ---
 
-### Schülerreferat
+### Karte T4-03: Schülerreferat
 
 **Kurz erklärt:** Beim Schülerreferat stellt eine Schülerin oder ein Schüler einen Lehrinhalt vor, und zwar kompakt und verständlich. Das Buch nennt es eine gute Alternative zum Lehrervortrag, weil es dieselbe didaktische Funktion hat (also dieselbe Aufgabe im Unterricht erfüllt) (S. 296). Das Referat soll die Mitschülerinnen und Mitschüler belehren (informieren und Wissen vermitteln) und nicht nur Grundlage für die Leistungsbewertung sein (S. 296).
 
@@ -182,7 +185,7 @@
 
 ---
 
-### Geschichtenerzählen
+### Karte T4-04: Geschichtenerzählen
 
 **Auch genannt:** «Storytelling» (S. 298), «Lehrererzählung» (S. 297) sowie «freies Erzählen» und «Vorlesen» von Geschichten (S. 298–299).
 
@@ -253,17 +256,19 @@ Literaturhinweise des Buches zum Geschichtenerzählen: S. 301.
   - Block 3, offene Gesprächsformen (S. 304): Schülerdiskussion, Morgenkreis/Stuhlkreis, Tandemgespräche, Unterhaltung.
 - **Spielregeln:** Jede Gesprächsform hat eigene Regeln. Sie müssen den Lernenden bekannt, reflektiert und vorgelebt werden. Vor jedem Gespräch sagt man an, um welche Form es geht. Bei seltener genutzten Formen werden die Regeln in Erinnerung gerufen (S. 304).
 - **Zuordnung zu Sozialformen:** Die grosse Mehrzahl der Unterrichtsgespräche findet im Plenum (der ganzen Klasse gemeinsam) statt. Kürzere oder längere Gesprächsphasen gibt es aber auch in Gruppen- und Tandemarbeit und im Hybridunterricht mit digitalen Tools (S. 305).
+- **Einsatzhäufigkeiten:** Aktuelle fächerübergreifende Daten liegen laut Buch nicht vor; ältere Studien aus den 1980er-Jahren (vgl. S. 45 f.) zeigten, dass 49 % des gesamten Unterrichts aus Unterrichtsgesprächen, 7 % aus Katechisieren und nur 2 % aus Schülerdiskussionen bestanden. Bei 77 % Plenumsunterricht in der Sekundarstufe I füllten Unterrichtsgespräch einschliesslich Katechisieren rechnerisch zwei Drittel des Plenumsunterrichts – ein laut Buch mit Sicherheit zu hoher Wert (S. 305).
 - **Sitzordnung:** Alle sollten sich in die Augen sehen können. Am besten geht das im Stuhlkreis, eine U-Form ist möglich. Die Bus-Form (Sitzreihen wie im Bus) ist laut Buch «unglücklich» (S. 305).
+- **Utopischer Überschuss:** In jedem Gespräch steckt der Anspruch auf «herrschaftsfreie Kommunikation» – sonst wäre es Befehlsempfang und Indoktrination (S. 305). Da es auf absehbare Zeit und vermutlich nie eine herrschaftsfreie Schule geben wird, steckt in jedem Gespräch ein «utopischer Überschuss»: die kontrafaktische Annahme, dass eine Diskussion möglich ist, in der nichts anderes als die Qualität des Arguments zählt (S. 305). Fussnote 14 verweist auf Jürgen Habermas' (1981, Bd. 1, S. 533) ideales Modell des «herrschaftsfreien Diskurses» (Diskurs-Theorie der Wahrheit mit den Diskursregeln Inklusion/Teilhabegerechtigkeit, Gleichverteilung, Gewaltlosigkeit und Aufrichtigkeit; vgl. Müller-Doohm 2014, S. 217).
 
-Fundstelle: Meyer/Junghans, Unterrichtsmethoden II, Neunte Lektion, 9.3 Gesprächsformen und 9.3.1 Überblick, S. 302–305
+**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Neunte Lektion, 9.3 Gesprächsformen und 9.3.1 Überblick, S. 302–305
 
 ---
 
-### Gelenktes Unterrichtsgespräch (Lehrgespräch)
+### Karte T4-05: Gelenktes Unterrichtsgespräch (Lehrgespräch)
 
-**Auch genannt:** «Lehrgespräch» (S. 305). Im Überblick steht es unter den Gesprächsformen mit hoher Lehrerlenkung (S. 303).
+**Auch genannt:** «Lehrgespräch» (S. 305). Im Überblick steht es unter den Gesprächsformen mit hoher Lehrerlenkung (S. 303); das Buch ordnet gelenkte Gespräche zudem als Bestandteil der «Direkten Instruktion» ein (S. 307).
 
-**Kurz erklärt:** Das gelenkte Unterrichtsgespräch ist das mit grossem Abstand am häufigsten eingesetzte Handlungsmuster des Plenumsunterrichts (also des Unterrichts im Klassenverband als Ganzes) (S. 305). Es ist stark lehrerzentriert (die Lehrperson steht und führt im Mittelpunkt), deshalb heisst es auch Lehrgespräch (S. 305). Die Schüler*innen dürfen mitreden und mitdenken, bleiben dabei aber «an der langen Leine» der Lehrperson (S. 306).
+**Kurz erklärt:** Das gelenkte Unterrichtsgespräch ist das mit grossem Abstand am häufigsten eingesetzte Handlungsmuster des Plenumsunterrichts (also des Unterrichts im Klassenverband als Ganzes) (S. 305). Es ist stark lehrerzentriert (die Lehrperson steht und führt im Mittelpunkt), deshalb heisst es auch Lehrgespräch (S. 305). Es ist Bestandteil der Direkten Instruktion (S. 307). Die Schüler*innen dürfen mitreden und mitdenken, bleiben dabei aber «an der langen Leine» der Lehrperson (S. 306).
 
 **Wofür geeignet:** Laut Buch dient das Gespräch zuerst der Erschliessung des Inhalts, ähnlich wie ein Lehrervortrag (S. 306). Daneben nennt Meyer latente (verborgene, nicht ausdrücklich geplante) Funktionen (S. 306):
 - Aufwecken und Motivieren, also ein «Einschwingen» in das Thema der Stunde (Einklinkfunktion).
@@ -287,7 +292,7 @@ Das Buch betont zudem, dass das Gespräch nicht nur den Inhalt erschliesst, sond
 **Gelingensbedingungen:** Laut Meyer wird empfohlen (S. 307):
 - Ziel-, Inhalts- und Prozessklarheit: Die Schüler*innen sollen wissen, was sie lernen, welche Funktion das Gespräch hat und ob es einen Einstieg eröffnet oder Ergebnisse auswertet (S. 307).
 - Vorbereitung der Schüler*innen: Ein Lernfortschritt braucht Vorbereitung. Vorbereitet werden sie durch Lehrervortrag, Text- und Tafelarbeit oder schüleraktive Formen wie Partnerpuzzle, Think-Pair-Share oder Einzelarbeit (S. 307).
-- Lehrer-Input: Die Lehrperson soll ihre Fachkompetenz einbringen, wo die Schüler*innen nicht weiterkommen (S. 307).
+- Lehrer-Input: Gelenkte Gespräche sind Bestandteil der Direkten Instruktion; die Lehrperson soll daher ohne Scheu ihre Fachkompetenz einbringen, wo die Schüler*innen nicht weiterkommen (S. 307).
 - Tafelarbeit: Zwischenergebnisse sichtbar festhalten; zur Gestaltung verweist das Buch auf die Zehnte Lektion (S. 307, vgl. S. 386).
 - Das Buch sagt ausserdem: Ohne gelenkte Gespräche ist Plenumsunterricht nicht denkbar. Man soll sie ohne schlechtes Gewissen einsetzen, aber in ihrem Umfang begrenzen (S. 308).
 
@@ -304,23 +309,33 @@ Das Buch betont zudem, dass das Gespräch nicht nur den Inhalt erschliesst, sond
 - Andere Gesprächsformen mit hoher Lehrerlenkung, die im Überblick genannt werden: Fragend-entwickelndes Gespräch (9.3.3, S. 308), Katechisieren, Planungsgespräch und Prüfungsgespräch (S. 303).
 - Im Hybridunterricht lassen sich Gespräche laut Buch mit digitalen Tools organisieren (S. 305).
 
+**Beispiel aus dem Buch:** Bei jüngeren Schüler*innen tritt die Einklinkfunktion deutlich zutage: In Grundschulklassen kommt es immer wieder vor, dass sich Kinder laut schnipsend und «hier, hier» rufend am gelenkten Gespräch beteiligen, auch wenn aufgrund des noch vorläufigen Gesprächsstandes klar sein müsste, dass sie die gewünschte Antwort noch gar nicht geben können – sie melden sich so unverdrossen, weil es einfach so schön ist dranzukommen. Ältere Schüler*innen sind dagegen dezenter und zeigen oft selbst bei voller Konzentration ein «Pokerface» (S. 306).
+
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Neunte Lektion, 9.3.2 Gelenktes Unterrichtsgespräch (Lehrgespräch), S. 305–308
 
 ---
 
-### Fragend-entwickelndes Gespräch
+### Karte T4-06: Fragend-entwickelndes Gespräch
 
-**Kurz erklärt:** Die Lehrperson stellt Fragen, die an dem anknüpfen, was die Schülerinnen und Schüler schon wissen und denken. Dadurch entwickelt sich ein Sach-, Sinn- oder Problemzusammenhang (ein fachlich zusammenhängendes Thema, das erschlossen werden soll) Schritt für Schritt, in der Sprache der Klasse. Die Lehrperson greift Missverständnisse auf, lässt Umwege zu und wirkt vor allem als Auslöser (Katalysator, also jemand, der etwas anstösst, ohne selbst das Ergebnis zu sein) für das eigene Denken der Lernenden (S. 308). Das Buch verbindet die Gesprächsform mit Sokrates, der mit seiner «Mäeutik» (wörtlich «Hebammenkunst», also Hilfe beim Entstehen von Gedanken) als Erfinder dieser Gesprächsform gilt (S. 308).
+**Auch genannt:** Das Buch verbindet die Gesprächsform mit Sokrates' «Mäeutik» (wörtlich «Hebammenkunst») und den von Platon aufgeschriebenen «Sokratischen Dialogen» (S. 308). Im Überblick steht sie unter den «Gesprächsformen mit hoher Lehrerlenkung» (S. 303).
+
+**Kurz erklärt:** Die Lehrperson knüpft mit ihren Fragen geschickt an die Vorkenntnisse der Schülerinnen und Schüler sowie an ihr logisches oder psychologisches Argumentationsvermögen an. Dadurch entwickelt sie einen Sach-, Sinn- oder Problemzusammenhang (ein fachlich zusammenhängendes Thema, das erschlossen werden soll) fragend **aus der Sicht und in der Sprache der Schüler*innen** (S. 308). Die Lehrperson schmiegt sich den Denkbewegungen der Lernenden an, geht auf Missverständnisse ein, lässt **Um- und Irrwege** zu (und schlägt daraus Kapital für die Problemlösung) und wirkt vor allem als Auslöser (Katalysator, also jemand, der etwas anstösst, ohne selbst das Ergebnis zu sein) für das eigene Denken der Lernenden (S. 308).
 
 **Wofür geeignet:** Das Buch beschreibt als Zweck, dass die Lernenden ihre Denkbewegungen (die Schritte, mit denen sie denkend vorankommen) «aus eigener Kraft» entwickeln und dabei ihr Vorwissen und ihr logisches oder psychologisches Argumentieren einsetzen (S. 308). Im Beispiel Wagenschein entstehen aus dem Gespräch Folgefragen, und die Lernenden stellen eine physikalische Frage (S. 309). Eine Voraussetzung für die Eignung: Das Thema muss zur Methode passen, und die Lernenden müssen genug wissen, um die Lösung selbst zu finden (S. 309).
 
 **Einsatz:** Das Buch ordnet die Gesprächsform den «Gesprächsformen mit hoher Lehrerlenkung» zu (S. 303). Im Copei-Beispiel wird das Problem am nächsten Tag im Unterricht aufgegriffen (S. 308). Das ist ein Einzelfall aus dem Beispiel und keine Vorgabe für die Phase.
 
+**Ablauf Schritt für Schritt:** (aus dem Text abgeleitet, S. 308–309; das Buch gibt kein nummeriertes Ablaufschema, sondern beschreibt folgende Vorgehenslogik)
+1. An die Vorkenntnisse der Schülerinnen und Schüler sowie an ihr logisches oder psychologisches Argumentationsvermögen anknüpfen (im Wagenschein-Beispiel auch durch einen stummen Impuls) (S. 308–309).
+2. Den Sach-, Sinn- oder Problemzusammenhang aus der Sicht und in der Sprache der Schüler*innen fragend entwickeln und sich ihren Denkbewegungen anschmiegen (S. 308).
+3. Missverständnisse aufgreifen sowie Um- und Irrwege zulassen und gezielt für die Problemlösung nutzen (S. 308).
+4. Das Gespräch mit ganz sparsamen, aber absolut treffsicheren Fragen und Impulsen lenken, sodass die Lernenden die Lösung aus eigener Kraft finden (S. 308–309).
+
 **Rollen:**
 - Lehrperson: Sie schmiegt sich den Denkbewegungen der Lernenden an, geht auf Missverständnisse ein, lässt Um- und Irrwege zu und nutzt sie für die Problemlösung (S. 308). Sie bleibt der Auslöser, der die Denkbewegungen der Lernenden anstösst (S. 308). Ihre Fragen und Impulse sind sparsam und treffsicher (S. 309).
 - Schülerinnen und Schüler: Sie bringen ihr Vorwissen ein und entwickeln die Denkbewegungen aus eigener Kraft (S. 308).
 
-**Rahmen:** Material: in den Beispielen eine Blechbüchse (S. 308) und ein Felsbrocken an einem langen Seil (S. 309) · Raum: im Beispiel Wagenschein der Klassenraum (S. 309).
+**Rahmen:** Material: in den Beispielen eine Blechbüchse (S. 308) und ein kopfgrosser Felsbrocken an einem langen Seil (S. 309) · Raum: im Beispiel Wagenschein der Klassenraum (S. 309) · Sozialform/Gruppengrösse: meist Plenum bzw. Klasse (S. 305, S. 309); im Sokrates-Beispiel ein Einzelgespräch mit einem Knaben (S. 308).
 
 **Gelingensbedingungen:** Das Buch formuliert diese Anforderungen (S. 309):
 - Eine genaue didaktische Analyse (Prüfung, wie sich das Thema für den Unterricht eignet): Ist das Thema für diese Gesprächsform geeignet, und wissen die Lernenden genug, um selbst auf die Lösung zu kommen?
@@ -338,13 +353,15 @@ Das Buch betont zudem, dass das Gespräch nicht nur den Inhalt erschliesst, sond
 **Beispiel aus dem Buch:**
 - Sokrates (S. 308): Sokrates führt ein Gespräch mit einem Knaben aus der Dienerschaft des Menon über den Satz des Pythagoras. Er verwirrt den Knaben zuerst gezielt und zwingt ihn dann durch Fragen zu den Einsichten, die er für richtig hält. Der Knabe ist kein Klassenmitglied.
 - Copei (S. 308): Ein Junge hat auf einem Wandertag eine Blechbüchse mit Kaffeesahne mitgebracht. Sie lässt sich nicht öffnen, weil nur ein Loch darin ist. Ein anderes Kind kommt auf die Idee, ein zweites Loch zu machen. Am nächsten Tag wird das Problem im Unterricht rekonstruiert und durch die Fragen des Lehrers gelöst.
-- Wagenschein (S. 309): Wagenschein, der Physikdidaktiker, schildert ein Gespräch aus seinem Unterricht an der Odenwaldschule (Ober-Hambach): Er hängt einen Felsbrocken an einem langen Seil von der Decke. Ohne ein Wort gibt er ihm Schwung, sodass er gleichmässig pendelt. Die Lernenden diskutieren den höchsten Punkt, an dem der Felsbrocken umkehrt, und formulieren Folgefragen. Das Gespräch führt in der Umgangssprache, noch nicht in der Sprache der Physik.
+- Wagenschein (S. 309): Wagenschein, der Physikdidaktiker, schildert ein Gespräch aus seinem Unterricht an der Odenwaldschule (Ober-Hambach): Er hat am Abend vorher im Klassenraum einen kopfgrossen Felsbrocken an einem langen Seil an der Decke befestigt. Am nächsten Tag führt er die Klasse in den Raum, sagt gar nichts und gibt dem Felsbrocken nur so viel Schwung, dass er ruhig und gleichmässig hin und her pendelt. Die Lernenden diskutieren «den rätselhaften höchsten Punkt, an dem der Felsbrocken umkehrt» und formulieren Folgefragen. Das Gespräch beginnt in der Umgangssprache, noch nicht in der Sprache der Physik.
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Neunte Lektion, 9.3.3 Fragend-entwickelndes Gespräch, S. 308–309 (Überblick zur Einordnung: S. 303)
 
 ---
 
-### Schülerdiskussion
+### Karte T4-07: Schülerdiskussion
+
+**Auch genannt:** Das Buch spricht auch von der «freien Diskussion» und ordnet sie im Überblick den «offenen Gesprächsformen» zu (S. 304, S. 310).
 
 **Kurz erklärt:** Die Schülerdiskussion ist eine Gesprächsform, in der alle Schüler*innen einer Klasse selbstständig und kontrovers (mit gegensätzlichen Meinungen) für einen begrenzten Zeitraum über ein definiertes Thema oder eine Streitfrage diskutieren und dabei ihr Wissen und Können erproben (S. 310). Laut Buch ist sie die freieste aller Gesprächsformen (S. 310). Die Lehrperson organisiert die Lernsituation, lenkt aber nicht den inhaltlichen Verlauf (S. 310).
 
@@ -404,9 +421,9 @@ Vorbereitung (S. 310): Die Diskussion muss gut vorbereitet werden. Geeignet sind
 
 ---
 
-### Pro-und-Kontra-Debatte
+### Karte T4-08: Pro-und-Kontra-Debatte
 
-**Oberbegriff:** Das Buch nennt als Oberbegriff «Debatte» und grenzt die Pro-und-Kontra-Form von der «normalen» Debatte ab, die mehrere Positionen hat (S. 312).
+**Auch genannt:** Das Buch ordnet die Methode als Form der Diskussion unter dem Oberbegriff «Debatte» ein (im Überblick Block 2: Gesprächsformen mit festen Regeln, S. 303) und grenzt die Pro-und-Kontra-Debatte (zwei zugespitzte Positionen) von der «normalen» Debatte ab, die mehrere Positionen hat (S. 312).
 
 **Kurz erklärt:** Eine Debatte ist ein stärker geregeltes Gespräch als eine Schülerdiskussion: Ein kleiner Kreis von Debattierenden spricht, ein grosser Kreis von Beobachterinnen und Beobachtern verfolgt das Gespräch (S. 312). Bei der Pro-und-Kontra-Debatte stehen sich nur zwei zugespitzte Positionen gegenüber, «Pro» (dafür) und «Kontra» (dagegen) (S. 312). Die Debattierenden heissen Proponentinnen und Proponenten (Befürwortende der einen Position) und Opponentinnen und Opponenten (Gegnerinnen und Gegner der Position) (S. 313).
 
@@ -417,7 +434,7 @@ Vorbereitung (S. 310): Die Diskussion muss gut vorbereitet werden. Geeignet sind
 - die Position der Gruppe präzise und deutlich formulieren, genau zuhören und abwarten, Aussagen der Gegenseite genau wiedergeben und kommentieren, Gegenthesen bilden oder stützende Argumente finden;
 - einen Konsens (eine gemeinsame Einigung) bilden und in der weiteren Arbeit durchhalten, oder einen Dissens (eine bleibende Meinungsverschiedenheit) feststellen und nach Ursachen und Ansätzen zur Überwindung suchen.
 
-**Einsatz:** Sozialform (aus der Beschreibung ersichtlich): Vorbereitung in zwei Kleingruppen (S. 313); Abstimmung, Debatte und Auswertung in der ganzen Klasse, wobei nur die Rollenträgerinnen und Rollenträger sprechen und die übrigen beobachten (S. 313–314).
+**Einsatz:** Sozialform: Vorbereitung in zwei gleich starken Vorbereitungsgruppen (also je halbe Klasse, S. 313; im Buch-Beispiel Dreier- und Vierergruppen, S. 315). Die Abstimmungen vor und nach der Debatte finden in der ganzen Klasse statt (S. 313–314). Nur während der eigentlichen Debatte sprechen ausschliesslich die Rollenträger*innen (Moderation und Gruppensprecher*innen), während die übrigen Schüler*innen beobachten; in der anschliessenden Auswertung kommentieren dann ausdrücklich die Beobachter*innen und danach die Rollenträger*innen, bevor die Lehrperson Rückmeldung gibt (S. 313–314).
 
 **Ablauf Schritt für Schritt:**
 
@@ -434,8 +451,8 @@ Vorbereitung (S. 310): Die Diskussion muss gut vorbereitet werden. Geeignet sind
 
 *Durchführung (S. 313)*
 8. Die Vorsitzende oder der Vorsitzende eröffnet die «Sitzung», begrüsst die Vertretenden der Positionen und nennt das Thema noch einmal.
-9. Die Proponentin oder der Proponent nennt und begründet die Position in höchstens zwei bis drei Minuten.
-10. Die Opponentin oder der Opponent tut dasselbe in zwei bis drei Minuten.
+9. Die erste Proponentin oder der erste Proponent (im Buch: «den ersten Proponenten») nennt und begründet die Position in höchstens zwei bis drei Minuten.
+10. Die erste Opponentin oder der erste Opponent (im Buch: «den Opponenten») tut dasselbe in zwei bis drei Minuten.
 11. Die zweite Sprecherin der Pro-Gruppe nimmt Stellung zur Gegenposition.
 12. Der zweite Sprecher der Kontra-Gruppe erhält das Wort.
 13. Die Rollenträgerinnen und Rollenträger führen die Debatte weiter und versuchen, einen Konsens zu finden oder den Dissens festzuhalten.
@@ -451,7 +468,7 @@ Vorbereitung (S. 310): Die Diskussion muss gut vorbereitet werden. Geeignet sind
 19. Die Lehrperson gibt allen eine Rückmeldung.
 
 **Rollen:**
-- Moderation (Vorsitzende, Präsident oder Bürgermeister, wie das Buch die Rolle nennt): eröffnet und beschliesst die Debatte, darf das Wort erteilen und entziehen und achtet darauf, dass beide Positionen gleich viel Zeit erhalten (S. 313). Zu den Rollen zählen ausserdem Gruppensprechende (Proponenten und Opponenten), eine Person für das Protokoll und die Beobachtenden (S. 313).
+- Moderation (im Buch: Moderator*in, «Vorsitzende*r», «Präsident*in», «Bürgermeister*in»): eröffnet und beschliesst die Debatte, darf das Wort erteilen und entziehen und achtet darauf, dass beide Positionen gleich viel Zeit erhalten (S. 313). Zu den Rollen zählen ausserdem Gruppensprecher*innen (Proponent*innen und Opponent*innen), gegebenenfalls eine Person für das Protokoll und die Beobachter*innen (S. 313).
 - Lehrperson: Sie führt die Abstimmungen durch, hält die Ergebnisse fest, erinnert an die Spielregeln und nennt die Auswertungskriterien (S. 313). In der Auswertung übernimmt sie die Regie und gibt allen eine Rückmeldung (S. 314). Sie kann bei ungeübten Klassen vorbereitete Karteikarten verteilen (S. 314) und bei Argumentationsnot als Einflüsterin oder Einflüsterer einspringen (S. 314).
 - Schülerinnen und Schüler: In der Vorbereitung formulieren sie in ihrer Gruppe Argumente, überlegen die Gegenargumente und wählen zwei oder drei Sprecherinnen oder Sprecher (S. 313). In der Durchführung übernimmt eine Person die Moderation (Gesprächsleitung), zwei Sprechende je Seite tragen ihre Position vor und antworten einander, und die Rollenträgerinnen und Rollenträger führen die Debatte weiter (S. 313–314). Die Moderation wird im Buch als Schüleraufgabe beschrieben (S. 314). Die übrigen Schülerinnen und Schüler sind Beobachtende, gegebenenfalls mit vorher vereinbarten Beobachtungsaufträgen; eine Person kann das Protokoll führen (S. 313).
 
@@ -484,7 +501,7 @@ Vorbereitung (S. 310): Die Diskussion muss gut vorbereitet werden. Geeignet sind
 
 ---
 
-### Sprechmühle
+### Karte T4-09: Sprechmühle
 
 **Auch genannt:** Der amerikanische Name lautet „milling“, den das Buch frei übersetzt hat. Die Methode wurde vor 50 Jahren in den USA von der Therapeutin Joanna Macy ausgedacht und erprobt (S. 316, Fussnote 17).
 
@@ -555,7 +572,7 @@ Jede Person erhält im Zweiergespräch dieselbe Redezeit (S. 319).
 
 Diese Einträge behandelt das Buch nur knapp. Deshalb haben sie ein kürzeres Muster; Felder, zu denen das Buch nichts sagt, fehlen.
 
-### Interview (andere Bezeichnungen: Partnerinterview, Drei-Schritt-Interview, Kreuzverhör)
+### Kurzkarte T4-10: Interview (andere Bezeichnungen: Partnerinterview, Drei-Schritt-Interview, Kreuzverhör)
 
 - **Kurz erklärt:** Beim Interview werden Fragen an eine fachkundige Person gestellt, statt dass die Lehrperson nur vorträgt. Das Buch nennt es eine «interessante und schüleraktivierende Variante des Vortrags» (S. 301). Auch eine eingeladene Expertin oder ein eingeladener Experte kann befragt werden (S. 301).
 - **Einsatz und Besonderheiten:**
@@ -572,7 +589,7 @@ Diese Einträge behandelt das Buch nur knapp. Deshalb haben sie ein kürzeres Mu
 
 ---
 
-### Erklärvideo und Podcast
+### Kurzkarte T4-11: Erklärvideo und Podcast
 
 - **Kurz erklärt:** Digitale Formate wie Erklärvideos oder Podcasts können den herkömmlichen Lehrervortrag ersetzen und die Aneignung von Inhalten unterstützen (S. 302). Ein Erklärvideo lässt sich mit passenden Apps schnell herstellen. Didaktisch gut wird es durch klare Strukturierung, Visualisierung, lebendige Stimme, angemessenes Sprechtempo und fachliche Korrektheit (S. 302).
 - **Einsatz und Besonderheiten:**
@@ -587,7 +604,7 @@ Diese Einträge behandelt das Buch nur knapp. Deshalb haben sie ein kürzeres Mu
 
 ---
 
-### Katechisieren
+### Kurzkarte T4-12: Katechisieren
 
 - **Kurz erklärt:** Die Lehrperson stellt kurzschrittige Fragen, mit denen Wissen und Können geübt, wiederholt und abgeprüft werden (S. 303). Das Buch nennt als Vorbild Martin Luthers «Kleinen Katechismus», in dem dieses Verfahren dokumentiert ist (S. 303).
 - **Einsatz und Besonderheiten:**
@@ -603,7 +620,7 @@ Diese Einträge behandelt das Buch nur knapp. Deshalb haben sie ein kürzeres Mu
 
 ---
 
-### Planungsgespräch
+### Kurzkarte T4-13: Planungsgespräch
 
 - **Kurz erklärt:** Einige Tage vor Beginn einer neuen Unterrichtseinheit findet eine Planungsstunde statt. Die Lehrperson gibt einen ersten Überblick über das Thema, und die Lernenden können Wünsche und Anregungen äussern (S. 303).
 - **Einsatz und Besonderheiten:**
@@ -616,7 +633,7 @@ Diese Einträge behandelt das Buch nur knapp. Deshalb haben sie ein kürzeres Mu
 
 ---
 
-### Prüfungsgespräch
+### Kurzkarte T4-14: Prüfungsgespräch
 
 - **Kurz erklärt:** Ein Gespräch, in dem Lernende ihr Wissen zeigen. Es soll von dem Ehrgeiz geleitet sein, den Lernenden zu helfen, ihr Bestes zu zeigen (S. 303).
 - **Einsatz und Besonderheiten:**
@@ -631,7 +648,7 @@ Diese Einträge behandelt das Buch nur knapp. Deshalb haben sie ein kürzeres Mu
 
 ---
 
-### Hearing
+### Kurzkarte T4-15: Hearing
 
 - **Kurz erklärt:** Das Format aus der Politik wird mit Lernenden nachgespielt. Einige schlüpfen in die Rolle von Interessenvertretern, Lobbyisten oder Mitgliedern einer Bürgerinitiative. Andere spielen politische Entscheidungsträger (Abgeordnete, Gemeinderatsmitglieder, Gewerkschaftler, Arbeitgeber) und befragen sie (S. 304).
 - **Einsatz und Besonderheiten:**
@@ -641,7 +658,7 @@ Diese Einträge behandelt das Buch nur knapp. Deshalb haben sie ein kürzeres Mu
 
 ---
 
-### Talkshow (andere Bezeichnung: Thementalk)
+### Kurzkarte T4-16: Talkshow (andere Bezeichnung: Thementalk)
 
 - **Kurz erklärt:** Das Fernsehformat Talkshow wird im Unterricht nachgeahmt. Eine Moderatorin oder ein Moderator leitet das Gespräch, und drei bis fünf Expertinnen und Experten aus der Klasse streiten um die Sache. Dabei versuchen sie, durch interessante Kontroversen den Unterhaltungswert hochzuhalten (S. 304).
 - **Einsatz und Besonderheiten:**
@@ -652,7 +669,7 @@ Diese Einträge behandelt das Buch nur knapp. Deshalb haben sie ein kürzeres Mu
 
 ---
 
-### World Café
+### Kurzkarte T4-17: World Café
 
 - **Kurz erklärt:** Mehrere Gesprächstische sind aufgebaut. An jedem Tisch wird ein Teilaspekt eines Rahmenthemas besprochen. Eine Gastgeberin oder ein Gastgeber hat einen Kurzvortrag vorbereitet und trägt ihn an jedem Tisch mehrmals vor. Die Lernenden können nach Lust und Laune von Tisch zu Tisch wandern (S. 304).
 - **Einsatz und Besonderheiten:**
@@ -666,7 +683,7 @@ Diese Einträge behandelt das Buch nur knapp. Deshalb haben sie ein kürzeres Mu
 
 ---
 
-### Unterhaltung
+### Kurzkarte T4-18: Unterhaltung
 
 - **Kurz erklärt:** Die lockerste Form des Unterrichtsgesprächs. Sie verläuft weder ausgesprochen zielstrebig noch planmässig (S. 304). Sie soll zu einer «gepflegten Unterhaltung» werden, die sich durch gegenseitigen Respekt und Empathie (Einfühlung in andere) auszeichnet (S. 304).
 - **Einsatz und Besonderheiten:**
@@ -688,20 +705,20 @@ Diese Einträge behandelt das Buch nur knapp. Deshalb haben sie ein kürzeres Mu
 
 ## Qualitätscheck
 
-**Abgedeckt**
-- Neunte Lektion, Abschnitt 9.2 Vortragsformen: 9.2.1 Lehrervortrag, 9.2.2 Zettelreferat, 9.2.3 Schülerreferat (mit Dialogreferat und Powerpoint-Präsentation), 9.2.4 Geschichtenerzählen (mit allen fünf Schüler-Geschichten) als vollständige Karten. 9.2.5 Interview (mit Partnerinterview, Drei-Schritt-Interview, Kreuzverhör) und 9.2.6 Erklärvideo und Podcast als Kurzkarten.
-- Abschnitt 9.3 Gesprächsformen: Überblick 9.3.1 (Dreiteilung, Spielregeln, Sozialformen, Sitzordnung), vollständige Karten zu 9.3.2 bis 9.3.6 (mit Mikrodebatte und Kugellager als Varianten) und Kurzkarten zu Katechisieren, Planungsgespräch, Prüfungsgespräch, Hearing, Talkshow, World Café und Unterhaltung. Fishbowl, Morgenkreis/Stuhlkreis und die Tandemgespräche stehen nur als Verweisliste, weil das Buch sie an dieser Stelle nicht beschreibt.
-- Grundlage ist der Buchtext der Seiten 291 bis 320 samt Abbildungen und Kästen (Ablaufschema Zettelreferat, Diagramm S. 292, Symbole S. 307).
+**Abgedeckt:**
+- Neunte Lektion, Abschnitt 9.2 Vortragsformen: 9.2.1 Lehrervortrag (T4-01), 9.2.2 Zettelreferat (T4-02), 9.2.3 Schülerreferat (T4-03, mit Dialogreferat und Powerpoint-Präsentation), 9.2.4 Geschichtenerzählen (T4-04, mit allen fünf Schüler-Geschichten) als vollständige Karten. 9.2.5 Interview (T4-10, mit Partnerinterview, Drei-Schritt-Interview, Kreuzverhör) und 9.2.6 Erklärvideo und Podcast (T4-11) als Kurzkarten.
+- Abschnitt 9.3 Gesprächsformen: Überblick 9.3.1 (Dreiteilung, Spielregeln, Sozialformen, Einsatzhäufigkeiten, Sitzordnung, utopischer Überschuss / herrschaftsfreie Kommunikation), vollständige Karten zu 9.3.2 bis 9.3.6 (T4-05 bis T4-09, mit Mikrodebatte und Kugellager als Varianten) und Kurzkarten T4-12 bis T4-18 zu Katechisieren, Planungsgespräch, Prüfungsgespräch, Hearing, Talkshow, World Café und Unterhaltung. Fishbowl, Morgenkreis/Stuhlkreis und die Tandemgespräche stehen nur als Verweisliste, weil das Buch sie an dieser Stelle nicht beschreibt.
+- Grundlage ist der Buchtext der Seiten 292 bis 319 (mit Ausläufer des Kugellagers auf S. 320 sowie Verweisen auf S. 289 und die Familienliste auf S. 291) samt Abbildungen und Kästen (Ablaufschema Zettelreferat, Diagramm S. 292, Symbole S. 307).
 
-**Nicht abgedeckt oder unsicher**
-- Die Einleitung der Lektion (S. 289–290, u. a. Arbeitsdefinition des Handlungsmusters) und die Theorieabschnitte 9.1 sind nicht in die Karten eingegangen, ausser der Familienliste auf S. 291.
-- Ablauf: Das Buch gibt für Lehrervortrag, Schülerreferat und Geschichtenerzählen keine nummerierte Schrittfolge, sondern Ratschläge. Die Schritte in diesen Karten sind eine Zusammenstellung dieser Ratschläge und im Feld «Ablauf» so gekennzeichnet. Beim gelenkten Gespräch und beim fragend-entwickelnden Gespräch gibt es keinen Ablauf, das Feld fehlt.
-- Beispiele: Zu Lehrervortrag, Zettelreferat, Schülerreferat, gelenktem Gespräch und Schülerdiskussion enthält das Buch kein ausgeführtes Unterrichtsbeispiel. Das Beispiel zur Pro-und-Kontra-Debatte (China) beschreibt Gruppenarbeit und Auswertung, nicht den Debattenverlauf selbst.
+**Nicht abgedeckt oder unsicher:**
+- Die Einleitung der Lektion (S. 289–290, u. a. Arbeitsdefinition des Handlungsmusters) und der Theorieabschnitt 9.1 sind nicht in die Karten eingegangen, ausser dem Einstieg auf S. 289 und der Familienliste auf S. 291.
+- Ablauf: Das Buch gibt für Lehrervortrag, Schülerreferat, Geschichtenerzählen, gelenktes Unterrichtsgespräch und fragend-entwickelndes Gespräch keine nummerierte Schrittfolge, sondern Ratschläge bzw. eine Vorgehenslogik. Die Schritte in diesen Karten (inklusive der nachgepflegten Vorgehenslogik beim fragend-entwickelnden Gespräch) sind aus dem Text abgeleitet und im Feld «Ablauf Schritt für Schritt» so gekennzeichnet.
+- Beispiele: Zu Lehrervortrag, Zettelreferat, Schülerreferat und Schülerdiskussion enthält das Buch kein ausgeführtes Unterrichtsbeispiel. Das Beispiel zur Pro-und-Kontra-Debatte (China) beschreibt Gruppenarbeit und Auswertung, nicht den Debattenverlauf selbst.
 - Stolpersteine: Das Buch nennt Fehler selten ausdrücklich. Wo es nur Warnungen oder Gegenbilder gibt, sind sie als solche wiedergegeben; die Zuordnung zwischen «Gelingensbedingung» und «Stolperstein» folgt dem Wortlaut des Buches.
 - Unterrichtsphase und Sozialform sind bei mehreren Methoden im Buch nicht ausdrücklich genannt; die Karten geben dort nur wieder, was das Buch immerhin sagt.
-- Interview (ca. 0,8 Seiten) und Erklärvideo/Podcast (ca. 0,4 Seiten) sind wegen des geringen Umfangs im Buch nur als Kurzkarten angelegt.
+- Interview (ca. 0,5 Seiten) und Erklärvideo/Podcast (ca. 0,4 Seiten) sind wegen des geringen Umfangs im Buch nur als Kurzkarten angelegt.
 - Ein Widerspruch im Buch: Für das Partnerinterview verweist das Buch auf S. 301 auf Abschnitt 9.4.4, auf S. 304 auf Abschnitt 9.5.4.
 - Felder, zu denen das Buch nichts sagt, wurden weggelassen.
 
-**Rückfragen**
+**Rückfragen:**
 - keine

@@ -4,26 +4,26 @@ Quelle: Meyer/Junghans, Unterrichtsmethoden II, Lektion 7 «Mikromethodik» (ged
 
 ## So sind die Karten aufgebaut
 
-Jede Karte folgt demselben Muster mit bis zu zwölf Feldern: Name bzw. Begriff, kurz erklärt, wofür geeignet, Einsatz, Ablauf, Rollen, Rahmen, Gelingensbedingungen, Stolpersteine, Varianten und Kombinationsmöglichkeiten, Beispiel aus dem Buch, Fundstelle. Felder, zu denen das Buch nichts sagt, fehlen. Belege stehen im Kurzformat in Klammern: «(7.4, S. 205)» heisst Abschnitt 7.4, gedruckte Seite 205. Die Abbildungen auf S. 198 (Familien der Inszenierungstechniken), S. 230 (Reflexionsspirale) und S. 232 (Neun-Felder-Matrix) wurden am Seitenbild gelesen.
+Jede Karte folgt demselben Muster mit bis zu zwölf Feldern: Auch genannt, Kurz erklärt, Wofür geeignet, Einsatz, Ablauf Schritt für Schritt, Rollen, Rahmen, Gelingensbedingungen, Stolpersteine, Varianten und Kombinationsmöglichkeiten, Beispiel aus dem Buch, Fundstelle. Felder, zu denen das Buch nichts sagt, fehlen. Belege stehen im Kurzformat in Klammern: «(7.4, S. 205)» heisst Abschnitt 7.4, gedruckte Seite 205. Die Abbildungen auf S. 198 (Familien der Inszenierungstechniken), S. 230 (Reflexionsspirale) und S. 232 (Neun-Felder-Matrix) wurden am Seitenbild gelesen.
 
 ## Übersicht
 
-### Teil A: ausführliche Karten (10)
+**Teil A: Ausführliche Karten (10)**
 
 | Karte | Methode | Fundstelle |
 |---|---|---|
 | T1-01 | Handlungssituation | 7.1, S. 191–193 |
 | T1-02 | Operatoren | 7.2, S. 193–196 |
-| T1-03 | Inszenierungstechniken (Oberbegriff, acht Familien) | 7.3, S. 196–198 |
+| T1-03 | Inszenierungstechniken (Oberbegriff, acht Familien) | 7.3, S. 196–203 |
 | T1-04 | Lehrerfrage und Gesprächsführung | 7.4, S. 203–208 |
-| T1-05 | Sich melden, Zuhören und Drankommen | 7.5, S. 208–210 |
+| T1-05 | Sich melden, Zuhören und Drankommen (Regulierung des Drankommens) | 7.5, S. 208–210 |
 | T1-06 | Ausblendexperiment (Gespräch Rücken an Rücken) | 7.6.1, S. 211–213 |
-| T1-07 | Kommunikationshygiene: 10 Ratschläge | 7.6.5, S. 222–225 |
-| T1-08 | Analyserahmen Unterrichtsstörungen | 7.7, S. 225–229 |
+| T1-07 | Kommunikationshygiene: 10 Ratschläge für das Klassenzimmer | 7.6.5, S. 222–225 |
+| T1-08 | Analyserahmen zum Umgang mit Unterrichtsstörungen | 7.7, S. 225–229 |
 | T1-09 | Reflexionsspirale | 7.7, S. 228–231 |
-| T1-10 | Neun-Felder-Matrix (Handlungsebenen × Zeitpunkt) | 7.7, S. 231–233 |
+| T1-10 | Neun-Felder-Matrix (Handlungsebenen × Zeitpunkt der Intervention) | 7.7, S. 231–233 |
 
-### Teil B: Kurzkarten (33)
+**Teil B: Kurzkarten (33)**
 
 | Karte | Kurzkarte | Gruppe |
 |---|---|---|
@@ -61,18 +61,18 @@ Jede Karte folgt demselben Muster mit bis zu zwölf Feldern: Name bzw. Begriff, 
 | T1-42 | Handeln in der Störungssituation | B4. Einzelmassnahmen bei Unterrichtsstörungen |
 | T1-43 | Konfliktregulierung verschieben (in die Pause) | B4. Einzelmassnahmen bei Unterrichtsstörungen |
 
-### Teil C: Verweisliste
+**Teil C: Verweisliste**
 
 Einträge, die Lektion 7 nur nennt oder anreisst (keine eigene Karte, siehe Ende der Datei).
 
 ---
 
-# Teil A: Ausführliche Karten
+## Teil A: Ausführliche Karten
 
 
-## Karte T1-01 · Handlungssituation
+### Karte T1-01: Handlungssituation
 
-**Begriff:** Im Buch ist die Handlungssituation ein Grundbegriff, also ein Konzept zum Verstehen von Unterricht, und kein Verfahren mit festen Schritten (7.1, S. 191). Der verwandte Begriff Handlungsmuster (feste Abfolge mehrerer Handlungssituationen) wird unter Varianten und Kombinationsmöglichkeiten erwähnt.
+**Auch genannt:** Im Buch ist die Handlungssituation ein Grundbegriff, also ein Konzept zum Verstehen von Unterricht, und kein Verfahren mit festen Schritten (7.1, S. 191). Der verwandte Begriff Handlungsmuster (feste Abfolge mehrerer Handlungssituationen) wird unter Varianten und Kombinationsmöglichkeiten erwähnt.
 
 **Kurz erklärt:** Eine Handlungssituation ist der kleinste sinnvolle Baustein im Unterricht: ein kurzer Abschnitt, den die Beteiligten noch bewusst wahrnehmen und mit Sinn und Bedeutung versehen können, etwa eine Frage stellen und auf die Antwort warten (7.1, S. 191). Sie ist in sich zielgerichtet und hat drei Dimensionen: eine Inhalts-, eine Prozess- und eine Beziehungsdimension, also worum es fachlich geht, wie der Ablauf gesteuert wird und wie die Menschen miteinander umgehen (7.1, S. 191). Im Buch ist sie der Grundbaustein, aus dem sich Unterricht zusammensetzt.
 
@@ -109,22 +109,22 @@ Zur Machtfrage im Beispiel: Die Lehrperson besteht auf den Spielregeln, will abe
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.1, S. 191–193.
 
-## Karte T1-02 · Operatoren
+### Karte T1-02: Operatoren
 
-**Begriff:** Das Wort «Operator» stammt laut Fussnote aus der empirischen Sozialforschung, wo ein Operator die Tätigkeit meint, mit der man prüft, ob ein abstrakt beschriebenes Phänomen konkret vorliegt. Im Unterricht heisst das Operationalisierung von Lernzielen: Ziele sollen so genau beschrieben sein, dass man ihre Erreichung an Schüleraktivitäten erkennt (7.2, S. 195, Fussnote 6).
+**Auch genannt:** Das Wort «Operator» stammt laut Fussnote aus der empirischen Sozialforschung, wo ein Operator die Tätigkeit meint, mit der man prüft, ob ein abstrakt beschriebenes Phänomen konkret vorliegt. Im Unterricht heisst das Operationalisierung von Lernzielen: Ziele sollen so genau beschrieben sein, dass man ihre Erreichung an Schüleraktivitäten erkennt (7.2, S. 195, Fussnote 6).
 
-**Kurz erklärt:** Operatoren sind Handlungsverben wie «beschreiben», «analysieren» oder «begründen», die festlegen, was Schüler*innen können sollen. Sie sind keine Lehr-Lernziele, sondern beschreiben die Tätigkeiten, mit denen eine Kompetenz (ein beherrschtes Können) aufgebaut werden soll (7.2, S. 193). Sie gehören deshalb sinnvollerweise in ein Lehr-Lernziel eingebettet (7.2, S. 193). Das Buch definiert sie so: Operatoren legen inhalts- und prozessbezogene Kompetenzen fest, die sich die Schüler*innen im Lehr-Lernprozess aneignen sollen (7.2, S. 194).
+**Kurz erklärt:** Operatoren sind Wörter wie «beschreiben», «analysieren» oder «begründen», die Tätigkeiten bezeichnen und festlegen, was Schüler*innen können sollen. Sie sind keine Lehr-Lernziele, sondern beschreiben die Tätigkeiten, mit denen eine Kompetenz (ein beherrschtes Können) aufgebaut werden soll (7.2, S. 193). Sie gehören deshalb sinnvollerweise in ein Lehr-Lernziel eingebettet (7.2, S. 193). Das Buch definiert sie so: Operatoren legen inhalts- und prozessbezogene Kompetenzen fest, die sich die Schüler*innen im Lehr-Lernprozess aneignen sollen (7.2, S. 194).
 
 Die wichtigsten Merkmale laut Buch (7.2, S. 194):
 - Operatoren beschreiben inhaltsbezogene Tätigkeiten und geben an, was Schüler*innen können sollen.
 - Sie beschreiben Schülertätigkeiten auf der Ebene der Sichtstrukturen (das, was man von aussen beobachten kann). Jeder Operator hat aber auch eine Tiefenstruktur (das, was dahintersteckt).
-- Sie sagen nichts darüber, wie die Kompetenz erreicht werden kann. Als Methode im engeren Sinn sind sie also nicht gedacht.
+- Operatoren enthalten keine Aussagen darüber, wie die angestrebte Kompetenz erreicht werden kann.
 - Sie sind durch die Richtlinien der Bundesländer (die Lehrpläne) vorgegeben und stehen damit nicht zur Wahl der Lehrperson.
 - Sie sind nach Anforderungsbereichen (AFB, Stufen I bis III) gegliedert.
 
 **Wofür geeignet:** Operatoren helfen, Unterricht zu analysieren und zu planen (Orientierungsfunktion, 7.2, S. 196). Sie beschreiben inhalts- und prozessbezogene Kompetenzen (7.2, S. 194). Als Beispiel für ein so formuliertes Lehr-Lernziel nennt das Buch: Die Schüler*innen kennen wesentliche Fachbegriffe, können sie benennen und im Zusammenhang anwenden (7.2, S. 194).
 
-**Einsatz:** Laut Buch setzen Lehrer*innen und Schüler*innen Operatoren bei der methodischen Gestaltung von Handlungssituationen ein (S. 193). Für die Planung gilt: Ein Operator wird in ein Lehr-Lernziel eingebettet (7.2, S. 193).
+**Einsatz:** Laut Buch setzen Lehrer*innen und Schüler*innen Operatoren bei der methodischen Gestaltung von Handlungssituationen ein (7.1, S. 193). Für die Planung gilt: Ein Operator wird in ein Lehr-Lernziel eingebettet (7.2, S. 193).
 
 **Ablauf Schritt für Schritt:** Das Buch nennt keine Schrittfolge. Es gibt nur an, dass Operatoren in ein Lehr-Lernziel eingebettet werden sollen (7.2, S. 193) und auf konkrete fachliche Aufgaben ausgerichtet werden müssen (7.2, S. 196).
 
@@ -135,16 +135,16 @@ Die wichtigsten Merkmale laut Buch (7.2, S. 194):
 **Gelingensbedingungen:** Laut Buch kommt es auf Folgendes an (7.2, S. 193–196):
 - Operatoren müssen auf konkrete fachliche Aufgaben und Rahmenbedingungen des Unterrichts ausgelegt und mit didaktisch-methodischem Fachverstand «kleingearbeitet» werden. Erst dann sind sie zur Analyse und Planung brauchbar (S. 196).
 - Sie werden in ein Lehr-Lernziel eingebettet (S. 193).
-- Anforderungsbereich (Stufe) und das dort erwartete Entfaltungsniveau (sprachliche Differenziertheit, Komplexität des Sachverhalts, Fülle der Bezüge zum Vorwissen) werden getrennt betrachtet (S. 195–196).
+- Anforderungsbereich (Kompetenzstufe AFB I bis III) und das dort erwartete Entfaltungsniveau (sprachliche Differenziertheit, Komplexität des Sachverhalts, Fülle der Bezüge zum Vorwissen) werden getrennt betrachtet (S. 195–196).
 - Die Sach-, Sinn- und Problemzusammenhänge einer Unterrichtseinheit bleiben erhalten (S. 196).
 
 **Stolpersteine:** Das Buch nennt vier Nutzungsprobleme (7.2, S. 195–196):
-1. **Stufenzuordnungen:** Die Zuordnung zu AFB I bis III ist plausibel, aber nicht zwingend. Fast alle AFB-I-Operatoren liessen sich auch auf AFB-III-Niveau umsetzen. Schon Grundschüler*innen können etwas begründen, indem sie einen Kausalzusammenhang (eine Ursache-Wirkung-Beziehung) erläutern (S. 195). Vermeiden: Stufe und Entfaltungsniveau getrennt beurteilen (S. 195–196).
+1. **Stufenzuordnungen:** Die Zuordnung zu AFB I bis III ist plausibel, aber nicht zwingend. Fast alle AFB-I-Operatoren liessen sich auch auf AFB-III-Niveau umsetzen. Schon Grundschüler*innen können etwas begründen, indem sie einen Kausalzusammenhang (eine Ursache-Wirkung-Beziehung) erläutern (S. 195).
 2. **Fehlende Eindeutigkeit:** Operatoren lassen viele Deutungen zu. Das läuft dem Ziel zuwider, abstrakte Vorgaben eindeutig überprüfbar zu machen. Laut Buch ist es aber kein Schaden, weil es Lehrenden und Lernenden Handlungsspielraum im Umgang mit den Operatoren gibt (S. 195).
-3. **Fehlende Unterscheidung der Entfaltungsniveaus:** Liest man die Definitionen allein, könnte man meinen, schon Dritt- oder Viertklässler erfüllten Abiturstandards. Auch sie können sprachliche Texte analysieren oder zusammenfassen, aber nicht auf dem Niveau der Oberstufe (S. 195). Vermeiden: Das erwartete Entfaltungsniveau mitdenken (S. 195–196).
+3. **Fehlende Unterscheidung der Entfaltungsniveaus:** Liest man die Definitionen allein, könnte man meinen, schon Dritt- oder Viertklässler erfüllten Abiturstandards. Auch sie können sprachliche Texte analysieren oder zusammenfassen, aber nicht auf dem Niveau der Oberstufe (S. 195). Gegenmassnahme: Genau zwischen der dem Operator zugewiesenen Kompetenzstufe (AFB I bis III) und dem auf dieser Stufe erwarteten Entfaltungsniveau (sprachliche Differenziertheit, Komplexität des Sachverhalts, Fülle der Bezüge zum Vorwissen usw.) unterscheiden (S. 195–196).
 4. **Häppchenkost:** Man stellt einen Operator in den Mittelpunkt einer Stunde und illustriert ihn mit mehr oder weniger beliebigen Inhalten. Dadurch zerfallen die Zusammenhänge der Einheit zugunsten der abstrakten Kompetenz. Das darf nach dem Buch nicht sein; die Zusammenhänge der Einheit sollen erhalten bleiben (S. 196).
 
-Zusatz aus Fussnote 3 (S. 194): Der Begriff «Anforderungsbereich» verwischt laut Buch den Stufungsaspekt. Das hat das Buch bereits in Lektion 4.3.2 kritisiert.
+Zusatz aus Fussnote 3 (S. 194): Der Begriff «Anforderungsbereich» vernebelt laut Buch den Stufungsaspekt. Das hat das Buch bereits in Lektion 4.3.2 kritisiert.
 
 **Varianten und Kombinationsmöglichkeiten:**
 Das Buch zeigt zwei Beispielsammlungen. Beide sind Auswahlen aus Lehrplänen und sind keine vollständigen Listen.
@@ -154,7 +154,7 @@ Das Buch zeigt zwei Beispielsammlungen. Beide sind Auswahlen aus Lehrplänen und
 | Operator | Kurzerklärung | AFB |
 |---|---|---|
 | (be)nennen | Informationen ohne Kommentar bezeichnen | I |
-| beschreiben | spezifische Textaussagen und Sachverhalte in eigenen Worten wiedergeben, ohne zu werten, und sprachlich angemessen kenntlich machen | I |
+| beschreiben | spezifische Textaussagen und Sachverhalte in eigenen Worten, ohne Wertung und sprachlich angemessen kenntlich machen | I |
 | zusammenfassen | Inhalte, Zusammenhänge oder Texte knapp und sprachlich angemessen wiedergeben, linear oder nach Aspekten | I/II |
 | darstellen | grössere Zusammenhänge und übergeordnete Sachverhalte strukturiert, methodisch reflektiert und mit Fachsprache formulieren | I/II |
 | analysieren | einen Text nach einer (vorgegebenen oder selbst gewählten) Aspektorientierung in inhaltliche, formale, strukturelle und sprachliche Merkmale zerlegen und deren Wechselbeziehung darstellen; bei literarischen Texten die Grundlage der Interpretation | I/II/III |
@@ -171,23 +171,25 @@ Das Buch zeigt zwei Beispielsammlungen. Beide sind Auswahlen aus Lehrplänen und
 
 Kombination: Operatoren beschreiben, was Schüler*innen können sollen. Inszenierungstechniken (Kniffe, Gesten und Drehs, mit denen Inhalte erarbeitet werden) zeigen, wie das im Unterricht geschieht (7.3, S. 196). Das Buch räumt ein, dass die Grenze zwischen beiden nicht ganz trennscharf ist (7.2, S. 193).
 
-**Beispiel aus dem Buch:** Das Buch nennt ein Lehr-Lernziel als Beispiel: Die Schüler*innen kennen wesentliche Fachbegriffe, können sie benennen und im Zusammenhang anwenden (7.2, S. 194). Die Verben «benennen» und «anwenden» finden sich in den Tabellen wieder (S. 194–195). Das negative Beispiel mit der Häppchenkost steht unter Stolpersteine.
+**Beispiel aus dem Buch:** Das Buch nennt ein Lehr-Lernziel als Beispiel: Die Schüler*innen kennen wesentliche Fachbegriffe, können sie benennen und im Zusammenhang anwenden (7.2, S. 194). Die Tätigkeiten «benennen» und «anwenden» finden sich in den Tabellen wieder (S. 194–195). Das negative Beispiel mit der Häppchenkost steht unter Stolpersteine.
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.2, S. 193–196.
 
-## Karte T1-03 · Inszenierungstechniken
+### Karte T1-03: Inszenierungstechniken (Oberbegriff, acht Familien)
 
-**Begriff:** Inszenierungstechniken ist ein Oberbegriff: Einzelne Techniken wie «Etwas zeigen» oder «Vormachen» gehören darunter. Das Buch beschreibt den Begriff selbst als wenig gebräuchlich und umschreibt ihn mit «Kniffe, Gesten und Drehs» (7.3, S. 196). Die Techniken gelten im Buch als wichtigster Baustein der Lektion 7 «Mikromethodik» (7.3, S. 196).
+**Auch genannt:** Inszenierungstechniken ist ein Oberbegriff: Einzelne Techniken wie «Etwas zeigen» oder «Vormachen» gehören darunter. Das Buch beschreibt den Begriff selbst als wenig gebräuchlich und umschreibt ihn mit «Kniffe, Gesten und Drehs» (7.3, S. 196). Die Techniken gelten im Buch als wichtigster Baustein der Lektion 7 «Mikromethodik» (7.3, S. 196).
 
-**Kurz erklärt:** Inszenierungstechniken sind nach Definition des Buchs verbale oder nonverbale (mit oder ohne Worte), veranschaulichende oder modellierende (etwas anschaulich zeigen oder nachbauen), bildnerische oder musische (gestalterische oder künstlerische) Verfahren und Gesten, mit denen Lehrpersonen und Schüler*innen Handlungssituationen im Unterricht gestalten und so Inhalte erarbeiten (7.3, S. 196). Abgrenzung zu Operatoren (Handlungsverben, die festlegen, was Schüler*innen können sollen): Operatoren definieren Kompetenzen, Inszenierungstechniken sind dagegen Handlungsformen, die zeigen, wie Inhalte kompetenzbezogen erarbeitet werden können (7.3, S. 196). Kurz gesagt: Der Operator legt das Ziel fest, die Technik zeigt den Weg dorthin.
+**Kurz erklärt:** Inszenierungstechniken sind nach Definition des Buchs verbale oder nonverbale (mit oder ohne Worte), veranschaulichende oder modellierende (etwas anschaulich zeigen oder nachbauen), bildnerische oder musische (gestalterische oder künstlerische) Verfahren und Gesten, mit denen Lehrpersonen und Schüler*innen Handlungssituationen im Unterricht gestalten und so Inhalte erarbeiten (7.3, S. 196). Abgrenzung zu Operatoren (keine Lehr-Lernziele, sondern Tätigkeitsbeschreibungen, 7.2, S. 193): Operatoren definieren Kompetenzen und zeigen, was Schüler*innen können sollen; Inszenierungstechniken sind dagegen Handlungsformen, die zeigen, wie Inhalte kompetenzbezogen erarbeitet werden können (7.3, S. 196).
 
-**Wofür geeignet:** Je nach Platzierung im Unterrichtsverlauf haben Techniken eine, zwei oder mehr didaktisch-methodische Funktionen (7.3, S. 197). Laut Buch gilt: Verfremden und Verrätseln (einen Gegenstand fremd oder rätselhaft erscheinen lassen) wecken Neugier. Visualisierungen veranschaulichen den Unterrichtsgegenstand. Vormachen steuert das Nachmachen. Ein Einfühlungsgespräch (ein Gespräch, in dem man sich in andere hineinversetzt) erleichtert die Übernahme einer Rolle (7.3, S. 197). Techniken sollen ausserdem die Selbsttätigkeit der Schüler*innen fördern und den Unterricht lebendig machen (7.3, S. 196–197). Verfremdungstechniken können die kognitive Aktivierung (das gedankliche Mitarbeiten) der Schüler*innen unterstützen (7.3, S. 197).
+**Wofür geeignet:** Je nach Platzierung im Unterrichtsverlauf haben Techniken eine, zwei oder mehr didaktisch-methodische Funktionen (7.3, S. 197). Laut Buch gilt: Verfremden und Verrätseln (einen Gegenstand fremd oder rätselhaft erscheinen lassen) können Neugier wecken. Visualisierungen können den Unterrichtsgegenstand veranschaulichen. Das Vormachen soll das Nachmachen steuern. Ein Einfühlungsgespräch (ein Gespräch, in dem man sich in andere hineinversetzt) kann die Übernahme einer Rolle erleichtern (7.3, S. 197). Zudem können durch unterschiedliche Symbolisierungsformen die Selbsttätigkeit der Schüler*innen gefördert und der Unterricht lebendig gestaltet werden (7.3, S. 197). Verfremdungstechniken können die kognitive Aktivierung (das gedankliche Mitarbeiten) der Schüler*innen unterstützen (7.3, S. 197).
 
-**Einsatz:** Unterrichtsphase: Das Buch legt keine feste Phase fest; entscheidend ist die Platzierung im Unterrichtsverlauf (7.3, S. 197). Fächer: Die Techniken sind im Prinzip in allen Fächern einsetzbar. Verfremdungstechniken passen eher in sprachliche und künstlerische Fächer, sind aber auch in den Naturwissenschaften denkbar (7.3, S. 197). Vormachen ist besonders grundlegend (konstitutiv, also wesentlich dazugehörend) für den Sportunterricht, ist aber in jedem Fach möglich (7.3, S. 197–198). Vorgaben: Es gibt kaum curriculare Vorgaben (also Vorgaben aus dem Lehrplan), welche Techniken eingesetzt werden müssen. Die Lehrperson hat hier Methodenfreiheit (7.3, S. 196).
+**Einsatz:** Unterrichtsphase: Das Buch legt keine feste Phase fest; entscheidend ist die Platzierung im Unterrichtsverlauf (7.3, S. 197). Fächer: Im Prinzip können die einzelnen Techniken in allen Fächern eingesetzt werden. Verfremdungstechniken passen besser in sprachliche und künstlerische Fächer, sind aber auch in den Naturwissenschaften denkbar (7.3, S. 197). Etwas vorzumachen und zu zeigen ist besonders grundlegend (konstitutiv) für den Sportunterricht, aber auch in jedem anderen Fach möglich (7.3, S. 197–198). Vorgaben: Es gibt so gut wie keine curricularen Vorgaben oder sonstige Vorschriften, welche Inszenierungstechniken einzusetzen sind; hier greift laut Buch das, was früher als Methodenfreiheit der Lehrperson bezeichnet wurde (7.3, S. 196).
 
-**Rollen:** Lehrperson: Sie setzt Techniken ein, um Inhalte in Szene zu setzen. Beim Vormachen übernimmt sie eine Vormacher- und zugleich Vorbildrolle (7.3, S. 199). Fragen, Zuhören und Antworten sind auf Lehrer- und Schülerseite die häufigsten Techniken (7.3, S. 199). Schüler*innen: Sie können Techniken ihrer Lehrpersonen übernehmen oder eigene entwickeln (7.3, S. 196). Beim Vormachen machen sie das Gezeigte nach (7.3, S. 197). Ein Einfühlungsgespräch kann die Übernahme einer Rolle erleichtern (7.3, S. 197).
+**Ablauf Schritt für Schritt:** Das Buch gibt kein starres Ablaufschema vor. Gute Inszenierungstechniken muss man nicht lange erklären und üben, sie sprechen für sich (7.3, S. 196). Welche Funktion eine Technik erfüllt, hängt von ihrer Platzierung im Unterrichtsverlauf ab (S. 197). Je nach Gegenstand kann man dabei etwa induktiv (an konkreten Beispielen eine Problemsicht entwickeln und den Sinnzusammenhang abstrahieren) oder deduktiv (ein Prinzip oder Schema an den Anfang stellen und an Beispielen durchdenken) vorgehen (S. 202).
 
-**Rahmen:** Material: Bei der Technik «Etwas zeigen» rät das Buch, Gegenstände, Modelle oder Museumsstücke in den Unterricht mitzubringen (7.3, S. 199).
+**Rollen:** Lehrperson: Sie setzt Techniken ein, um Inhalte in Szene zu setzen. Beim Vormachen übernimmt sie eine Vormacher- und zugleich Vorbildrolle (7.3, S. 199). Fragen stellen, Zuhören und Antworten sind auf Lehrer- und Schülerseite die häufigsten Techniken (7.3, S. 199). Schüler*innen: Sie können sämtliche Techniken ihrer Lehrpersonen übernehmen oder ganz neue entwickeln (7.3, S. 196). Beim Vormachen machen sie das Gezeigte nach (7.3, S. 199–200; Steuerung des Nachmachens S. 197). Ein Einfühlungsgespräch kann die Übernahme einer Rolle erleichtern (7.3, S. 197).
+
+**Rahmen:** Material: Je nach Technik und Beispiel nutzt das Buch ein grosses gelbes kreisrundes Tuch und eine kleine blaugrüne Glasmurmel (S. 197), mitgebrachte Gegenstände, Modelle oder Museumsstücke wie einen Klumpen Rohöl, einen Sonnenkollektor, ein 300 Jahre altes Buch, altes Werkzeug, eine verendete Schleiereule oder einen Buchsbaumzünsler im Marmeladenglas (S. 199), einen Plattenteller mit zwei Schokoladenstücken sowie Drehkarussell oder Besenstiel (S. 201), oder ein Handtuch und einen ausgestopften Igel (S. 203).
 
 **Gelingensbedingungen:** Das Buch nennt keine ausdrückliche Liste. Folgende Punkte sagt es aber:
 - Gute Techniken muss man nicht lange erklären oder üben, sie sprechen für sich (7.3, S. 196).
@@ -197,13 +199,13 @@ Kombination: Operatoren beschreiben, was Schüler*innen können sollen. Inszenie
 - Beim Austüfteln von Inszenierungen gibt es ausser ethischen Grenzen keine Grenzen. Man soll einfach ausprobieren, was geht und was nicht (7.3, S. 203).
 
 **Stolpersteine:**
-- Fragen, Zuhören und Antworten sind so üblich, dass ihre Nebenwirkungen oft gar nicht auffallen (7.3, S. 199). Das Buch behandelt diese drei Techniken ausführlich in den Abschnitten 7.4 und 7.5 (S. 199).
+- Fragen stellen, Zuhören und Antworten sind so üblich, dass ihre Nebenwirkungen oft gar nicht auffallen (7.3, S. 199). Das Buch behandelt diese drei Techniken ausführlich in den Abschnitten 7.4 und 7.5 (S. 199).
 - Zu viele solcher Fragen, Zuhörphasen und Antworten werden zur Plage. Das Buch vergleicht sie dafür mit Quallen aus der Didaktischen Landkarte Nr. 2 (7.3, S. 199).
 - Vielen Lehrpersonen fällt das Vormachen schwer. Sie reden und problematisieren gern, es fehlt aber am lustbetonten Tun, etwa beim Erzählen, Vortragen oder Vorsingen (7.3, S. 199). Das Buch nennt als Gründe, dass solche Kompetenzen in der Ausbildung kaum noch vermittelt werden und sich das gesellschaftliche Umfeld verändert hat (7.3, S. 199).
 
 **Varianten und Kombinationsmöglichkeiten:**
 - Mehrere Funktionen: Eine Technik kann je nach Platzierung eine, zwei oder mehr Funktionen haben. Mehrere Techniken lassen sich in einer Szene kombinieren (7.3, S. 197; siehe Beispiel aus dem Buch).
-- Verschiedene Symbolisierungsformen (Ausdrucksweisen wie Sprache, Zahl, Bild oder Musik): Dieselbe Handlung kann in verschiedenen Formen stattfinden. Vergrössern oder Verkleinern etwa in einem Zahlensystem, auf einem Bild oder in der Musik. Zitieren in Sprache, bildender Kunst oder Musik (7.3, S. 196–197).
+- Verschiedene Symbolisierungsformen (Ausdrucksweisen wie Sprache, Zahl, Bild oder Musik): Dieselbe Handlung kann in verschiedenen Formen stattfinden. Vergrössern oder Verkleinern etwa in einem Zahlensystem, auf einem Bild oder in der Musik; Zitieren in Sprache, bildender Kunst oder Musik (7.3, S. 197).
 - Die acht «Familien» der Abbildung auf S. 198 fassen gängige, aber auch ungewöhnliche und deshalb selten eingesetzte Techniken zusammen. Das Buch nennt die Auflistung ausdrücklich unvollständig. Viele einzelne Techniken und ganze Familien können hinzukommen, dazu verweist das Buch auf die untere Zeile der Didaktischen Landkarte Nr. 2 (S. 198). Die meisten Stichworte stehen nur in der Abbildung und werden im Text nicht erläutert.
   - **Ordnen:** ein- und aussortieren; einfügen und ergänzen; vergleichen; vervollständigen; kontrastieren; klassifizieren
   - **Beurteilen:** anerkennen; loben; ermuntern; ermahnen; kritisieren; tadeln
@@ -213,13 +215,13 @@ Kombination: Operatoren beschreiben, was Schüler*innen können sollen. Inszenie
   - **Zerlegen und Zusammenfügen:** ausschneiden; zerstückeln; puzzeln; montieren; konstruieren; modellieren; synthetisieren; kombinieren; takten; rhythmisieren
   - **Beobachten und Experimentieren:** anschauen und beschreiben; messen; analysieren; überprüfen; interpretieren; eine Hypothese bilden; einen Versuch durchführen (Zeichnung: Spinne)
   - **Mathematisieren:** ausrechnen; definieren; argumentieren; beweisen; ein Modell bilden; algorithmisieren
-- Einzelne Techniken, die im Text genauer vorkommen (siehe eigene Karten): Etwas zeigen (7.3, S. 199); Vormachen und Nachmachen (7.3, S. 199); Fragen stellen, Zuhören und Antworten (7.3, S. 199); Visualisierungen (7.3, S. 197); Einen Widerspruch konstruieren (7.3, S. 203); Zum Staunen bringen und produktiv verwirren (7.3, S. 203).
+- Einzelne Techniken, die im Text von Abschnitt 7.3 ausgeführt sind (siehe Kurzkarten T1-11 bis T1-25): Etwas zeigen (S. 199); Vormachen und Nachmachen (S. 199–200); Fragen stellen, Zuhören und Antworten (S. 199; ausführlich in 7.4 und 7.5, S. 203–210); Visualisieren (S. 200; auch S. 197); Beobachten (S. 200); Beschleunigen und Verlangsamen (S. 200); Vergrössern und Verkleinern (S. 200–201); Zerlegen (Analysieren) und Zusammensetzen (Synthetisieren) (S. 201); Montieren (S. 202); Abstrahieren und Konkretisieren (S. 202); Kontrastieren und Vergleichen (S. 202); Verfremden (S. 202); Verrätseln (S. 202); Einen Widerspruch konstruieren (S. 203); Zum Staunen bringen und produktiv Verwirren (S. 203); Technikbündel «Der ausgestopfte Igel» (S. 203).
 
 **Beispiel aus dem Buch:** «Sonne und Erde im Modell» (7.3, S. 197). Eine Montessori-Lehrerin (im Buch so bezeichnet) arbeitet mit einer Gruppe Kinder, die sich für das Planetensystem interessiert. Sie will, dass die Kinder ein Gefühl für den Grössenunterschied zwischen Sonne und Erde bekommen. Dazu legt sie ein grosses, gelbes, rundes Tuch auf den Boden in der Raummitte und erklärt, es sei ein Modell für den Durchmesser der Sonne. Sie fragt, wie gross die Sonne als Kugel im Modell sein müsste. Die Kinder vermuten, und sie staunen über die Grösse. Dann holt die Lehrerin eine kleine blaugrüne Glasmurmel hervor und sagt nur: «… und!?». Die Kinder raten, es sei ein Raumschiff, der Mars oder die Erde. Die Lehrerin klärt auf, dass die Erde so nah an der Sonne gar nicht liegt, und lädt zum Vergleich der Grössen ein. Ein Kind bemerkt, die Erde wirke hier ziemlich winzig, obwohl sie gar nicht klein sei. Es entsteht eine intensive Diskussion, und die Kinder wollen weiterforschen. In dieser Szene verbindet die Lehrerin mehrere Techniken: das Zeigen zweier Gegenstände, das Erklären, das massstäbliche Verkleinern, das Verrätseln sowie das Nahebringen und gleichzeitige Fremdmachen eines Sachverhalts (7.3, S. 197). Ein zweites Beispiel ist der ausgestopfte Igel unter einem Handtuch, den zwei Studierende ertasten und erraten sollen. Die Zuschauer*innen sollen dabei entschlüsseln, welche Techniken eingesetzt werden (7.3, S. 203).
 
-**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 196–199 und S. 203 (Abbildung S. 198).
+**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 196–203 (Abbildung S. 198).
 
-## Karte T1-04 · Lehrerfrage und Gesprächsführung
+### Karte T1-04: Lehrerfrage und Gesprächsführung
 
 **Auch genannt:** Das Buch nennt die Lehrerfrage die «wichtigste Inszenierungstechnik des Unterrichts» (7.4, S. 208). Zum Oberbegriff Inszenierungstechniken siehe die eigene Karte. Für das Unterrichtsgespräch, das auf diese Weise abläuft, verwendet das Buch auch den Begriff «fragend-entwickelndes Unterrichtsgespräch» (7.4, S. 204, Fussnote 12).
 
@@ -286,7 +288,7 @@ Dieses Muster ist ein Befund über den Unterricht, keine Anleitung. Der Fachbegr
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.4 (Gesprächsführung), S. 203–208.
 
-## Karte T1-05 · Sich melden, Zuhören und Drankommen (Regulierung des Drankommens)
+### Karte T1-05: Sich melden, Zuhören und Drankommen (Regulierung des Drankommens)
 
 **Auch genannt:** Das Buch nennt ausserdem die «Drankommrituale» (ritualisierte, also feste Regeln, damit die Lehrperson sich den Fragen und dem Beratungsbedarf der Schüler*innen mit Ruhe widmen kann). Zuhören gehört zu den drei elementaren Inszenierungstechniken (Kniffe, mit denen Lehrer*innen und Schüler*innen Inhalte erarbeiten), neben Fragen stellen und Antworten (S. 199; 7.5, S. 208).
 
@@ -330,7 +332,7 @@ Die Forscher Brophy & Good deuten dies als Teil des «heimlichen Lehrplans» (un
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.5, S. 208–210 (Einleitung zu den drei elementaren Inszenierungstechniken: S. 199, Verweis auf Abschnitt 7.5).
 
-## Karte T1-06 · Ausblendexperiment (Gespräch Rücken an Rücken)
+### Karte T1-06: Ausblendexperiment (Gespräch Rücken an Rücken)
 
 **Kurz erklärt:** Die Teilnehmer*innen sitzen Rücken an Rücken und führen ein Gespräch, ohne sich sehen zu können. Es gibt keine Gesprächsleitung. Danach werten sie aus, was sich am Gespräch verändert hat, etwa bei den Sprechpausen, beim Ins-Wort-Fallen oder beim Rederecht (7.6.1, S. 212). Das Experiment macht spürbar, was der Körper beim Sprechen sonst leistet (7.6.1, S. 213).
 
@@ -369,9 +371,9 @@ Die Forscher Brophy & Good deuten dies als Teil des «heimlichen Lehrplans» (un
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.6.1, S. 211–213 (Einleitung zu 7.6 auf S. 211, Ablaufkasten auf S. 212, Auswertung und Erkenntnis auf S. 213).
 
-## Karte T1-07 · Kommunikationshygiene: 10 Ratschläge für das Klassenzimmer
+### Karte T1-07: Kommunikationshygiene: 10 Ratschläge für das Klassenzimmer
 
-**Begriff:** Den Begriff «Kommunikationshygiene» nennt Heinz Rosenbusch laut Buch das Bewusstmachen der Wirkung der eigenen Körpersprache und ihrer Konsequenzen für die Unterrichtsführung (7.6, S. 211; 7.6.5, S. 222).
+**Auch genannt:** Den Begriff «Kommunikationshygiene» nennt Heinz Rosenbusch laut Buch das Bewusstmachen der Wirkung der eigenen Körpersprache und ihrer Konsequenzen für die Unterrichtsführung (7.6, S. 211; 7.6.5, S. 222).
 
 **Kurz erklärt:** Zehn Ratschläge, mit denen Lehrpersonen, Studierende und Referendar*innen ihre Körpersprache bewusster einsetzen können. Körpersprache (alles, was ohne Worte gesendet wird, etwa Blick, Haltung, Hände und Abstand) wirkt im Unterricht ständig und läuft zum grossen Teil unbewusst ab. Das Ziel ist nicht, sich körpersprachlich neu zu erfinden, sondern die eigene Wirkung zu kennen und gezielt zu steuern (7.6, S. 211; 7.6.5, S. 222).
 
@@ -426,9 +428,9 @@ Vorab nennt das Buch zwei Schritte (S. 222): Erstens die eigene Wirkung bewusst 
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.6.5 («10 Ratschläge für Kommunikationshygiene im Klassenzimmer»), S. 222–225. Hintergrund aus Lektion 7 «Mikromethodik»: Abschnitt 7.6, S. 211; 7.6.3 Grundbegriffe, S. 215–217; 7.6.4 Grundfunktionen, S. 218. Hinweis: Das Buch nennt für die Intimzone zwei Grenzen (S. 217: 0 bis 35 Zentimeter; Ratschlag 7, S. 224: weniger als 50 Zentimeter) und erklärt die Abweichung nicht.
 
-## Karte T1-08 · Analyserahmen zum Umgang mit Unterrichtsstörungen
+### Karte T1-08: Analyserahmen zum Umgang mit Unterrichtsstörungen
 
-**Bezeichnung im Buch:** Der Abschnitt, in dem der Analyserahmen entwickelt wird, trägt den Titel «Exkurs zum Umgang mit Unterrichtsstörungen» (7.7, S. 225–229).
+**Auch genannt:** Der Abschnitt, in dem der Analyserahmen entwickelt wird, trägt den Titel «Exkurs zum Umgang mit Unterrichtsstörungen» (7.7, S. 225–229).
 
 **Kurz erklärt:** Der Analyserahmen ist eine Denkhilfe, mit der Lehrpersonen eine Störung zuerst nüchtern untersuchen, bevor sie handeln. Er soll helfen, im Umgang mit Störungen professioneller zu werden und trotz des Drucks, den Störungen im Kopf auslösen, beweglich bei der Suche nach Lösungen zu bleiben (7.7, S. 227). Als Störung gilt dabei eine Abweichung von den im Klassenverband und im Schulbetrieb eingeführten Regeln und Pflichten, die dazu führt, dass der Lehr-Lernprozess (das Lehren und Lernen im Unterricht) ins Stocken gerät (7.7, S. 226).
 
@@ -487,27 +489,27 @@ Die Abfolge der Reflexionsspirale (S. 229–230) und die Neun-Felder-Matrix werd
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.7 (Exkurs zum Umgang mit Unterrichtsstörungen), S. 225–229; Abbildung «Reflexionsspirale» S. 230.
 
-## Karte T1-09 · Reflexionsspirale
+### Karte T1-09: Reflexionsspirale
 
-**Auch genannt:** Das Buch spricht auch nur von «der Spirale» bzw. von «den vier Stationen» (S. 229–230). Die Reflexionsspirale ist eine Denkschleife mit vier Stationen zur Analyse und Verringerung von Unterrichtsstörungen.
+**Auch genannt:** Das Buch spricht auch nur von «der Spirale» bzw. von «den vier Stationen» (7.7, S. 229, Abb. S. 230). Die Reflexionsspirale ist eine Denkschleife mit vier Stationen zur Analyse und Verringerung von Unterrichtsstörungen.
 
-**Kurz erklärt:** Die Reflexionsspirale hilft Lehrpersonen, Unterrichtsstörungen Schritt für Schritt zu durchdenken, statt aus dem Bauch heraus zu reagieren. Sie besteht aus vier Stationen, die im Kreis miteinander verbunden sind: erst genau beschreiben, was passiert, dann nach Ursachen suchen, danach die eigenen Handlungsspielräume (Möglichkeiten, selbst etwas zu verändern) klären und zuletzt Massnahmen planen (S. 229–230). Ob man an einer bestimmten Station beginnt und in welche Richtung man weitergeht, spielt laut Buch keine Rolle; man durchläuft die Spirale meist mehrmals (S. 229).
+**Kurz erklärt:** Die Reflexionsspirale hilft Lehrpersonen, Unterrichtsstörungen in reflexiver Distanz (ohne unmittelbaren Handlungsdruck) systematisch zu durchdenken; ad hoc erforderliche Entscheidungen dürfen gleichwohl weiterhin intuitiv getroffen werden (7.7, S. 229–230). Sie besteht aus vier Stationen, die im Kreis miteinander verbunden sind: erst genau beschreiben, was passiert, dann nach Ursachen suchen, danach die eigenen Handlungsspielräume (Möglichkeiten, selbst etwas zu verändern) klären und zuletzt Massnahmen planen (S. 229–230, Abb. S. 230). Ob man an einer bestimmten Station beginnt und in welche Richtung man weitergeht, spielt laut Buch keine Rolle; man durchläuft die Spirale meist mehrmals (S. 229).
 
 **Wofür geeignet:** Die Spirale dient dazu, Störungen nüchtern zu erfassen, ihre Ursachen zu klären und wirksame Massnahmen zur Störungsreduzierung zu finden (S. 229–231). Das Buch versteht die Spirale als Nachdenken in «reflexiver Distanz» (im Abstand zum Geschehen, ohne unmittelbaren Handlungsdruck), den dritten der drei Handlungstypen von S. 19, und als Qualitätssicherung des Unterrichts insgesamt (S. 229).
 
-**Einsatz:** Das Buch beschreibt das Nachdenken ohne unmittelbaren Handlungsdruck, also im Abstand zum Geschehen (S. 229). Sozialform: Für spontan nötige Entscheidungen genügt laut Buch intuitives Handeln der Lehrperson (S. 229). Bei wiederkehrenden Störungen empfiehlt das Buch die Störungsanalyse zusammen mit einer Kolleg*in (S. 229).
+**Einsatz:** Das Buch beschreibt das Nachdenken ohne unmittelbaren Handlungsdruck, also im Abstand zum Geschehen (S. 229). Sozialform: Für spontan nötige Entscheidungen genügt laut Buch intuitives Handeln der Lehrperson (S. 229). Bei wiederkehrenden Störungen empfiehlt das Buch die Störungsanalyse zusammen mit einer Kolleg*in oder der Seminarleitung (7.7, S. 228–229).
 
 **Ablauf Schritt für Schritt:** Das Buch empfiehlt, die vier Stationen zu durchlaufen. Eine feste Reihenfolge gibt es nicht; Einstieg und Richtung sind frei, und man macht meist mehrere Durchläufe (S. 229). Die Abbildung auf S. 230 zeigt die Stationen als Kreis, die Massnahme («Handeln») steht darunter, abgesetzt durch eine gestrichelte Linie.
 
-1. **Vorfälle erfassen:** Form, Umfang und Intensität der Störungen möglichst nüchtern festhalten. «Die Klasse ist zu unruhig» reicht nicht; genauer fragen: Worin besteht die Unruhe? Wann beginnt und wann endet sie? Wird sie von allen oder von wenigen ausgelöst? Gibt es Unterschiede zwischen Jungen und Mädchen oder zwischen Leistungsstarken und Leistungsschwachen? (S. 229) Die Abbildung nennt dabei laute und leise Störungen. Leise Störungen sind zum Beispiel gehäuftes Zuspätkommen, nicht erledigte Hausaufgaben, demonstrative Langeweile oder dauerhaftes Schweigen (S. 228).
+1. **Vorfälle erfassen:** Form, Umfang und Intensität der Störungen möglichst nüchtern festhalten. «Die Klasse ist zu unruhig» reicht nicht; genauer fragen: Worin besteht die Unruhe? Wann beginnt und wann endet sie? Wird sie von allen oder von wenigen ausgelöst? Gibt es Unterschiede zwischen Jungen und Mädchen oder zwischen Leistungsstarken und Leistungsschwachen? (S. 229) Die Abbildung nennt dabei laute und leise Störungen. Leise Störungen sind zum Beispiel gehäuftes Zuspätkommen, nicht erledigte Hausaufgaben, demonstrativ gezeigte Langeweile, offenes Zurschaustellen der Nebentätigkeiten oder dauerhaftes Schweigen (S. 228).
 2. **Ursachen herausfinden:** Die wichtigsten Ursachen ermitteln. Was hat die Lehrperson selbst verursacht, zum Beispiel durch didaktisches Ungeschick (Unterricht, der nicht gut aufgebaut ist)? Was liegt auf Seiten der Schüler*innen? Was ist eine Folge der institutionell verankerten Regeln und Pflichten, also der Vorgaben der Schule als Institution (S. 229)? Dabei unterscheidet das Buch «hausgemacht» (von der Lehrperson selbst verantwortet oder von einzelnen Schüler*innen bzw. einer Gruppe ausgehend) und «importiert» (etwa durch das Verhalten anderer Lehrpersonen, die Peergroup, also die Gleichaltrigengruppe, oder die Eltern) (S. 230–231). Es reichen ein bis zwei gut begründete Hypothesen (begründete Vermutungen) (S. 231).
-3. **Handlungsspielräume ausloten:** Klären, auf welchen Ebenen man ansetzen kann. Das Buch nennt drei Handlungsebenen: Klassenführung, Beziehungspflege und Fordern und Fördern (S. 230–231). Sie werden in einer eigenen Karte beschrieben; hier genügt der Verweis.
+3. **Handlungsspielräume ausloten:** Klären, auf welchen Ebenen man ansetzen kann. Das Buch nennt drei Handlungsebenen: Klassenführung, Beziehungspflege und Fordern und Fördern (S. 230–231). Sie werden in Karte T1-10 (Neun-Felder-Matrix, S. 231) beschrieben; hier genügt der Verweis.
 4. **Massnahmen planen:** Zwischen Vorsorge (Prävention, also Vorbeugung), Handeln in der Situation und Nachsorge (Nacharbeit nach dem Vorfall) unterscheiden (S. 230).
 5. **Handeln:** Die Massnahme selbst kann intuitiv (spontan aus dem Moment heraus), regelgeleitet (nach festen Regeln) oder wohl überlegt erfolgen. Gemeint sind die drei Handlungstypen von S. 19 (S. 230).
 
-**Rollen:** Lehrperson: Sie durchläuft die Stationen, erfasst die Störungen nüchtern, sucht Ursachen, klärt ihre Handlungsspielräume, plant Massnahmen und setzt sie um. Bei wiederkehrenden Störungen holt sie eine Kolleg*in in den Unterricht und gibt ihr einen gezielten Beobachtungsauftrag; danach wird besprochen (S. 228–229). In Pausen sucht sie das Gespräch mit störenden Schüler*innen (S. 231). Schüler*innen: Sie sind der Gegenstand der Analyse, und die Klasse beobachtet, wie die Lehrperson reagiert (S. 228). Als mögliche Massnahme können störende Schüler*innen stärker an der Unterrichtsplanung beteiligt werden (S. 231). Kolleg*in: Sie beobachtet nach dem Auftrag, nennt die Ursachen, die sie für ausschlaggebend hält, und sagt, was sie an Stelle der Lehrperson tun würde (S. 229).
+**Rollen:** Lehrperson: Sie durchläuft die Stationen, erfasst die Störungen nüchtern, sucht Ursachen, klärt ihre Handlungsspielräume, plant Massnahmen und setzt sie um. Bei wiederkehrenden Störungen holt sie eine Kolleg*in oder die Seminarleitung in den Unterricht und gibt einen gezielten Beobachtungsauftrag; danach wird besprochen (S. 228–229). In Pausen sucht sie das Gespräch mit störenden Schüler*innen (S. 231). Schüler*innen: Sie sind der Gegenstand der Analyse, und die Klasse beobachtet, wie die Lehrperson reagiert (S. 228). Als mögliche Massnahme können störende Schüler*innen stärker an der Unterrichtsplanung beteiligt werden (S. 231). Kolleg*in / Seminarleitung: Beobachtet nach dem Auftrag, nennt die Ursachen, die sie oder er für ausschlaggebend hält, und sagt, was sie oder er an Stelle der Lehrperson tun würde (S. 228–229).
 
-**Rahmen:** Zeitbedarf: Der Text warnt, dass die Beseitigung von Störungen viel Mehrarbeit bedeutet, etwa aufwendigere Vorbereitung, mehr schüleraktivierende Methoden (Methoden, bei denen die Schüler*innen aktiv arbeiten), mehr innere Differenzierung (Aufgaben auf unterschiedliche Lerngruppen abgestimmt) und mehr Einzelgespräche mit Schüler*innen und Eltern (S. 229). Gruppengrösse: Das Buch empfiehlt die Analyse zu zweit mit einer Kolleg*in (S. 229).
+**Rahmen:** Zeitbedarf: Der Text warnt, dass die Beseitigung von Störungen viel Mehrarbeit bedeutet, etwa aufwendigere Vorbereitung, mehr schüleraktivierende Methoden (Methoden, bei denen die Schüler*innen aktiv arbeiten), mehr innere Differenzierung (Aufgaben auf unterschiedliche Lerngruppen abgestimmt) und mehr Einzelgespräche mit Schüler*innen und Eltern (S. 229). Gruppengrösse: Das Buch empfiehlt die Analyse zu zweit mit einer Kolleg*in oder der Seminarleitung (S. 228–229).
 
 **Gelingensbedingungen:** Laut Buch kommt es vor allem auf Folgendes an:
 - Konsequenz: Angekündigte Massnahmen müssen umgesetzt werden. Inkonsequenz soll unter allen Umständen vermieden werden, weil Nichtstun regelmässig zur weiteren Eskalation (Zuspitzung) der Störungen führt (S. 228).
@@ -530,9 +532,9 @@ Die Abfolge der Reflexionsspirale (S. 229–230) und die Neun-Felder-Matrix werd
 
 **Varianten und Kombinationsmöglichkeiten:**
 - Durchläufe: Man kann bei jeder Station beginnen und mehrmals durchlaufen (S. 229).
-- Zu zweit: Ein gezielter Beobachtungsauftrag an eine Kolleg*in, danach Besprechung und gemeinsame Absprache der ersten Schritte (S. 228–229).
+- Zu zweit: Ein gezielter Beobachtungsauftrag an eine Kolleg*in oder die Seminarleitung, danach Besprechung und gemeinsame Absprache der ersten Schritte (S. 228–229).
 - Handlungstypen: Jede Massnahme kann intuitiv, regelgeleitet oder wohl überlegt sein (S. 230).
-- Ebenen getrennt betrachten: Die drei Handlungsebenen werden getrennt analysiert, damit die Wahl der Massnahme leichter fällt. Details in der Karte zu den drei Handlungsebenen (S. 231).
+- Ebenen getrennt betrachten: Die drei Handlungsebenen werden getrennt analysiert, damit die Wahl der Massnahme leichter fällt. Details in Karte T1-10 (Neun-Felder-Matrix, S. 231).
 - Handlungsorientierte Methoden: Eine mögliche Lösung bei Unter- oder Überforderung ist der Einsatz handlungsorientierter Methoden, verwiesen wird auf S. 43 (S. 231).
 - Zeitversetzt entscheiden: Eine Massnahme kann in die nächste Pause verlegt werden (S. 228).
 
@@ -540,7 +542,7 @@ Die Abfolge der Reflexionsspirale (S. 229–230) und die Neun-Felder-Matrix werd
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.7, S. 228–231 (Abbildung S. 230)
 
-## Karte T1-10 · Neun-Felder-Matrix (Handlungsebenen × Zeitpunkt der Intervention)
+### Karte T1-10: Neun-Felder-Matrix (Handlungsebenen × Zeitpunkt der Intervention)
 
 **Auch genannt:** Der Text sagt auch «die folgende Tabelle» (7.7, S. 232). Die Neun-Felder-Matrix ist ein Planungsinstrument für den Umgang mit Unterrichtsstörungen, das die Lehrperson nutzt, bevor sie eine Massnahme (gezieltes Eingreifen, im Buch «Intervention» genannt) festlegt.
 
@@ -609,11 +611,11 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 ---
 
-# Teil B: Kurzkarten
+## Teil B: Kurzkarten
 
-## B1. Einzelne Inszenierungstechniken (Abschnitt 7.3, S. 199–203)
+**B1. Einzelne Inszenierungstechniken (Abschnitt 7.3, S. 199–203)**
 
-### Kurzkarte T1-11 · Etwas zeigen
+### Kurzkarte T1-11: Etwas zeigen
 **Kurz erklärt:** Die Lehrperson bringt einen Gegenstand mit oder zeigt, wie etwas funktioniert, und lenkt so die Aufmerksamkeit der Klasse auf die Sache. Das Buch nennt das eine pädagogische «Ur-Geste» (eine sehr alte, grundlegende Form des Lehrens) (7.3, S. 199).
 **Wofür geeignet:** Die Aufmerksamkeit der Klasse gewinnen: Wer etwas mitbringt oder zeigt, kann sich ihrer fast immer sicher sein (7.3, S. 199). Besonders Berufsanfänger*innen sollten diese Technik häufig nutzen (7.3, S. 199).
 **Rollen:** Lehrperson: bringt Gegenstände mit oder zeigt, wie etwas funktioniert.
@@ -621,7 +623,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Beispiel aus dem Buch:** Die Lehrperson kommt mit «Ich hab euch etwas mitgebracht!» in den Raum oder bringt einen Klumpen Rohöl, einen Sonnenkollektor, ein 300 Jahre altes Buch, altes Werkzeug oder eine an Umweltgiften verendete Schleiereule mit (7.3, S. 199).
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 199.
 
-### Kurzkarte T1-12 · Vormachen und Nachmachen
+### Kurzkarte T1-12: Vormachen und Nachmachen
 **Auch genannt:** Das Buch spricht auch von der «Vormacherrolle» (7.3, S. 199–200).
 **Kurz erklärt:** Die Lehrperson zeigt, wie etwas geht, und die Schüler*innen machen es nach. Das Buch nennt es die «natürlichste» Inszenierungstechnik überhaupt (7.3, S. 199).
 **Wofür geeignet:** Die Schüler*innen sollen etwas Neues lernen (7.3, S. 199).
@@ -632,7 +634,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Beispiel aus dem Buch:** Der Text nennt Tätigkeiten, bei denen Lehrpersonen selbst aktiv werden könnten: eine Geschichte erzählen, ein Gedicht vortragen, ein Lied vorsingen, eine Pantomime vorspielen, einen Zaubertrick oder ein Experiment durchführen (7.3, S. 199).
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 199–200.
 
-### Kurzkarte T1-13 · Visualisieren
+### Kurzkarte T1-13: Visualisieren
 **Auch genannt:** Das Buch nennt es auch eine Form der «Veranschaulichung» (7.3, S. 200).
 **Kurz erklärt:** Etwas wird mit Bildern, Grafiken, Tabellen oder Schemata sichtbar gemacht. Visualisieren ist zugleich eine Technik und die vertrauteste Form der Veranschaulichung (7.3, S. 200).
 **Wofür geeignet:** Den Lernerfolg erhöhen. Das Buch nennt das empirisch belegt (durch Untersuchungen nachgewiesen) (7.3, S. 200).
@@ -640,7 +642,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Varianten und Kombinationsmöglichkeiten:** Die Schüler*innen können selbst visualisieren, etwa mit einem Flächen- oder Tortendiagramm (Kreisdiagramm), einer Mindmap (Gedankenkarte mit Begriffen rund um ein Zentrum), einer Conceptmap (Begriffskarte mit verbundenen Begriffen) oder einer Skizze einer Experimentidee (7.3, S. 200). Lektion 3.7.1 beschreibt das Visualisieren als Unterrichtsprinzip (Verweis des Buches).
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 200.
 
-### Kurzkarte T1-14 · Beobachten
+### Kurzkarte T1-14: Beobachten
 **Kurz erklärt:** Die Schüler*innen schauen einen Gegenstand genau an, statt ihn nur flüchtig zu betrachten. Das genaue Beobachten ist laut Buch eine Kunst, die vorgemacht und geübt werden muss (7.3, S. 200).
 **Wofür geeignet:** Gegen oberflächliches Hinschauen und vorschnelles Verallgemeinern arbeiten (7.3, S. 200).
 **Einsatz:** Das genaue Beobachten soll im Unterricht immer wieder geübt werden (7.3, S. 200).
@@ -649,7 +651,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Varianten und Kombinationsmöglichkeiten:** Die Abbildung S. 198 nennt in der Familie Beobachten & Experimentieren das Stichwort «anschauen und beschreiben». Hinweis: Ob das dieselbe Technik ist, geht aus dem Buch nicht eindeutig hervor.
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 200.
 
-### Kurzkarte T1-15 · Beschleunigen und Verlangsamen
+### Kurzkarte T1-15: Beschleunigen und Verlangsamen
 **Auch genannt:** Das Buch nennt auch das Anhalten von Prozessen (7.3, S. 200).
 **Kurz erklärt:** Ein Vorgang wird künstlich schneller oder langsamer gemacht, damit man ihn gut sehen kann. Ein Film im Zeitraffer macht etwa das Wachsen einer Blüte sichtbar (7.3, S. 200).
 **Wofür geeignet:** Den Unterrichtsgegenstand anschaulich machen und die Lernerfahrungen intensivieren (7.3, S. 200).
@@ -658,7 +660,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Beispiel aus dem Buch:** Die Entwicklung einer Blüte wird als Film im Zeitraffer gezeigt. Das Zerplatzen eines Wassertropfens oder das Aufschlagen einer Gewehrkugel wird zeitlich gestreckt, damit man es sehen kann (7.3, S. 200).
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 200.
 
-### Kurzkarte T1-16 · Vergrössern und Verkleinern
+### Kurzkarte T1-16: Vergrössern und Verkleinern
 **Kurz erklärt:** Ein Sachverhalt wird grösser oder kleiner dargestellt, damit man ihn besser erfassen kann. Das Buch nennt beides beliebte Techniken zur Erschliessung eines Sachverhalts (7.3, S. 200). Vergrössern macht Winziges sichtbar, Verkleinern verschafft den Überblick (7.3, S. 201).
 **Wofür geeignet:** Vergrössern macht Phänomene sichtbar, die man mit dem blossen Auge nicht erkennt, und weckt Neugier (7.3, S. 201). Verkleinern hilft, wenn Schüler*innen vor lauter Einzelheiten das Ganze aus dem Blick verlieren (7.3, S. 201).
 **Einsatz:** Die Technik gehört laut Abbildung S. 198 zur Familie Zeigen. Verkleinern ist immer dann hilfreich, wenn die Gefahr besteht, dass die Schüler*innen den Überblick verlieren. Vergrössern eignet sich dort, wo es um Dinge geht, die man mit dem blossen Auge nicht sehen kann (7.3, S. 201).
@@ -671,7 +673,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Beispiel aus dem Buch:** Der Beispielkasten «Fliehkraft» (7.3, S. 201): Im Sachunterricht soll die Fliehkraft (die Kraft, die einen Körper bei einer Drehung nach aussen zieht) behandelt werden. Die Lehrperson legt zwei Schokoladenstücke auf einen Plattenteller, eines in die Mitte und eines an den Rand, und fragt die Kinder, welches sich schneller bewegt. Die Antworten sind unterschiedlich und oft falsch. Danach lässt man die Kinder selbst rotieren, etwa auf einem Drehkarussell oder mit einem Besenstiel, dessen eines Ende die Mitte und dessen anderes Ende den Rand symbolisiert. Nun fällt den meisten Kindern die Antwort leicht, weil sie den Sachverhalt am eigenen Leib erfahren haben.
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 200–201.
 
-### Kurzkarte T1-17 · Zerlegen (Analysieren) und Zusammensetzen (Synthetisieren)
+### Kurzkarte T1-17: Zerlegen (Analysieren) und Zusammensetzen (Synthetisieren)
 **Kurz erklärt:** Ein Gegenstand, ein Text oder ein Vorgang wird in seine Teile zerlegt und danach wieder zusammengesetzt, um ihn zu verstehen. Das Buch nennt beide klassische methodische Gestaltungsmittel (7.3, S. 201). Im Leseunterricht werden Sätze in Wörter und Wörter in Buchstaben zerlegt (7.3, S. 201).
 **Wofür geeignet:** Das Buch nennt das Zerlegen als klassisches Gestaltungsmittel (7.3, S. 201).
 **Einsatz:** Zusammensetzen (Synthetisieren) steht laut Abbildung S. 198 in der Familie Zerlegen & Zusammenfügen. Zerlegen (Analysieren) steht in der Familie Beobachten & Experimentieren.
@@ -679,7 +681,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Beispiel aus dem Buch:** Im Leselehrgang der Grundschule werden Sätze in Wörter und Wörter in Buchstaben zerlegt, nur um sie danach wieder zusammenzusetzen. Im Technikunterricht werden Maschinen, in der Informatik Algorithmen und im Lateinunterricht komplizierte Satzstrukturen zerlegt und wieder zusammengesetzt (7.3, S. 201).
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 201.
 
-### Kurzkarte T1-18 · Montieren
+### Kurzkarte T1-18: Montieren
 **Auch genannt:** Das Buch nennt auch die Montage (das Zusammenbauen aus einzelnen Teilen) (7.3, S. 202).
 **Kurz erklärt:** Vorhandene Teile werden zu einem neuen Ganzen zusammengefügt. Die Montage ist ein wichtiges Konstruktionsverfahren (eine Vorgehensweise, bei der etwas aus einzelnen Teilen gebaut wird). Das Buch sieht sie nicht nur in technischen Fächern, sondern auch in sprachlichen und ästhetischen Fächern (7.3, S. 202).
 **Wofür geeignet:** Die Schüler*innen stellen aus Vorhandenem etwas Neues her (7.3, S. 202).
@@ -690,7 +692,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Beispiel aus dem Buch:** Im Deutschunterricht wählen die Schüler*innen aus einem Gesetzestext, einem Literaturstück oder der Schulordnung Zitate aus und montieren sie zu einer Parodie. Im Kunstunterricht entsteht eine Collage, die etwa den Gegensatz zwischen einer zerstörten und einer unzerstörten Landschaft zeigt (7.3, S. 202).
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 202.
 
-### Kurzkarte T1-19 · Abstrahieren und Konkretisieren
+### Kurzkarte T1-19: Abstrahieren und Konkretisieren
 **Kurz erklärt:** Abstrahieren heisst, vom Einzelfall zum allgemeinen Zusammenhang zu kommen. Konkretisieren heisst, ein allgemeines Prinzip an Beispielen durchzudenken. Durch geschicktes Verknüpfen beider Schritte gewinnen die Schüler*innen Stück für Stück Klarheit über Struktur, Funktion und Bedeutung eines Gegenstands (7.3, S. 202).
 **Wofür geeignet:** Klarheit über Struktur, Funktion und Bedeutung eines Gegenstands herstellen (7.3, S. 202).
 **Einsatz:** Nicht in einer Familie der Abbildung S. 198 genannt.
@@ -699,8 +701,8 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Varianten und Kombinationsmöglichkeiten:** Welche Vorgehensweise passt, hängt laut Buch vom Thema ab. Bei bestimmten Themen ist das deduktive Vorgehen von Vorteil (7.3, S. 202).
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 202.
 
-### Kurzkarte T1-20 · Kontrastieren und Vergleichen
-**Unterform:** Als Unterform nennt das Buch die «Fixierung des Nicht-Sondern» nach Bertolt Brecht (7.3, S. 202).
+### Kurzkarte T1-20: Kontrastieren und Vergleichen
+**Auch genannt:** Als Unterform nennt das Buch die «Fixierung des Nicht-Sondern» nach Bertolt Brecht (7.3, S. 202).
 **Kurz erklärt:** Etwas wird deutlich, indem man die Gegenposition zeigt (Kontrast) oder Dinge nebeneinanderstellt (Vergleich). Erst die Gegenposition macht klar, was gemeint ist (7.3, S. 202).
 **Wofür geeignet:** Das Gemeinte verdeutlichen (7.3, S. 202).
 **Einsatz:** Familie Ordnen (Abbildung S. 198: «vergleichen» und «kontrastieren»).
@@ -709,7 +711,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Beispiel aus dem Buch:** Frieden wird deutlich, wenn die Schrecken des Krieges vor Augen geführt werden. Gesundheit wird (vorläufig) als Abwesenheit von Krankheit definiert. Im Erdkundeunterricht werden Nah und Fern verglichen, im Geschichtsunterricht Gegenwart und Vergangenheit und in der Physik der Aufbau der Atome und des Universums (7.3, S. 202).
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 202.
 
-### Kurzkarte T1-21 · Verfremden
+### Kurzkarte T1-21: Verfremden
 **Kurz erklärt:** Verfremden heisst, etwas Vertrautes in ein fremdes Licht zu rücken. Es funktioniert nur bei etwas, das den Lernenden vertraut, lieb und alt bekannt ist (7.3, S. 202).
 **Wofür geeignet:** Verfremden und Verrätseln können Neugier wecken (7.3, S. 197).
 **Einsatz:** Verfremdungstechniken passen laut Buch besser in sprachliche und künstlerische Fächer, sind aber auch in den Naturwissenschaften denkbar (7.3, S. 197). Die Technik ist in Literatur, Bildender Kunst und Musik seit Langem bekannt (7.3, S. 202).
@@ -717,7 +719,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Varianten und Kombinationsmöglichkeiten:** Das Buch verweist für genauere Erläuterungen auf Bertolt Brechts Schriften zum epischen Theater (Verweis des Buches, 7.3, S. 202).
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 202.
 
-### Kurzkarte T1-22 · Verrätseln
+### Kurzkarte T1-22: Verrätseln
 **Kurz erklärt:** Ein Sachverhalt wird als Rätsel gestellt, damit die Schüler*innen raten und dabei neugierig werden. Ein Kriminalroman ist laut Buch nichts anderes als die Verrätselung einer Denkaufgabe (7.3, S. 202).
 **Wofür geeignet:** Rätselraten macht Spass und ist oft, aber nicht immer, lehrreich (7.3, S. 202).
 **Einsatz:** Familie Nahebringen & Verfremden (Abbildung S. 198).
@@ -725,7 +727,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Beispiel aus dem Buch:** Der Kriminalroman als Verrätselung einer Denkaufgabe (7.3, S. 202). Ein Gegenbeispiel ist die Mathearbeit-Frage aus den Stolpersteinen.
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 202.
 
-### Kurzkarte T1-23 · Einen Widerspruch konstruieren
+### Kurzkarte T1-23: Einen Widerspruch konstruieren
 **Kurz erklärt:** Zu Beginn der Erarbeitung eines neuen Themas wird ein scheinbarer Widerspruch hergestellt, den die Schüler*innen mit ihren Vorkenntnissen noch nicht sofort auflösen können. Ihre Neugier wird genutzt, um gemeinsam die Aufgabe zu erarbeiten, mit der sich der Widerspruch klären lässt (7.3, S. 203).
 **Wofür geeignet:** Neugier nutzen, um eine Aufgabenstellung gemeinsam zu erarbeiten (7.3, S. 203).
 **Einsatz:** Zu Beginn der Erarbeitung eines neuen Themas (7.3, S. 203). Sozialform: «gemeinsam» (7.3, S. 203).
@@ -734,7 +736,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Gelingensbedingungen:** Der Widerspruch ist nur scheinbar und soll wegen fehlender Vorkenntnisse nicht sofort lösbar sein (7.3, S. 203).
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 203.
 
-### Kurzkarte T1-24 · Zum Staunen bringen und produktiv Verwirren
+### Kurzkarte T1-24: Zum Staunen bringen und produktiv Verwirren
 **Auch genannt:** Das Buch spricht von der «produktiven Verwirrung» (7.3, S. 203).
 **Kurz erklärt:** Die Schüler*innen werden überrascht oder gezielt verunsichert, damit scheinbare Gewissheiten ins Wanken geraten. Dadurch sollen sie zu tieferem Verstehen vordringen (7.3, S. 203).
 **Wofür geeignet:** Tiefes Verstehen erreichen, indem scheinbare Gewissheiten zerstört werden (7.3, S. 203).
@@ -743,7 +745,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Beispiel aus dem Buch:** Kein Unterrichtsbeispiel. Im Dialog «Menon» wird der Lehrer mit einem Stachelrochen verglichen, der einen Menschen schmerzhaft trifft, um ihn zum Nachdenken zu zwingen (7.3, S. 203).
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 203.
 
-### Kurzkarte T1-25 · Technikbündel: Der ausgestopfte Igel
+### Kurzkarte T1-25: Technikbündel: Der ausgestopfte Igel
 **Kurz erklärt:** Ein Beispiel, bei dem mehrere Inszenierungstechniken zusammen eingesetzt werden. Der Autor zeigt in Vorlesungen einen ausgestopften Igel unter einem Handtuch. Zwei Studierende ertasten ihn und raten, was es ist (7.3, S. 203).
 **Wofür geeignet:** Die Zuhörenden sollen erkennen, welche Techniken die beteiligten Personen einsetzen (7.3, S. 203).
 **Einsatz:** Das Beispiel stammt aus einer Vorlesung.
@@ -754,10 +756,10 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.3, S. 203.
 
 
-## B2. Gesprächstechniken rund um die Lehrerfrage (Abschnitt 7.4, S. 207–208)
+**B2. Gesprächstechniken rund um die Lehrerfrage (Abschnitt 7.4, S. 207–208)**
 
-### Kurzkarte T1-26 · Abwarten
-**Name der Methode:** Abwarten (Wartezeit nach der Frage).
+### Kurzkarte T1-26: Abwarten
+**Auch genannt:** Wartezeit nach der Frage.
 
 **Kurz erklärt:** Die Lehrperson wartet nach einer Frage bewusst, laut Buch etwa zehn Sekunden, manchmal sogar eine ganze Minute, bis sich die Schüler*innen Gedanken gemacht haben (7.4, S. 207). Wer sofort die erste Meldung aufruft, behindert jene, die länger brauchen oder gründlicher nachdenken.
 
@@ -775,7 +777,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.4, S. 207
 
-### Kurzkarte T1-27 · Den Schüler*innen Fragerechte einräumen
+### Kurzkarte T1-27: Den Schüler*innen Fragerechte einräumen
 **Kurz erklärt:** Die Lehrperson gibt den Schüler*innen Raum, selbst Fragen zu stellen, statt nur auf Lehrerfragen zu antworten. Je mehr Schüler*innen von sich aus fragen, desto besser (7.4, S. 207).
 
 **Wofür geeignet:** Das Buch sieht im Fragen der Schüler*innen ein Zeichen für Motivation und dafür, dass das Anspruchsniveau (Schwierigkeitsgrad, der zu den Schüler*innen passt) stimmt (7.4, S. 207).
@@ -788,23 +790,27 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.4, S. 207
 
-### Kurzkarte T1-28 · Beteiligungsrituale: Sprechsteinrunde
-**Kurz erklärt:** Beteiligungsrituale sind eingeübte Techniken, mit denen die Gesprächsbeteiligung der Schüler*innen planmässig geregelt wird (7.4, S. 207). Bei der Sprechsteinrunde haben alle Schüler*innen die gleiche Chance, sich zu äussern. Das Buch nennt die Sprechsteinrunde nur als Möglichkeit.
+### Kurzkarte T1-28: Beteiligungsrituale: Sprechsteinrunde
+**Kurz erklärt:** Beteiligungsrituale sind eingeübte Techniken, mit denen die Gesprächsbeteiligung der Schüler*innen planmässig geregelt wird (7.4, S. 207). Lektion 7 nennt die Sprechsteinrunde nur kurz als Möglichkeit, allen Schüler*innen gleiche Beteiligungschancen zu geben (7.4, S. 207). Die Grundmechanik wird in Lektion 8 (8.2.3, S. 256; siehe **T2 Karte 17**) und als Feedbackverfahren in Lektion 9 (9.8.2, S. 368; siehe **T7.2**) beschrieben: Ein Gegenstand (der Sprechstein, z. B. Stein, gravierter Walzahn oder Glaskugel) wird im Stuhlkreis reihum weitergegeben; nur wer ihn in der Hand hält, spricht in Ich-Form zu einer präzise formulierten Frage, oder reicht ihn ohne Kommentar weiter.
 
-**Wofür geeignet:** Gleiche Beteiligungschancen für alle Schüler*innen (7.4, S. 207).
+**Wofür geeignet:** Gleiche Beteiligungschancen für alle Schüler*innen (7.4, S. 207; vgl. S. 256).
 
-**Einsatz:** Im Unterrichtsgespräch (7.4, S. 207).
+**Einsatz:** Im Unterrichtsgespräch (7.4, S. 207); als Einstieg (S. 256) oder als Blitzlicht-Feedback am Tages- oder Einheitsende (S. 368).
 
-**Rollen:** Schüler*innen: haben alle dieselbe Chance zum Sprechen (7.4, S. 207).
+**Ablauf Schritt für Schritt:** Die Spielregeln aus S. 256 (ausgeführt in **T2 Karte 17** und **T7.2**): (1) Präzise Frage stellen; (2) Sprechstein im Stuhlkreis reihum geben; (3) nur die Person mit Stein spricht (in Ich-Form); (4) wer nichts sagen will, gibt den Stein kommentarlos weiter.
+
+**Rollen:** Lehrperson: formuliert die Frage (S. 256). Schüler*innen: haben alle dieselbe Chance zum Sprechen und entscheiden selbst, ob sie etwas sagen oder den Stein weiterreichen (7.4, S. 207; S. 256).
+
+**Rahmen:** Material: ein Sprechstein (S. 256). Raum: Stuhlkreis oder Tischreihen (S. 256).
 
 **Gelingensbedingungen:** Die Technik wird eingeführt und geübt; das geht schon in Grundschulklassen (7.4, S. 207).
 
-**Varianten und Kombinationsmöglichkeiten:** Eine andere Technik desselben Oberbegriffs ist die Redekette (7.4, S. 207).
+**Varianten und Kombinationsmöglichkeiten:** Eine andere Technik desselben Oberbegriffs ist die Redekette (7.4, S. 207). Ausführliche Karten: **T2 Karte 17** (Einstieg) und **T7.2** (Feedback).
 
-**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.4, S. 207
+**Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.4, S. 207 (Ausführung in 8.2.3, S. 256 und 9.8.2, S. 368).
 
-### Kurzkarte T1-29 · Beteiligungsrituale: Redekette
-**Name der Methode:** Redekette (Rederecht wird weitergegeben).
+### Kurzkarte T1-29: Beteiligungsrituale: Redekette
+**Auch genannt:** Redekette (Rederecht wird weitergegeben).
 
 **Kurz erklärt:** Beteiligungsrituale sind eingeübte Techniken, mit denen die Gesprächsbeteiligung der Schüler*innen planmässig geregelt wird (7.4, S. 207). Bei der Redekette gibt jede Person, die sich geäussert hat, das Wort an eine andere Schülerin oder einen anderen Schüler weiter.
 
@@ -827,8 +833,8 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.4, S. 207
 
-### Kurzkarte T1-30 · Aktiv zuhören
-**Name der Methode:** Aktiv zuhören (die Lehrperson «spiegelt» die Schüleräusserungen).
+### Kurzkarte T1-30: Aktiv zuhören
+**Auch genannt:** Aktiv zuhören (die Lehrperson «spiegelt» die Schüleräusserungen).
 
 **Kurz erklärt:** Die Lehrperson hält sich mit eigenen Beiträgen zurück. Sie greift die Äusserungen der Schüler*innen in ihren Fragen und Kommentaren auf und gibt sie an die Klasse zurück, oft wörtlich, aber mit neuer Betonung (7.4, S. 207).
 
@@ -842,7 +848,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.4, S. 207
 
-### Kurzkarte T1-31 · Schweigen der Lehrperson
+### Kurzkarte T1-31: Schweigen der Lehrperson
 **Kurz erklärt:** Schweigen ist etwas anderes als Warten auf eine Antwort. Die Lehrperson schweigt, um Betroffenheit (tiefe Anteilnahme, Ergriffenheit) auszudrücken (7.4, S. 208).
 
 **Wofür geeignet:** Betroffenheit ausdrücken (7.4, S. 208).
@@ -855,7 +861,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.4, S. 208
 
-### Kurzkarte T1-32 · Schweigen der Schüler*innen
+### Kurzkarte T1-32: Schweigen der Schüler*innen
 **Kurz erklärt:** Auch das Schweigen der Schüler*innen kann als kommunikatives Handeln verstanden werden, also als Verhalten, das eine Botschaft an andere sendet (7.4, S. 208). Die Klasse schweigt dann gemeinsam.
 
 **Einsatz:** Bei Themen, die die Klasse emotional bewegen, etwa bei einem emotional aufwühlenden Thema oder einem schwer lösbaren Problem (7.4, S. 208).
@@ -865,9 +871,9 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.4, S. 208
 
 
-## B3. Körpersprache: kleine Experimente und Rückmeldung (Abschnitt 7.6, S. 218–225)
+**B3. Körpersprache: kleine Experimente und Rückmeldung (Abschnitt 7.6, S. 218–225)**
 
-### Kurzkarte T1-33 · Kleines Experiment: Stunde ohne ein Wort der Lehrperson
+### Kurzkarte T1-33: Kleines Experiment: Stunde ohne ein Wort der Lehrperson
 **Kurz erklärt:** Die Schüler*innen sprechen in einer ganzen Stunde, die Lehrperson selbst sagt kein einziges Wort. Das Buch empfiehlt, den Versuch einmal selbst auszuprobieren (S. 218).
 
 **Ablauf Schritt für Schritt:** Das Buch beschreibt nur die Grundidee: Die Schüler*innen dürfen sprechen, die Lehrperson schweigt während der ganzen Stunde (S. 218).
@@ -880,7 +886,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.6.3, S. 218.
 
-### Kurzkarte T1-34 · Kleines Experiment: Blickkontakt beim Kopfrechnen
+### Kurzkarte T1-34: Kleines Experiment: Blickkontakt beim Kopfrechnen
 **Kurz erklärt:** Die Lehrperson schaut einem Kind in die Augen und stellt ihm eine Kopfrechenaufgabe. Das Experiment steht im Buch beim vierten der zehn Ratschläge zu Blickabwendungen (S. 223).
 
 **Wofür geeignet:** Das Buch zeigt damit, dass ein abgewendeter Blick beim Rechnen nicht automatisch Ausweichen ist. Man kann schlecht gleichzeitig jemandem in die Augen schauen und eine schwierige Aufgabe lösen, weil das Gehirn dadurch zu stark belastet wird (S. 223).
@@ -895,7 +901,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.6.5, S. 223.
 
-### Kurzkarte T1-35 · Rückmeldung zur eigenen Körpersprache
+### Kurzkarte T1-35: Rückmeldung zur eigenen Körpersprache
 **Kurz erklärt:** Die eigene Körpersprache wird von anderen beobachtet, etwa von Kolleg*innen oder Mentor*innen, und der Unterricht wird eventuell auf Video aufgenommen. Danach wird er gründlich besprochen (S. 222). Diesen Überblick gewinnt man laut Buch nicht durch ein Bücherstudium (S. 222).
 
 **Wofür geeignet:** Ziel ist, sich der eigenen körpersprachlichen Wirkung bewusst zu werden und die eigenen Stärken und Schwächen im Ausdruck zu erkennen (S. 222). Das Buch nennt das «Kommunikationshygiene» (bewusster Umgang mit der Wirkung der eigenen Körpersprache auf die Unterrichtsführung) (S. 211).
@@ -917,9 +923,9 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.6 (S. 211), Abschnitt 7.6.5 (S. 222), Kasten auf S. 225 (Abschnitt 7.6).
 
 
-## B4. Einzelmassnahmen bei Unterrichtsstörungen (Abschnitt 7.7, S. 228–233)
+**B4. Einzelmassnahmen bei Unterrichtsstörungen (Abschnitt 7.7, S. 228–233)**
 
-### Kurzkarte T1-36 · Rat einholen
+### Kurzkarte T1-36: Rat einholen
 **Kurz erklärt:** Wenn Störungen häufig vorkommen, bittet man eine vertraute Kollegin, einen Kollegen oder die Seminarleitung um Hilfe. Die Person kommt in den Unterricht und beobachtet nach einem gezielten Auftrag, danach wird das Gesehene besprochen (7.7, S. 228–229).
 
 **Wofür geeignet:** Man erkennt Störungsursachen aus einer zweiten Sicht. Man klärt, welche Ursachen man selbst verantwortet und welche von den Schüler*innen stammen, und stimmt ab, welche ersten Schritte Erfolg versprechen (7.7, S. 229).
@@ -940,7 +946,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.7, S. 228–229 (Fussnote 25 auf S. 229); Stolperstein S. 231.
 
-### Kurzkarte T1-37 · Lernvertrag
+### Kurzkarte T1-37: Lernvertrag
 **Kurz erklärt:** Eine Vereinbarung zwischen der Lehrperson und einzelnen Schüler*innen, mit der Störungen vorgebeugt werden kann. Das Buch hält einen Lernvertrag manchmal für hilfreich (7.7, S. 232). Das Beispiel auf S. 233 zeigt einen möglichen Inhalt (siehe Beispiel aus dem Buch).
 
 **Wofür geeignet:** Vorbeugung von Störungen (Prävention; Massnahmen, bevor eine Störung entsteht) bei einzelnen Schüler*innen (7.7, S. 232).
@@ -953,7 +959,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.7, S. 232 und 233 (Beispiel 2).
 
-### Kurzkarte T1-38 · Klassenstunde mit Metaunterricht
+### Kurzkarte T1-38: Klassenstunde mit Metaunterricht
 **Kurz erklärt:** Eine eigene Klassenstunde, in der die Klasse über den Unterricht selbst spricht (Metaunterricht). Ohne den Druck akuter Vorfälle geht es darum, welche Arbeitsbedingungen in der Klasse helfen und welche stören (7.7, S. 232).
 
 **Wofür geeignet:** Nachsorge nach Störungen, um deren Umfang nachhaltig zu verringern (7.7, S. 232).
@@ -966,7 +972,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.7, S. 232.
 
-### Kurzkarte T1-39 · Nachsorge: Sitzordnung ändern und Arbeitsbündnis präzisieren
+### Kurzkarte T1-39: Nachsorge: Sitzordnung ändern und Arbeitsbündnis präzisieren
 **Auch genannt:** «Nachsorge» ist der Oberbegriff des Buches für Massnahmen nach einer Störung.
 
 **Kurz erklärt:** Nach einer Störung prüft man, ob die Sitzordnung geändert werden muss. Ausserdem präzisiert man das Arbeitsbündnis (die Vereinbarung über die Zusammenarbeit, die man zu Beginn des Unterrichts geschlossen hat). Das Buch verweist dazu auf S. 58 (7.7, S. 232).
@@ -979,7 +985,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.7, S. 232 (Verweis auf S. 58).
 
-### Kurzkarte T1-40 · Prävention: früher im Klassenraum erscheinen und mehr innere Differenzierung
+### Kurzkarte T1-40: Prävention: früher im Klassenraum erscheinen und mehr innere Differenzierung
 **Auch genannt:** Vorbeugung.
 
 **Kurz erklärt:** Fünf Minuten vor Stundenbeginn im Klassenraum sein und dort kleine Dinge regeln kann schon beruhigend wirken. Sinnvoll kann es auch sein, mehr innere Differenzierung zu betreiben, also Aufgaben und Hilfen, die auf unterschiedliche Lernstände in derselben Klasse abgestimmt sind (7.7, S. 232).
@@ -994,7 +1000,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.7, S. 232 (Beispiel 1 ebenfalls S. 232).
 
-### Kurzkarte T1-41 · Beziehungspflege nach einer Störung
+### Kurzkarte T1-41: Beziehungspflege nach einer Störung
 **Auch genannt:** «Beziehungsebene» (so heisst die Ebene im Buch in der Übersichtstabelle).
 
 **Kurz erklärt:** Nach einer Störung wird die Beziehung wieder in Ordnung gebracht: mit einem freundlichen Wort an die Schülerin oder den Schüler, in einem Einzelgespräch oder in einem Gespräch in der Pause (7.7, S. 231).
@@ -1013,7 +1019,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.7, S. 231 und 233 (Beispiel 3).
 
-### Kurzkarte T1-42 · Handeln in der Störungssituation
+### Kurzkarte T1-42: Handeln in der Störungssituation
 **Kurz erklärt:** Wenn eine Störung passiert, stehen mehrere Reaktionen zur Wahl: bewusstes Ignorieren, humorvolles Abwiegeln, ironische Kommentierung, die Ankündigung einer Massnahme, Rausschmeissen (die Schülerin oder den Schüler vor die Tür schicken und dort warten lassen) und der Trainingsraum (ein Ort, an den man jemanden für eine Auszeit schickt). Das Buch gibt dafür bewusst kein schnelles Rezept (7.7, S. 232).
 
 **Wofür geeignet:** Im Moment der Störung einschätzen, welche Reaktion hilft (7.7, S. 232).
@@ -1036,7 +1042,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 **Fundstelle:** Meyer/Junghans, Unterrichtsmethoden II, Abschnitt 7.7, S. 232.
 
-### Kurzkarte T1-43 · Konfliktregulierung verschieben (in die Pause)
+### Kurzkarte T1-43: Konfliktregulierung verschieben (in die Pause)
 **Kurz erklärt:** Konfliktregulierung meint das Klären und Erledigen eines Konflikts. Nicht jede Störung verlangt eine sofortige Reaktion. Manchmal ist es klüger, die Entscheidung über eine Massnahme in die nächste Pause zu verlegen (7.7, S. 228).
 
 **Wofür geeignet:** Blitzschnell entscheiden, ob sofort reagiert werden muss oder ob die Bearbeitung des Konflikts verschoben werden kann (7.7, S. 233, Fazit 1).
@@ -1055,7 +1061,7 @@ Baustein C, Massnahmen den Feldern zuordnen: Im Buch werden Massnahmen (Beispiel
 
 ---
 
-# Teil C: Verweisliste (nur genannt, nicht ausgeführt)
+## Teil C: Verweisliste (nur genannt, nicht ausgeführt)
 
 Diese Einträge nennt Lektion 7 nur beiläufig oder verweist für die Ausführung auf andere Lektionen. Sie werden deshalb nicht als Karten beschrieben.
 
@@ -1068,24 +1074,25 @@ Diese Einträge nennt Lektion 7 nur beiläufig oder verweist für die Ausführun
 | Weitere Stichworte der Abbildung «Inszenierungstechniken» (z. B. ein- und aussortieren, klassifizieren, loben, tadeln, puzzeln, messen, beweisen) | Stehen nur in der Abbildung und werden im Text nicht erläutert; vollständige Liste auf der Karte «Inszenierungstechniken». | 7.3, S. 198 |
 | Interview, Streitgespräch, Sprechmühle, Fishbowl, Gesprächskarussell | Handlungsmuster, mit denen sich der Umfang der Lehrerfragen verringern lässt; ausgeführt in der Achten und Neunten Lektion. | 7.4, S. 208 |
 | Fragend-entwickelndes Unterrichtsgespräch | In einer Fussnote mit Sokrates' «Hebammenkunst» verbunden; mehr in Lektion 9.3.3. | 7.4, S. 204, Fussnote 12 |
+| Distanzen-Modell nach Hall (Intimzone, persönliche Zone, Sozialzone, öffentliche Zone) | Theorie zur Proxemik; im Buch vier Zonen mit Zentimeterangaben (siehe Karte «Kommunikationshygiene»). | 7.6.3, S. 217 |
+| Asymmetrie zwischen Verbal- und Körpersprache | Inhaltsbotschaften lassen sich besonders gut mit Verbalsprache übermitteln (Körpersprache illustriert), Beziehungsbotschaften besonders gut körpersprachlich (Verbalsprache unterstützt), Prozessbotschaften verbal oder eleganter nonverbal. | 7.6.4, S. 222 |
 | Ganzheitliche Unterrichtsmethoden (Rollenspiel, Standbild-Bauen, Zeitungstheater, Meditationsübungen) | Nur als Beispiele genannt, deren Einsatz durch Erlasse zum Körperkontakt erschwert, aber nicht unmöglich wird. | 7.6.5, S. 224 |
 | Planarbeit, Projektarbeit | Nur genannt als Grundformen, in denen Schüler*innen mehr Bewegungsmöglichkeiten haben. | 7.6.5, S. 224 |
-| Distanzen-Modell nach Hall (Intimzone, persönliche Zone, Sozialzone, öffentliche Zone) | Theorie zur Proxemik; im Buch vier Zonen mit Zentimeterangaben (siehe Karte «Kommunikationshygiene»). | 7.6.3, S. 217 |
 
 ---
 
-# Qualitätscheck
+## Qualitätscheck
 
-**Abgedeckt:** Lektion 7 «Mikromethodik», Abschnitte 7.1 bis 7.7 (S. 190–233). 10 ausführliche Karten (Handlungssituation, Operatoren, Inszenierungstechniken, Lehrerfrage und Gesprächsführung, Sich melden/Zuhören/Drankommen, Ausblendexperiment, Kommunikationshygiene, Analyserahmen Unterrichtsstörungen, Reflexionsspirale, Neun-Felder-Matrix), 33 Kurzkarten und eine Verweisliste. Die Abbildungen auf S. 198, 230 und 232 wurden am Seitenbild gelesen. Felder, zu denen das Buch nichts sagt, wurden weggelassen.
+**Abgedeckt:** Lektion 7 «Mikromethodik», Abschnitte 7.1 bis 7.7 (S. 190–233). 10 ausführliche Karten (T1-01 bis T1-10: Handlungssituation, Operatoren, Inszenierungstechniken, Lehrerfrage und Gesprächsführung, Sich melden/Zuhören/Drankommen, Ausblendexperiment, Kommunikationshygiene, Analyserahmen zum Umgang mit Unterrichtsstörungen, Reflexionsspirale, Neun-Felder-Matrix), 33 Kurzkarten (T1-11 bis T1-43) und eine Verweisliste inkl. Asymmetrie zwischen Verbal- und Körpersprache (7.6.4, S. 222). Alle Karten sind einheitlich als H3 formatiert mit vereinheitlichten Feldnamen; die Abbildungen auf S. 198, 230 und 232 wurden am Seitenbild gelesen. Felder, zu denen das Buch nichts sagt, wurden weggelassen.
 
 **Nicht abgedeckt oder unsicher:**
-- Die Theorieabschnitte 7.6.2 (Theorieschub), 7.6.3 (neun Grundbegriffe der nonverbalen Kommunikation) und 7.6.4 (Grundfunktionen der Körpersprache) sind keine Methoden und haben keine eigene Karte. Sie dienen nur als Hintergrund für die Karte «Kommunikationshygiene». Der Comic (S. 219–220) und das Schema (S. 221) wurden nicht als Bild gelesen, ebenso nicht die Fussnoten mit reinen Literaturangaben.
+- Die Theorieabschnitte 7.6.2 (Theorieschub), 7.6.3 (neun Grundbegriffe der nonverbalen Kommunikation) und 7.6.4 (Grundfunktionen der Körpersprache) sind keine Methoden und haben keine eigene Karte; sie dienen als Hintergrund für Karte T1-07 (und die Asymmetrie-Notiz steht in Teil C). Der Comic (S. 219–220) und das Schema (S. 221) wurden nicht als Bild gelesen, ebenso nicht die Fussnoten mit reinen Literaturangaben.
 - Von den 59 Stichworten der Abbildung auf S. 198 werden nur 14 im Text erläutert. Die übrigen stehen nur als Stichwort in der Abbildung (Karte T1-03, Varianten und Kombinationsmöglichkeiten). Einzelne handgeschriebene Wörter der Abbildung sind gut lesbar, aber nicht aus einer Textebene prüfbar.
 - Das Buch nennt für die Intimzone zwei Grenzen (S. 217: 0 bis 35 cm, S. 224: weniger als 50 cm). Beide stehen in Karte T1-07.
 - Neun-Felder-Matrix: Bei Beispiel 3 weicht der Text (S. 233: Beziehungspflege und Nachsorge) von der Tabelle (S. 232: zusätzlich Feld Classroom-Management und Handeln in der Situation) ab. Beides ist in Karte T1-10 ausgewiesen.
-- Operatoren: Die Anforderungsbereiche I bis III werden im Buch nur genannt, nicht erklärt; die Karte erklärt sie deshalb nicht.
-- Einige kurz behandelte Einträge sind sehr dünn. Das liegt am Buch, nicht an der Karte.
+- Operatoren: Die Anforderungsbereiche I bis III werden in Lektion 7 nur genannt, nicht erklärt (vgl. Lektion 4.3.2, S. 105–106; T0 §5/§11).
+- Bei der Sprechsteinrunde (Kurzkarte T1-28) beschreibt Lektion 7 nur die Idee; die Spielregeln stammen aus S. 256 (Verweis auf T2 Karte 17 und T7.2).
 - Einzelne Abschnittsnummern sind aus der Lage im Text abgeleitet, weil die Überschriften fehlen (z. B. «7.4» für die Schweigen-Punkte auf S. 208 vor Beginn von 7.5).
-- Die zu Beginn von 7.4 genannten Querverweise (S. 19, 43, 58, 309, 346) liegen ausserhalb dieser Lektion und wurden nicht geprüft.
+- Die in Lektion 7 genannten Querverweise (S. 19, 43, 58, 309, 346) liegen ausserhalb dieser Lektion und wurden nicht vollständig hier ausgeführt.
 
 **Rückfragen:** keine.
