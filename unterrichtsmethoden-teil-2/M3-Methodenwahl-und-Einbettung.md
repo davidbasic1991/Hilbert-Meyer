@@ -2,7 +2,7 @@
 
 **Zusatzmodul Methodenhandbuch, Etappe M3** · Grundlage: Methodenkarten (N7), Methodenlandkarte (N8, `M2-Methodenlandkarte.md`), Unterrichtsleitfaden (N6, `etappe-3/Unterrichtsleitfaden.md`) und die Notizen N1 bis N5. Seitenangaben beziehen sich, wo nicht anders genannt, auf Meyer/Junghans, *Unterrichtsmethoden II – Praxisband* (Q3), gedruckte Seiten.
 
-**Stand:** Alle Teile sind ausgearbeitet und nach der Teilprüfung (Teil 7) überarbeitet. Offen ist die Freigabe.
+**Stand:** Alle Teile sind ausgearbeitet und nach der Teilprüfung (Teil 7) überarbeitet. Freigegeben durch die Projektleitung (N9).
 
 ## Inhalt
 
