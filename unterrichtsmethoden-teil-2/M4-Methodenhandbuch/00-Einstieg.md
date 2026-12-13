@@ -14,6 +14,7 @@
    - 4.4 Ergebnissicherung
    - 4.5 Reflexion
    - 4.6 Grössere Vorhaben
+   - 4.7 Kurzkarten (kompakt)
 5. [Methoden im Unterrichtsleitfaden und in Q4](#)
    - 5.1 Einbettung in Schritte 0–10
    - 5.2 Bezug zu Q4
