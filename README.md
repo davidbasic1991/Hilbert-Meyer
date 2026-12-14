@@ -64,3 +64,5 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 Methodeninventar zu Q3 (*Unterrichtsmethoden II*, Praxisband): `Methodeninventar-Q3.md` (Inhaltsverzeichnis, Ordnung der Methoden, Fundstellen, Threadvorschlag, Qualitätscheck), Detailtabellen in `inventar/`, Prüfprotokolle in `pruefung/`. Status: Entwurf zur Kontrolle der Seitenzahlen gegen das gedruckte Buch; keine Ausarbeitung der Methoden gestartet.
 
 - `M2-Methodenlandkarte.md` (Etappe M2): Übersichtstabelle aller 119 Methodenkarten, Ordnung nach Unterrichtsphasen und Zielen, Verwandtschaften und Meyers Grundgedanken zur Methodenwahl; zur Freigabe.
+- `handbuch/`: Gesamtbuch (Methodenlandkarte + Karten T0–T11) als Markdown und Word sowie die Landkarte als Word, **Arbeitsfassung mit internen Vermerken, nicht zur Weitergabe**; dazu Build- und Messwerkzeuge.
+- `Abarbeitungsplan-Praxisfassung.md`: Befunde, Entscheidungen, Arbeitspakete und Tests für die Überarbeitung zur Praxisfassung für Lehrpersonen. Bewertung nach dem Acht-Punkte-Leitfaden in `pruefung/Einschaetzung-Leitfaden-Lesbarkeit.md` (rund 50 %, so nicht einsetzbar).
