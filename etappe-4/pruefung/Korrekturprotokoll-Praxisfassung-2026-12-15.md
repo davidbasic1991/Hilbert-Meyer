@@ -29,7 +29,8 @@ Die Befunde wurden in die Praxisfassung eingearbeitet, in den Teil-Dateien und i
 
 **Gesamthandbuch:**
 - K2–K5;
-- M1, M3–M23;
+- M1, M3–M19, M21–M23;
+- M20 nur teilweise: 5 von 115 Werkangaben in Belegzeilen haben noch keine Seiten (Teil 2 Z. 217 und 269, Teil 5 Z. 27);
 - G1–G19, G21, G22;
 - G20: Teil 3 umnummeriert, Schritte im PDF-Verzeichnis.
 
@@ -41,6 +42,34 @@ Der Build (`build_praxisfassung.py`) hat einen neutralen Titel und intakte Gende
 - G11: Docstring von `messung_praxis.py`.
 
 Den Kasten «Forschungszahlen richtig lesen» gibt es jetzt als Anhang (M4/E3).
+
+## Ohne Rückfrage entschieden (sollte David bestätigen)
+
+- **Kürzungen K4, K5, M5–M8:** Der Prüfbericht wollte das David entscheiden lassen. Alles wurde zurückgeholt, als Checklisten in Teil 5 (5.3, 5.5–5.7). Ein Kürzungsprotokoll gibt es nicht.
+- **Vorlage 5.2:** Leitfragen ergänzt, Kurz-Check zusätzlich behalten.
+- **MH-Vorlage 6.2 (M1, M2):** Kartenvorlage wiederhergestellt statt die Abweichung freizugeben.
+- **Formelhafte «Kritische Einordnungen»:** In Teil 3B sind fünf ersatzlos gestrichen, weil die AF sie nicht stützt (10 → 5). Der Kasten «Forschungszahlen richtig lesen» deckt das Thema allgemein ab.
+
+## Entfallen ohne eigenen Befund
+
+Abgleich der Gemini-Fassung (01d9d39) mit der jetzigen Fassung, Satz für Satz:
+
+- **Teil 0:** Zielgruppensatz «Studierende, Referendar*innen, Berufs- und Quereinsteigende …», ersetzt durch den Eigengebrauchssatz (G18).
+- **Teil 2, gekürzt in «Worum es geht»:** −190 Wörter, etwa:
+  - digitale Infrastruktur (Schritt 0);
+  - die fünf Schritte der Aufgabenlösung (Schritt 1);
+  - Passung bzw. «Idee beerdigen»;
+  - «Wer seine Gedanken aufschreibt, klärt sie» (Schritt 6);
+  - der Stolperstein «Ausgedehnte Hausaufgabenkontrolle».
+- **Teil 3A:** Einleitungssätze der Kapitel 3.1–3.4, ersetzt durch Kernaussagen.
+- **Teil 3B:**
+  - Einleitung 3.6 («Ohne Klima … bleibt Förderung Wunschdenken»);
+  - Einleitung 3.10 («Gestaltungsspielräume erkennen und nutzen»);
+  - Kurzfassung des Ausblicks in 3.7 (der Kasten «Was heisst das…» ist erhalten).
+- **T5:**
+  - Freiflug-Beispiel ohne die «Öko-Idyllen»;
+  - Zitate «Alles ist möglich», «Ach, du je!», «Und jetzt macht ihr das Arbeitsblatt!» (MH G6, sinngemäss erhalten);
+  - «Fairer Team-Wettbewerb» (Gruppenrallye; Motivationsbehauptung MH M7).
 
 ## Offen (Entscheid von David nötig)
 
