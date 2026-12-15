@@ -246,3 +246,35 @@ python3 unterrichtsmethoden-teil-2/handbuch/werkzeuge/messung.py unterrichtsmeth
 | E8 | Wie empfohlen: Markdown als Quelle, Word als Ausgabe (PDF bei Bedarf). | 15.12.2026 |
 
 **Reihenfolge (15.12.2026):** Dieses Buch zuerst, bis zur freigegebenen T5-Probe (AP1, AP2). Danach die Probe im Gesamthandbuch. AP0 ist damit erledigt.
+
+## 13. Stand der Arbeitspakete
+
+### AP1 Übergangsfassung: erledigt (15.12.2026), Freigabe durch David offen
+
+- **Ergebnis:** `handbuch/uebergangsfassung/Methodenhandbuch-Uebergangsfassung.docx` und `.md`, gebaut aus gefilterten Quellen (`handbuch/uebergangsfassung/quellen/`). Die Arbeitsfassung (`karten/`, `M2-Methodenlandkarte.md`) ist unverändert.
+- **Werkzeuge:** `handbuch/werkzeuge/leserfilter.py` (allgemeiner Filter, wiederverwendbar fürs Gesamthandbuch), `leserfilter_regeln_methodenhandbuch.py` (74 Regeln mit erwarteter Trefferzahl, Abbruch bei Abweichung), `bauen_uebergangsfassung.sh` (Filter, Markdown, Word, Messung in einem Lauf). `build_markdown.py` und `build_handbuch.js` haben einen Lesemodus `--leser`; der Standard-Build der Arbeitsfassung bleibt gleich. Deckblatt korrigiert: «Carola Junghans» statt «Carmen Junghans».
+- **Kürzungsprotokoll:** `handbuch/uebergangsfassung/Filterprotokoll.md` (14 Abschnitte, 4 Zeilen, 97 Ersetzungen; Quellen 171 431 → 166 507 Wörter).
+- **Messung** (`handbuch/uebergangsfassung/Messung-Uebergangsfassung.txt`):
+
+| Test | Ist vorher | Ist Übergangsfassung | Ziel AP1 |
+|---|---|---|---|
+| T1 Interne Vermerke | 144 | **0** | 0 |
+| T13 Kartenverweise auflösbar | 119 / 119 | **1 027 / 1 027** (Landkarte 538 / 538) | 100 % |
+| T16 Technik | erfüllt | **erfüllt** (Word öffnet, keine Markdown-Reste, «ß» nur in «Gropengießer») | erfüllt |
+| K1 Wörter (Word-Text) | 165 851 | 161 026 | – |
+
+- **Unabhängige Prüfung:** Ein zweiter Prüfdurchgang hat drei übersehene Vermerke gefunden. Sie sind behoben (Seitenprüfvermerk in der Landkarte, «Ende der Datei» in T1, Legendensatz im Register T0). Zehn Protokolleinträge wurden stichprobenweise bestätigt.
+- **Bewusst belassen:** Register T0 §10 (bis AP4); Bildbeschreibung T7 («Handschrift teils schwer lesbar», beschreibt die Abbildung); Satz in T11 «Für das Modell verweist das Buch auf eine frühere Darstellung der Autoren» (Buchinhalt).
+
+### Befunde aus AP1 für spätere Arbeitspakete
+
+| Nr. | Befund | Ort | Paket |
+|---|---|---|---|
+| A1 | 53 abgeschnittene Tabellenzellen («…») und 5 × «S. …» im Register; steht so schon in der Arbeitsfassung | T0 §10 | AP4 |
+| A2 | Übersichtstabelle der Landkarte nennt «119 Karten», führt aber nur ausführliche Karten; Kurzkarten fehlen | Landkarte Teil 1 | AP6 |
+| A3 | «Wortlaut der drei Kriterien» stammt laut entferntem Vermerk aus einer Abschrift, nicht direkt vom Buch; als Wortlaut gekennzeichnet | T3, S. 263 | AP3 (R3) |
+| A4 | Landkarte nennt ihre Abschnitte «Teil 1–6»; Verwechslung mit Buch-Teilen I–IV | Landkarte | AP6 |
+| A5 | Nummerierung T8-1 … T8-10 statt T8-01 … | T8 | AP3 |
+| A6 | Schreibweise Gropengießer / Gropengiesser uneinheitlich | T11 | AP3 |
+| A7 | «eigene Rechnung», «Praxishinweis» ohne Kennzeichnung als eigene Anmerkung | T0, T2 | AP3 |
+| A8 | `messung.py`: Abschnittsaufteilung liest immer die Arbeitsquellen (zeigt weiter Qualitätschecks); Muster `Etappe \d` schärfen auf `Etappe M\d` | Messskript | AP2 |

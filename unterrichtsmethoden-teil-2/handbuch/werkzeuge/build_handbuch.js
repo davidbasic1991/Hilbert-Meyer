@@ -1,4 +1,12 @@
 // Baut das Methodenhandbuch (Landkarte + Karten T0–T11) als eine Word-Datei.
+//
+// Aufruf (Arbeitsfassung, Standard):
+//   node build_handbuch.js <repoDir> <outFile> "<Stand-Zeile>"
+// Übergangsfassung für Lesende:
+//   node build_handbuch.js <repoDir> <outFile> "<Stand-Zeile>" --leser [--quellen=<Ordner>]
+// --leser     Titelseite ohne Projektkürzel, Titel «Übergangsfassung», Landkarte ohne «M2».
+// --quellen=  Ordner mit M2-Methodenlandkarte.md und karten/ (Standard: unterrichtsmethoden-teil-2;
+//             bei --leser: handbuch/uebergangsfassung/quellen, die gefilterten Quellen).
 const fs = require('fs');
 const path = require('path');
 const {
@@ -7,8 +15,15 @@ const {
   TableOfContents, PageBreak, VerticalAlign, SectionType, Bookmark, InternalHyperlink, TabStopType, TabStopPosition,
 } = require('docx');
 
-const [, , repoDir, outFile, stand] = process.argv;
-const T2 = path.join(repoDir, 'unterrichtsmethoden-teil-2');
+const argv = process.argv.slice(2);
+const flags = argv.filter(a => a.startsWith('--'));
+const [repoDir, outFile, stand] = argv.filter(a => !a.startsWith('--'));
+const LESER = flags.includes('--leser');
+const quellenArg = flags.find(a => a.startsWith('--quellen='));
+const TEIL2 = path.join(repoDir, 'unterrichtsmethoden-teil-2');
+const T2 = quellenArg ? path.resolve(quellenArg.slice('--quellen='.length))
+  : (LESER ? path.join(TEIL2, 'handbuch', 'uebergangsfassung', 'quellen') : TEIL2);
+const LANDKARTE_TITEL = LESER ? 'Methodenlandkarte' : 'M2 – Methodenlandkarte';
 
 // ---------- Design ----------
 const FONT = 'Calibri';
@@ -188,8 +203,8 @@ const files = fs.readdirSync(path.join(T2, 'karten'))
   .sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1)));
 
 const landBlocks = convert(landkarte, { total: W_LAND, landkarte: true, skipSections: ['Inhalt'] });
-landBlocks[0] = new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new Bookmark({ id: tocEntries[0].anchor, children: [new TextRun('M2 – Methodenlandkarte')] })] });
-tocEntries[0].txt = 'M2 – Methodenlandkarte';
+landBlocks[0] = new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new Bookmark({ id: tocEntries[0].anchor, children: [new TextRun(LANDKARTE_TITEL)] })] });
+tocEntries[0].txt = LANDKARTE_TITEL;
 const cardBlocks = [];
 files.forEach((f, idx) => {
   const b = convert(fs.readFileSync(path.join(T2, 'karten', f), 'utf8'), { total: W_PORT, landkarte: false });
@@ -214,13 +229,13 @@ const cover = [
   band(C.navy, [
     new Paragraph({ spacing: { after: 0, line: 300, lineRule: 'auto' }, children: [new TextRun({ text: 'METHODENHANDBUCH', size: 22, bold: true, color: 'A9D3D8', characterSpacing: 40 })] }),
     new Paragraph({ spacing: { before: 240, after: 160, line: 240, lineRule: 'auto' }, children: [new TextRun({ text: 'Unterrichtsmethoden', size: 64, bold: true, color: 'FFFFFF' })] }),
-    new Paragraph({ spacing: { after: 0 }, children: [new TextRun({ text: 'nach Hilbert Meyer und Carmen Junghans', size: 30, color: 'FFFFFF' })] }),
+    new Paragraph({ spacing: { after: 0 }, children: [new TextRun({ text: 'nach Hilbert Meyer und Carola Junghans', size: 30, color: 'FFFFFF' })] }),
   ], 3000),
   band(C.teal, [
     new Paragraph({ spacing: { after: 60 }, children: [new TextRun({ text: 'Teil A  ', size: 24, bold: true, color: 'A9D3D8' }), new TextRun({ text: 'Methodenlandkarte – die passende Methode schnell finden', size: 24, color: 'FFFFFF' })] }),
     new Paragraph({ spacing: { after: 0 }, children: [new TextRun({ text: 'Teil B  ', size: 24, bold: true, color: 'A9D3D8' }), new TextRun({ text: 'Methodenkarten T0 bis T11 – Ablauf, Rollen, Gelingensbedingungen', size: 24, color: 'FFFFFF' })] }),
   ], 1200),
-  new Paragraph({ spacing: { before: 2400, after: 80 }, children: [new TextRun({ text: 'Grundlage: Hilbert Meyer / Carmen Junghans, Unterrichtsmethoden II – Praxisband (Q3).', size: 20, color: C.grey })] }),
+  new Paragraph({ spacing: { before: 2400, after: 80 }, children: [new TextRun({ text: LESER ? 'Grundlage: Hilbert Meyer / Carola Junghans, Unterrichtsmethoden II – Praxisband.' : 'Grundlage: Hilbert Meyer / Carola Junghans, Unterrichtsmethoden II – Praxisband (Q3).', size: 20, color: C.grey })] }),
   new Paragraph({ spacing: { after: 80 }, children: [new TextRun({ text: 'Alle Seitenangaben beziehen sich auf die gedruckten Buchseiten.', size: 20, color: C.grey })] }),
   new Paragraph({ spacing: { after: 80 }, children: [new TextRun({ text: stand, size: 20, color: C.grey })] }),
 ];
@@ -255,7 +270,7 @@ const land = { page: { size: { width: A4.w, height: A4.h, orientation: PageOrien
 const hs = (size, before, after, color, extra = {}) => ({ run: { font: FONT, size, bold: true, color }, paragraph: { spacing: { before, after }, keepNext: true, keepLines: true, ...extra } });
 const doc = new Document({
   creator: 'Methodenhandbuch',
-  title: 'Methodenhandbuch – Methodenlandkarte und Methodenkarten T0 bis T11',
+  title: LESER ? 'Methodenhandbuch Unterrichtsmethoden – Übergangsfassung' : 'Methodenhandbuch – Methodenlandkarte und Methodenkarten T0 bis T11',
   
   styles: {
     default: {
