@@ -245,3 +245,10 @@ python3 unterrichtsmethoden-teil-2/handbuch/werkzeuge/messung.py unterrichtsmeth
 | E6 | Kapitelordnung T1–T11 bleibt; dazu Situationsregister «Ich will …» und die Landkarte als Hauptzugang. | 15.12.2026 |
 | E7 | T0 bleibt vollständig erhalten (nur sprachlich nach R2–R6 überarbeitet, Interna entfernt). AP5 wird damit zu «T0 überarbeiten», nicht kürzen; das Kriterium B12 wird bewusst nicht verfolgt. | 15.12.2026 |
 | E8 | Markdown als Quelle, Word als Ausgabe, PDF bei Bedarf. | 15.12.2026 |
+
+### 12.1 Ablauf (Entscheid David, 15. Dezember 2026)
+
+- Die Zwischenfreigabe der T5-Probe (M2) entfällt. AP2 bis AP9 werden ohne Halt durchgearbeitet. David prüft am Schluss das Gesamtpaket.
+- Ersatz für die Zwischenfreigabe: Die T5-Probe wird vor AP3 von einem unabhängigen Prüfdurchgang gegen Vorlage 6.2, R1–R8 und T2–T11 geprüft. Befunde werden vor dem Umschreiben der übrigen Gruppen eingearbeitet.
+- E3: Die 1–2 Zusatzquellen werden vorgeschlagen und bibliografisch verifiziert. Sie sind im Schlussbericht zur Bestätigung durch David markiert.
+- AP10: Zuerst eine interne Prüfung nach dem Prüfauftrag in Abschnitt 10. Lesetest T15 und externe Prüfung folgen nach Davids Durchsicht.

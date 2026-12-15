@@ -7,8 +7,64 @@ const {
   TableOfContents, PageBreak, VerticalAlign, SectionType, Bookmark, InternalHyperlink, TabStopType, TabStopPosition,
 } = require('docx');
 
-const [, , repoDir, outFile, stand] = process.argv;
+// Aufruf: node build_handbuch.js <repoDir> <outFile> <stand> [--lesefassung]
+// Mit --lesefassung wird lesefilter.json auf jede Quelldatei angewendet (Fassung für Lesende).
+// Ohne Option bleibt der Inhalt unverändert (Arbeitsfassung).
+const argv = process.argv.slice(2);
+const LESEFASSUNG = argv.includes('--lesefassung');
+const [repoDir, outFile, stand] = argv.filter(a => a !== '--lesefassung');
 const T2 = path.join(repoDir, 'unterrichtsmethoden-teil-2');
+
+// ---------- Lesefilter ----------
+// Wendet die Einträge aus lesefilter.json an: Abschnitte (H2) entfernen, Zeilen streichen, Text ersetzen.
+// H1-Zeilen bleiben unverändert (Inhaltsübersicht und Titelersetzung hängen daran).
+const FILTER = LESEFASSUNG
+  ? JSON.parse(fs.readFileSync(path.join(__dirname, 'lesefilter.json'), 'utf8'))
+  : null;
+const filterWarnungen = [];
+const filterZaehler = { abschnitte: 0, zeilen: 0, ersetzungen: 0 };
+const passtDatei = (e, name) => !e.datei || e.datei === '*' || e.datei === name;
+
+function bereinige(text, dateiname) {
+  if (!FILTER) return text;
+  // 1. Ersetzungen im Satz (vor dem Zeilenfilter, auf dem Rohtext)
+  for (const e of FILTER.ersetzungen || []) {
+    if (!passtDatei(e, dateiname)) continue;
+    if (!text.includes(e.suche)) { filterWarnungen.push(`Ersetzung nicht gefunden in ${dateiname}: ${e.suche.slice(0, 60)}`); continue; }
+    text = text.split(e.suche).join(e.ersatz);
+    filterZaehler.ersetzungen++;
+  }
+  // 2. Abschnitte (ab H2 bis zur nächsten H2/H1 oder Dateiende), samt vorangehender «---»-Zeile
+  const abschnitte = (FILTER.abschnitte || []).filter(e => passtDatei(e, dateiname)).map(e => ({ e, re: new RegExp(e.ueberschrift), n: 0 }));
+  const zeilenRes = (FILTER.zeilen || []).filter(e => passtDatei(e, dateiname)).map(e => ({ e, re: new RegExp(e.muster), n: 0 }));
+  const out = [];
+  let skipping = false;
+  for (const l of text.split('\n')) {
+    let m;
+    if ((m = l.match(/^## (.*)$/))) {
+      const hit = abschnitte.find(a => a.re.test(m[1].trim()));
+      skipping = !!hit;
+      if (hit) {
+        hit.n++; filterZaehler.abschnitte++;
+        while (out.length && !out[out.length - 1].trim()) out.pop();
+        if (out.length && /^-{3,}\s*$/.test(out[out.length - 1])) out.pop();
+        out.push('');
+      }
+    } else if (/^# /.test(l)) skipping = false;
+    if (skipping) continue;
+    const z = zeilenRes.find(r => r.re.test(l));
+    if (z) { z.n++; filterZaehler.zeilen++; continue; }
+    out.push(l);
+  }
+  for (const a of abschnitte) if (!a.n && !a.e.optional) filterWarnungen.push(`Abschnitt nicht gefunden in ${dateiname}: ${a.e.ueberschrift}`);
+  for (const r of zeilenRes) if (!r.n) filterWarnungen.push(`Zeilenmuster ohne Treffer in ${dateiname}: ${r.e.muster}`);
+  return out.join('\n');
+}
+const cache = new Map();
+const lies = (pfad) => {
+  if (!cache.has(pfad)) cache.set(pfad, bereinige(fs.readFileSync(pfad, 'utf8'), path.basename(pfad)));
+  return cache.get(pfad);
+};
 
 // ---------- Design ----------
 const FONT = 'Calibri';
@@ -182,7 +238,7 @@ function convert(md, { total, landkarte, skipSections = [] }) {
 }
 
 // ---------- Inhalte ----------
-const landkarte = fs.readFileSync(path.join(T2, 'M2-Methodenlandkarte.md'), 'utf8');
+const landkarte = lies(path.join(T2, 'M2-Methodenlandkarte.md'));
 const files = fs.readdirSync(path.join(T2, 'karten'))
   .filter(f => /^T\d+-.*\.md$/.test(f))
   .sort((a, b) => parseInt(a.slice(1)) - parseInt(b.slice(1)));
@@ -192,12 +248,12 @@ landBlocks[0] = new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new 
 tocEntries[0].txt = 'M2 – Methodenlandkarte';
 const cardBlocks = [];
 files.forEach((f, idx) => {
-  const b = convert(fs.readFileSync(path.join(T2, 'karten', f), 'utf8'), { total: W_PORT, landkarte: false });
+  const b = convert(lies(path.join(T2, 'karten', f)), { total: W_PORT, landkarte: false });
   cardBlocks.push(...b);
 });
 // Erste Kartenüberschrift ohne Seitenumbruch (neuer Abschnitt beginnt ohnehin auf neuer Seite)
 {
-  const firstTitle = fs.readFileSync(path.join(T2, 'karten', files[0]), 'utf8').split('\n').find(l => l.startsWith('# ')).slice(2);
+  const firstTitle = lies(path.join(T2, 'karten', files[0])).split('\n').find(l => l.startsWith('# ')).slice(2);
   const e = tocEntries.find(x => x.txt === firstTitle);
   cardBlocks[0] = new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new Bookmark({ id: e.anchor, children: runs(firstTitle) })] });
 }
@@ -214,15 +270,16 @@ const cover = [
   band(C.navy, [
     new Paragraph({ spacing: { after: 0, line: 300, lineRule: 'auto' }, children: [new TextRun({ text: 'METHODENHANDBUCH', size: 22, bold: true, color: 'A9D3D8', characterSpacing: 40 })] }),
     new Paragraph({ spacing: { before: 240, after: 160, line: 240, lineRule: 'auto' }, children: [new TextRun({ text: 'Unterrichtsmethoden', size: 64, bold: true, color: 'FFFFFF' })] }),
-    new Paragraph({ spacing: { after: 0 }, children: [new TextRun({ text: 'nach Hilbert Meyer und Carmen Junghans', size: 30, color: 'FFFFFF' })] }),
+    new Paragraph({ spacing: { after: 0 }, children: [new TextRun({ text: 'nach Hilbert Meyer und Carola Junghans', size: 30, color: 'FFFFFF' })] }),
   ], 3000),
   band(C.teal, [
     new Paragraph({ spacing: { after: 60 }, children: [new TextRun({ text: 'Teil A  ', size: 24, bold: true, color: 'A9D3D8' }), new TextRun({ text: 'Methodenlandkarte – die passende Methode schnell finden', size: 24, color: 'FFFFFF' })] }),
     new Paragraph({ spacing: { after: 0 }, children: [new TextRun({ text: 'Teil B  ', size: 24, bold: true, color: 'A9D3D8' }), new TextRun({ text: 'Methodenkarten T0 bis T11 – Ablauf, Rollen, Gelingensbedingungen', size: 24, color: 'FFFFFF' })] }),
   ], 1200),
-  new Paragraph({ spacing: { before: 2400, after: 80 }, children: [new TextRun({ text: 'Grundlage: Hilbert Meyer / Carmen Junghans, Unterrichtsmethoden II – Praxisband (Q3).', size: 20, color: C.grey })] }),
+  new Paragraph({ spacing: { before: 2400, after: 80 }, children: [new TextRun({ text: LESEFASSUNG ? 'Grundlage: Hilbert Meyer / Carola Junghans, Unterrichtsmethoden II – Praxisband.' : 'Grundlage: Hilbert Meyer / Carola Junghans, Unterrichtsmethoden II – Praxisband (Q3).', size: 20, color: C.grey })] }),
   new Paragraph({ spacing: { after: 80 }, children: [new TextRun({ text: 'Alle Seitenangaben beziehen sich auf die gedruckten Buchseiten.', size: 20, color: C.grey })] }),
   new Paragraph({ spacing: { after: 80 }, children: [new TextRun({ text: stand, size: 20, color: C.grey })] }),
+  ...(LESEFASSUNG ? [new Paragraph({ spacing: { after: 80 }, children: [new TextRun({ text: 'Übergangsfassung – nur für den eigenen Gebrauch', size: 20, bold: true, color: C.grey })] })] : []),
 ];
 
 const makeToc = () => [
@@ -281,4 +338,5 @@ const doc = new Document({
     { properties: { ...port, type: SectionType.NEXT_PAGE }, headers: { default: header('Teil B · Methodenkarten T0 bis T11') }, footers: { default: footer }, children: cardBlocks },
   ],
 });
-Packer.toBuffer(doc).then(b => { fs.writeFileSync(outFile, b); console.log('ok', landBlocks.length, cardBlocks.length, files.join(' ')); });
+Packer.toBuffer(doc).then(b => { fs.writeFileSync(outFile, b); if (LESEFASSUNG) { console.log('Lesefilter:', JSON.stringify(filterZaehler)); filterWarnungen.forEach(w => console.error('WARNUNG:', w)); }
+  console.log('ok', landBlocks.length, cardBlocks.length, files.join(' ')); });
