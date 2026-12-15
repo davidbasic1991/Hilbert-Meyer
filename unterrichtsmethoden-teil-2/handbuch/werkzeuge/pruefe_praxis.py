@@ -162,6 +162,8 @@ def t4(an):
     voll = '\n'.join(a['z'] for a in an)
     w = len(voll.split())
     kl = re.findall(r'\((?:[^()]*?(?:S\. \d|Meyer/Junghans)[^()]*?)\)', voll)  # wie messung.py K5
+    # E4: reine Seitenangabe «(S. x)» bei Effektstärken/Studien ist erlaubt und zählt nicht
+    kl = [k for k in kl if not re.fullmatch(r'\(S\. \d+(?:[–-]\d+)?\)', k)]
     kw = sum(len(k.split()) for k in kl)
     return {'klammerwoerter': kw, 'woerter': w, 'anteil': kw / w if w else 0.0, 'klammern': kl}
 

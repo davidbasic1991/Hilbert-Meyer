@@ -4,21 +4,21 @@
 
 Schülerfeedback heisst: Die Klasse gibt der Lehrperson eine geordnete Rückmeldung zum Unterricht. Dieses Kapitel beginnt mit dem Grundverfahren in sechs Schritten (→ T7-01). Es bildet den Rahmen für alle weiteren Feedbackverfahren. Auf die Zielklärung folgen die Verständigung mit der Klasse, die Datenerhebung, die Auswertung, die Rückmeldung der Ergebnisse und die Vereinbarung von Konsequenzen.
 
-Die einzelnen Verfahren lassen sich grob in mündliche, bildlich-metaphorische und rein schriftliche einteilen. Die Auswahl richtet sich nach Zeit und Ziel:
+Die Auswahl richtet sich nach Zeit und Ziel:
 
 - **Schnell und für alle:** Das Ampelfeedback liefert in wenigen Minuten einen Überblick (→ T7-03). Die Sprechsteinrunde holt in einer Runde die spontane Einschätzung aller ein (→ T7-02).
-- **Schriftlich und einzeln:** Die Karteikartenabfrage fragt nach Bewahrenswertem und Änderungswünschen (→ T7-05). Fragebögen erfassen die ganze Klasse systematisch (→ T7-06). Die Feedbackscheibe macht Einschätzungen zu mehreren Dimensionen sofort sichtbar (→ T7-04).
+- **Einzeln und mit Material:** Die Karteikartenabfrage fragt nach Bewahrenswertem und Änderungswünschen (→ T7-05). Fragebögen erfassen die ganze Klasse systematisch (→ T7-06). Die Feedbackscheibe macht Einschätzungen zu mehreren Dimensionen sofort sichtbar (→ T7-04).
 - **Weitere Verfahren des Kapitels:** Fünf-Finger-Feedback (→ T7-07), Kopfstandmethode (→ T7-08), Lerntagebuch (→ T7-09), Werkzeugfeedback (→ T7-10), SOFT-Analyse (→ T7-11) und Stärken-Schwächen-Analyse mit dem Zehnerkatalog (→ T7-12).
 
 Alle schriftlichen Verfahren sind auch digital möglich. Dabei sind die Datenschutzregeln zu beachten.
 
-Nicht zu diesem Kapitel gehören zwei verwandte Verfahren, die an anderer Stelle des Handbuchs stehen. Das strukturierte Kreisgespräch ist ein Gesprächsverfahren für den «Reflektierenden Dialog», also das gemeinsame, strukturierte Nachdenken über Unterricht unter Lehrpersonen. Es eignet sich etwa bei Unterrichtshospitationen (Besuch im Unterricht einer Kollegin oder eines Kollegen) und betrifft die Rückmeldung unter Erwachsenen, nicht das Schülerfeedback. Metaunterricht ist Unterricht, in dem Lehrperson und Klasse gemeinsam über das Lernen nachdenken (→ T1-38). Eine seiner Formen, die Reflexionsschleife, kann sich an die Mitteilung von Feedbackergebnissen anschliessen.
+Nicht zu diesem Kapitel gehören zwei verwandte Verfahren, die an anderer Stelle des Handbuchs stehen. Das strukturierte Kreisgespräch ist ein Gesprächsverfahren für den «Reflektierenden Dialog», also das gemeinsame, strukturierte Nachdenken über Unterricht unter Lehrpersonen. Es eignet sich etwa bei Unterrichtshospitationen (Besuch im Unterricht einer Kollegin oder eines Kollegen) und betrifft die Rückmeldung unter Erwachsenen, nicht das Schülerfeedback. Metaunterricht ist Unterricht, in dem Lehrperson und Klasse gemeinsam über das Lernen nachdenken. Eine seiner Formen, die Reflexionsschleife, kann sich an die Mitteilung von Feedbackergebnissen anschliessen.
 
 ## Auf einen Blick
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
-| T7-01 | Schülerfeedback (Grundverfahren mit sechs Schritten) | Reflexion, regelmässig · PL / EA · kostet anfangs Lernzeit, rentiert sich später · Vorbereitung mittel · Selbstständigkeit mittel |
+| T7-01 | Schülerfeedback (Grundverfahren) | Reflexion, regelmässig · PL / EA · kostet anfangs Lernzeit, rentiert sich später · Vorbereitung mittel · Selbstständigkeit mittel |
 | T7-02 | Sprechsteinrunde (Blitzlicht) | Reflexion (Tag, Einheit), auch Einstieg · PL · ≈ 5–10 Min. · Vorbereitung gering · Selbstständigkeit mittel |
 | T7-03 | Ampelfeedback | Reflexion · PL · ≈ wenige Min. · Vorbereitung gering · Selbstständigkeit gering |
 | T7-04 | Feedbackscheibe | Reflexion · EA → PL · ≈ 5–10 Min. · Vorbereitung mittel · Selbstständigkeit mittel |
@@ -31,20 +31,20 @@ Nicht zu diesem Kapitel gehören zwei verwandte Verfahren, die an anderer Stelle
 | T7-11 | SOFT-Analyse | Reflexion (ältere Lernende) · EA · ≈ 15–20 Min. · Vorbereitung gering · Selbstständigkeit hoch |
 | T7-12 | Stärken-Schwächen-Analyse mit dem Zehnerkatalog | Reflexion (ältere Lernende) · EA → GA → PL · ≈ 30–45 Min. · Vorbereitung mittel · Selbstständigkeit hoch |
 
-## T7-01 Schülerfeedback (Grundverfahren mit sechs Schritten)
+## T7-01 Schülerfeedback (Grundverfahren)
 
 Kurzprofil: Reflexion, regelmässig · PL / EA · kostet anfangs Lernzeit, rentiert sich später · Vorbereitung mittel · Selbstständigkeit mittel
 
 ### Worum geht es?
 
-Beim Schülerfeedback gibt die Klasse regelmässig Rückmeldungen zur Qualität des Unterrichts. Die Rückmeldungen werden methodisch kontrolliert gesammelt und ausgewertet. Die Ergebnisse gehen an die Klasse zurück, und gemeinsam wird besprochen, welche Konsequenzen folgen. Das Wort Feedback bedeutet wörtlich Rückfütterung: Die Lehrperson soll von soliden Daten satt werden. Auf Dauer entsteht eine Feedbackkultur, in der regelmässiges Rückmelden eingeübt ist.
+Beim Schülerfeedback gibt die Klasse regelmässig Rückmeldungen zur Qualität des Unterrichts. Die Rückmeldungen werden methodisch kontrolliert gesammelt und ausgewertet. Die Ergebnisse gehen an die Klasse zurück, und gemeinsam wird besprochen, welche Konsequenzen folgen. Das Wort Feedback bedeutet wörtlich Rückfütterung: Die Lehrperson soll von soliden Daten satt werden. Ziel ist eine Feedbackkultur, in der regelmässiges Rückmelden eingeübt ist.
 
 ### Wann passt es?
 
 - Die Unterrichtsqualität soll systematisch besser werden. Das gilt auch, wenn die Klasse zufrieden ist und keinen Veränderungsbedarf sieht.
 - Gefragt werden kann nach allen Facetten des Unterrichts: Unterrichtsklima, Lehrerverhalten, Lehrerpersönlichkeit, eigener Arbeitseinsatz, Lernfortschritt, Lernschwierigkeiten und gewünschte Hilfen. Wichtiger sind Fragen zu Arbeit und Lernen; reine Stimmungsabfragen nutzen das Verfahren unter Wert.
 - Schülerurteile sind nach empirischen Befunden überraschend verlässlich.
-- Das Verfahren setzt reflexive Distanz (inneren Abstand zum eigenen Lernen) und Verantwortungsübernahme voraus und übt beides zugleich. Es gehört zu einer demokratischen Unterrichtskultur: Die Lernenden erfahren, dass ihre Argumente ernst genommen werden.
+- Das Verfahren setzt reflexive Distanz (inneren Abstand zum eigenen Lernen) und Verantwortungsübernahme voraus und übt beides zugleich. Es gehört zu einer demokratischen Unterrichtskultur: Die Lernenden erfahren, dass ihre Argumente ernst genommen und sie an Entscheidungen beteiligt werden.
 
 ### So geht's
 
@@ -65,11 +65,11 @@ Das Einholen des Feedbacks und die Verhandlungen kosten Zeit, die zunächst der 
 
 ### Darauf achten
 
-- **Vertrauen aufbauen:** Lehrperson und Lernende gehen respektvoll miteinander um. Grundlage ist ein Arbeitsbündnis, eine gemeinsam getragene Vereinbarung über die Zusammenarbeit, das sich bei der Feedbackarbeit bewähren muss.
+- **Respekt und Vertrauen:** Lehrperson und Lernende gehen respektvoll miteinander um und vertrauen einander. Grundlage ist ein Arbeitsbündnis, eine gemeinsam getragene Vereinbarung über die Zusammenarbeit, das sich bei der Feedbackarbeit bewähren muss.
 - **Nicht zensieren:** Feedback dient nicht der Bewertung von Schülerleistungen.
-- **Verständlich und konkret fragen:** Der Auftrag ist gut durchdacht und für die Altersstufe verständlich. Eine pauschale Frage nach Änderungswünschen ist zu allgemein. Besser sind Fragen zu Punkten, bei denen die Lehrperson Handlungsspielraum hat.
+- **Verständlich und konkret fragen:** Der Auftrag ist gut durchdacht und für die Altersstufe verständlich, damit die Lernenden beantworten, wonach gefragt wird. Eine pauschale Frage nach Änderungswünschen ist zu allgemein. Besser sind Fragen zu Punkten, bei denen die Lehrperson Handlungsspielraum hat.
 - **Mit Prozessfragen beginnen:** Fragen zur eigenen Person sind am Anfang riskant.
-- **Nachvollziehbar auswerten:** Andere Auswertende sollen zu denselben Ergebnissen kämen, z. B. durch Auszählen, ein Tortendiagramm oder die Auswahl einzelner Schülerstatements.
+- **Nachvollziehbar auswerten:** Andere Auswertende sollen zu denselben Ergebnissen kämen, z. B. durch Auszählen, ein Tortendiagramm oder die Auswahl einzelner Schülerstatements oder eine Positionslinie daraus.
 - **Hinweise einordnen:** Wünsche und Problemformulierungen werden didaktisch gedeutet, Hintergründe auffälliger Aussagen ausgeleuchtet und die Konsequenzen der Klasse mitgeteilt.
 - **Genug Zeit für die Erhebung einplanen:** Sonst bilden langsamere und nachdenklichere Lernende kein fundiertes Urteil.
 - **Bei unehrlichen Antworten abbrechen:** Die Lehrperson bespricht die Gründe mit der Klasse. Störungen haben Vorfahrt.
@@ -78,15 +78,11 @@ Das Einholen des Feedbacks und die Verhandlungen kosten Zeit, die zunächst der 
 
 ### Varianten und Kombinationen
 
-Es gibt mündliche, bildlich-metaphorische und rein schriftliche Verfahren (→ T7-02 bis T7-12). Sie haben eigene Spielregeln, folgen aber alle einer klaren Schrittfolge, die sich an die sechs Schritte anlehnt. Schriftliche Verfahren sind auch digital möglich, dann gelten die Datenschutzregeln. Die Daten können in die schulinterne Evaluation einfliessen. Dort lässt sich Feedback auch als Praxisforschung (*collaborative action research*) betreiben: Lehrpersonen erforschen ihren eigenen Unterricht, Schülerforscherinnen und Schülerforscher können beteiligt sein.
+Es gibt mündliche, bildlich-metaphorische und rein schriftliche Verfahren (→ T7-02 bis T7-12). Sie haben eigene Spielregeln, folgen aber alle einer klaren Schrittfolge, die sich an die sechs Schritte anlehnt und eingehalten werden sollte. Schriftliche Verfahren sind auch digital möglich, dann gelten die Datenschutzregeln. Die Daten können in die schulinterne Evaluation einfliessen. Dort lässt sich Feedback auch als Praxisforschung (*collaborative action research*) betreiben: Lehrpersonen erforschen ihren eigenen Unterricht, Schülerforscherinnen und Schülerforscher können beteiligt sein.
 
 ### Was die Forschung sagt
 
-Nach der Meta-Metaanalyse von John Hattie (Auswertung vieler Metaanalysen) erreicht regelmässiges Feedback eine durchschnittliche Effektstärke von d = 0,51 (S. 368). Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg steigert. Für den Unterricht heisst das: Der Nutzen tritt nur ein, wenn die Lehrperson klug mit dem Feedback umgeht und die richtigen Konsequenzen zieht.
-
-### Beispiel
-
-Ein Fragebogen enthält z. B. die Aussage «Das Klima in unserer Klasse ist gut.» mit Viererskala. Die Karteikartenabfrage stellt eine Doppelfrage zu Beibehalten und Ändern.
+Nach der Meta-Metaanalyse von John Hattie (Auswertung vieler Metaanalysen) erreicht regelmässiges Feedback eine durchschnittliche Effektstärke von d = 0,51 (S. 368). Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg steigert. Einschränkend gilt: Der Nutzen tritt nur ein, wenn die Lehrperson klug mit dem Feedback umgeht und die richtigen Konsequenzen zieht.
 
 Zum Weiterlesen: Hollenbach & Tillmann (2009).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.1, S. 365–368.
@@ -119,7 +115,7 @@ Gebraucht wird ein Sprechstein, z. B. ein Stein, ein gravierter Walzahn oder ein
 - **Beiträge in Ich-Form:** Die Lernenden sprechen ohne pauschalierende Aussagen. Niemand muss sprechen.
 - **Konkret fragen:** Eine pauschale Frage nach Änderungswünschen ist zu allgemein. Besser sind konkrete Fragen zu Punkten, die sich selbst gestalten lassen.
 - **Bei unehrlichen Antworten abbrechen:** Die Runde wird beendet und die Gründe werden besprochen.
-- **Kritik nicht vorschnell umdeuten:** Sie wird mit professioneller Distanz gedeutet.
+- **Kritik nicht vorschnell umdeuten:** Kritik sollte mit professioneller Distanz gedeutet und nicht vorschnell im eigenen Sinn umgedeutet werden.
 - **Grundlagen des Feedbacks beachten:** Respekt, Verantwortungsübernahme der Lernenden und reflexive Distanz zum eigenen Lernen (→ T7-01).
 
 ### Varianten und Kombinationen
@@ -142,14 +138,14 @@ Alle Lernenden haben drei kleine Pappschilder in Grün, Gelb und Rot. Die Lehrpe
 
 ### Wann passt es?
 
-Schon mit wenig Technik entsteht ein sehr schneller Überblick. Alle beteiligen sich. Sie dient der Verbesserung der Unterrichtsqualität (→ T7-01).
+Schon mit wenig Technik entsteht ein sehr schneller Überblick. Alle beteiligen sich. Das Verfahren dient der Verbesserung der Unterrichtsqualität (→ T7-01).
 
 ### So geht's
 
 1. **Schilder verteilen.** Jede Schülerin und jeder Schüler erhält drei Pappschilder in Grün, Gelb und Rot.
 2. **Aussage formulieren.** Die Lehrperson nennt einen Aussagesatz mit Werturteil zum Unterricht.
 3. **Farbe zeigen.** Grün steht für Zustimmung, Gelb für unentschieden oder weiss nicht, Rot für trifft nicht zu.
-4. **Überblick gewinnen.** Die Lehrperson sieht auf einen Blick, wie die Klasse urteilt. Anschliessend kann über die Gründe der Kartenwahl gesprochen werden.
+4. **Überblick gewinnen.** Die Lehrperson sieht auf einen Blick, wie die Klasse urteilt. Anschliessend kann über die Gründe der Farbwahl gesprochen werden.
 
 ### Material und Vorbereitung
 
@@ -158,7 +154,7 @@ Pro Person drei Pappschilder, je 7 × 7 cm, in Grün, Gelb und Rot. Alle Lernend
 ### Darauf achten
 
 - **Aussagesätze verwenden:** Die Lehrperson wählt Aussagesätze (Indikativ), die den Unterricht bewerten.
-- **Gründe nachfragen:** Die Lehrperson erfährt sonst nichts über die Gründe der Kartenwahl. Deshalb gemeinsam über die Gründe sprechen.
+- **Gründe nachfragen:** Die Lehrperson erfährt sonst nichts über die Gründe der Farbwahl. Deshalb gemeinsam über die Gründe sprechen.
 - **Grundlagen des Feedbacks beachten:** Respektvoller Umgang, Vertrauen und die Bereitschaft der Lernenden, Verantwortung für ihr Lernen zu übernehmen (→ T7-01).
 
 ### Varianten und Kombinationen
@@ -177,7 +173,7 @@ Kurzprofil: Reflexion · EA → PL · ≈ 5–10 Min. · Vorbereitung mittel · 
 
 ### Worum geht es?
 
-Die Feedbackscheibe ist eine Zielscheibe mit fünf oder sechs Feldern, etwa auf einem laminierten Plakat oder an einer Pinnwand. Im äusseren Ring stehen fach- und stundenbezogene zentrale Dimensionen von Unterrichtsqualität. Jede Person klebt pro Dimension einen Punkt auf die Stelle der Skala, die ihrer Einschätzung entspricht. In der Mitte steht super gut (Null), dann folgen sehr gut (1), 2 usw. bis schlecht oder gar nicht ganz aussen.
+Die Feedbackscheibe ist eine Zielscheibe mit fünf oder sechs Feldern, etwa auf einem laminierten Plakat oder an einer Pinnwand. Im äusseren Ring stehen fach- und stundenbezogene zentrale Dimensionen von Unterrichtsqualität, also wichtige Merkmale guten Unterrichts. Jede Person klebt pro Dimension einen Punkt auf die Stelle der Skala, die ihrer Einschätzung entspricht. In der Mitte steht «super gut» (0), dann folgen «sehr gut» (1), «2» usw. bis «schlecht» oder «gar nicht» ganz aussen.
 
 ### Wann passt es?
 
@@ -197,7 +193,7 @@ Gebraucht werden ein laminiertes Plakat oder eine Pinnwand mit der Zielscheibe u
 ### Darauf achten
 
 - **Grundlagen des Feedbacks beachten:** Respekt, Verantwortungsübernahme der Lernenden und reflexive Distanz (→ T7-01).
-- **Kritik nicht vorschnell umdeuten:** Sie wird mit professioneller Distanz gedeutet.
+- **Kritik nicht vorschnell umdeuten:** Kritik sollte mit professioneller Distanz gedeutet und nicht vorschnell im eigenen Sinn umgedeutet werden.
 
 ### Beispiel
 
@@ -215,7 +211,7 @@ Alle Lernenden bekommen eine Karteikarte oder einen Zettel. Die eine Seite träg
 
 ### Wann passt es?
 
-Die Methode holt Rückmeldungen zum Unterricht ein. Die Doppelfrage verlangt von den Lernenden konstruktive Beiträge und kluge Ideen.
+Die Methode holt Rückmeldungen zum Unterricht ein. Die Doppelfrage (je eine Frage auf den beiden Kartenseiten) regt dazu an, konstruktive Beiträge und kluge Ideen einzubringen.
 
 ### So geht's
 
@@ -270,20 +266,20 @@ Gebraucht wird ein gedruckter oder diktierter Fragebogen. Die Auswertung ist ein
 
 ### Darauf achten
 
-- **Aussagesätze mit Skala verwenden:** Geschlossene Fragen werden als Indikativsatz formuliert, z. B. «Das Klima in unserer Klasse ist gut.» Die Antwort erfolgt auf einer Viererskala (trifft voll zu, eher zu, eher nicht zu, überhaupt nicht zu). Geschlossene und offene Fragen werden kombiniert.
+- **Aussagesätze mit Skala verwenden:** Geschlossene Fragen werden als Aussagesatz (Indikativ) formuliert, z. B. «Das Klima in unserer Klasse ist gut.» Die Antwort erfolgt auf einer Viererskala (trifft voll zu, eher zu, eher nicht zu, überhaupt nicht zu). Geschlossene und offene Fragen werden kombiniert.
 - **Keine Suggestivfragen stellen:** Suggestivfragen geben die Antwort vor, z. B. mit der Frage, ob die Klasse der Meinung sei, dass das Klima gut ist. Neutral fragen.
 - **Offene Fragen begrenzen:** Zu viele machen die Auswertung aufwendig. Höchstens zwei oder drei einsetzen.
 - **Datenfriedhof vermeiden:** Ein überladener Fragebogen führt dazu. Nicht mehr als sieben bis neun Fragen stellen.
-- **Bei unehrlichen Antworten abbrechen:** Wirken die Antworten unehrlich, wird die Runde abgebrochen und über die Gründe gesprochen.
+- **Bei unehrlichen Antworten abbrechen:** Wirken die Antworten unehrlich, wird die Befragung abgebrochen und über die Gründe gesprochen.
 - **Grundlagen des Feedbacks beachten:** Respekt, Verantwortungsübernahme und reflexive Distanz (kritisches Nachdenken über das eigene Lernen) (→ T7-01).
 
 ### Varianten und Kombinationen
 
 - **Diktieren:** Die Fragen können statt gedruckt auch diktiert werden.
 - **Digital:** Alle schriftlichen Verfahren sind auch digital möglich, dann gelten die Datenschutzregeln.
-- **Schulinterne Evaluation:** Die Ergebnisse können dort ebenfalls verwendet werden.
+- **Schulinterne Evaluation:** Die Ergebnisse können auch in der schulinternen Evaluation verwendet werden.
 - **Fünf-Finger-Feedback:** Variante für jüngere Lernende, die ihre Hand umzeichnen und in jeden Finger eine Antwort schreiben (→ T7-07).
-- **Mit Namen:** Unterschiede nach Geschlecht oder Leistungsstärke lassen sich erkennen.
+- **Bogen mit Namen:** Dann lassen sich Unterschiede nach Geschlecht oder Leistungsstärke erkennen.
 
 ### Beispiel
 
@@ -314,14 +310,14 @@ Das Fünf-Finger-Feedback ist eine Form des Fragebogens, also einer schriftliche
 
 ### Material und Vorbereitung
 
-Gebraucht werden ein Blatt Papier und ein Stift pro Kind. Vorzubereiten sind nur die fünf Fragen.
+Gebraucht werden ein Blatt Papier und ein Kugelschreiber. Die Lehrperson gibt fünf Fragen vor.
 
 ### Darauf achten
 
 - **Fragen genau durchdenken:** Sie müssen verständlich sein, damit die Kinder das beantworten, wonach gefragt wird.
-- **Respekt, Verantwortung und Abstand:** Feedbackarbeit setzt Respekt und die Verantwortung der Lernenden voraus. Dazu kommt reflexive Distanz, also das bewusste Nachdenken darüber, von wem man lernt.
+- **Respekt, Verantwortung, reflexive Distanz:** Feedbackarbeit setzt Respekt und die Verantwortung der Lernenden voraus. Dazu kommt reflexive Distanz, also das bewusste Nachdenken darüber, von wem man lernt.
 - **Konkret fragen, Zeit geben:** Fragen konkret statt pauschal stellen und genug Zeit lassen.
-- **Bei unehrlichen Antworten abbrechen:** Wirken die Antworten nicht ehrlich, wird die Runde beendet.
+- **Bei unehrlichen Antworten abbrechen:** Wirken die Antworten nicht ehrlich, wird das Verfahren abgebrochen.
 
 ### Varianten und Kombinationen
 
@@ -329,7 +325,7 @@ Das Verfahren ist eine Variante des Fragebogens (→ T7-06).
 
 ### Beispiel
 
-Ein Kind hat in den ersten Finger «Nichts, wir haben nur wiederholt» geschrieben. In den fünften Finger trug es ein, dass ihm das Malen Spass gemacht hat.
+In den ersten Finger schrieb ein Kind, man habe nur wiederholt. In den fünften Finger schrieb es «Alles (malen)».
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 370.
 
@@ -349,19 +345,18 @@ Die Kopfstandmethode stellt eine Frage zunächst auf den Kopf: Gefragt wird iron
 
 ### So geht's
 
-1. **Ironische Frage stellen.** Die Leitung fragt: «Was müssen wir tun, damit unser Unterricht für die Tonne ist?» Im Unterricht übernimmt das meist die Lehrperson, in der Fortbildung die Fortbildungsleitung.
+1. **Ironische Frage stellen.** Die ironische Frage zu stellen, ist im Unterricht in der Regel Sache der Lehrperson, in der Fortbildung Sache der Fortbildungsleitung. Sie lautet: «Was müssen wir tun, damit unser Unterricht für die Tonne ist?»
 2. **Beantworten.** Alle Schülerinnen und Schüler beziehungsweise Teilnehmenden antworten mündlich oder schriftlich.
 3. **Zurück in den aufrechten Gang.** Die Frage wird umgekehrt: Was muss getan werden, damit das gar nicht erst passiert? Auch sie beantworten alle konstruktiv.
 
 ### Material und Vorbereitung
 
-Es braucht kein besonderes Material. Die Antworten können mündlich oder schriftlich erfolgen. Schriftliche Verfahren sind unter Beachtung der Datenschutzregeln auch digital möglich.
+Die Antworten können mündlich oder schriftlich erfolgen. Schriftliche Verfahren sind unter Beachtung der Datenschutzregeln auch digital möglich.
 
 ### Darauf achten
 
 - **Den Wechsel nicht auslassen:** Entscheidend ist die Rückkehr vom Kopfstand zur konstruktiven Frage. Die Gruppe soll beantworten, was getan werden muss, damit das Schlechte gar nicht erst passiert.
 - **Zielgruppe beachten:** Für die Grundschule taugt die Frage kaum. Ältere Lernende und auch Lehrpersonen in der Fortbildung haben meist grosses Vergnügen daran.
-- **Respekt, Verantwortung und Abstand:** Feedbackarbeit setzt Respekt und die Verantwortungsübernahme der Lernenden voraus.
 
 ### Varianten und Kombinationen
 
@@ -394,7 +389,7 @@ Optional kann die Lehrperson schriftliche Anmerkungen ins Heft schreiben oder hi
 
 ### Material und Vorbereitung
 
-Gebraucht wird ein Tagebuch oder Heft pro Lernende*n. Zwischen dem Einsammeln und der Besprechung liegen zwei Tage.
+Gebraucht wird ein Tagebuch oder Heft je Person. Zwischen dem Einsammeln und der Besprechung liegen zwei Tage.
 
 ### Darauf achten
 
@@ -406,7 +401,7 @@ Gebraucht wird ein Tagebuch oder Heft pro Lernende*n. Zwischen dem Einsammeln un
 
 ### Varianten und Kombinationen
 
-Schriftliche Anmerkungen der Lehrperson im Heft oder als eingelegter Zettel, wenn dies vorher verabredet ist.
+Die Lehrperson kann schriftliche Anmerkungen ins Heft schreiben oder als Zettel einlegen, wenn das vorher verabredet ist.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 371.
 
@@ -439,15 +434,10 @@ Gebraucht werden Werkzeuge mit Symbolcharakter, z. B. Kneifzange, Holzhammer, S�
 
 - **Feste Teams voraussetzen:** Ohne feste Teams in der Einheit fehlt die Grundlage.
 - **Wahl begründen lassen:** Das gewählte Werkzeug soll zur Teamarbeit passen, und jedes Team begründet seine Wahl.
-- **Doppelwahl zulassen:** Wählen zwei oder drei Teams dasselbe Werkzeug, ist das kein Problem.
-
-### Varianten und Kombinationen
-
-Die Werkzeuge können vom Hausmeister oder der Hausmeisterin oder aus eigenen Beständen stammen.
 
 ### Beispiel
 
-Ein Team begründet z. B. mit einem Satz, der mit der Wahl der Kneifzange beginnt und mit «weil» fortfährt. Ein anderes sagt sinngemäss, bei ihm müsse noch viel geschmirgelt werden, bis alles glänze.
+Ein Team begründet z. B.: «Wir haben die Kneifzange gewählt, weil …» Ein anderes sagt sinngemäss, bei ihm müsse noch viel geschmirgelt werden, bis alles glänze.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 371.
 
@@ -461,16 +451,16 @@ SOFT steht für die englischen Begriffe satisfactions, opportunities, faults und
 
 ### Wann passt es?
 
-- **Ziel:** In den Feldern 1 und 3 nehmen die Lernenden eine analytische Bestandsaufnahme vor, erfassen also den Ist-Zustand. In den Feldern 2 und 4 stellen sie Hochrechnungen an, also Überlegungen zu Potenzial und Risiken.
+- **Ziel:** Die Lernenden erfassen den Ist-Zustand und überlegen, welches Potenzial und welche Risiken daraus folgen.
 - **Zielgruppe:** Das Verfahren eignet sich eher für ältere Lernende.
 - **Sozialform:** Jede Person erhält ein eigenes Blatt und trägt selbst ein.
-- **Thema:** Die Vorlage nennt als Beispielthema die Klassengemeinschaft: Stärken und Probleme werden mit den daraus erwachsenden Möglichkeiten und Risiken verknüpft.
+- **Thema:** Als Beispielthema dient die Klassengemeinschaft: Stärken und Probleme werden mit den daraus erwachsenden Möglichkeiten und Risiken verknüpft.
 
 ### So geht's
 
 1. **Blatt austeilen.** Alle Lernenden erhalten eine Kopie des Arbeitsblattes mit den vier Feldern und einer vorgegebenen Frage.
 2. **Felder ausfüllen.** Die Lernenden tragen ihre Urteile und Ideen ein. In den Feldern 1 und 3 halten sie den Ist-Zustand fest, in den Feldern 2 und 4 überlegen sie Potenzial und Risiken.
-3. **Querfrage beantworten (optional).** Unter dem Kasten kann eine zusätzliche Frage stehen, die Feld 1 (Stärken) mit Feld 4 (Risiken) verbindet.
+3. **Querfrage beantworten (optional).** Unter den vier Feldern kann eine zusätzliche Frage stehen, die Feld 1 (Stärken) mit Feld 4 (Risiken) verbindet.
 4. **Auswerten und Konsequenzen vereinbaren.** Dafür gilt der allgemeine Ablauf für Schülerfeedback (→ T7-01).
 
 ### Material und Vorbereitung
@@ -479,15 +469,14 @@ Die Lehrperson stellt das Arbeitsblatt mit vier Feldern und der vorgegebenen Fra
 
 ### Darauf achten
 
-- **Aufbau durchschauen lassen:** Die Lernenden müssen den Unterschied verstehen. Die Felder 1 und 3 sind eine Bestandsaufnahme, die Felder 2 und 4 sind Hochrechnungen.
+- **Aufbau durchschauen lassen:** Die Lernenden müssen den Unterschied verstehen. Die Felder 1 und 3 sind eine Bestandsaufnahme, die Felder 2 und 4 sind Hochrechnungen, also Überlegungen zu Potenzial und Risiken.
 - **Altersstufe beachten:** Das Verfahren passt eher zu älteren Lernenden.
-- **Respekt, Verantwortung und Abstand:** Feedbackarbeit setzt gegenseitigen Respekt, Verantwortungsübernahme der Lernenden und reflexive Distanz voraus.
 
 ### Varianten und Kombinationen
 
 - **Digital:** Auch digital lässt sich die Analyse gut durchführen, z. B. mit Flinga oder ZUMpad.
-- **Querfrage:** Eine zusätzliche Frage unter dem Kasten, z. B. danach, wie sich die Stärken nutzen lassen, um die Risiken zu verringern.
-- **Verwandte Karte:** Dieselbe Denkfigur dient im Gruppenunterricht als Planungsrahmen (→ T9-08).
+- **Querfrage:** Eine zusätzliche Frage unter den vier Feldern, z. B. danach, wie sich die Stärken nutzen lassen, um die Risiken zu verringern.
+- **Verwandte Karte:** Dieselbe Denkfigur wird im Gruppenunterricht eingesetzt (→ T9-08).
 
 ### Beispiel
 
@@ -517,7 +506,7 @@ Kurzprofil: Reflexion (ältere Lernende) · EA → GA → PL · ≈ 30–45 Min.
 
 ### So geht's
 
-1. **Zettel vorbereiten.** Die Lehrperson stellt kleine Zettel mit den zehn Merkmalen her, in Klassenstärke.
+1. **Zettel vorbereiten.** Die Lehrperson stellt kleine Zettel mit den zehn Merkmalen her, und zwar in Klassenstärke (also so viele, wie die Klasse gross ist).
 2. **Merkmale klären.** Sie bespricht mit der Klasse, was die zehn Merkmale bedeuten.
 3. **Karten wählen (EA).** Jede Person wählt zum eigenen Unterricht je zwei Stärke- und zwei Schwächekarten aus.
 4. **Wahl begründen (GA, Vierergruppen).** Alle erläutern, welche Karten sie gewählt haben und warum.
@@ -527,16 +516,16 @@ Kurzprofil: Reflexion (ältere Lernende) · EA → GA → PL · ≈ 30–45 Min.
 
 ### Material und Vorbereitung
 
-Gebraucht werden Zettel mit den zehn Merkmalen (Liste unter Beispiel). Gearbeitet wird in Vierergruppen. Einholen und Verhandeln der Rückmeldungen kosten Zeit.
+Gebraucht werden Zettel mit den zehn Merkmalen (Liste unter Beispiel). Wie viele Zettelsätze nötig sind, ist nicht näher bestimmt. Gearbeitet wird in Vierergruppen. Einholen und Verhandeln der Rückmeldungen kosten Zeit.
 
 ### Darauf achten
 
 - **Merkmale vorher klären:** Zuerst wird besprochen, was die zehn Merkmale bedeuten. Jede Kartenwahl wird in der Gruppe begründet.
-- **Respekt, Verantwortung und Abstand:** Feedbackarbeit setzt respektvollen Umgang, Verantwortungsübernahme der Lernenden und reflexive Distanz zum eigenen Lernen voraus (also inneren Abstand, um über das eigene Lernen nachzudenken).
+- **Respekt, Verantwortung, reflexive Distanz:** Feedbackarbeit setzt respektvollen Umgang, Verantwortungsübernahme der Lernenden und reflexive Distanz zum eigenen Lernen voraus (also inneren Abstand, um über das eigene Lernen nachzudenken).
 - **Auftrag durchdenken:** Der Feedbackauftrag soll genau durchdacht und verständlich formuliert sein.
 - **Wünsche nicht eins zu eins umsetzen:** Die Lehrperson analysiert und bewertet Änderungswünsche didaktisch und verhandelt sie dann mit der Klasse.
 - **Kritik nicht vorschnell deuten:** Kritische Urteile nicht im eigenen Sinne auslegen, sondern mit professioneller Distanz interpretieren.
-- **Unehrliche Antworten ernst nehmen:** Wirken die Antworten nicht ehrlich, wird die Runde abgebrochen und mit der Klasse über die Gründe gesprochen.
+- **Bei unehrlichen Antworten abbrechen:** Wirken die Antworten nicht ehrlich, wird das Verfahren abgebrochen und mit der Klasse über die Gründe gesprochen.
 
 ### Varianten und Kombinationen
 
@@ -548,6 +537,6 @@ Die zehn Merkmale auf den Zettelchen lauten:
 
 Klare Strukturierung, Inhaltliche Klarheit, Sinnstiftendes Kommunizieren, Transparente Leistungserwartungen, Vorbereitete Umgebung, Lernförderliches Klima, Gemeinsames und individuelles Fördern, Intelligentes Üben, Methodentiefe, Echte Lernzeit.
 
-Ein Abiturkurs gibt seiner Lehrerin kurz vor dem Abitur Rückmeldungen. Die Schülerinnen und Schüler einigen sich im Plenum auf zwei Stärke- und zwei Schwäche-Karten, während die Lehrerin nicht im Raum ist. Eine Schwäche-Karte zu den Leistungserwartungen sorgt für Klärungsbedarf: Die Mehrheit wünscht sich mehr Tests und engere Hausaufgabenkontrolle. Die Lehrerin hält selbstverantwortliches Arbeiten und wenig Kontrolle in der Oberstufe für wichtig. Das Gespräch endet mit ihrem Kompromissangebot, alle zwei Wochen zwischen genau vorgegebenen und offenen Aufgaben zu wechseln. Abweichend vom oben beschriebenen Ablauf verhandelte hier das Plenum statt der Vierergruppen, und die Lehrerin verliess den Raum.
+Ein Beispiel aus einem Abiturkurs: Die Schülerinnen und Schüler geben ihrer Lehrerin kurz vor dem Abitur Rückmeldungen. Sie einigen sich im Plenum auf zwei Stärke- und zwei Schwäche-Karten, formulieren und protokollieren ihre Urteile, während die Lehrerin nicht im Raum ist. Danach rufen sie sie zurück und stellen die Ergebnisse vor. Bei den Stärke-Karten zeigt sich ein breites Spektrum. Eine Schwäche-Karte zu den Leistungserwartungen sorgt für Klärungsbedarf: Die Mehrheit wünscht sich mehr Tests und engere Hausaufgabenkontrolle. Die Lehrerin hält selbstverantwortliches Arbeiten und wenig Kontrolle in der Oberstufe für wichtig. Das Gespräch endet mit ihrem Kompromissangebot, alle zwei Wochen zwischen genau vorgegebenen und offenen Aufgaben zu wechseln. Abweichend vom oben beschriebenen Ablauf verhandelte hier das Plenum statt der Vierergruppen, und die Lehrerin verliess den Raum.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 372.

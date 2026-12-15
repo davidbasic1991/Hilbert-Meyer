@@ -123,7 +123,7 @@ Gebraucht werden vorbereitete Lernmaterialien. Die Gruppengrösse liegt bei zwei
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61. Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Für reziprokes Lernen liegt der Wert mit d = 0,74 höher (S. 323). Nach Huber (2004) unterstützt Erklären den eigenen Lern- und Behaltensprozess, und Krause (2007) hat positive Effekte von Feedback auf kooperatives Lernen untersucht (S. 323). Für den Unterricht heisst das: Lehraufgaben für alle Mitglieder einplanen, denn reziprokes Lernen, bei dem jede Person lehrt, schneidet besser ab als kooperatives Lernen insgesamt.
+Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61 (S. 171). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Für reziprokes Lernen liegt der Wert mit d = 0,74 höher (S. 323). Nach Huber (2004) unterstützt Erklären den eigenen Lern- und Behaltensprozess, und Krause (2007) hat positive Effekte von Feedback auf kooperatives Lernen untersucht (S. 323). Für den Unterricht heisst das: Lehraufgaben für alle Mitglieder einplanen, denn reziprokes Lernen, bei dem jede Person lehrt, schneidet besser ab als kooperatives Lernen insgesamt.
 
 Zum Weiterlesen: Johnson & Johnson (2008); Hattie & Zierer (2020); Huber (2004); Krause (2007).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5, S. 322–323.
@@ -174,7 +174,7 @@ Bei einem neuen Sachgebiet stellt die Lehrperson im ersten Schritt passende Mate
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61, reziprokes Lernen d = 0,74 (S. 323). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Feedback wirkt sich positiv auf kooperatives Lernen aus (→ T5-02). Für den Unterricht heisst das: In der Austauschphase soll jede Person erklären, nicht nur eine, denn dort ist reziprokes Lernen gefragt.
+Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61 (S. 171), reziprokes Lernen d = 0,74 (S. 323). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Feedback wirkt sich positiv auf kooperatives Lernen aus (→ T5-02). Für den Unterricht heisst das: In der Austauschphase soll jede Person erklären, nicht nur eine, denn dort ist reziprokes Lernen gefragt.
 
 Zum Weiterlesen: Becker & Ewering (2021).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.1, S. 324.

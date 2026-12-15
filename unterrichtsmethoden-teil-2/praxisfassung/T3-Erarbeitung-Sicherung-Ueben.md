@@ -2,26 +2,26 @@
 
 ## Einführung
 
-Die Erarbeitungsphase gelingt, wenn die Lernenden selbst tätig werden. Blosses Zuhören, Beobachten, Nachdenken oder Nachahmen genügt kaum. Man könnte Yehudi Menuhin 10 oder 20 Jahre beim Geigenspiel zusehen und trotzdem keine einfache Tonleiter spielen. Kompetenzen wachsen auf der Basis von Selbsttätigkeit. Es kommt dabei auf eine Balance zwischen angeleiteter und selbstständiger Arbeit an.
+Die Erarbeitungsphase gelingt, wenn die Lernenden selbst tätig werden. Blosses Zuhören, Beobachten, Nachdenken oder Nachahmen genügt kaum. Man könnte Yehudi Menuhin 10 oder 20 Jahre beim Geigenspiel zusehen und trotzdem keine einfache Tonleiter spielen. Kompetenzen wachsen nur auf der Basis von Selbsttätigkeit. Es kommt dabei auf eine Balance zwischen angeleiteter und selbstständiger Arbeit an.
 
 In der Erarbeitung vertiefen sich die Schülerinnen und Schüler in eine vorgegebene oder gemeinsam vereinbarte Aufgabe. Sie erstellen ein Arbeitsergebnis und bauen dabei eine disziplinierte Sachbeziehung zum Gegenstand auf. Zugleich entwickeln sie Kompetenzen weiter.
 
-Drei Qualitätskriterien helfen bei der Planung:
+Vorgeschlagen sind drei Qualitätskriterien:
 
 1. Die Sachkompetenz durch zunehmend selbstständiges Arbeiten entwickeln. Das ist anspruchsvoll und manchmal schwierig, in der didaktischen Diskussion aber seit jeher unbestritten.
 2. Die Methoden- und Sozialkompetenz bewusst weiterentwickeln.
 3. Das selbstständige Arbeiten am Lernprodukt unterstützen, das in der Einstiegsphase vereinbart wurde.
 
-Die Kriterien 2 und 3 ergeben sich nicht von selbst. Die Lehrperson soll die Lernenden zu möglichst selbstständiger Aneignung führen und zugleich für fachlich korrekte Ergebnisse sorgen. Verbale Ermahnungen oder Detailregeln bis ins Kleinste helfen dabei nicht. Die Lehrperson gibt die Lernenden zu einem Teil frei und ermutigt sie, selbst methodisch zu denken und zu handeln. Gelegentlicher Metaunterricht unterstützt das wirkungsvoll.
+Die Kriterien 2 und 3 ergeben sich nicht von selbst. Die Lehrperson soll die Lernenden zu möglichst selbstständiger Aneignung führen und zugleich für fachlich korrekte Ergebnisse sorgen. Verbale Ermahnungen oder Detailregeln bis ins Kleinste helfen dabei nicht. Die Lehrperson gibt die Lernenden zu einem Teil frei und ermutigt sie, selbst methodisch zu denken und zu handeln. Gelegentlicher Metaunterricht (Unterricht über das eigene Lernen und Verstehen) unterstützt das wirkungsvoll.
 
-Dieser Teil des Kapitels stellt vier Methoden vor. Mindmapping (→ T3-01) und Conceptmapping (→ T3-02) ordnen Zusammenhänge zeichnerisch. Das Placemat (→ T3-03) bündelt die Ideen einer Vierergruppe in einem gemeinsamen Ergebnis. Die mündliche Zusammenfassung (→ T3-04) ist die Standardform, Arbeitsergebnisse vorzustellen und auszuwerten.
+Die Gruppe enthält acht ausführliche Karten und mehrere Kurzkarten. Zur Erarbeitung: Mindmapping (→ T3-01) und Conceptmapping (→ T3-02) ordnen Zusammenhänge zeichnerisch, das Placemat (→ T3-03) bündelt die Ideen einer Vierergruppe in einem gemeinsamen Ergebnis. Zur Ergebnissicherung: Die mündliche Zusammenfassung (→ T3-04) ist die Standardform, Arbeitsergebnisse vorzustellen und auszuwerten. Der Galeriegang (→ T3-05) zeigt Gruppenergebnisse auf Postern. Das Vier-Ecken-Gespräch (→ T3-06), die Fishbowl (→ T3-07) und das Stumme Schreibgespräch (→ T3-08) vertiefen. Kurzkarten behandeln ausserdem Arbeitstechniken, Lernstrategien, Querschnittaufgaben und das Üben.
 
 ## Auf einen Blick
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
-| T3-01 | Mindmapping (Mindmap) | Erarbeitung (auch Einstieg, Sicherung) · EA / TA → PL · ≈ 15–20 Min. · Vorbereitung gering · Selbstständigkeit mittel |
-| T3-02 | Conceptmapping (Beispiel Sek. II «Klimawandel») | Erarbeitung (auch Einstieg) · EA → TA → PL · 20 Min. bis zur Tandem-Vorstellung · Vorbereitung mittel · Selbstständigkeit mittel |
+| T3-01 | Mindmapping | Erarbeitung (auch Einstieg, Sicherung) · EA / TA → PL · ≈ 15–20 Min. · Vorbereitung gering · Selbstständigkeit mittel |
+| T3-02 | Conceptmapping | Erarbeitung (auch Einstieg) · EA → TA → PL · 20 Min. bis zur Tandem-Vorstellung · Vorbereitung mittel · Selbstständigkeit mittel |
 | T3-03 | Placemat | Erarbeitung, Sicherung · GA (vier) mit EA → PL · ≈ 20–30 Min. · Vorbereitung gering · Selbstständigkeit mittel |
 | T3-04 | Mündliche Zusammenfassung | Sicherung · PL · ≈ 5–10 Min. pro Gruppe · Vorbereitung gering · Selbstständigkeit mittel |
 | T3-05 | Galeriegang | Sicherung · PL (Ergebnisse aus GA) · 15–25 Min. · Vorbereitung mittel · Selbstständigkeit mittel |
@@ -29,7 +29,7 @@ Dieser Teil des Kapitels stellt vier Methoden vor. Mindmapping (→ T3-01) und C
 | T3-07 | Fishbowl | Sicherung, Vertiefung (auch Einstieg) · PL (Innen- und Aussenkreis) · 15–20 Min. · Vorbereitung gering · Selbstständigkeit mittel |
 | T3-08 | Stummes Schreibgespräch | Sicherung, Reflexion, Einstieg · GA / PL schriftlich · 20 + 10 Min. · Vorbereitung gering · Selbstständigkeit hoch |
 
-## T3-01 Mindmapping (Mindmap)
+## T3-01 Mindmapping
 
 Kurzprofil: Erarbeitung (auch Einstieg, Sicherung) · EA / TA → PL · ≈ 15–20 Min. · Vorbereitung gering · Selbstständigkeit mittel
 
@@ -67,16 +67,16 @@ Nötig ist ein Blatt. Die Mindmap entsteht von Hand oder digital. Die Lehrperson
 - Verwandte Methode: → T3-02 Conceptmapping.
 
 ### Beispiel
-Eine handgezeichnete Mindmap für Lehramtsstudierende in Oldenburg behandelt das Thema Direkte Instruktion. Von der Mitte gehen Hauptäste ab, unter anderem zu Definition, typischen Handlungsmustern (Text- und Tafelarbeit, gelenkte Unterrichtsgespräche, Lehrervortrag, Schülerreferat), Funktionen im Unterricht, Prozess, Verbesserungsmöglichkeiten, Forschungsergebnissen und Kritik. Auf dem Bild sind etwa sieben Hauptäste zu zählen. Das Schema sieht vier bis höchstens sechs vor.
+Eine handgezeichnete Mindmap für Lehramtsstudierende in Oldenburg behandelt das Thema Direkte Instruktion. Von der Mitte gehen Hauptäste ab, unter anderem zu Definition, typischen Handlungsmustern (Text- und Tafelarbeit, gelenkte Unterrichtsgespräche, Lehrervortrag, Schülerreferat), Funktionen im Unterricht, Prozess, Verbesserungsmöglichkeiten, Forschungsergebnissen und Kritik. Die Beispiel-Mindmap hat etwa sieben Hauptäste, das Schema sieht vier bis höchstens sechs vor.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.2, S. 264–265.
 
-## T3-02 Conceptmapping (Beispiel Sek. II «Klimawandel»)
+## T3-02 Conceptmapping
 
 Kurzprofil: Erarbeitung (auch Einstieg) · EA → TA → PL · 20 Min. bis zur Tandem-Vorstellung · Vorbereitung mittel · Selbstständigkeit mittel
 
 ### Worum geht es?
-Beim Conceptmapping erstellen die Lernenden eine Grafik mit zentralen, einander zugeordneten Begriffen (concepts). Das Ergebnis heisst Conceptmap. Die Lernenden schneiden vorgegebene Schlüsselbegriffe aus, legen sie auf einem Papierbogen aus und verbinden sie durch Über- und Unterordnungen, Pfeile oder Einkreisungen. Sie knüpft daran an, dass das Gehirn so gut wie nie linear denkt: Es arbeitet vernetzt und bevorzugt Bilder statt langer Sätze.
+Beim Conceptmapping erstellen die Lernenden eine Grafik mit zentralen, einander zugeordneten Begriffen (concepts). Das Ergebnis heisst Conceptmap. Die Lernenden schneiden vorgegebene Schlüsselbegriffe aus, legen sie auf einem Papierbogen aus und verbinden sie durch Über- und Unterordnungen, Pfeile oder Einkreisungen. Das Gehirn denkt so gut wie nie linear, sondern vernetzt, und bevorzugt Bilder statt langer Sätze.
 
 ### Wann passt es?
 - **Komplexe Fachzusammenhänge durchdringen:** Die Lernenden verdichten sie und machen sie für sich verständlich.
@@ -100,7 +100,7 @@ Die Lehrperson erteilt den Arbeitsauftrag und bereitet die Liste mit den Schlüs
 
 ### Darauf achten
 - **Erst allein, dann im Austausch:** Die Lernenden visualisieren zuerst ihre eigenen Vorstellungen. Erst danach tauschen sie sich aus.
-- **Beziehungen selbst herstellen lassen:** Die Lernenden dürfen eigene Begriffe ergänzen und Begriffe weglassen.
+- **Eigene Begriffe zulassen:** Die Lernenden dürfen eigene Begriffe ergänzen und Begriffe weglassen.
 - **Einstieg nur mit Vorkenntnissen:** Als Einstieg ist Conceptmapping nur geeignet, wenn die Lernenden schon mehr oder weniger differenzierte Vorkenntnisse haben. Ohne Vorkenntnisse ist der Einsatz im Einstieg ungeeignet.
 
 ### Varianten und Kombinationen
@@ -110,12 +110,11 @@ Die Lehrperson erteilt den Arbeitsauftrag und bereitet die Liste mit den Schlüs
 - Verwandte Methoden: → T3-01 Mindmapping und → T3-03 Placemat. Das → T3-06 Vier-Ecken-Gespräch nutzt das Conceptmapping-Muster, um Schlüsselbegriffe in Beziehung zu setzen.
 
 ### Was die Forschung sagt
-Nach Hattie und Zierer (2020) erreicht Conceptmapping eine Effektstärke von d = 0,61 (S. 170). Der Wert d misst, wie stark eine Massnahme den Lernerfolg steigert. Meyer/Junghans halten die Methode für gut erforscht und ihre hohe Lernwirksamkeit für nachgewiesen (S. 265). Für den Unterricht heisst das: Die Methode gilt als gut belegt.
+Nach Hattie und Zierer (2020) erreicht Conceptmapping eine Effektstärke von d = 0,61 (S. 170). Der Wert d misst, wie stark eine Massnahme den Lernerfolg steigert. Meyer/Junghans halten die Methode für gut erforscht und ihre hohe Lernwirksamkeit für nachgewiesen (S. 265).
 
 ### Beispiel
-In der Sekundarstufe II soll die Klasse einen komplexen Sachtext zum Klimawandel durchdringen, um danach darüber ins Gespräch zu kommen. Nach dem Schema Think-Pair-Share visualisieren die Lernenden zuerst ihre eigenen Vorstellungen. Die Beispielgrafik beginnt mit der Verbrennung von Kohle, Öl und Erdgas und der Freisetzung von CO2. Von dort führen Pfeile zu den Kästen Ozean (Versauerung, Auflösung von Kalkschalen, Absterben von Korallenriffen) und Atmosphäre (Treibhauseffekt, Zunahme von Stürmen und Starkregenereignissen). Der Treibhauseffekt führt zum hervorgehobenen Kasten Erwärmung. Von dort geht es weiter zur Gletscherschmelze (Meeresspiegelanstieg, Überflutung von Küstenregionen) und zum Auftauen von Permafrostböden (Freisetzung von Methan).
+In der Sekundarstufe II soll die Klasse einen komplexen Sachtext zum Klimawandel durchdringen, um danach darüber ins Gespräch zu kommen. Nach dem Schema Think-Pair-Share visualisieren die Lernenden zuerst ihre eigenen Vorstellungen. Eine Beispiel-Conceptmap beginnt mit der Verbrennung von Kohle, Öl und Erdgas und der Freisetzung von CO2. Von dort führen Pfeile zu den Kästen Ozean (Versauerung, Auflösung von Kalkschalen, Absterben von Korallenriffen) und Atmosphäre (Treibhauseffekt, Zunahme von Stürmen und Starkregenereignissen). Der Treibhauseffekt führt zum hervorgehobenen Kasten Erwärmung. Von dort geht es weiter zur Gletscherschmelze (Meeresspiegelanstieg, Überflutung von Küstenregionen) und zum Auftauen von Permafrostböden (Freisetzung von Methan).
 
-Zum Weiterlesen: Brumsack (2014).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.2, S. 265–266.
 
 ## T3-03 Placemat
@@ -123,7 +122,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.2, S. 265–
 Kurzprofil: Erarbeitung, Sicherung · GA (vier) mit EA → PL · ≈ 20–30 Min. · Vorbereitung gering · Selbstständigkeit mittel
 
 ### Worum geht es?
-Das Placemat ist ein weiteres kooperatives Handlungsmuster. Vierergruppen arbeiten an einem grossen Papierbogen mit fünf Feldern: vier Randfelder, eines pro Person, und ein Gemeinschaftsfeld in der Mitte. Zuerst notiert jede Person allein Stichwörter, Thesen oder Antworten. Dann stellen alle der Reihe nach vor, was sie geschrieben haben, und erarbeiten gemeinsam eine Antwort für das Mittelfeld. Die Methode verbindet Gruppengespräch, Textarbeit und Visualisierung (Sichtbarmachen durch Notieren und Zeichnen).
+Das Placemat ist eine kooperative Form des Arbeitens (ein Handlungsmuster, also eine wiederkehrende Form, Unterricht zu gestalten). Vierergruppen arbeiten an einem grossen Papierbogen mit fünf Feldern: vier Randfelder, eines pro Person, und ein Gemeinschaftsfeld in der Mitte. Zuerst notiert jede Person allein Stichwörter, Thesen oder Antworten. Dann stellen alle der Reihe nach vor, was sie geschrieben haben, und erarbeiten gemeinsam eine Antwort für das Mittelfeld. Die Methode verbindet Gruppengespräch, Textarbeit und Visualisierung (Sichtbarmachen durch Notieren und Zeichnen).
 
 ### Wann passt es?
 - **Ideen bündeln:** Am Ende steht eine gemeinsame, von allen getragene Antwort.
@@ -144,7 +143,7 @@ Das Think-Pair-Share-Muster (→ T5-03) bildet die Grundlage. Sozialform: Vierer
 Pro Gruppe braucht es einen Bogen DIN-A3-Papier oder ein Flipchart-Blatt mit fünf markierten Feldern. Die Gruppen sitzen um einen oder zwei zusammengeschobene Tische. Je nach Gruppengrösse sind auch drei, fünf oder sechs Felder möglich.
 
 ### Darauf achten
-- **Erst allein schreiben lassen:** Jede Person soll vor dem Austausch einen eigenen Gedanken notiert haben. Die Einzelarbeit sorgt dafür.
+- **Erst allein schreiben lassen:** Jede Person soll vor dem Austausch einen eigenen Gedanken notiert haben. Die Einzelarbeit zwingt alle, konzentriert zu arbeiten.
 - **Sichtbar arbeiten lassen:** Die Lernenden sehen, was die anderen tun, und können sich darauf beziehen, auch wenn nicht gesprochen wird.
 - **Felder geschickt anordnen:** Alle sollen gleichzeitig schreiben können, zum Beispiel mit Feldern, die «über Kopf» platziert sind.
 
@@ -172,6 +171,7 @@ Die mündliche Zusammenfassung ist die Standardform, Arbeitsergebnisse zu präse
 - **Ergebnisse präsentieren und besprechen:** Das geschieht in der Ergebnissicherungsphase, nach der Gruppen- oder Einzelarbeit.
 - **Arbeitsprozess verständlich darstellen:** Die Lernenden üben, so zu präsentieren, dass die Mitschülerinnen und Mitschüler folgen können.
 - **Mit Kritik umgehen:** Sie üben, auf Anmerkungen der anderen und der Lehrperson einzugehen.
+- **Zuhören sichern:** Alle Zuhörenden sollen die Präsentationen verfolgen und verstehen.
 
 Voraussetzung ist eine vorangegangene Gruppen- oder Einzelarbeit, aus der die Ergebnisse stammen. Beispiele für Auswertungskriterien sind die Verständlichkeit des Vortrags und die fachliche Korrektheit.
 
@@ -181,14 +181,11 @@ Voraussetzung ist eine vorangegangene Gruppen- oder Einzelarbeit, aus der die Er
 3. **Weitere Gruppen berichten.** Die Sprecherinnen und Sprecher der anderen Gruppen folgen nacheinander.
 4. **Gesamtergebnis zusammenfassen.** Die Lehrperson fasst zusammen und kommentiert. Sie erläutert, wie die Ergebnisse in den nächsten Stunden genutzt werden können.
 
-### Material und Vorbereitung
-Eine Wiederholung am Ende der Präsentationsphase kann eingeplant werden, wenn die Zeit reicht.
-
 ### Darauf achten
 - **Kriterien vorher vereinbaren:** Ohne Kriterien bleibt die Auswertung beim allgemeinen Loben und Anschauen stehen. Die Kriterien sollten zur Aufgabenstellung passen. Am besten werden sie am Ende der Einstiegsphase gemeinsam mit dem Arbeitsauftrag formuliert.
 - **Präsentieren und Auswerten beides beachten:** Nur dann wird aus Vortragen und Kommentieren eine lernförderliche Situation.
 - **Aufmerksamkeit sichern:** Die Zuhörenden sind nur bei der eigenen Gruppe hoch aufmerksam. Berichte der anderen im Eiltempo werden kaum verstanden und behalten. Wenn die Zeit reicht, am Ende der Präsentationsphase wiederholen. Das verlangsamt das Zuhören und Nachvollziehen.
-- **Ohne Wiederholung mit Lücken rechnen:** Fehlt die Zeit dafür, eignen sich die Lernenden vermutlich nur die selbst erarbeiteten Ergebnisse wirklich an.
+- **Ohne Wiederholung mit Lücken rechnen:** Fehlt die Zeit dafür, muss die Lehrperson damit rechnen, dass sich die Lernenden nur die selbst erarbeiteten Ergebnisse wirklich aneignen.
 
 ### Varianten und Kombinationen
 - Die Präsentation folgt auf Gruppenarbeit oder auf Einzelarbeit.
@@ -232,13 +229,13 @@ Grundregel: Meckern ist verboten, konstruktive Kritik ist erwünscht.
 
 - Poster (Plakate) sowie Wände, Stellwände oder Flipcharts zum Anpinnen.
 - Das Klassenzimmer wird zur Galerie umgestaltet.
-- Die Kleingruppen arbeiten themendifferenziert. Bei grösseren Lerngruppen hilft eine Variante (siehe unten).
+- Die Kleingruppen arbeiten themendifferenziert. Für grössere Lerngruppen gibt es eine Variante (→ Abschnitt «Varianten und Kombinationen»).
 
 ### Darauf achten
 
 - **Echte Vertiefung vor dem Gestalten:** Routinierte Poster-Produzierende beginnen oft direkt nach der Aufgabenstellung, den Bogen zu bemalen. Dann entfällt die vertiefte Auseinandersetzung mit dem Thema. Schon in der Erarbeitungsphase darauf achten, dass wirklich vertieft gearbeitet wird.
 - **Gruppenergebnis statt Einzelmeinung:** Spricht bei der Präsentation die redegewandteste Person und gibt ihre eigene Meinung wieder, wird die Teamarbeit entwertet. Deshalb das Gruppenergebnis abfragen.
-- **Schwachstellen nicht bloss korrigieren:** Inhaltliche Schwächen eines Posters lassen sich dezent in Reflexionsaufträge für alle umformulieren, also in Fragen oder Aufgaben zum Nachdenken.
+- **Schwachstellen nicht bloss korrigieren:** Inhaltliche Schwächen eines Posters sollen nicht nur korrigiert, sondern dezent in Reflexionsaufträge für alle umformuliert werden (Fragen oder Aufgaben zum Nachdenken).
 - **Kritik in der Reihenfolge der Kritischen Freunde:** zuerst Positives und Anregendes, dann offene Fragen, erst zuletzt Verbesserungsvorschläge.
 - **Betrachtungsweise vorab klären:** Entscheiden, ob die Poster zuerst frei angesehen werden oder ob die Lernenden sofort einen Analyseauftrag mit ein oder zwei festen Kriterien erhalten. Solche Kriterien sollten möglichst schon am Ende der Einstiegsphase feststehen.
 - **Poster hängen lassen:** Sie bleiben nach der Präsentation eine Zeitlang an der Wand, weil sie Anregungen für die Weiterarbeit liefern.
@@ -265,8 +262,8 @@ Die Lehrperson hängt zentrale Kategorien (Schlüsselbegriffe zum Thema) im Raum
 
 - Ergebnisse sollen vertieft werden.
 - Die Lernenden sollen Begriffe in Beziehung setzen und diese Beziehungen sichtbar machen, durch Anordnung, Pfeile, Linien oder Einkreisungen.
-- Zusätzlich kann sie eine Verständigung darüber einleiten, was verstanden wurde. Das ist eine Form von Metaunterricht, also Unterricht über das eigene Lernen und Verstehen.
-- Sie schliesst als zweiter Schritt an das Präsentieren der Arbeitsergebnisse an.
+- Die Methode kann zusätzlich eine Verständigung darüber einleiten, was verstanden wurde. Dazu passt der Metaunterricht, also Unterricht über das eigene Lernen und Verstehen.
+- Sie wird als zweiter Schritt nach dem Präsentieren der Arbeitsergebnisse empfohlen.
 
 ### So geht's
 
@@ -286,8 +283,8 @@ Die Lehrperson hängt zentrale Kategorien (Schlüsselbegriffe zum Thema) im Raum
 
 ### Darauf achten
 
-- **Kategorien vor der Stunde vorbereiten:** Ohne vorbereitete Karten fehlt den Gruppen der Ausgangspunkt. Es bietet sich an, die Kategorien vorher festzuhalten.
-- **Eine Fläche pro Ecke einplanen:** Jede Ecke braucht eine Wandfläche oder ein Flipchart, damit jede Gruppe ihre Beziehungen sichtbar machen kann.
+- **Kategorien vor der Stunde vorbereiten:** Die zentralen Kategorien müssen vor der Stunde auf Karteikarten oder Flipchart-Bögen vorbereitet sein.
+- **Eine Fläche pro Ecke einplanen:** Jede Ecke braucht eine Wandfläche oder ein Flipchart.
 
 ### Varianten und Kombinationen
 
@@ -303,7 +300,7 @@ Kurzprofil: Sicherung, Vertiefung (auch Einstieg) · PL (Innen- und Aussenkreis)
 
 ### Worum geht es?
 
-Die Fishbowl ist ein geschickt inszeniertes Streitgespräch. Wenige Lernende diskutieren im Innenkreis ein Thema, die übrige Klasse hört im Aussenkreis zu. Wer sich äussern will, löst jemanden im Innenkreis ab. Der Name stammt vom Bild eines runden Glases: Die Diskutierenden schwimmen wie Goldfische darin herum und werden von aussen bestaunt. Im Deutschen heisst das Handlungsmuster (eine wiederkehrende Form, Unterricht zu gestalten) auch «Aquarium».
+Die Fishbowl ist ein geschickt inszeniertes Streitgespräch. Wenige Lernende diskutieren im Innenkreis ein Thema, die übrige Klasse hört im Aussenkreis zu. Wer sich äussern will, löst jemanden im Innenkreis ab. Der Name stammt vom Bild eines runden Glases: Die Diskutierenden schwimmen wie Goldfische darin herum und werden von aussen bestaunt. Eingedeutscht wird das Handlungsmuster (eine wiederkehrende Form, Unterricht zu gestalten) auch «Aquarium» genannt.
 
 ### Wann passt es?
 
@@ -327,16 +324,16 @@ Die Fishbowl ist ein geschickt inszeniertes Streitgespräch. Wenige Lernende dis
 
 ### Darauf achten
 
-- **Thema mit mindestens zwei kontroversen Positionen wählen:** Gibt es nur eine richtige Antwort, eignet sich das Thema nicht. Die Fishbowl lebt vom Spektrum legitimer Perspektiven.
+- **Thema mit mindestens zwei kontroversen Positionen wählen:** Gibt es nur eine richtige Antwort, eignet sich das Thema nicht.
 - **Impuls klar vorgeben und festhalten:** Im Eifer des Gefechts geht er leicht vergessen. Die Lehrperson gibt ihn deutlich vor und schreibt ihn auf ein Blatt, das in der Mitte am Boden liegt.
 - **Kurze Wege zur Fishbowl:** Die Sitzordnung so wählen, dass alle Zuhörenden schnell zum Innenkreis gelangen. Sonst löst niemand jemanden ab.
-- **Auf Vertiefung zielen:** Es geht nicht um Richtig oder Falsch, sondern um mehrere legitime Perspektiven.
+- **Perspektiven statt Richtig oder Falsch:** Die Fishbowl lebt vom Spektrum legitimer Perspektiven und soll zur Vertiefung führen.
 
 ### Varianten und Kombinationen
 
 - Als Einstiegsmethode, wenn die Klasse bereits differenziertes Vorwissen zum Thema hat.
 - Als Vertiefung nach der Erarbeitungsphase.
-- Als Alternative zum mündlichen Gespräch: → T3-08 Stummes Schreibgespräch.
+- Das stille Gegenstück ist das → T3-08 Stumme Schreibgespräch, eine Alternative zum mündlichen Gespräch.
 
 Zum Weiterlesen: Brenner & Brenner (2014).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 280–281.
@@ -347,7 +344,7 @@ Kurzprofil: Sicherung, Reflexion, Einstieg · GA / PL schriftlich · 20 + 10 Min
 
 ### Worum geht es?
 
-Die Klasse spricht nicht, sondern tauscht sich schriftlich aus. Auf Packpapierbogen, die auf Tischen liegen, kommentieren die Lernenden ein Thema. Sie gehen direkt auf die Beiträge anderer ein und markieren Querverbindungen mit Pfeilen und Strichen. Kurz heisst die Methode auch *Schreibgespräch*. Sie macht Spass und ist eine Alternative zum mündlichen Gespräch.
+Die Klasse spricht nicht, sondern tauscht sich schriftlich aus. Auf Packpapierbogen, die auf Tischen liegen, kommentieren die Lernenden ein Thema. Sie gehen direkt auf die Beiträge anderer ein und markieren Querverbindungen mit Pfeilen und Strichen. Kurz heisst die Methode auch *Schreibgespräch*. Sie gilt als Spass machende Alternative zum mündlichen Gespräch.
 
 ### Wann passt es?
 
@@ -375,9 +372,9 @@ Die Klasse spricht nicht, sondern tauscht sich schriftlich aus. Auf Packpapierbo
 
 ### Darauf achten
 
-- **Nicht zu häufig einsetzen:** Die Methode nutzt sich bei häufigem Gebrauch ab und sollte sparsam eingesetzt werden.
+- **Nicht zu häufig einsetzen:** Die Methode sollte nicht zu häufig eingesetzt werden.
 - **Thema mit mehreren Perspektiven wählen:** Ein Thema mit nur einer richtigen Antwort passt nicht.
-- **Spielregel vor Beginn in Erinnerung rufen:** Alle schreiben, niemand spricht. Bei geübten Klassen wird es dann sehr leise.
+- **Spielregel vor Beginn in Erinnerung rufen:** Alle schreiben, niemand spricht. Bei geübten Klassen kann es sehr leise zugehen.
 - **Auswertungsperspektive klären:** Weil ein Ergebnis auf Inhalts- und Prozessebene entsteht, muss die Lehrperson entscheiden, welche Ebene oder ob beide in die Auswertung einfliessen.
 - **Protokoll nutzen:** Die Aussagen sind bereits festgehalten und lassen sich in der nächsten Stunde noch einmal ansehen.
 
@@ -386,21 +383,19 @@ Die Klasse spricht nicht, sondern tauscht sich schriftlich aus. Auf Packpapierbo
 - Einsatz als Einstiegsrunde oder als Auswertungs- und Feedbackrunde.
 - Digitale Durchführung, zum Beispiel über ZUMpad, Flinga oder Padlet.
 - Ältere Lernende dürfen zu allen Tischen gehen, sonst bleiben die Gruppen am eigenen Tisch.
-- Alternative zum mündlichen Gespräch, etwa zur → T3-07 Fishbowl.
+- Alternative zum mündlichen Gespräch (z. B. zur Fishbowl, → T3-07).
 
 ### Beispiel
 
-Auf dem Packpapierbogen steht in einem Kreis die Frage nach den Vor- und Nachteilen der deutschen Wiedervereinigung. Die Lernenden kommentieren schriftlich, beziehen sich auf die Beiträge anderer und markieren Verbindungen mit Pfeilen. Danach folgt eine Auswertung.
+Beispielthema: Welche Vor- und Nachteile hatte die deutsche Wiedervereinigung? Die Frage steht in einem Kreis in der Mitte des Bogens.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 281–282.
 
 ## Kurzkarten
 
-#### Erarbeitung
-
 ### T3-09 Überblick über die Handlungsmuster der Erarbeitung
 
-In der Erarbeitung arbeiten die Lernenden nach festen Abläufen, den Handlungsmustern, an einem Inhalt. Es gibt drei Gruppen. Traditionell sind Tafelarbeit, Textarbeit (einzeln oder im Plenum), gelenktes Gespräch, Diskussion, Experimentieren und Facharbeiten. Populär geworden sind neuere Muster wie Stationenlernen, Werkstattarbeit, Gruppenpuzzle, Think-Pair-Share, Placemat, Mindmapping, Conceptmapping, Schreibkonferenz und Stummes Schreibgespräch. Die Arbeit mit Arbeitsblättern ist seit Langem weit verbreitet, aber problematisch. Die Aufzählungen sind Beispiele («z. B.»), keine vollständigen Listen. Ausgeführte Karten: → T3-01 bis T3-03, T3-08, T4-05, T4-07, T5-01, T5-03, T5-09, T6-05, T8-06, T8-07, T11-12.
+In der Erarbeitung arbeiten die Lernenden nach festen Abläufen, den Handlungsmustern, an einem Inhalt. Es gibt drei Gruppen, wobei die Aufzählungen Beispiele («z. B.») und keine vollständigen Listen sind: Traditionell sind Tafelarbeit, Textarbeit (einzeln oder im Plenum), gelenktes Gespräch, Diskussion, Experimentieren und Facharbeiten. Populär geworden sind neuere Muster wie Stationenlernen, Werkstattarbeit, Gruppenpuzzle, Think-Pair-Share, Placemat, Mindmapping, Conceptmapping, Schreibkonferenz und Stummes Schreibgespräch. Die Arbeit mit Arbeitsblättern ist seit Langem weit verbreitet, aber problematisch. Ausgeführte Karten: → T3-01 bis T3-03, T3-08, T4-05, T4-07, T5-01, T5-03, T5-09, T6-05, T8-06, T8-07, T10-05, T11-12.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3, S. 262.
 
@@ -415,19 +410,17 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.2, S. 268.
 Arbeitstechniken sind die Fertigkeiten, mit denen Lernende in der Erarbeitung zu vorzeigbaren Ergebnissen kommen. Die folgende Sammlung dient zum Auswählen. Sie ist ein Überblick, kein Lehrplan, und unvollständig. Je nach Fach, Schulform und Schulstufe muss sie ergänzt werden, denn Kompetenzen sind immer an Fachgebiete gebunden.
 
 - **Angeleitetes Arbeiten:** Lesen, Nachschlagen, Zusammenfassen, Schreiben, Niederschriften und Protokolle verfassen, Zeichnen, handwerklich Arbeiten, Präsentieren (allein, im Tandem oder in der Gruppe).
-- **Selbstständiges Arbeiten:** Arbeitsschritte planen und umsetzen; Aufgaben selbstständig erledigen (z. B. Referat, Arbeitsmappe, Experiment); Informationen beschaffen und dokumentieren (Befragungen, Interviews, Beobachtungen, Tabellen); Logbücher, Lernlandkarten und Portfolios führen.
-- **Digital arbeiten:** Daten verwalten, im Internet recherchieren, Glaubwürdigkeit von Informationen klären, mit sozialen Medien angemessen umgehen (Privatsphäre schützen, Mobbing melden).
-- **Selbstständig üben und wissenschaftsnah arbeiten:** Lernstrategien nutzen, eigene Übungsaufgaben ausdenken, Hypothesen formulieren und prüfen (wissenschaftspropädeutisch heisst: an wissenschaftliches Arbeiten heranführend).
+- **Selbstständiges Arbeiten:** Arbeitsschritte planen und umsetzen; Aufgaben selbstständig erledigen (z. B. Referat, Arbeitsmappe, Experiment); Informationen beschaffen und dokumentieren (Befragungen, Interviews, Beobachtungen, Tabellen); Logbücher, Lernlandkarten und Portfolios führen; digital arbeiten (Daten verwalten, im Internet recherchieren, Glaubwürdigkeit von Informationen klären, mit sozialen Medien angemessen umgehen, also Privatsphäre schützen und Mobbing melden); selbstständig üben (Lernstrategien nutzen, eigene Übungsaufgaben ausdenken); wissenschaftspropädeutisch arbeiten, also an wissenschaftliches Arbeiten herangeführt (Hypothesen formulieren, begründen oder widerlegen).
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.3, S. 268–269.
 
 ### T3-12 Lernstrategien
 
-Lernstrategien sind Vorgehensweisen, die Lernende bewusst einsetzen und steuern. Wer das tut, kann die nächste «Zone der Entwicklung» erreichen, also das, was als Nächstes erlernbar ist. Das Bewusstmachen heisst Metakognition (Nachdenken über das eigene Denken und Lernen). Fünf Bereiche gelten als die wichtigsten, die Liste ist nicht vollständig.
+Lernstrategien sind Vorgehensweisen, die Lernende bewusst einsetzen und steuern. Wer das tut, kann die nächste «Zone der Entwicklung» erreichen, also das, was als Nächstes erlernbar ist. Das Bewusstmachen heisst Metakognition (Nachdenken über das eigene Denken und Lernen). Fünf Bereiche gelten in der Literatur als die wichtigsten, die Liste ist nicht vollständig.
 
 - **Elaboration (Vertiefen):** ein Beispiel ausdenken, ein Bild oder eine Metapher bilden, in eigenen Worten formulieren, durch das Gegenteil verdeutlichen, an altes Wissen anknüpfen.
 - **Reduktion (Verdichten):** Oberbegriffe oder Kategorien bilden (wichtigste Teilstrategie), Lernpensum in Portionen teilen, Text auf Schlüsselsätze oder Schlüsselfragen kürzen, Mindmap oder Conceptmap anlegen.
-- **Wiederholung und Kontrolle:** Ergebnisse auf Plausibilität prüfen, Kontrollfragen ausdenken, eigene Fehler finden und korrigieren, Arbeitsplanung überdenken.
+- **Wiederholung und Kontrolle:** prüfen, ob die Verdichtung zu plausiblen Ergebnissen geführt hat, Kontrollfragen ausdenken, eigene Fehler finden und korrigieren, Arbeitsplanung überdenken.
 - **Motivational-emotionale Stütze:** sich selbst Mut zusprechen.
 - **Ressourcenmanagement:** Arbeitsplatz herrichten, Lernwerkzeug bereithalten, Zeit einteilen.
 
@@ -435,61 +428,57 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.4, S. 269–
 
 ### T3-13 Ideenkiste für Arbeitsergebnisse
 
-Arbeitsergebnisse sind die sichtbaren Lernprodukte. Beim Herstellen erwerben die Lernenden zugleich Fach-, Methoden-, Sozial- und Selbstkompetenzen. Die Ideenkiste sammelt Anregungen für handlungsorientierten Unterricht. Das angestrebte Ergebnis wird wenn möglich mit den Lernenden gemeinsam gewählt, das stärkt die Motivation. Die Ergebnisse sollten präsentiert (vor der Kleingruppe, der ganzen Klasse oder der Schulöffentlichkeit, → T11-13) und kritisch bewertet werden.
+Arbeitsergebnisse sind die sichtbaren Lernprodukte. Beim Herstellen erwerben die Lernenden zugleich Fach-, Methoden-, Sozial- und Selbstkompetenzen. Die Ideenkiste sammelt Anregungen für handlungsorientierten Unterricht. Die für die Motivation wichtige Entscheidung über das angestrebte Ergebnis sollte, wenn möglich, mit den Lernenden gemeinsam fallen. Ergebnisse entstehen als Gegenstände (z. B. Arbeitsblatt, Aufsatz, Experiment), durch verbales Handeln (z. B. Gedicht aufsagen, Streitgespräch) oder durch Inszenierung (z. B. Debatte, Standbild). Die Ergebnisse sollten präsentiert (vor der Kleingruppe, der ganzen Klasse oder der Schulöffentlichkeit, → T11-13) und kritisch bewertet werden.
 
 - **Publikationen:** Aufsatzsammlung der Klasse, Flugblatt, Reportagen, selbst gedrucktes und gebundenes Buch.
 - **Bildliche Darstellungen:** Wandzeitung, Fotomontage, Video, Comic, Karikatur, Fries.
-- **Veranstaltungen:** Ausstellung, Elternabend, Basar für einen guten Zweck, Orientierungslauf, Schatzsuche, Geländespiel.
-- **Internetauftritte:** Schulwebsite mitgestalten, an digitalen Wettbewerben teilnehmen.
-- **Demokratisches Handeln:** Schulversammlung, Eingabe an politische Vertretungen, Bestandsaufnahme zur Umweltverschmutzung, Kooperation mit einem Naturschutzverein.
-- **Künstlerisch arbeiten:** nach Musik zeichnen oder tanzen, Pantomime, Kabarett, Hörspiel. Zum Beispiel können die Lernenden den Künstler Banksy nachahmen (100 Siebdrucke von Ratten mit Schablonen herstellen und heimlich mit Klebeband in der Schule verteilen).
-- **Modellieren und produzieren:** Grundriss der Schule, Stadtteilmodell, Wassermühle oder Seismograf, Marionetten, Kosmetika, Instrumente aus Schrott, Klassenraum gestalten.
+- **Veranstaltungen:** Ausstellung, Elternabend, Basar für einen guten Zweck, Schatzsuche.
+- **Internetauftritte:** Schulwebsite mitgestalten, digitale Wettbewerbe.
+- **Demokratisches Handeln:** Schulversammlung, Eingabe an politische Vertretungen, Kooperation mit einem Naturschutzverein.
+- **Künstlerisch arbeiten:** nach Musik zeichnen oder tanzen, Pantomime, Hörspiel. Zum Beispiel können die Lernenden den Künstler Banksy nachahmen (100 Siebdrucke von Ratten mit Schablonen herstellen und heimlich mit Klebeband in der Schule verteilen).
+- **Modellieren und produzieren:** Grundriss der Schule, Stadtteilmodell, Wassermühle, Marionetten, Klassenraum gestalten.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.5, S. 270–273.
 
-#### Ergebnissicherung
-
 ### T3-14 Funktionen und Qualitätskriterien der Ergebnissicherung
 
-Ergebnissicherung ist ein Oberbegriff: Die Ergebnisse der Erarbeitung werden präsentiert, ausgewertet, dokumentiert, beurteilt, vertieft und geübt, damit die neuen Kompetenzen gesichert sind. Teilfunktionen sind u. a. Lob, Protokollierung, Kritik, Rückmeldung, Ergänzung, Korrektur, Wiederholung, Verallgemeinerung sowie Anwendung und Transfer (Übertragung des Gelernten in neue Zusammenhänge). Der Transfer fällt oft weg, weil die Zeit fehlt, und das Üben wandert in die Hausaufgaben. Vier Qualitätskriterien: die Verbindlichkeit der Ergebnisse sichern, sie kritisch, aber solidarisch bewerten, eine individuelle Bilanz ziehen sowie wiederholen, vertiefen, anwenden und transferieren. Transferkompetenz entsteht nicht von selbst: Die Lehrperson zeigt Transfer und übt ihn mit den Lernenden. Bewertete und nicht bewertete Ergebnissicherung sollten klar getrennt und den Lernenden mitgeteilt werden.
+Ergebnissicherung ist ein Oberbegriff: Die Ergebnisse der Erarbeitung werden präsentiert, ausgewertet, dokumentiert, beurteilt, vertieft und geübt, damit die neuen Kompetenzen gesichert sind. Teilfunktionen sind unter anderem Lob, Protokollierung, Kritik, Rückmeldung, Ergänzung, Korrektur, Wiederholung, Verallgemeinerung sowie Anwendung und Transfer (Übertragung des Gelernten in neue Zusammenhänge), wobei der Transfer oft wegfällt, weil die Zeit fehlt, und das Üben in die Hausaufgaben wandert. Vier Qualitätskriterien: die Verbindlichkeit der Ergebnisse sichern, sie kritisch, aber solidarisch bewerten, eine individuelle Bilanz ziehen sowie wiederholen, vertiefen, anwenden und transferieren. Transferkompetenz entsteht nicht von selbst, die Lehrperson zeigt Transfer und übt ihn mit den Lernenden. Bewertete und nicht bewertete Ergebnissicherung sollten klar getrennt und den Lernenden mitgeteilt werden, denn Bewertung und Ergebnissicherung zu vermischen, ist immer ein Problem.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.1 und 8.4.2, S. 273–277.
 
 ### T3-15 Kritische Freunde
 
-Kritische Freunde ist eine Form, Ergebnisse von Mitlernenden und die eigenen konstruktiv zu besprechen. Die Grundregel lautet: «Meckern ist verboten, konstruktive Kritik ist erwünscht». Sie passt nach der Präsentation der Arbeitsergebnisse. Vorab wird geklärt, ob die Ergebnisse zuerst frei angeschaut werden oder ob sofort ein Analyseauftrag mit ein oder zwei genau definierten Kriterien gilt. Die Kriterien legt man möglichst schon am Ende des Einstiegs fest. Dann folgen drei Schritte: 1. konkret benennen, was positiv auffällt und für die eigene Arbeit anregend ist; 2. beantworten, was noch nicht ausreichend geklärt ist; 3. erst jetzt sagen, was an den fremden und den eigenen Ergebnissen verbessert werden kann. Im Galeriegang (→ T3-05) übernehmen die Lernenden diese Rolle.
+Kritische Freunde (ein Begriff aus der Aktionsforschung) ist eine Form, Ergebnisse von Mitlernenden und die eigenen konstruktiv zu besprechen. Die Grundregel lautet: «Meckern ist verboten, konstruktive Kritik ist erwünscht». Sie passt nach der Präsentation der Arbeitsergebnisse, wobei vorab geklärt wird, ob die Ergebnisse zuerst frei angeschaut werden oder ob sofort ein Analyseauftrag mit ein oder zwei genau definierten Kriterien gilt. Die Kriterien legt man möglichst schon am Ende des Einstiegs fest, dann folgen drei Schritte: erstens konkret benennen, was positiv auffällt und für die eigene Arbeit anregend ist; zweitens beantworten, was noch nicht ausreichend geklärt ist; drittens erst jetzt sagen, was an den fremden und den eigenen Ergebnissen verbessert werden kann. Im Galeriegang (→ T3-05) übernehmen die Lernenden diese Rolle.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.2, S. 276–277.
 
 ### T3-16 Ergebnissicherung durch Tafelarbeit
 
-Die Lehrperson hält das Arbeitsergebnis in verdichteter Form an der Tafel oder am Whiteboard fest. Ein klug strukturiertes Bild hilft dabei. Meist erstellt sie es selbst und geht vorher herum, um den Lernstand der Einzelnen oder der Gruppen zu sehen. Vorteil: Die inhaltliche Korrektheit ist gesichert und es spart Zeit. Nachteil: Die Form ist lehrerzentriert. Zur Tafelarbeit in der Erarbeitung → T8-06.
+Die Lehrperson hält das Arbeitsergebnis in verdichteter Form an der Tafel oder am Whiteboard fest. Ein klug strukturiertes Bild kann dabei helfen. Meist erstellt sie es selbst und geht vorher herum, um den Lernstand der Einzelnen oder der Gruppen zu sehen. Vorteil: Die inhaltliche Korrektheit ist gesichert und es spart Zeit. Nachteil: Die Form ist lehrerzentriert (zur Tafelarbeit in der Erarbeitung → T8-06).
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 279.
 
 ### T3-17 Ergebnissicherung durch Hausaufgaben
 
-Hausaufgaben sichern die Ergebnisse durch Aufgaben, die die Lernenden nach dem Unterricht zu Hause erledigen. In weiterführenden Schulformen ist das wahrscheinlich die häufigste Form der Ergebnissicherung. Die Lernwirkung ist nicht eindeutig belegt: Regelmässige Hausaufgaben und hohe Leistungen hängen zusammen, die Ursache könnte aber auch umgekehrt sein. Gut belegt ist der Disziplinierungseffekt, bei sorgfältiger Heftführung fördern Hausaufgaben Gewissenhaftigkeit, Genauigkeit, Fleiss, Ordentlichkeit und Formgefühl. Leitsatz: «Wenn schon, denn schon», also phantasievoll und durchdacht, damit sie den folgenden Unterricht bereichern. Berufseinsteigende orientieren sich zunächst an der Hausaufgabenpraxis der Schule und entwickeln schrittweise ein eigenes Konzept. Für die Sekundarstufen I und II zum Weiterlesen: Brumsack (2014).
+Hausaufgaben sichern die Ergebnisse durch Aufgaben, die die Lernenden nach dem Unterricht zu Hause erledigen, und sind in weiterführenden Schulformen wahrscheinlich die häufigste Form der Ergebnissicherung. Die Lernwirkung ist nicht eindeutig belegt: Regelmässige Hausaufgaben und hohe Leistungen hängen zusammen, die Ursache könnte aber auch umgekehrt sein. Gut belegt ist der Disziplinierungseffekt, bei sorgfältiger Heftführung fördern Hausaufgaben Gewissenhaftigkeit, Genauigkeit, Fleiss, Ordentlichkeit und Formgefühl. Leitsatz: «Wenn schon, denn schon», also phantasievoll und durchdacht, damit sie den folgenden Unterricht bereichern. Berufseinsteigende sollen sich zunächst an der Hausaufgabenpraxis der Schule orientieren und schrittweise ein eigenes Konzept entwickeln, für die Sekundarstufen I und II zum Weiterlesen: Brumsack (2014).
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 282–283.
 
-#### Querschnittaufgaben
-
 ### T3-18 Scharnierstellen der Einzelstunde beachten
 
-Eine Scharnierstelle ist der Übergang von einer Phase zur nächsten, etwa von der Erarbeitung zur Ergebnissicherung. Oft wechselt dort die Sozialform oder ein neues Medium kommt ins Spiel. Knifflig ist sie, weil der vorangehende Schritt ein klares, einsichtiges Ergebnis haben muss. Unterschiedliche Arbeitstempi führen regelmässig zu Problemen. Bei der Auswertung einer Stunde, allein oder im Team, zeigt sich meist sofort, ob die Scharnierstelle funktioniert hat. Die Fähigkeit, Scharnierstellen in der Planung durchzudenken, wächst schrittweise. Dass eine Stelle im Nachhinein hakelig wirkt, ist kein Grund zur Beunruhigung.
+Eine Scharnierstelle ist der Übergang von einer Phase zur nächsten, etwa von der Erarbeitung zur Ergebnissicherung, an dem oft die Sozialform wechselt oder ein neues Medium ins Spiel kommt. Knifflig ist sie, weil der vorangehende Schritt ein klares, einsichtiges Ergebnis haben muss und unterschiedliche Arbeitstempi regelmässig zu Problemen führen. Bei der Auswertung einer Stunde, allein oder im Team, zeigt sich meist sofort, ob die Scharnierstelle funktioniert hat. Die Fähigkeit, Scharnierstellen in der Planung durchzudenken, wächst schrittweise. Dass eine Stelle im Nachhinein hakelig wirkt, ist kein Grund zur Beunruhigung.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 283.
 
 ### T3-19 Reflexionsphasen einschieben
 
-Die Klasse hält an einer Scharnierstelle kurz inne und überlegt gemeinsam, wo sie steht. Drei Leitfragen führen die Runde: Was ist bisher geschafft? Wozu ist es nützlich? Was folgt im nächsten Arbeitsschritt? Das stärkt die Metakognition (Nachdenken über das eigene Denken und Lernen), die Reflexivität und die Kritikbereitschaft. Solche Runden sind ebenso zwischendurch möglich oder am Anfang der Folgestunde. Im Plenum kann man hin und wieder eine Tuschelrunde einschieben (→ T8-09). Die Runde lohnt sich oft, aber nicht immer, nicht jede Scharnierstelle braucht sie.
+Die Klasse hält an einer Scharnierstelle kurz inne und überlegt gemeinsam, wo sie steht. Drei Leitfragen führen die Runde: Was ist bisher geschafft, was können wir damit anfangen und was machen wir im nächsten Arbeitsschritt? Das stärkt die Metakognition (Nachdenken über das eigene Denken und Lernen); Reflexivität und Kritikbereitschaft sollen wachsen. Solche Runden sind ebenso zwischendurch möglich oder am Anfang der Folgestunde, und im Plenum kann man hin und wieder eine Tuschelrunde einschieben (→ T8-09). Die Runde lohnt sich oft, aber nicht immer, nicht jede Scharnierstelle braucht sie.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 284.
 
 ### T3-20 Die gesamte Unterrichtseinheit in den Blick nehmen
 
-Jede Einzelstunde hat ihren Platz in der ganzen Unterrichtseinheit, jedes Stundenende ist zugleich eine Scharnierstelle zur nächsten Stunde. Kompetenzentwicklung braucht Zeit und gut abgestimmte Lernschritte. Vor- und Rückgriffe sowie Wiederholungsschleifen müssen den Lernenden verständlich gemacht werden. Dabei hilft es, das Konzept der Einheit zu visualisieren und die ganze Sequenz damit zu begleiten. Ausserdem wird die methodische Leitfrage der Sequenz in Erinnerung gerufen. So fällt es leichter, Bezüge zu den Einzelstunden herzustellen und mit der Klasse darüber zu sprechen.
+Jede Einzelstunde hat ihren Platz in der ganzen Unterrichtseinheit, jedes Stundenende ist zugleich eine Scharnierstelle zur nächsten Stunde. Kompetenzentwicklung braucht Zeit und gut abgestimmte Lernschritte. Vor- und Rückgriffe sowie Wiederholungsschleifen müssen den Lernenden verständlich gemacht werden. Dabei hilft es, das Konzept der Einheit zu visualisieren, die ganze Einheit damit zu begleiten und die Leitfrage der Einheit in Erinnerung zu rufen. So fällt es leichter, Bezüge zu den Einzelstunden herzustellen und mit der Klasse darüber zu sprechen.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 284.
 
@@ -507,19 +496,17 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 285.
 
 ### T3-23 Vertretungsstunden
 
-In Vertretungsstunden übernimmt eine andere Lehrperson den Unterricht, weil die eigentliche Lehrperson verhindert ist. Die Klasse möchte oft «richtig frei», die Vertretung oft auch lieber nach Hause. Sinnvoll nutzen lassen sich die Stunden vor allem, wenn kein Vorschlag zur Fortsetzung der Facharbeit vorliegt. Möglich sind ein Gespräch über den Umfang der Hausaufgaben, ein Lernquiz oder eine vorgelesene Geschichte (ein geeignetes Buch sollte im Lehrerzimmer des eigenen Fachs liegen). Traut sich die Vertretung das fachlich zu, fragt sie die Klasse, ob sie ein Thema wiederholen oder eine Kompetenz üben möchte. Einen Film zu zeigen, wie es oft geschieht, sollte unbedingt vermieden werden. Eine Fundgrube mit Ideen für alle Fächer: Gressmann (2009).
+In Vertretungsstunden übernimmt eine andere Lehrperson den Unterricht, weil die eigentliche Lehrperson verhindert ist, und die Klasse möchte oft «richtig frei», die Vertretung oft auch lieber nach Hause. Die Stunden sinnvoll nutzen, besonders wenn von der abwesenden Lehrperson kein Vorschlag zur Fortsetzung der Facharbeit vorliegt. Möglich sind ein Gespräch über den Umfang der Hausaufgaben, ein Lernquiz oder eine vorgelesene Geschichte (ein geeignetes Buch sollte im Lehrerzimmer des eigenen Fachs liegen). Traut sich die Vertretung das fachlich zu, fragt sie die Klasse, ob sie ein Thema wiederholen oder eine Kompetenz üben möchte. Einen Film zu zeigen, wie es oft geschieht, sollte unbedingt vermieden werden, eine Fundgrube mit Ideen für alle Fächer bietet Gressmann (2009).
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 285.
 
-#### Exkurs zum Üben
-
 ### T3-24 Üben: Ziele
 
-Üben schliesst einen Lernprozess ab. Es festigt die Geläufigkeit und bringt manchmal sogar Eleganz in den Umgang mit neuen Kompetenzen. Zudem erschliesst es den Lerngegenstand erst endgültig. Üben kann fünf Zwecken dienen, und sie bestimmen die Wahl der passenden Übungstechnik (→ T3-25):
+Üben ist eigentlich der krönende Abschluss eines Lernprozesses. Es festigt die Geläufigkeit und bringt manchmal sogar Eleganz in den Umgang mit neuen Kompetenzen. Zudem erschliesst es den Lerngegenstand erst endgültig. Üben kann fünf Zwecken dienen, und sie sind Ausgangspunkt für die Wahl der passenden Übungstechnik (→ T3-25):
 
 - **Abspeichern** von Wissen im Langzeitgedächtnis (dauerhaftes Gedächtnis)
 - **Automatisieren** von Techniken (Festigung, Training, Routinebildung)
-- **Vertiefen** (Dimensionierung, Verknüpfung mit Vorwissen, Sinnstiftung)
+- **Vertiefen** (Verknüpfung mit Vorwissen, Sinnstiftung)
 - **Anwenden** des neuen Wissens und Könnens für den vorgesehenen Zweck
 - **Transfer** in neue Wissens- und Könnensbereiche
 
@@ -531,7 +518,7 @@ Je nach Zweck und Gegenstand braucht das Üben andere Techniken.
 
 - **Automatisierung:** oft «stumpfes Üben» genannt, muss aber nicht stumpf und langweilig sein, etwa bei Vokabeln, Noten und Formeln. Üben und Wiederholen sind hier nahezu identisch.
 - **Vertiefendes Üben:** geht über blosse Wissensaneignung hinaus. Hinzu kommt individuelles Vertiefen zu Hause oder in der Peergroup (Lerngruppe Gleichaltriger).
-- **Anwendung:** neues Wissen praktisch erproben und «träges» Wissen (Wissen, das nicht genutzt wird) in belangreiches Wissen und Können verwandeln.
+- **Anwendung:** neues Wissen praktisch erproben und träges Wissen (Wissen, das nicht genutzt wird) in belangreiches Wissen und Können verwandeln. Anregungen dazu → T3-11.
 - **Üben durch Transfer:** die anspruchsvollste Form, sie muss selbst geübt werden.
 
 Das Auswendiglernen von Gedichten zeigt gut, dass sich der Lerngegenstand erst im Üben endgültig erschliesst.
@@ -540,16 +527,16 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.6, S. 286.
 
 ### T3-26 Üben: Ratschläge
 
-Damit Üben gelingt, brauchen die Lernenden Zeit, einen gewissen Eifer und Übe-Kompetenz, also basale Lernstrategien und die Fähigkeit, über das eigene Üben nachzudenken. Der Eifer fehlt oft, kommt aber manchmal beim Üben, besonders nach ersten Erfolgen. Die Ratschläge gelten für Übephasen im Unterricht und für das Üben zu Hause.
+Damit Üben gelingt, brauchen die Lernenden Zeit, einen gewissen Eifer (er fehlt oft, kommt aber nach ersten Erfolgen manchmal beim Üben) und Übe-Kompetenz, also basale Lernstrategien und die Fähigkeit, über das eigene Üben nachzudenken. Die Ratschläge für das Üben im Unterricht und zu Hause gelten als empirisch abgesichert.
 
 - **Positive Haltung fördern:** Die Lernenden erleben den Erfolg selbst und überlegen, warum sie erfolgreich waren.
-- **Differenzieren:** Nicht alle brauchen dieselben Übungsaufgaben.
+- **Lernausgangslage beachten und differenzieren:** Nicht alle brauchen dieselben Übungsaufgaben.
 - **Loben, aber nicht übertreiben:** Sonst sinkt die intrinsische Motivation (Freude an der Sache selbst).
-- **Übe-Rhythmen entwickeln:** Eine feste Zeit einführen. Kurze Phasen eignen sich für Vokabeln, Kopfrechnen und Aufwärmen im Sport, längere für komplexe MINT-Aufgaben sowie ästhetische und handwerklich-technische Fächer. Hier ist ein Kompromiss nötig. Für rhythmisiertes gegenüber geballtem Üben nennt Hattie (2013) eine Effektstärke von d = 0,71. d misst, wie stark eine Massnahme den Lernerfolg steigert.
+- **Übe-Rhythmen entwickeln:** Eine feste Zeit einführen, denn Regelmässigkeit ist wichtig. Kurze Phasen eignen sich für Vokabeln, Kopfrechnen und Aufwärmen im Sport, längere für komplexe MINT-Aufgaben (Mathematik, Informatik, Naturwissenschaften, Technik) sowie ästhetische und handwerklich-technische Fächer. Für rhythmisiertes gegenüber geballtem Üben nennt Hattie (2013) eine Effektstärke von d = 0,71; d misst, wie stark eine Massnahme den Lernerfolg steigert.
 - **Internet und Lernplattformen nutzen:** Erklärvideos, Vokabelchecks, Chats, Blogs, Messenger und Lernspiele für genau definierte Inhalte erlauben individuelle Lernpfade und Rhythmen.
-- **Ablenkung reduzieren:** Neue, aufregende Inhalte direkt nach dem Lernen überlagern das Eingeprägte.
-- **Übetechniken für zu Hause besprechen:** Das hilft besonders Lernenden aus bildungsfernen Elternhäusern. Dazu gehört eine «übefreundliche Lernumgebung» mit ruhigem Platz, wenig Ablenkung und Belohnungen.
+- **Ablenkung im Unterricht und vor allem zu Hause reduzieren:** Neue, aufregende Inhalte direkt nach dem Lernen überlagern das Eingeprägte und senken den Lernerfolg.
+- **Übetechniken für zu Hause besprechen:** Die Lehrperson spricht mit der Klasse darüber, was besonders Lernenden aus bildungsfernen Elternhäusern hilft. Dazu gehört eine «übefreundliche Lernumgebung» (ruhiger Platz, wenig Ablenkung, Belohnungen).
 
-Gesetzmässigkeiten und Übe-Strategien werden zum Unterrichtsthema gemacht, im Ganztagsunterricht ist das Standard und sollte es auch in Halbtagsschulen sein.
+Übe-Strategien und Gesetzmässigkeiten werden zum Unterrichtsthema gemacht. Im Ganztagsunterricht ist das Standard, es sollte es auch in Halbtagsschulen sein.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.6, S. 286–288.

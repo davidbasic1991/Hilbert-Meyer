@@ -4,7 +4,7 @@
 
 Dieser Block versammelt Methoden, bei denen Lernende Inhalte spielerisch und handelnd erschliessen oder anwenden. Er umfasst vier Spielformen und vier Komplexmethoden. Die Spielformen reichen vom stummen Bild über das Spielen eines Textes bis zur freien Rolle. Die Komplexmethoden sind alle aufwendig.
 
-Für das szenische Deuten stehen vier Karten bereit. Das Standbildbauen (→ T6-01) zeigt eine Szene oder Vorstellung als eingefrorenes Körperbild. Das Statuentheater (→ T6-02) stellt Beziehungen und Machtverhältnisse dar und lässt sich mit dem Standbild kombinieren. Das Texttheater (→ T6-03) deutet einen Text, indem Zitate immer wieder anders gesprochen werden. Das Rollenspiel (→ T6-04) lässt Lernende in einer gedachten Situation handeln und eignet sich für Einstieg, Erarbeitung und Auswertung. Die vier Formen bauen auf zunehmender Spielerfahrung auf. Standbild und Statuentheater verlangen wenig Vorbereitung, Texttheater und Rollenspiel mehr.
+Für das szenische Deuten stehen vier Karten bereit. Das Standbildbauen (→ T6-01) zeigt eine Szene oder Vorstellung als eingefrorenes Körperbild. Das Statuentheater (→ T6-02) stellt Beziehungen und Machtverhältnisse dar und lässt sich mit dem Standbild kombinieren. Das Texttheater (→ T6-03) deutet einen Text, indem Zitate immer wieder anders gesprochen werden. Das Rollenspiel (→ T6-04) lässt Lernende in einer gedachten Situation handeln und eignet sich für Einstieg, Erarbeitung und Auswertung. Standbild und Statuentheater verlangen wenig Vorbereitung, Texttheater und Rollenspiel mehr.
 
 Die Komplexmethoden brauchen viel Zeit und Vorbereitung. Das Stationenlernen (→ T6-05) dient dem Üben und Anwenden an mehreren Stationen. Das Planspiel (→ T6-06) wertet einen zuvor lehrgangsmässig erarbeiteten Stoff handlungsbezogen aus, indem es einen Konflikt simuliert; es kann Tage bis Wochen dauern. Die Szenariotechnik (→ T6-07) schliesst eine Einheit ab, indem begründete Zukunftsbilder entstehen. Die Zukunftswerkstatt (→ T6-08) braucht mindestens neun Zeitstunden und stösst über Kritik, Utopie und Umsetzung Veränderung an.
 
@@ -29,17 +29,17 @@ Kurzprofil: Erarbeitung · GA / PL · Aufbau ca. 15 Min., Auswertung 15–45 Min
 
 ### Worum geht es?
 
-Beim Standbildbauen stellen Mitspielende mit ihren Körpern ein stilles Bild her, das eine Szene oder Vorstellung zeigt. Die bauende Person formt die anderen wie Wachsfiguren, bis die Haltungen stimmen. Dann bleibt das Bild eingefroren. Der Name stammt aus der Filmproduktion, wo Standbilder Fotos vor den Dreharbeiten sind. Auch genannt: Standbild. Boal (1979) nutzte die Technik in der Arbeiterbildung, später kam sie in die Schule.
+Beim Standbildbauen stellen Mitspielende mit ihren Körpern ein stilles Bild her, das eine Szene oder Vorstellung zeigt. Die bauende Person formt die anderen wie Wachsfiguren, bis die Haltungen stimmen. Dann bleibt das Bild eingefroren. Der Name stammt aus der Filmproduktion, wo Standbilder Fotos vor den Dreharbeiten sind. Boal (1979) nutzte die Technik in der Arbeiterbildung, später kam sie in die Schule.
 
 ### Wann passt es?
 
-Standbilder helfen, Schlüsselszenen aus Texten und erlebte Situationen zu deuten (ihren Sinn zu erklären) und mit eigenen Erfahrungen zu verknüpfen. Auch Musikstücke und Bilder lassen sich so deuten. Die Beobachtenden fühlen sich in die Figuren ein. Vorstellungen über gesellschaftlich normierte Rollen werden anschaulich, etwa beim Thema Ausgrenzung. Das Körpergedächtnis (im Körper gespeicherte Erfahrungen) wird angesprochen, deshalb erinnern sich die Lernenden intensiver als beim blossen Reden. Das Bild hält eine Szene an, sodass Zeit zum Deuten bleibt. Schauspielerische Fähigkeiten sind nicht nötig. Eingesetzt wird es in der Erarbeitung, im Beispiel nach dem Lesen eines Textes.
+Standbilder helfen, Schlüsselszenen aus Texten und erlebte Situationen zu deuten (ihren Sinn zu erklären) und mit eigenen Erfahrungen zu verknüpfen. Eigene und fremde Haltungen lassen sich untersuchen und bearbeiten. Auch Musikstücke und Bilder lassen sich so deuten. Die Beobachtenden fühlen sich in die Figuren ein. Vorstellungen über gesellschaftlich normierte Rollen werden anschaulich, etwa beim Thema Ausgrenzung. Das Körpergedächtnis (im Körper gespeicherte Erfahrungen) wird angesprochen, deshalb erinnern sich die Lernenden intensiver als beim blossen Reden.
 
 ### So geht's
 
 1. **Vorbereitung.** Die Spielfläche wird hergerichtet, meist durch Zusammenschieben einiger Tische. Die Lehrperson nennt das Thema. Es kann auch geheim bleiben: Die bauende Person erfährt es vertraulich, die Klasse errät es. Die Lehrperson erinnert an die Regeln, vor allem an das Schweigen beim Bauen. Bei der ersten Einführung baut sie selbst.
-2. **Bildaufbau (ca. 15 Min.).** Die bauende Person sucht eine erste Mitspielperson, die äusserlich zum Bild passt, etwa nach Grösse oder Statur. Sie formt deren Haltung mit den Händen, die Mitspielperson bleibt passiv. Weitere kommen hinzu. Gesichtsausdruck und Kopfhaltung zeigt die bauende Person vor, die anderen ahmen sie nach. Im Notfall darf sie das Schweigen für eine Regieanweisung brechen.
-3. **Bildauswertung (15–45 Min.).** Alle Mitspielenden erstarren zuerst 60–120 Sekunden, danach möglichst lange. Die Beobachtenden betrachten das Bild schweigend und dürfen es umrunden. Dann beschreiben und deuten sie es: Beziehungen, Vorerfahrungen, Gefühle und Gedanken. Spieltechniken (siehe Varianten) vertiefen die Deutung. Ohne genanntes Thema suchen sie eine Überschrift. Zuletzt wird die bauende Person nach ihren Absichten gefragt.
+2. **Bildaufbau (ca. 15 Min.).** Die bauende Person sucht eine erste Mitspielperson, die äusserlich zum Bild passt, etwa nach Grösse oder Statur. Sie formt deren Haltung mit den Händen, die Mitspielperson bleibt passiv. Weitere kommen hinzu. Gesichtsausdruck und Kopfhaltung zeigt die bauende Person vor, die anderen ahmen sie nach.
+3. **Bildauswertung (15–45 Min.).** Alle Mitspielenden erstarren zuerst 60–120 Sekunden, danach möglichst lange. Die Beobachtenden betrachten das Bild schweigend und dürfen es umrunden. Dann beschreiben und deuten sie es: Beziehungen, Vorerfahrungen, Gefühle und Gedanken. Die Spieltechniken unter «Varianten und Kombinationen» vertiefen die Deutung. Ohne genanntes Thema suchen sie eine Überschrift. Zuletzt wird die bauende Person nach ihren Absichten gefragt.
 4. **Auftauen und Ausfühlen.** Die bauende Person gibt das Signal zum Bewegen. Die Lehrperson fragt bauende Person und Mitspielende, wie es ihnen im Bild erging. So distanzieren sie sich von der zugemuteten Haltung.
 
 ### Material und Vorbereitung
@@ -49,11 +49,11 @@ Requisiten braucht es grundsätzlich nicht. Nötig ist eine Spielfläche, die di
 ### Darauf achten
 
 - **Schweigeregel vorher erklären:** Die Mitspielenden sind keine Schauspielenden, sondern Figuren. Wird der Sinn der ungewohnten Regel erläutert, entsteht kein Unverständnis.
-- **Kein Richtig oder Falsch:** Ein Bild spiegelt die Sicht der bauenden Person. Wer es anders sähe, verändert es selbst, statt lange zu diskutieren.
-- **Gelächter einplanen:** Beim Formen wird meist etwas gelacht.
-- **Spieltechniken konsequent nutzen:** Sie sind unverzichtbar.
+- **Kein Richtig oder Falsch:** Ein Bild spiegelt die Sicht der bauenden Person. Wer es anders sähe, sollte das Bild selbst verändern, statt lange zu diskutieren.
+- **Gelächter einplanen:** Beim Formen wird meist etwas gelacht. Bei Bedarf darf die bauende Person das Schweigen für eine Regieanweisung brechen.
+- **Spieltechniken beherrschen und konsequent nutzen:** Für erfolgreiches Standbildarbeiten sind sie unverzichtbar.
 - **Taktgefühl bei der Auswertung:** Es können Erinnerungen und Gefühle hochkommen, auch schmerzhafte. Die Spielleitung behält den Prozess im Blick und bricht ab, wenn jemand wütend wird oder weint. Das Spiel soll nicht ins Therapeutische kippen, dafür ist Schule nicht da.
-- **Ausfühlen bei dramatischen Themen:** Bei existenziellen Themen kann nach dem Auflösen ein Gespräch über die Gefühle sinnvoll sein.
+- **Ausfühlen bei dramatischen Themen:** Bei existenziellen Themen ist nach dem Auflösen ein Gespräch über die Gefühle sinnvoll.
 
 ### Varianten und Kombinationen
 
@@ -61,11 +61,12 @@ Requisiten braucht es grundsätzlich nicht. Nötig ist eine Spielfläche, die di
 - **Hilfs-Ich nach dem Aufbau:** Eine beobachtende Person spricht, Hand auf der Schulter, in der Ich-Form aus, was die Figur wohl denkt. Mehrere können das übernehmen.
 - **Figuren ergänzen oder herauslösen**, um neue Deutungen zu prüfen.
 - **Verflüssigen:** Die Figuren beginnen nach einer Nachdenkpause zu sprechen und zu handeln. Das Standbild wird so zum Rollenspiel (→ T6-04).
+- **Mehrere Perspektiven:** Eine Schlüsselsituation lässt sich aus mehreren Blickwinkeln zeigen, etwa mit ein oder zwei Standbildern.
 - **Statuentheater:** stellt Beziehungen statt Situationen dar (→ T6-02).
 
 ### Beispiel
 
-Eine Sekundarstufe-I-Klasse wählt nach der Lektüre von Kellers Novelle *Kleider machen Leute* eine Schlüsselszene. Der Schneidergeselle Strapinski wird von Nettchen, der Tochter des Amtsrats, für einen Grafen gehalten. Die Regisseurin legt Strapinski einen langen Schal um, als Zeichen seiner vermeintlich herrschaftlichen Stellung. Sie formt Kopf- und Handhaltung, holt Nettchen dazu und friert das Bild ein. Eine beobachtende Person spricht als Hilfs-Ich Nettchens Begeisterung über den Grafen aus. Weitere Anwendungen: der Gang nach Canossa (Geschichte), Ausgrenzung (Politik).
+Eine Sekundarstufe-I-Klasse wählt nach der Lektüre von Kellers Novelle *Kleider machen Leute* eine Schlüsselszene. Der Schneidergeselle Strapinski wird von Nettchen, der Tochter des Amtsrats, für einen Grafen gehalten. Die bauende Person (Regie) legt Strapinski einen langen Schal um, als Zeichen seiner vermeintlich herrschaftlichen Stellung. Sie formt Kopf- und Handhaltung, holt Nettchen dazu und friert das Bild ein. Eine beobachtende Person spricht als Hilfs-Ich Nettchens Begeisterung über den Grafen aus. Weitere Anwendung: der Gang nach Canossa (Geschichte).
 
 Zum Weiterlesen: Boal (1979); Scheller (2004); Kündiger (2019).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.6.2, S. 341–347.
@@ -93,21 +94,17 @@ Eine feste Abfolge ist nicht vorgegeben. Ein möglicher Ablauf:
 
 ### Material und Vorbereitung
 
-Der Raum dient als Gestaltungsmittel, nämlich als Nähe und Distanz zwischen den Figuren. Weiteres Material wird nicht genannt.
+Der Raum dient als Gestaltungsmittel, nämlich als Nähe und Distanz zwischen den Figuren.
 
 ### Darauf achten
 
-- **Beziehungen statt Situationen:** Die Arbeitsaufträge zielen auf Beziehungen, nicht auf Situationen.
-- **Haltungen als Deutung lesen:** Körperhaltungen und Abstände sind Mittel der Interpretation (der Deutung) und werden auch so gelesen.
+- **Beziehungen statt Situationen:** Die Arbeitsaufträge müssen auf Beziehungen zielen, nicht auf Situationen.
+- **Haltungen als Deutung lesen:** Körperhaltungen und Abstände sind Mittel der Interpretation (der Deutung) und sollen auch so gelesen werden.
 - **Keine Einheitslösung erwarten:** Es muss keine abschliessende Lösung geben. Das Ziel ist die gemeinsame Verständigung.
 
 ### Varianten und Kombinationen
 
 Statuentheater und Standbild lassen sich gut kombinieren (→ T6-01).
-
-### Beispiel
-
-Als Auftrag dient etwa: Die Lernenden stellen in einer Statue dar, wie die Hauptfiguren zueinander stehen. Nähe und Distanz im Raum stehen dabei für inneren Abstand oder Konflikt.
 
 Zum Weiterlesen: Spinner (2015); Scheller (2004); Kündiger (2019).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.6.2, S. 347.
@@ -122,7 +119,7 @@ Beim Texttheater wird ein Text zu einer kleinen Revue, einer unterhaltsamen Büh
 
 ### Wann passt es?
 
-Das Texttheater eignet sich, um einen Text szenisch zu interpretieren, also spielend zu deuten, und um gemeinsam eine Deutung zu entwickeln. Scheinbar selbstverständliche Aussagen lassen sich hinterfragen. Die Lernenden spielen mit Sprache: Wie wirkt ein Satz bei wechselnder Betonung, wechselndem Tempo oder Tonfall? Gefördert werden vertieftes Verstehen, Kreativität und ästhetische Bildung (Umgang mit Gestaltung und Wirkung von Sprache und Bühne).
+Das Texttheater eignet sich, um einen Text szenisch zu interpretieren, also spielend zu deuten, und um gemeinsam eine Deutung zu entwickeln. Scheinbar selbstverständliche Aussagen lassen sich hinterfragen. Die Lernenden spielen mit Sprache: Wie wirkt ein Satz bei wechselnder Betonung, Tempo oder Tonfall? Es geht um vertieftes Verstehen, aber ebenso um Kreativität und ästhetische Bildung (Umgang mit Gestaltung und Wirkung von Sprache und Bühne).
 
 ### So geht's
 
@@ -144,11 +141,11 @@ Gebraucht wird eine von der Lehrperson vorgegebene Textvorlage, etwa ein Zeitung
 
 ### Darauf achten
 
-- **Text sorgfältig wählen:** Gut eignen sich Texte, die betroffen machen, eigene Interessen ausdrücken oder durch witzige Formulierungen zum Kommentieren und Parodieren reizen. Hilfreich sind zwei deutlich verschiedene Positionen. Auch langweilige Texte funktionieren, wenn sie die eigenen Interessen berühren, etwa das Protokoll der letzten Gesamtkonferenz.
-- **Wiederholung als Mittel verstehen:** Scheuen sich Anfängerinnen und Anfänger davor, hilft die Arbeit im Chor.
-- **Ideen sofort spielen:** Redet die Gruppe lange über mögliche Inszenierungen, wird jede Idee gleich ausprobiert.
+- **Text sorgfältig wählen:** Die Textauswahl ist entscheidend. Der Text muss betroffen machen, eigene Interessen ausdrücken oder durch witzige oder freche Formulierungen zum Kommentieren und Parodieren einladen. Hilfreich sind zwei deutlich verschiedene Positionen. Auch langweilige Texte funktionieren, wenn sie die eigenen Interessen berühren, etwa das Protokoll der letzten Gesamtkonferenz.
+- **Wiederholung als Mittel verstehen:** Hilfreich ist, die Wiederholung als Gestaltungsmittel zu verstehen, etwa im Chor.
+- **Ideen sofort spielen:** Nicht lange über mögliche Inszenierungen reden, sondern jede Idee gleich ausprobieren.
 - **Regeln einhalten:** Veränderungsverbot und Wiederholungsgebot gelten durchgehend.
-- **Persönliche Sicht einbringen:** Die Mitspielenden führen ihre Sicht auf das Thema spielerisch vor.
+- **Persönliche Sicht einbringen:** Die Mitspielenden zeigen ihre Sicht spielerisch.
 
 ### Varianten und Kombinationen
 
@@ -157,7 +154,7 @@ Als Spieltechniken eignen sich:
 - **Vorleser oder Sprecher:** nennt zu Beginn Herkunft und Thema des Textes, steht erhöht (etwa auf einem Stuhl) und kündigt Szenen an.
 - **Vortragsweise:** zum Beispiel monoton, gehetzt, im Singsang, im Befehlston, als Frage, ironisch, sarkastisch, arrogant oder naiv.
 - **Rhythmus:** Im Walzertakt wirkt ein Satz anders als im Stechschritt.
-- **Stimme imitieren:** etwa die einer heute lebenden Politikerin oder eines Politikers.
+- **Stimme imitieren:** etwa einer heute lebenden Politikerin oder eines Politikers.
 - **Körpersprache:** etwa Kopfnicken oder ausholende Handgesten.
 - **Raumregie:** Gegenüberstellen bedeutet Konfrontation oder Dialog, enges Zusammenrücken Interessengleichheit. Umzingeln einer Person, die Macht symbolisiert, zeigt Bedrohung oder Zustimmung.
 - **Chor:** Ein Satz wird laut, leise, monoton, gesungen oder kreischend wiederholt. Das gibt ihm Gewicht und erleichtert zurückhaltenden Lernenden das Mitmachen. Auch zwei Chöre können gegeneinander antreten.
@@ -165,7 +162,7 @@ Als Spieltechniken eignen sich:
 
 ### Beispiel
 
-Hilbert Meyer führte im November 1989 mit Oldenburger Studierenden in einem Universitätsseminar ein rund zehnminütiges Texttheater auf. Es bestand nur aus dem Satz «Wir sind ein Volk». Er wurde stolz, naiv, trotzig und als Frage gespielt, mit Betonung mal auf Volk, mal auf ein, mal auf wir. Zunächst richtete sich der Satz gegen die Obrigkeit. Sie stand als Figur erhöht auf einem Tisch zwischen zwei Chören. Dann stieg sie herab und sprach im Chor mit.
+Im November 1989 wurde in einem Universitätsseminar mit Oldenburger Studierenden ein rund zehnminütiges Texttheater aufgeführt. Es bestand nur aus dem Satz «Wir sind ein Volk». Er wurde stolz, naiv, trotzig und als Frage gespielt, mit Betonung mal auf Volk, mal auf ein, mal auf wir. Zunächst richtete sich der Satz gegen die Obrigkeit. Sie stand als Figur erhöht auf einem Tisch neben zwei Chören. Dann stieg sie herab und sprach im Chor mit.
 
 Zum Weiterlesen: Boal (1979).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.6.3, S. 347–350.
@@ -180,14 +177,22 @@ Im Rollenspiel übernehmen Schülerinnen und Schüler mehr oder weniger genau vo
 
 ### Wann passt es?
 
-Wer eine Rolle ernsthaft ausfüllt, erfährt am eigenen Leib, was auf dem Spiel steht, und versteht eigenes und fremdes Handeln. Sie probieren neue Verhaltensmuster aus, schätzen deren Wirkung ein und erkennen soziale und ökonomische Umstände einer Rolle. Sie unterscheiden Realistisches von Klischees und verlieren die Scheu, sich zu zeigen. Eingesetzt wird das Rollenspiel in Einstieg, Erarbeitung und Auswertung. Teilgruppen können einzelne Rollen durchbuchstabieren, danach wird gemeinsam gespielt. Die Methode ist anspruchsvoll und zeitintensiv. Sie lohnt sich nur, wenn sie zu Ziel, Inhalt und Methoden passt, etwa um Konfliktlösungen zu erproben oder Erarbeitetes anzuwenden.
+Das Rollenspiel ist anspruchsvoll und zeitintensiv. Es lohnt sich nur, wenn es zu Ziel, Inhalt und Methoden passt: um eine Fragehaltung zu vertiefen, eine Konfliktlösung zu erproben oder Erarbeitetes anzuwenden. Die Lernenden
 
-Ein Kompetenzstufenmodell zeigt, wie weit eine Klasse ist. Stufe 0 ist naives Imitieren, Stufe 1 heisst nach Anweisung spielen, Stufe 2 die Rolle kreativ ausfüllen, Stufe 3 Moderationskompetenz. Dann gestalten die Lernenden Rollenspiele als Ko-Konstrukteure (Mitgestalter neben der Lehrperson) selbst.
+- erfahren am eigenen Leib, was auf dem Spiel steht, und verstehen eigenes und fremdes Handeln,
+- probieren neue Verhaltensmuster aus und schätzen deren Wirkung ein,
+- erkennen soziale und ökonomische Umstände einer Rolle,
+- unterscheiden Realistisches von Klischees,
+- verlieren die Scheu, sich zu zeigen.
+
+Teilgruppen können einzelne Rollen vorbereiten und ausarbeiten, danach wird gemeinsam gespielt.
+
+Ein Kompetenzstufenmodell zeigt, wie weit eine Klasse ist. Es unterscheidet Handlung und Reflexion (Nachdenken über das eigene Tun). Stufe 0: naives Imitieren. Stufe 1: nach Anweisung spielen und die Aufgabe «kapieren». Stufe 2: die Rolle kreativ ausfüllen und die Spielidee einsehen. Stufe 3: Moderationskompetenz, also ein Rollenspiel selbstständig vorbereiten, durchführen und auswerten. Die Lernenden sind Ko-Konstrukteure (Mitgestalter neben der Lehrperson).
 
 ### So geht's
 
-1. **Thema und Spielidee besprechen.** Die Spielleitung (die Lehrperson) bespricht mit der Klasse Thema, Situation und Spielidee und rückt Tische und Stühle beiseite.
-2. **Spielregeln einführen.** Die Rolle wird möglichst realistisch gespielt, nicht karikiert. Angesprochen werden die Mitspielenden, nicht die Lehrperson. Die Spielenden entscheiden, ob sie einen Kompromiss suchen oder den Konflikt eskalieren lassen.
+1. **Thema und Spielidee besprechen.** Die Spielleitung (die Lehrperson) bespricht mit der Klasse Thema, Situation und Spielidee Tische und Stühle werden beiseitegerückt.
+2. **Spielregeln einführen.** Die Rolle wird möglichst realistisch gespielt, nicht karikiert. Angesprochen werden die Mitspielenden, nicht die Lehrperson. Die Spielenden überlegen, ob sie einen Kompromiss suchen oder den Konflikt eskalieren lassen.
 3. **Rollen verteilen, Beobachtungsauftrag festlegen.** Bewertet wird nicht die schauspielerische Leistung. Der Auftrag wird vor dem Spiel wiederholt. Die Beobachtenden sehen die Spielfläche gut.
 4. **Einfühlen.** Die Spielenden erhalten Zeit für ein kurzes Einfühlungsgespräch, bei komplizierten Rollenkonflikten besonders. Bei Bedarf gibt es Rollenkarten, also Kärtchen mit Argumenten und Handlungsoptionen.
 5. **Erster Durchlauf.** Die Spielleitung erinnert an die Spielidee, die Spielenden beginnen.
@@ -197,14 +202,14 @@ Ein Kompetenzstufenmodell zeigt, wie weit eine Klasse ist. Stufe 0 ist naives Im
 
 ### Material und Vorbereitung
 
-Bei Neueinführung helfen Rollenkarten im Karteikartenformat. Sparsame Requisiten (Kaffeebecher, Smartphone, Zeitung) geben ungeübten Spielenden Halt, es geht auch ohne. Gebraucht wird eine freie Spielfläche. Im Beispiel spielen fünf Personen, beim Einfühlungsgespräch vier oder fünf. Die übrigen beobachten.
+Bei Neueinführung helfen Rollenkarten im Karteikartenformat. Sparsame Requisiten (Kaffeebecher, Smartphone, Zeitung) geben ungeübten Spielenden Halt, es geht auch ohne. Der Beobachtungsauftrag steht an der Tafel oder auf einem Beobachtungsbogen. Gebraucht wird eine freie Spielfläche. Im Beispiel spielen fünf Personen, beim Einfühlungsgespräch vier oder fünf. Die übrigen beobachten.
 
 ### Darauf achten
 
 - **Rolle statt eigene Person:** Die Spielenden spielen eine Rolle, nicht sich selbst.
 - **Handlungsoptionen verlangen:** Ein Rollenspiel ist mehr als ein Streitgespräch. Vorab erklären, dass Handlungsoptionen entstehen sollen, und Rollenkarten nutzen.
-- **Beobachtungsauftrag klar fassen:** Er ist genau formuliert und steht an der Tafel. Die Auswertungskriterien werden vorher geklärt, etwa ob die Handlungsoptionen zu den Rollen passen. So werden Beobachtende zu Mitdenkenden statt blossen Zuschauenden.
-- **Zweck prüfen:** Nur einsetzen, wenn die Methode für das Lernziel einen Mehrwert bringt. Sie ist hoch komplex, Rollenkarten und Spieltechniken helfen.
+- **Beobachtungsauftrag klar fassen:** Er ist genau formuliert. Die Auswertungskriterien werden vorher geklärt, etwa ob die Handlungsoptionen zu den Rollen passen.
+- **Zweck prüfen:** Nur einsetzen, wenn die Methode für das Lernziel einen Mehrwert bringt. Sie ist hoch komplex. Hürden müssen gemeistert werden, dafür gibt es kleine Hilfen.
 
 ### Varianten und Kombinationen
 
@@ -228,7 +233,7 @@ Kurzprofil: Übung, Anwendung (auch offener Einstieg) · EA / TA / GA · 60–12
 
 ### Worum geht es?
 
-Stationenlernen ist eine geplante Lernumgebung. Im Klassenzimmer liegen an mehreren Stationen (Ecken oder Arbeitstischen) Aufgaben zu einem Rahmenthema, das alle Aufgaben verbindet. Die Lernenden arbeiten allein, zu zweit oder zu dritt und entscheiden vieles selbst, etwa welche Station sie wann bearbeiten. Bauen die Stationen aufeinander auf, durchlaufen sie einen Parcours (feste Abfolge). Sonst ist die Reihenfolge frei. Werkstattarbeit ist nicht ganz dasselbe (→ T11-12). Näher liegt das Zirkeltraining im Sport.
+Stationenlernen ist eine geplante Lernumgebung. Im Klassenzimmer liegen an mehreren Stationen (Ecken oder Arbeitstischen) Aufgaben zu einem Rahmenthema, das alle Aufgaben verbindet. Die Lernenden arbeiten allein, zu zweit oder zu dritt und entscheiden vieles selbst, etwa welche Station sie wann bearbeiten. Bauen die Stationen aufeinander auf, durchlaufen sie einen Parcours (feste Abfolge). Sonst ist die Reihenfolge frei. Werkstattarbeit ist nicht ganz dasselbe (→ T11-12). Näher liegt das Zirkeltraining im Sport (Training, bei dem man nacheinander an festen Übungsstationen arbeitet).
 
 ### Wann passt es?
 
@@ -236,7 +241,6 @@ Stationenlernen ist eine geplante Lernumgebung. Im Klassenzimmer liegen an mehre
 - Kooperatives und selbstreguliertes Lernen (das eigene Lernen steuern): Die Lernenden wählen Reihenfolge und Partner und prüfen ihre Ergebnisse selbst.
 - Gut vorbereitet entsteht meist ein hoher Anteil echter Lernzeit, also Zeit, in der tatsächlich gelernt wird.
 - Lernen mit allen Sinnen, besonders in der Grundschule, etwa mit Tast-, Bewegungs-, Hör-, Konstruktions- oder Musizier-Stationen. Das Bewegungs- und Gemeinschaftsbedürfnis wird aufgenommen.
-- Vorab klären, ob das Thema für thematisch differenzierendes Arbeiten taugt und die Lernenden die Voraussetzungen mitbringen (didaktische Analyse).
 
 ### So geht's
 
@@ -260,16 +264,15 @@ Durchführung:
 ### Material und Vorbereitung
 
 - Zeitbedarf je nach Anlage 60 bis 120 Min. Die Vorbereitung ist sehr aufwendig.
+- Material: Aufgaben mit verschiedenen Materialien, Laufzettel und Lösungsangebote zur Selbstkontrolle.
 - Raum ist das Klassenzimmer, in dem sich die Lernenden frei bewegen dürfen.
 
 ### Darauf achten
 
 - **Nicht nur Arbeitsblätter auslegen:** Werden fünf, sechs oder gar elf Stationen mit Arbeitsblättern einzeln bearbeitet, ist die Chance für kooperatives Lernen vertan. Besser ist themendifferenzierte Einzelarbeit, noch besser der Verzicht auf Arbeitsblätter.
-- **Thema und Voraussetzungen vorab klären:** Die didaktische Analyse verhindert ein ungeeignetes Thema oder fehlende Voraussetzungen.
-- **Gut vorbereiten:** Nur dann entfaltet sich das Lernpotenzial. Der Aufwand bleibt tragbar, wenn Stationen im Team entstehen und in mehreren Klassen laufen.
-- **Selbstkontrolle anbieten:** Sie ergänzt die Methode wichtig und braucht klare Spielregeln.
-- **Stationen gleich lang planen:** Bei einem Parcours soll der Zeitaufwand pro Station ungefähr gleich sein.
-- **Schwierigkeitsgrad kennzeichnen:** Variiert das Anspruchsniveau, brauchen die Lernenden Hinweise darauf.
+- **Thema und Voraussetzungen vorab klären:** Eine didaktische Analyse klärt vorab, ob das Thema für thematisch differenzierendes Arbeiten taugt und die Lernenden die Voraussetzungen mitbringen.
+- **Gut vorbereiten:** Das Lernpotenzial entfaltet sich, wenn die Stationen gut vorbereitet sind. Den Aufwand mindern die Vorbereitung im Team und der Einsatz in mehreren Klassen.
+- **Selbstkontrolle anbieten:** Lösungsangebote ergänzen die Methode. Klare Spielregeln erklären, wie die Selbstkontrolle funktioniert.
 
 ### Varianten und Kombinationen
 
@@ -281,7 +284,7 @@ Durchführung:
 
 Thema *Tourismus* am Ende der Sekundarstufe I, fünf Stationen:
 
-1. Reise-Mitbringsel ertasten und beurteilen: Was sagen sie über das Land aus? Wer verdient daran? Auf Wunsch gibt es einen Lösungszettel.
+1. Reise-Mitbringsel ertasten, erraten und nach Kriterien beurteilen: Stammen sie aus der heimischen Wirtschaft oder aus China? In welcher sozialen Situation leben die Menschen, die sie verkaufen? Auf Wunsch gibt es einen Lösungszettel.
 2. Den ökologischen Fussabdruck (Mass für die Umweltbelastung) einer Flugreise und einer Pkw- und Schiffsreise berechnen und vergleichen. Tabellen und Diagramme liegen bereit. Strecken: Düsseldorf – Palma de Mallorca und zurück, Helgoland und zurück.
 3. Pro und Kontra von Urlaub in Clubs: Motive der Reisenden, Vorteile für wen, Eindrücke von der fremden Kultur.
 4. Eine Einkaufsliste für den Markt einer fremden Stadt erstellen, mit dem eigenen Markt vergleichen, ein Rezept aus dem Urlaubsland suchen.
@@ -295,15 +298,15 @@ Kurzprofil: Anwendung nach lehrgangsmässiger Erarbeitung · GA (Fraktionen) · 
 
 ### Worum geht es?
 
-Ein Planspiel ist ein Rollenspiel mit sehr genauen Spielregeln, klaren Interessengegensätzen und hohem Entscheidungsdruck. Die Klasse spielt einen Konflikt aus Politik, Gesellschaft oder Wirtschaft nach, etwa eine Gemeinderatssitzung oder Tarifverhandlung. Das Spiel ist eine strategisch angelegte Simulation, also ein Modell: Es bildet einen bewusst gewählten Ausschnitt der Wirklichkeit ab. Planspiele können tage- oder wochenlang dauern. Es stammt aus militärischen Sandkastenspielen und gelangte in den 1960er-Jahren in die Schule.
+Ein Planspiel ist ein Rollenspiel mit sehr genauen Spielregeln, klaren Interessengegensätzen und hohem Entscheidungsdruck. Die Klasse spielt einen Konflikt aus Politik, Gesellschaft oder Wirtschaft nach, etwa eine Gemeinderatssitzung oder Tarifverhandlung. Das Spiel ist eine strategisch angelegte Simulation, ein Modell: Es bildet einen bewusst gewählten Ausschnitt der Wirklichkeit ab. Planspiele können tage- oder wochenlang dauern. Das Planspiel stammt aus militärischen Sandkastenspielen und gelangte in den 1960er-Jahren in die Schule, zunächst in sozialkundlichen und berufsbildenden Fächern.
 
 ### Wann passt es?
 
-- Im Unterricht schrittweise erarbeitetes Fachwissen soll komplex und handlungsbezogen angewendet werden, etwa zur Auswertung einer längeren Unterrichtseinheit. Das Wissen wird vorausgesetzt.
-- Strategien entwickeln, schnell reagieren, Gruppeninteressen vertreten, sich klar ausdrücken, solidarisch handeln.
+- Schrittweise erarbeitetes Fachwissen soll komplex und handlungsbezogen angewendet werden, etwa zur Auswertung einer längeren Unterrichtseinheit.
+- Strategien entwickeln, schnell reagieren, Gruppeninteressen verteidigen, sich klar ausdrücken, solidarisch handeln.
 - Entscheidungen unter Druck treffen und damit die spätere Teilnahme an der politischen Willensbildung (Meinungs- und Entscheidungsfindung in Politik und Gesellschaft) trainieren.
 - Verbände, Interessengruppen, Gewerkschaften oder Behörden kennenlernen.
-- Demokratiekompetenz entwickeln, also sich sachkundig und wirksam an der Demokratie beteiligen. Der Blick auf politische Prozesse darf nüchtern und desillusionierend sein.
+- Demokratiekompetenz entwickeln, also sich sachkundig und wirksam an der Demokratie beteiligen. Der Blick auf politische Prozesse darf nüchtern, vielleicht auch desillusionierend sein.
 - Taktieren, sich verstellen und paktieren gelten augenzwinkernd auch als Lernerfahrung.
 
 ### So geht's
@@ -333,15 +336,15 @@ Auswertung:
 
 ### Material und Vorbereitung
 
-- Der Umfang an Medien und Materialien ist gross: Requisiten, Rollenmaterial, Flugblätter, Präsentationen.
+- Der Medien- und Materialumfang ist gross: Requisiten, Rollenmaterial, Flugblätter, Präsentationen.
 - Planspiele laufen auch auf dem Schulserver oder im Internet.
-- Üblich sind drei bis fünf Fraktionen, dazu Einzelpersonen und eine Spielleitung.
+- Es gibt drei, vier oder fünf Fraktionen, dazu Einzelpersonen und eine Spielleitung.
 - Die Moderation übernimmt meist die Lehrperson. Die Spielleitung (zum Beispiel als Präsidentin oder Bürgermeister) kann eine Schülerin oder ein Schüler sein, in ungeübten Klassen auch die Lehrperson.
 - Einzelrollen sind etwa eine Nichtregierungsorganisation (NGO), eine Pfarrperson, eine Beobachtung (zum Beispiel Journalistin der Lokalzeitung), eine Mediation (Vermittlung zwischen Konfliktparteien) oder eine Ombudsperson (Vermittlung bei Beschwerden).
 
 ### Darauf achten
 
-- **Konflikt eingrenzen:** Die Spielidee bezieht sich auf einen einigermassen genau umrissenen Konflikt. Die Spielregeln sind präzise, die Interessengegensätze klar.
+- **Konflikt eingrenzen:** Die Spielidee bezieht sich auf einen einigermassen genau umrissenen Konflikt, die Spielregeln sind präzise, die Interessengegensätze klar.
 - **Ausgangslage nicht verlassen:** Ausgangslage, Rollen und Entscheidungen der Spielleitung gelten für alle. Im Tarifkonflikt darf eine Arbeitgeberin zum Beispiel nicht plötzlich den Betrieb in eine Wohlfahrtsorganisation verwandeln.
 - **Jede Person braucht eine Rolle:** Wer nicht mitdebattiert, kann als Beobachtung dabei sein.
 
@@ -352,13 +355,14 @@ Auswertung:
 
 ### Beispiel
 
-*Freiheit für Muff Potter*: Studierende der Universität Oldenburg entwickelten und erprobten das Spiel. Eine Stadtverwaltung will ein Jugendzentrum schliessen, und die Jugendlichen organisieren ihren Protest. Der Name stammt von der Randfigur in Mark Twains Roman *Tom Sawyer* (1876). Sechs Spielregeln, hier in fünf Punkten:
+*Freiheit für Muff Potter*: Studierende der Universität Oldenburg entwickelten und erprobten das Spiel. Eine Stadtverwaltung will ein Jugendzentrum schliessen, und die Jugendlichen organisieren ihren Protest. Der Name stammt von der Randfigur in Mark Twains Roman *Tom Sawyer* (1876). Das Spiel hat sechs Spielregeln:
 
-1. Die Spielleitung eröffnet und beendet das Spiel und ist in diesem Sinne allmächtig.
-2. Sie kann Entscheidungsfristen setzen und die Situation für einige Minuten einfrieren, trifft aber die Entscheidungen der Gruppen nicht selbst.
-3. Sie dokumentiert den Ablauf und kann wichtige Entscheidungen schriftlich einfordern.
-4. Reporterinnen und Reporter dürfen Informationen einholen und weitergeben, müssen nicht.
-5. Jede Gruppe kann Presseerklärungen oder Flugblätter verfassen und veröffentlichen.
+1. Die Spielleitung eröffnet und beendet das Spiel und ist insofern allmächtig.
+2. Sie kann Entscheidungsfristen setzen, trifft aber die Entscheidungen der Gruppen nicht selbst.
+3. Sie kann die Situation für einige Minuten einfrieren.
+4. Sie dokumentiert den Ablauf und kann wichtige Entscheidungen schriftlich einfordern.
+5. Reporterinnen und Reporter dürfen Informationen einholen und weitergeben, müssen nicht.
+6. Jede Gruppe kann Presseerklärungen oder Flugblätter verfassen und veröffentlichen.
 
 Weltweit gibt es auch Planspiele zur UNO-Vollversammlung.
 
@@ -385,7 +389,7 @@ Die Arbeit erfolgt in arbeitsteiliger Gruppenarbeit in Kleingruppen. Die Ergebni
 3. **Deskriptoren bestimmen.** Die wichtigsten Aspekte auswählen, die im Unterricht bearbeitet werden. Diese Schlüsselmerkmale steuern die Arbeit und heissen Deskriptoren.
 4. **Hochrechnungen erstellen.** Die Kleingruppen entwickeln zu den Deskriptoren positive und negative Hochrechnungen.
 5. **Zusammenführen.** Die Hochrechnungen im Plenum vorstellen und zu einer Gesamteinschätzung verbinden.
-6. **Konsequenzen diskutieren.** Besprechen, welche Massnahmen die vorhergesagte Entwicklung positiv beeinflussen könnten.
+6. **Konsequenzen diskutieren.** Besprechen, welche Konsequenzen oder Massnahmen die vorhergesagte Entwicklung positiv beeinflussen könnten.
 
 ### Material und Vorbereitung
 
@@ -393,8 +397,8 @@ Im Beispiel werden den Gruppen Aufgaben zugeteilt und Deskriptoren vorgegeben (M
 
 ### Darauf achten
 
-- **Gruppenarbeit inhaltlich steuern:** Im Beispiel geschieht das über vorgegebene Deskriptoren. Die nötigen Materialien bereitstellen.
-- **Begriffe auseinanderhalten:** «Hochrechnung» bezeichnet sowohl den ganzen Ablauf als auch eine der drei Strategien. Die Begriffe Positiv- und Negativhochrechnung, Wunschbild, Zerrbild sowie Extrem- und Trendszenario sind nicht eindeutig einander zugeordnet.
+- **Gruppenarbeit inhaltlich steuern:** Im Beispiel steuern vorgegebene Deskriptoren und bereitgestellte Materialien die Gruppenarbeit.
+- **Hochrechnung hat zwei Bedeutungen:** Das Wort steht für den ganzen Ablauf und für eine der drei Strategien.
 
 ### Varianten und Kombinationen
 
@@ -418,7 +422,7 @@ Kurzprofil: besondere Anlässe · GA / PL · mind. 9 Zeitstunden · Vorbereitung
 
 ### Worum geht es?
 
-Die Zukunftswerkstatt (auch Zukunftswerkstätten) ist weniger ein Raum als ein ganzheitliches Konzept. Betroffene denken gemeinsam Neues aus und setzen es durch. Die Gruppe kritisiert zuerst frei, was sie stört, spinnt dann utopische Ideen weiter (Utopien sind Wunschbilder einer idealen Zukunft) und sucht schliesslich Wege, wenigstens eine davon umzusetzen. Robert Jungk (1913–1994) entwickelte den Ansatz im Zuge der Anti-Atomkraft-Bewegung, zahlreiche Bürgerinitiativen erprobten ihn. Rational-analytisches Denken (Abwägen von Fakten und Argumenten) wird mit intuitiv-emotionalem Denken (Vorstellen, Fühlen, Spüren) verbunden.
+Die Zukunftswerkstatt (auch Zukunftswerkstätten) ist weniger ein Raum als ein ganzheitliches Konzept. Betroffene denken gemeinsam Neues aus und setzen es durch. Die Gruppe kritisiert zuerst frei, was sie stört, spinnt dann utopische Ideen weiter (Utopien sind Wunschbilder einer idealen Zukunft) und sucht schliesslich Wege, wenigstens eine davon umzusetzen. Robert Jungk (1913–1994) entwickelte den Ansatz im Zuge der Anti-Atomkraft-Bewegung, zahlreiche Bürgerinitiativen erprobten ihn. Rational-analytisches Denken (Abwägen von Fakten und Argumenten) soll mit intuitiv-emotionalem Denken (Vorstellen, Fühlen, Spüren) verbunden werden.
 
 ### Wann passt es?
 
@@ -431,9 +435,9 @@ Die Zukunftswerkstatt (auch Zukunftswerkstätten) ist weniger ein Raum als ein g
 
 Vorbereitung: Die Werkstattmitglieder einigen sich auf Thema, Interessenkonflikte dahinter und Entwicklungsperspektiven.
 
-1. **Kritikphase.** Alles, was am heutigen Zustand der Schule stört, darf stressfrei und ungebremst kritisiert werden. So werden Ärger und Enttäuschung losgeworden, und danach ist kreatives, konstruktives Arbeiten möglich. Die Kritik wird visualisiert, etwa als Wandzeitung, Dialog, Inszenierung oder Internetauftritt. Es bietet sich an, die Phase nach dem Think-Pair-Share-Muster zu gliedern (→ T5-03): erst allein nachdenken, dann zu zweit austauschen, dann im Plenum vorstellen.
-2. **Utopiephase.** Ganzheitliche Lernsituationen spielen durch, wie eine ideale Schule mit idealem Unterricht aussehen könnte. Teams setzen sich selbst eine Aufgabe. Die Visualisierung der Ergebnisse ist besonders wichtig. Auch hier kann Think-Pair-Share helfen. Diese Phase heisst auch Fantasiephase.
-3. **Verwirklichungsphase.** Die Gruppe sucht Wege, die als utopisch geltenden Tagträume doch umzusetzen. Sie prüft gemeinsam eine attraktive Idee aus der Utopiephase auf Realisierbarkeit, etwa mit der Frage, was passieren muss, damit die Schule vom 45-Minuten-Stundenrhythmus wegkommt. In den Teams darf die Arbeit beginnen. Die Ergebnisse werden danach im Werkstattplenum präsentiert.
+1. **Kritikphase.** Alles, was am heutigen Zustand der Schule stört, darf stressfrei und ungebremst kritisiert werden. So werden Ärger und Enttäuschung losgeworden, und danach ist kreatives, konstruktives Arbeiten möglich. Die Kritik wird visualisiert, etwa als Wandzeitung, Dialog, Inszenierung oder Internetauftritt. Es bietet sich an, die Phase nach dem Think-Pair-Share-Muster zu gliedern (→ T5-03): erst allein nachdenken, dann zu zweit oder in kleiner Gruppe austauschen, dann im Plenum vorstellen.
+2. **Utopiephase.** In ganzheitlichen Lernsituationen wird durchgespielt, wie eine ideale Schule mit idealem Unterricht aussehen könnte. Teams setzen sich selbst eine Aufgabe. Die Visualisierung der Ergebnisse ist besonders wichtig. Auch hier kann Think-Pair-Share helfen. Diese Phase heisst auch Fantasiephase.
+3. **Verwirklichungsphase.** Die Gruppe sucht Wege, die als utopisch geltenden Tagträume doch umzusetzen. Sie prüft gemeinsam eine attraktive Idee aus der Utopiephase auf Realisierbarkeit, etwa mit der Frage, was passieren muss, damit die Schule vom 45-Minuten-Stundenrhythmus wegkommt. In den Teams darf die Arbeit beginnen. Die Ergebnisse sollten danach im Plenum der Werkstatt präsentiert werden.
 4. **Implementationsphase (Umsetzungsphase).** Gemeinsam wird eine Strategie entwickelt. Leitfragen: Was ist der erste Schritt? Wo finden sich Vorbilder und Bündnisgenossen? Was gehört in die nächste Fassung des Schulprogramms?
 5. **Dokumentation und Veröffentlichung.** Die Ergebnisse werden dokumentiert und veröffentlicht, zum Beispiel in der nächsten Gesamtkonferenz, auf dem Schulserver oder in der Lokalzeitung.
 
@@ -442,13 +446,13 @@ Vorbereitung: Die Werkstattmitglieder einigen sich auf Thema, Interessenkonflikt
 - Zeitbedarf: mindestens neun Zeitstunden, noch besser eineinhalb Tage. Eine Aufteilung auf mehrere halbe Tage möglichst vermeiden.
 - Kein fester Raum nötig, aber Gruppenräume und eine gemütliche, anregende Atmosphäre, etwa mit Kaffeemaschine und Couch. Die Methode kann auch online stattfinden.
 - Visualisierungsmittel wie Wandzeitung oder Internetauftritt. Dazu vielfältige Medien, etwa ein Modell aus Pappmaschee oder ein Texttheater (→ T6-03). Für die Veröffentlichung dient der Schulserver.
-- Gearbeitet wird in Teams mit selbst gesetzten Aufgaben und im Werkstattplenum.
+- Gearbeitet wird in Teams mit selbst gesetzten Aufgaben und im Plenum der Werkstatt.
 
 ### Darauf achten
 
 - **Genug Zeit einplanen:** Mindestens neun Stunden, nicht zerstückelt. Sonst entsteht schon in der Fantasiephase lähmender Zeitdruck.
 - **Besonderen Anlass wählen:** Im regulären Unterricht ist die Methode schwer unterzubringen. Ein Schulentwicklungstag bietet sich an.
-- **Die Schere im Kopf ausschalten:** Das ist die innere Selbstzensur, die Ideen sofort als unmöglich abtut. Die Kritikphase fällt den meisten leicht, die Fantasiephase deutlich schwerer, weil Lernende wie Lehrpersonen schnell wieder im Machbaren denken. Hilfreich ist der Grundsatz «Nichts ist verboten»: Alles darf gedacht werden, Geld und Zeit sind unbegrenzt.
+- **Die Schere im Kopf ausschalten:** Das ist die innere Selbstzensur, die Ideen sofort als unmöglich abtut. Die Kritikphase fällt den meisten leicht, die Fantasiephase deutlich schwerer, weil Lernende und auch Lehrpersonen als Teilnehmende schnell wieder im Machbaren denken. Hilfreich ist der Grundsatz «Nichts ist verboten»: Alles darf gedacht werden, Geld und Zeit sind unbegrenzt.
 - **Mit allen Sinnen arbeiten:** Statt nur schriftlicher Manifeste (Grundsatzerklärungen) vielfältige Medien nutzen.
 - **Passende Räume schaffen:** Es soll gemütlich und anregend zugleich zugehen.
 
@@ -457,7 +461,6 @@ Vorbereitung: Die Werkstattmitglieder einigen sich auf Thema, Interessenkonflikt
 - Online-Durchführung.
 - Think-Pair-Share in Kritik- und Utopiephase (→ T5-03); in der Utopiephase bilden sich dabei Teams.
 - Utopien als Modell oder Texttheater darstellen.
-- Verschiedene Veröffentlichungswege: Gesamtkonferenz, Schulserver, Lokalzeitung.
 
 ### Beispiel
 
@@ -465,7 +468,6 @@ Anlass ist ein Schulentwicklungstag mit Kollegium und Schülervertretung oder ga
 
 - **Mögliche Themen:** *Soll unser Gymnasium inklusiv werden?* oder die Frage, was getan werden kann, um den ökologischen Fussabdruck der Schule zu senken.
 - **Leitfragen der Verwirklichungsphase:** Was muss passieren, damit die Schule vom 45-Minuten-Stundenrhythmus wegkommt? Was ist zu klären und vorzubereiten, um in einer Projektklasse inklusiv zu arbeiten?
-- **Leitfragen der Implementationsphase:** wie bei Schritt 4 oben.
 - **Idee für vielfältige Medien:** Ein Schulgarten-Modell mit Pappmaschee-Baum, an dem die Bausteine der neuen Schulhofarchitektur als Bilder hängen, oder ein Texttheater zum Thema.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.7.4, S. 363–365.
