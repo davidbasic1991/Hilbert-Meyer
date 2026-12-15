@@ -25,7 +25,7 @@ Arbeitsfassungen unverändert: `git diff --stat 606e191 01d9d39` über `etappe-1
 
 **Nicht freigabefähig in der vorliegenden Form; nach gezielten Korrekturen freigabefähig.**
 
-Die formale Umarbeitung ist gelungen: Quellenklammern, «Quelle als Erzähler», interne Vermerke im Markdown und lange Sätze sind praktisch verschwunden, und der Leitfaden ist im Lesetest in 3–4 Minuten nutzbar. Inhaltlich gibt es aber fünf kritische Befunde: eine falsche Effektstärke und eine verkürzte Daumenregel im zentralen Kasten «Forschungszahlen richtig lesen», einen Methodikvermerk auf der Titelseite sowie zwei Gruppen von Werkzeugen und Instrumenten aus *Unterrichtsplanung* und *Unterrichtsmethoden I*, die ohne Protokoll ganz entfallen sind. Dazu ist die Fassung mit 31 503 Wörtern rund 30 % kürzer als vereinbart (≈ 45 000). Die Vorlage für die Leitfaden-Schritte wurde geändert (Kurz-Check statt Leitfragen), ohne dass eine Freigabe belegt ist. PDF und Word beschädigen den Gender-Stern.
+Die formale Umarbeitung ist gelungen: Quellenklammern, «Quelle als Erzähler», interne Vermerke im Markdown und lange Sätze sind praktisch verschwunden, und der Leitfaden ist im Lesetest in 3–4 Minuten nutzbar. Inhaltlich gibt es aber vier kritische Befunde: eine verkürzte Daumenregel im zentralen Kasten «Forschungszahlen richtig lesen», einen Methodikvermerk auf der Titelseite sowie zwei Gruppen von Werkzeugen und Instrumenten aus *Unterrichtsplanung* und *Unterrichtsmethoden I*, die ohne Protokoll ganz entfallen sind. Dazu ist die Fassung mit 31 503 Wörtern rund 30 % kürzer als vereinbart (≈ 45 000). Die Vorlage für die Leitfaden-Schritte wurde geändert (Kurz-Check statt Leitfragen), ohne dass eine Freigabe belegt ist. PDF und Word beschädigen den Gender-Stern.
 
 ## 3 Messwerte
 
@@ -42,7 +42,7 @@ AF = Arbeitsfassung (`Gesamthandbuch_Quellen-Meyer.md`). «Geminis Angabe» = Au
 | G-T7 Satzlänge (ohne Belegzeilen) | Ø 23,2 · 31 % | Ø 13,1 · 2 % (`messung.py` inkl. Belegzeilen: 16,3 · 9 %) | Ø ≤ 16 · ≤ 10 % | ja | P3: Ø 13,3 · 1,7 % | < 10 % |
 | G-T8 Zitate / Wortlautlisten | 1,5 % · 24 | 0,2 % (9) · 0 | ≤ 1 % · 0 | ja | keine | – |
 | G-T9 Nichts verloren | – | Zahlen/Effektstärken weitgehend vorhanden; ganze Werkzeuge und Instrumente entfallen (Befunde K4, K5, M5–M8) | 0 fehlend | **nein** | keine | – |
-| G-T10 Nichts erfunden | – | 1 falsche Zahl, ca. 15 verschärfte oder unbelegte Aussagen | 0 | **nein** | keine | – |
+| G-T10 Nichts erfunden | – | ca. 15 verschärfte oder unbelegte Aussagen | 0 | **nein** | keine | – |
 | G-T11 Abstand (8-Wort-Passagen) | nicht gemessen | 184 Passagen gegen AF, davon 28 Fliesstext (8–17 W.); gegen N1–N4: 25, davon 4 ungekennzeichnet im Fliesstext | 0 ausser Zitaten | **nein** (knapp) | P5: 350 8-Gramme | nicht vergleichbar (Gramme statt Passagen) |
 | G-T12 Umfang | 70 592 (Teil 2: 32 786) | 31 503 (Hintergrund 18 512) | ≈ 45 000 (≈ 20 000) | **nein** gesamt (−30 %); Hintergrund ja (−7 %) | keine | – |
 | G-T13 Verweise | – | 269 Verweise, 0 unauflösbar per Skript; von Hand 6 falsch oder ins Leere (Befund M10, G6) | 100 % | **nein** | keine | – |
@@ -72,11 +72,10 @@ Weitere Kennzahlen PF (`messung.py`): K6 Listenpunkte/Absätze 558/437 (AF 1 004
 
 Schwere: kritisch = sachlich falsch, erfunden, Inhalt verloren, Zahl falsch, Interna im Text, Entscheidung missachtet; mittel = Regel/Vorlage verletzt, Zielwert verfehlt, verzerrte Wiedergabe; gering = Sprache, Darstellung. Spalte «verifiziert»: ja = Fundstelle und Vergleichsstelle von mir geöffnet.
 
-### Kritisch (5)
+### Kritisch (4)
 
 | Nr. | Test/Regel | Datei und Stelle | Ist (≤ 25 W.) | Soll | Beleg | verifiziert |
 |---|---|---|---|---|---|---|
-| K1 | G-T10, G-R1 | PF Z. 724 (Kasten) | «unter 0: wirkt hemmend (etwa Langeweile mit `d = -0,49`)» | d = −0,46 | AF Z. 505 (GU Kap. 3.2) | ja |
 | K2 | G-T9, G-T10 | PF Z. 723–728 | «0,00 bis 0,39: kleiner Effekt … ab 0,60: starke bis sehr starke Wirkung» | Hatties Stufen: 0–0,19 wirkt nicht, 0,20–0,39 kaum, 0,40–0,59 gut, 0,60–0,79 sehr gut, ab 0,80 hervorragend | AF Z. 311 (GU Kap. 3.0, S. 45) | ja |
 | K3 | G-T1, G-R6 | PDF S. 1, DOCX Titelseite; Build Z. 416, 1017 | «Aufbereitet nach dem Acht-Punkte-Leitfaden für die Unterrichtspraxis» | kein Methodik- oder Projektvermerk | Plan G-R6 | ja |
 | K4 | G-T9 (nicht protokollierte Kürzung) | ganze PF | Planungswerkzeuge aus *Unterrichtsplanung* L. 6/7 fehlen: Fragen zum Sprachvermögen, zum Arbeits- und Sozialverhalten, «Kompetente Schüler», Gelingensbedingungen selbstregulierten Lernens, Sieben Bausteine, Lehrkompetenz | erhalten oder als vereinbarte Kürzung protokolliert | AF Z. 2662–2735, 2765–2779, 3073–3087; Suche: «Sprachvermögen» AF 4 / PF 0 | ja |
@@ -110,7 +109,7 @@ Schwere: kritisch = sachlich falsch, erfunden, Inhalt verloren, Zahl falsch, Int
 | M22 | G-T16 | PF Z. 2038, 2106, 2139 … (`\*`), Backticks um `d`-Werte; DOCX-Verzeichnis | Markdown-Reste in PDF und DOCX; Verzeichnis leer bis «Felder aktualisieren» | keine Reste; Verzeichnis mit Seitenzahlen | Plan G-T16 | ja |
 | M23 | G-E8, AP9 | Build Z. 45 | `CHROME_PATH = "/Applications/Google Chrome.app/…"`; kein Lesefilter | relative/konfigurierbare Pfade, gemeinsamer Filter | Plan Z. 127, G-B14 | ja |
 
-### Gering (21)
+### Gering (22)
 
 | Nr. | Test/Regel | Datei und Stelle | Ist (≤ 25 W.) | Soll | Beleg | verifiziert |
 |---|---|---|---|---|---|---|
@@ -134,9 +133,12 @@ Schwere: kritisch = sachlich falsch, erfunden, Inhalt verloren, Zahl falsch, Int
 | G18 | G-E1 | PF Z. 21 | «richtet sich an Studierende, Referendar*innen, Berufs- und Quereinsteigende …» | auf eigenen Gebrauch ausrichten | G-E1 | ja |
 | G19 | G-R5 | PF Z. 1097 | «Anders als manche Planungsmodelle trennt die Methodik beide Bausteine klar» | Kernsatz vorn, ein Thema je Absatz | Plan G-R5 | ja |
 | G20 | Darstellung | PF Z. 565 ff.; PDF-Verzeichnis | Teil 3 nummeriert «2.1–2.10»; Schritte 0–10 nicht im PDF-Verzeichnis | 3.1–3.10; Schritte im Verzeichnis | Plan 5.1 | ja |
+| G22 | G-R3 (Korrektur, siehe unten) | PF Z. 724 (Kasten) | «etwa Langeweile mit `d = -0,49`» | Wert nennt nur *Unterrichtsmethoden II*; *Guter Unterricht* nennt −0,46: beide Werte benennen | AF Z. 289 (UM II, −0,49), Z. 505 (GU, −0,46) | ja |
 | G21 | G-T16 | DOCX `docProps/core.xml` | creator «python-docx», Datum 2013 | saubere Metadaten | – | ja |
 
-**Summe nach Verifikation: 49 Befunde (5 kritisch, 23 mittel, 21 gering).**
+**Summe nach Verifikation: 49 Befunde (4 kritisch, 23 mittel, 22 gering).**
+
+**Korrektur (15.12.2026, nach Abgabe):** Der ursprüngliche Befund K1 («Langeweile `d = −0,49` statt −0,46, Zahl falsch») war falsch eingestuft. Die AF nennt beide Werte: −0,49 nach *Unterrichtsmethoden II* (Z. 289) und −0,46 nach *Guter Unterricht* (Z. 505). Meine Suche hatte nur das Minuszeichen «−» erfasst, nicht den Gedankenstrich «–». Der Befund ist deshalb als G22 (G-R3, Abweichung zwischen den Werken nicht benannt) herabgestuft.
 
 ### Verifikation der Subagenten-Befunde
 
@@ -159,9 +161,9 @@ Schwere: kritisch = sachlich falsch, erfunden, Inhalt verloren, Zahl falsch, Int
 | Punkt | Ergebnis |
 |---|---|
 | Geprüfte Einheiten | 11 Leitfaden-Schritte vollständig; Teil 3: Kap. 2.1, 2.2, 2.4, 2.5, 2.6, 2.7, 2.8, 2.10 vollständig, 2.9 zu 3/4; Teil 0/1, Glossar (36 Begriffe), Teil 5 (5.1–5.4), Teil 6 vollständig. Probe Schritt 6/Merkmal 8 gegen Gesamtfassung. Zusammen ≈ 85 % des Textes. Kap. 2.3 nur per Skript (Zahlen- und Namensabgleich). |
-| Zahlenabgleich (Skript) | Fehlende Sachzahlen je Einheit in `messwerte/erweiterte-pruefung.md`. Von Hand bestätigt: Effektstärken in 2.2, 2.6, 2.9 und im Leitfaden korrekt, **ausser K1 und K2**. |
+| Zahlenabgleich (Skript) | Fehlende Sachzahlen je Einheit in `messwerte/erweiterte-pruefung.md`. Von Hand bestätigt: Effektstärken in 2.2, 2.6, 2.9 und im Leitfaden korrekt, **ausser K2** (und G22: zwei Werte nicht benannt). |
 | Fehlende Inhalte | K4, K5, M5–M9, G2, G11, G12; Anhang 6.4 → 5.3/5.4 hat ≈ 17 % der Wörter. Die drei Beobachtungsbögen sind vollständig (64 Items); die übrigen Checklisten in 5.3 sind eigenständig, aber knapper. |
-| Erfundene oder verschärfte Inhalte | K1 (falsche Zahl), M11–M18, G7–G10. Kein erfundener Name, keine erfundene Studie. |
+| Erfundene oder verschärfte Inhalte | M11–M18, G7–G10. Kein erfundener Name, keine erfundene Studie. |
 | Nicht protokollierte Kürzungen | Alle Kürzungen sind unprotokolliert, weil kein Kürzungsprotokoll existiert. Durch G-E5 gedeckt sind: Straffung Teil 2 (≈ 20 000), Wortlautlisten → Checklisten. Nicht gedeckt sind ganze Instrumente und Musterentwürfe (K4, K5, M7) und der Gesamtumfang (M2). |
 
 ## 7 Lesetest-Protokoll
@@ -196,7 +198,7 @@ Ein Lesetest mit David und einer Lehrperson steht aus (Plan G-T15).
 
 ## 10 Empfohlene nächste Schritte
 
-1. **Kritische Befunde sofort beheben:** K1 (−0,46), K2 (vollständige Daumenregel, gleich im MH-Kasten), K3 (Titelseite im Build bereinigen).
+1. **Kritische Befunde sofort beheben:** K2 (vollständige Daumenregel, gleich im MH-Kasten; dazu G22), K3 (Titelseite im Build bereinigen).
 2. **Kürzungen klären (David):** Für K4, K5, M5–M8 je entscheiden: zurückholen (als kurze Checkliste in Teil 5) oder bewusst streichen. Ergebnis als Kürzungsprotokoll ablegen. Damit wächst die Fassung Richtung 45 000 Wörter (M2).
 3. **AP0 und AP2 nachholen:** Entscheide G-E1–G-E8 in Plan Abschnitt 10 eintragen; Vorlagenänderung «Kurz-Check statt Leitfragen» freigeben oder Leitfragen ergänzen (M3, M4).
 4. **Inhaltliche Korrekturen** M11–M19 und G3–G13 nach Tabelle.

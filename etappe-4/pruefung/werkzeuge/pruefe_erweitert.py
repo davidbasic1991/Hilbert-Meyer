@@ -37,6 +37,11 @@ def ist_belegzeile(z):
     return bool(re.match(r'^\*?(Belege|Fundstelle|Hintergrund)\s*:', z))
 
 
+def pk(pf):
+    """Kapitelpräfix von Teil 3 in der Praxisfassung (2 alt, 3 neu)."""
+    return '3' if re.search(r'^## 3\.1 ', pf, flags=re.M) else '2'
+
+
 def ohne_belege(t):
     """Text ohne Belegzeilen, ohne Abschnitte «Was die Forschung sagt» und ohne Kasten-Zitatblock."""
     aus, skip, lvl = [], False, 0
@@ -185,7 +190,7 @@ def gh_einheiten():
     for s in range(0, 11):
         zu.append((f'Schritt {s}', abschnitt_bis(af, rf'^### Schritt {s}:', r'^#{1,3} '), abschnitt_bis(pf, rf'^### Schritt {s}:', r'^#{1,3} ')))
     for k in range(1, 11):
-        zu.append((f'Kap. 2.{k}', abschnitt_bis(af, rf'^## 2\.{k} ', r'^#{1,2} '), abschnitt_bis(pf, rf'^## 2\.{k} ', r'^#{1,2} ')))
+        zu.append((f'Kap. 2.{k}', abschnitt_bis(af, rf'^## 2\.{k} ', r'^#{1,2} '), abschnitt_bis(pf, rf'^## {pk(pf)}\.{k} ', r'^#{1,2} ')))
     zu.append(('AF Teil 3 Unterrichtsplanung (G-E7 -> Leitfaden)', abschnitt_bis(af, r'^# Teil 3', r'^# Teil 4'), abschnitt_bis(pf, r'^# Teil 2', r'^# Teil 3')))
     zu.append(('Glossar', abschnitt_bis(af, r'^# Teil 4', r'^# Teil 5'), abschnitt_bis(pf, r'^# Teil 4', r'^# Teil 5')))
     zu.append(('Gesamtcheckliste', abschnitt_bis(af, r'^## 6\.1', r'^## '), abschnitt_bis(pf, r'^## 5\.1', r'^## ')))
@@ -205,7 +210,7 @@ GH_SCHRITT_PFLICHT = {
     'Belegzeile': r'^\*?Belege:',
 }
 GH_KERN_PFLICHT = {
-    'Kernaussage': r'^#{3,5} Kernaussage',
+    'Kernaussage': r'^(#{3,5} Kernaussage|\*\*Kernaussage:\*\*)',
     'Was heisst das für meinen Unterricht?': r'Was heisst das für meinen Unterricht',
     'Belegzeile': r'^\*?Belege:',
 }
@@ -242,14 +247,16 @@ def gh_tests():
     teil3 = abschnitt_bis(pf, r'^# Teil 3', r'^# Teil 4')
     eh = []
     for k in range(1, 11):
-        eh.append((f'Kap. 2.{k}', abschnitt_bis(teil3, rf'^## 2\.{k} ', r'^## ')))
+        eh.append((f'Kap. {pk(pf)}.{k}', abschnitt_bis(teil3, rf'^## {pk(pf)}\.{k} ', r'^## ')))
     for m in re.finditer(r'^### (Merkmal \d+)[^\n]*', teil3, flags=re.M):
         eh.append((m.group(1), abschnitt_bis(teil3[m.start():], r'^### Merkmal', r'^#{2,3} ')))
     okk = 0
     for n, t in eh:
         res = [bool(re.search(p, t, flags=re.M)) for p in GH_KERN_PFLICHT.values()]
-        okk += all(res)
-        print(f'| {n} | ' + ' | '.join('ja' if r else '**nein**' for r in res) + ' |')
+        # Kästen «Was heisst das …» stehen (wie in der AF) je Kapitel, nicht je Merkmal
+        pflicht = [r for r, name in zip(res, GH_KERN_PFLICHT) if not (n.startswith('Merkmal') and name.startswith('Was heisst'))]
+        okk += all(pflicht)
+        print(f'| {n} | ' + ' | '.join(('ja' if r else ('(je Kapitel)' if n.startswith('Merkmal') and name.startswith('Was heisst') else '**nein**')) for r, name in zip(res, GH_KERN_PFLICHT)) + ' |')
     print(f'\nAbschnitte mit allen Pflichtteilen: {okk} / {len(eh)}\n')
 
     # G-T2/T3/T4/T7 ohne Belegzeilen
@@ -334,19 +341,20 @@ def gh_tests():
 
     # G-T13
     print('\n## G-T13 Verweise\n')
-    kap = set(re.findall(r'^## (2\.\d+) ', pf, flags=re.M))
+    kap = set(re.findall(r'^## ([23]\.\d+) ', pf, flags=re.M))
+    pf_ref = ohne_belege(pf)  # Belegzeilen nennen Buchkapitel, keine internen Verweise
     schritte = set(re.findall(r'^### Schritt (\d+):', pf, flags=re.M))
     werkz = set(re.findall(r'^## (5\.\d)', pf, flags=re.M))
     glossar = {g.strip().lower() for g in re.findall(r'^### \d+\. (.+)$', abschnitt_bis(pf, r'^# Teil 4', r'^# Teil 5'), flags=re.M)}
     karten = set(re.findall(r'\b(T\d{1,2}-\d{1,2})\b', lies('unterrichtsmethoden-teil-2/M2-Methodenlandkarte.md')))
     probleme, n_ref = [], 0
-    for m in re.finditer(r'Kap\. (2\.\d+)|Kap\. 2\.\d+ und (2\.\d+)', pf):
+    for m in re.finditer(r'Kap\. ([23]\.\d+)|Kap\. [23]\.\d+ und ([23]\.\d+)', pf_ref):
         n_ref += 1
         k = m.group(1) or m.group(2)
         if k not in kap:
             probleme.append(f'Kap. {k}')
-    for m in re.finditer(r'Teil 3,? Kap\.? ([\d., und–-]+)', pf):
-        for k in re.findall(r'2\.\d+', m.group(1)):
+    for m in re.finditer(r'Teil 3,? Kap\.? ([\d., und–-]+)', pf_ref):
+        for k in re.findall(r'[23]\.\d+', m.group(1)):
             n_ref += 1
             if k not in kap:
                 probleme.append(f'Teil 3 Kap. {k}')

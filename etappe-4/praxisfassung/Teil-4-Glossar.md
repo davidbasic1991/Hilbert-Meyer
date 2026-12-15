@@ -54,7 +54,7 @@ Dieses Auswertungsraster trennt streng drei Schritte: genaues Beobachten sichtba
 Innerhalb derselben Klasse passt sie Aufgaben, Hilfen, Lerntempi und Sozialformen an verschiedene Lernstände und Interessen an. So stützt sie Schwächere gezielt. Gleichzeitig fordert sie stärkere Lernende angemessen heraus.
 
 ### 18. Inszenierungstechnik (Operator)
-Gemeint sind kleine methodische Kniffe und Regieanweisungen wie Fragen stellen, Zeigen, Verfremden oder Schweigen. Sowohl Lehrpersonen als auch Lernende setzen sie ein. Während eine Darstellung beide Begriffe als kleinste Handlungseinheit gleichsetzt, trennt eine andere die Operatoren als eigene Ebene ab.
+Gemeint sind kleine methodische Kniffe und Regieanweisungen wie Fragen stellen, Zeigen, Verfremden oder Schweigen. Sowohl Lehrpersonen als auch Lernende setzen sie ein. Während *Unterrichtsplanung* beide Begriffe als kleinste Handlungseinheit gleichsetzt, trennt *Unterrichtsmethoden II* die Operatoren als eigene Ebene ab.
 
 ### 19. Intelligentes Üben
 Wirksames Üben gehört direkt in die Stunde und verfolgt ein klares Ziel: Wiederholen, Anwenden, Vertiefen oder Übertragen in neue Zusammenhänge. Kurze, gut getaktete und differenzierte Phasen leisten dabei am meisten. Sie wirken deutlich besser als pauschale Hausaufgaben.
@@ -63,7 +63,7 @@ Wirksames Üben gehört direkt in die Stunde und verfolgt ein klares Ziel: Wiede
 Lernende nehmen Stoff nicht bloss passiv entgegen. Sie gestalten den Unterricht und ihren eigenen Wissensaufbau aktiv mit. Dazu bringen sie Ideen ein, übernehmen Verantwortung und beeinflussen die didaktische Strukturierung.
 
 ### 21. Kompetenzstufenmodell
-Eine Fähigkeit gliedert sich in aufbauende Stufen: vom unreflektierten Nachvollziehen über Handeln nach Vorgabe und Einsicht bis zur selbstständigen Steuerung. So schätzt du Lernstände realistisch ein und stufst Aufgaben genau. Je nach Zählweise reichen die Skalen von 0 bis 3, von 1 bis 4 oder im Musterentwurf Fuchs von 1 bis 5.
+Eine Fähigkeit gliedert sich in aufbauende Stufen: vom unreflektierten Nachvollziehen über Handeln nach Vorgabe und Einsicht bis zur selbstständigen Steuerung. So schätzt du Lernstände realistisch ein und stufst Aufgaben genau. Je nach Zählweise reichen die Skalen von 0 bis 3 (*Guter Unterricht*, *Unterrichtsmethoden II*), von 1 bis 4 (*Unterrichtsplanung*) oder im Musterentwurf Fuchs von 1 bis 5.
 
 ### 22. Kooperativer Unterricht
 Zwei bis fünf Lernende arbeiten als gleichberechtigte Partner ohne direkte Lenkung durch die Lehrperson zusammen. Vorbereitete Materialien und klare Spielregeln stützen diesen Austausch. Bekannte Beispiele reichen vom Think-Pair-Share über das wechselseitige Lehren und Lernen bis zum Gruppenpuzzle.
@@ -110,4 +110,4 @@ Gute Ordnung, funktionale Einrichtung und brauchbares Lernwerkzeug machen Klasse
 ### 36. Zehnerkatalog
 Diese Sammlung vereint zehn Qualitätsmerkmale guten Unterrichts auf empirischer und bildungstheoretischer Basis. Ein elfter, offener Joker lässt Raum für fach- oder stufenspezifische Besonderheiten. Das Raster dient als Aufmerksamkeitsbarometer für Planung und Auswertung, nie als starre Rezeptliste.
 
-*Belege: Meyer, Guter Unterricht, Kap. 1.1–1.2, 2–3, 4.3, 4.5, 5.1–5.2, Merkmale 1–3, 6–10, S. 8–9, 13–14, 22–163, 174–178, 181–184; Meyer/Junghans, Unterrichtsmethoden I, Vorwort, Lektion 1, 1.2, 1.4, 1.6, 2–3, 2.6, 3.3, 3.5, 4.3, 5, 5.4, 7.1–7.2, 7.5–7.6, S. 9, 16, 20, 66–67, 94; Meyer/Junghans, Unterrichtsmethoden II, Vorwort, Lektion 1.1, 1.4, 2.5, 3.2–3.3, 3.5, 3.7, 4.3, 4.6, 5.7, 5.9, 6.2, 7.2–7.3, 8.1, 8.4, 8.6, 9, 11, S. 11, 18–19, 85, 151–152, 286–288; Meyer, Unterrichtsplanung, Lektion 5, S. 99, 102–106, 112–114, 124, 126–128; Lektion 6, Abschn. 1.1, 1.3–1.4, 1.6, 2.3, 3.4, 4.1, 6; Lektion 7, Abschn. 1.1–1.3, 2.2, 3.3–3.6; Lektion 8, S. 222–230.*
+*Belege: Meyer, Guter Unterricht, Kap. 1.1–1.2, 2–3, 4.3, 4.5, 5.1–5.2, Merkmale 1–3, 6–10, S. 8–9, 13–14, 22–163, 174–178, 181–184; Meyer/Junghans, Unterrichtsmethoden I, Vorwort, Lektion 1, 1.2, 1.4, 1.6, 2–3, 2.6, 3.3, 3.5, 4.3, 5, 5.4, 7.1–7.2, 7.5–7.6, S. 9, 16, 20, 66–67, 94; Meyer/Junghans, Unterrichtsmethoden II, Vorwort, Lektion 1.1, 1.4, 2.5, 3.2–3.3, 3.5, 3.7, 4.3, 4.6, 5.7, 5.9, 6.2, 7.2–7.3, 8.1, 8.4, 8.6, 9, 11, S. 11, 18–19, 85, 151–152, 286–288; Meyer, Unterrichtsplanung, Lektion 5, S. 99, 102–106, 112–114, 124, 126–128, Lektion 6, Abschn. 1.1, 1.3–1.4, 1.6, 2.3, 3.4, 4.1, 6, Lektion 7, Abschn. 1.1–1.3, 2.2, 3.3–3.6, Lektion 8, S. 222–230.*

@@ -200,11 +200,15 @@ nicht prüfbar; Messwerte Ist gegenüber Ziel.
 
 | ID | Entscheid | Datum |
 |---|---|---|
-| G-E1 | | |
-| G-E2 | | |
-| G-E3 | | |
-| G-E4 | | |
-| G-E5 | | |
-| G-E6 | | |
-| G-E7 | | |
-| G-E8 | | |
+| G-E1 | Eigener Gebrauch. Ton knapp, Detailgrad und Umfang darauf ausgerichtet. | 15.12.2026 |
+| G-E2 | Zwei Fassungen. Massgeblich ist `Gesamthandbuch_Quellen-Meyer.md`; `Gesamthandbuch.md` wird nicht mehr gepflegt. Praxisfassung in `etappe-4/praxisfassung/`. | 15.12.2026 |
+| G-E3 | (b) Hinweiskasten zu Grenzen von Effektstärken und Meta-Analysen mit 1–2 zusätzlichen Quellen; derselbe Kasten wie im Methodenhandbuch. | 15.12.2026 |
+| G-E4 | Wie empfohlen: Belegzeile «Belege: Kurztitel, Kapitel/Lektion, S. x–y» am Ende jedes Abschnitts; im Satz nur bei Zahlen und Studien. | 15.12.2026 |
+| G-E5 | Wie empfohlen: Teil 2 auf etwa 20 000 Wörter, Anhang 6.4 als eigene kurze Checklisten, gesamt etwa 45 000 Wörter. | 15.12.2026 |
+| G-E6 | Wie empfohlen: Leitfaden direkt nach der Management Summary; Kernaussagen (bisher Teil 2 und 3) als «Hintergrund». | 15.12.2026 |
+| G-E7 | Wie empfohlen: Teil 3 in die Leitfaden-Schritte 1–5 und 10 einarbeiten, Rest als kurzer Hintergrundabschnitt. | 15.12.2026 |
+| G-E8 | Wie empfohlen: Markdown als Quelle, PDF und Word als Ausgabe mit gemeinsamem Filter für Lesende. | 15.12.2026 |
+
+Entscheide von David, übernommen aus dem Branch `claude/intelligent-ride-3b04ks` (am 15.12.2026 als gültig bestätigt).
+
+**Reihenfolge (15.12.2026):** Zuerst das Methodenhandbuch bis zur freigegebenen T5-Probe, danach AP1 und AP2 hier. AP0 ist damit erledigt.

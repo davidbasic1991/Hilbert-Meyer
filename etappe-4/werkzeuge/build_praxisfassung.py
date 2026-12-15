@@ -6,18 +6,28 @@ und ein druckreifes PDF (.pdf) mit Inhaltsverzeichnis, Seitenzahlen und Lesezeic
 
 Aufruf:
     python3 build_praxisfassung.py <quelle.md> <ziel_ohne_endung> [--title "..."] [--subtitle "..."]
+                                   [--nur-docx] [--fonts-dir <ordner>]
+
+Optionen:
+    --nur-docx   Nur die Word-Datei bauen (kein PDF, kein Chrome noetig) - fuer Kurzproben.
+    --fonts-dir  Schriftenordner fuer das PDF (Standard: ../pdf-build/fonts relativ zum Skript).
+
+Chrome/Chromium wird gesucht in der Reihenfolge: Umgebungsvariable CHROME_PATH,
+macOS-Pfad, /opt/pw-browsers/*/chrome-linux*/chrome, chromium, google-chrome.
 """
 
 import argparse
+import datetime
+import glob
 import html
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
 from pathlib import Path
 
-import fitz  # PyMuPDF
 from docx import Document
 from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -41,7 +51,63 @@ ACCENT2_RGB = RGBColor(0x2C, 0x5E, 0x7A)
 MUTED_RGB = RGBColor(0x5A, 0x6B, 0x78)
 TEXT_RGB = RGBColor(0x1E, 0x25, 0x2B)
 
-CHROME_PATH = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+DEFAULT_TITLE = "Hilbert Meyer: Gesamthandbuch mit Praxisleitfaden"
+DEFAULT_SUBTITLE = "Synthese aus vier Werken von Hilbert Meyer \u2013 Praxisleitfaden und Hintergrund"
+DOC_AUTHOR = "Hilbert Meyer (Synthese)"
+COVER_FOOTER = "Synthese aus vier Werken von Hilbert Meyer"
+
+# ---------------------------------------------------------------------------
+# Lesefilter (gemeinsam fuer PDF und DOCX): entfernt Material, das nicht fuer Lesende ist
+# ---------------------------------------------------------------------------
+# Mehrzeilige Muster (werden auf den ganzen Text angewendet)
+LESEFILTER_BLOCK_PATTERNS = [
+    r"<!--.*?-->",  # HTML-Kommentare, auch mehrzeilig
+]
+# Zeilenmuster: jede Zeile, die darauf passt, wird entfernt
+LESEFILTER_LINE_PATTERNS = [
+    r"\bTODO\b",
+    r"\bGemini\b",
+    r"\bBauplan\b",
+    r"\bEtappe[- ]\d",  # Projektetappe, nicht das Wort an sich (Galperin)
+    r"[\w./-]+\.md\b",  # Dateipfade auf Markdown-Dateien
+]
+
+
+def apply_lesefilter(md_text: str, verbose: bool = True) -> str:
+    """Entfernt vor dem Rendern Kommentare und Arbeitszeilen (identisch fuer PDF und DOCX)."""
+    for pat in LESEFILTER_BLOCK_PATTERNS:
+        md_text = re.sub(pat, "", md_text, flags=re.S)
+    line_res = [re.compile(p) for p in LESEFILTER_LINE_PATTERNS]
+    kept, removed = [], []
+    for line in md_text.splitlines():
+        if any(r.search(line) for r in line_res):
+            removed.append(line)
+        else:
+            kept.append(line)
+    if verbose and removed:
+        print(f"Lesefilter: {len(removed)} Zeile(n) entfernt", file=sys.stderr)
+    return "\n".join(kept) + "\n"
+
+
+def find_chrome():
+    """Chrome/Chromium suchen: CHROME_PATH, bekannte Pfade, PATH."""
+    env = os.environ.get("CHROME_PATH")
+    if env and Path(env).exists():
+        return env
+    candidates = ["/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"]
+    for pat in ("/opt/pw-browsers/*/chrome-linux*/chrome", "/opt/pw-browsers/*/*/chrome-linux*/chrome"):
+        candidates += sorted(glob.glob(pat))
+    for c in candidates:
+        if Path(c).exists():
+            return c
+    for name in ("chromium", "chromium-browser", "google-chrome", "google-chrome-stable"):
+        w = shutil.which(name)
+        if w:
+            return w
+    raise RuntimeError(
+        "Kein Chrome/Chromium gefunden. Umgebungsvariable CHROME_PATH setzen oder --nur-docx verwenden."
+    )
+
 
 NBSP_RULES = [
     (r"\bz\. B\.", "z.\u00a0B."),
@@ -166,7 +232,7 @@ def parse_markdown(md_text: str):
             i += 1
         text = " ".join(p_lines)
         # Metazeile (Belege / Hintergrund / Fundstelle)
-        if re.match(r"^\*(Belege|Hintergrund|Fundstelle):", text) and text.endswith("*"):
+        if re.match(r"^\*(Belege|Hintergrund|Fundstelle):", text) and text.endswith("*") and not text.endswith("\\*"):
             blocks.append({"type": "meta", "text": text})
         else:
             blocks.append({"type": "p", "text": text})
@@ -177,41 +243,56 @@ def parse_markdown(md_text: str):
 # ---------------------------------------------------------------------------
 # Inline-Tokenizer: liefert Liste von (text, bold, italic, code)
 # ---------------------------------------------------------------------------
+# Ein «*» zwischen zwei Buchstaben (Gender-Stern, z. B. Schueler*innen) ist nie Kursiv-Markierung:
+# Kursiv beginnt nur, wenn davor kein Wortzeichen/«*» steht, und endet nur, wenn danach keines folgt.
 INLINE_RE = re.compile(
-    r"(\*\*\*.*?\*\*\*|\*\*.*?\*\*|\*[^*\n]+?\*|`[^`\n]+?`|\[([^\]]+)\]\(([^)]+)\))"
+    r"(?P<bi>\*\*\*(?=\S)(?P<bi_t>.+?)(?<=\S)\*\*\*)"
+    r"|(?P<b>\*\*(?=[^\s*])(?P<b_t>.+?)(?<=[^\s])\*\*(?!\*))"
+    r"|(?P<i>(?<![\w*])\*(?=[^\s*])(?P<i_t>(?:[^*\n]|(?<=\w)\*(?=\w))+?)(?<=[^\s*])\*(?![\w*]))"
+    r"|(?P<c>`(?P<c_t>[^`\n]+?)`)"
+    r"|(?P<l>\[(?P<l_t>[^\]]+)\]\((?P<l_u>[^)]+)\))"
 )
+_ESC_RE = re.compile(r"\\([\\`*_{}\[\]()#+.!|<>~-])")
+_ESC_BASE = 0xE000  # Private-Use-Zeichen als Platzhalter fuer maskierte Zeichen
 
 
-def parse_inline(text: str):
-    text = apply_nbsp(text)
+def _unescape(t: str) -> str:
+    return re.sub("[\ue000-\ue0ff]", lambda m: chr(ord(m.group(0)) - _ESC_BASE), t)
+
+
+def _tokenize(text: str, bold=False, italic=False):
     tokens = []
     pos = 0
     for m in INLINE_RE.finditer(text):
         if m.start() > pos:
-            tokens.append((text[pos : m.start()], False, False, False))
-        raw = m.group(0)
-        if raw.startswith("***") and raw.endswith("***"):
-            tokens.append((raw[3:-3], True, True, False))
-        elif raw.startswith("**") and raw.endswith("**"):
-            tokens.append((raw[2:-2], True, False, False))
-        elif raw.startswith("*") and raw.endswith("*"):
-            tokens.append((raw[1:-1], False, True, False))
-        elif raw.startswith("`") and raw.endswith("`"):
-            tokens.append((raw[1:-1], False, False, True))
-        elif m.group(2) is not None:
-            tokens.append((m.group(2), False, False, False))
+            tokens.append((text[pos : m.start()], bold, italic, False))
+        if m.group("bi"):
+            tokens += _tokenize(m.group("bi_t"), True, True)
+        elif m.group("b"):
+            tokens += _tokenize(m.group("b_t"), True, italic)
+        elif m.group("i"):
+            tokens += _tokenize(m.group("i_t"), bold, True)
+        elif m.group("c"):
+            # Code-Spannen erscheinen als normaler Text (ohne sichtbare Backticks)
+            tokens.append((m.group("c_t"), bold, italic, False))
+        elif m.group("l"):
+            tokens += _tokenize(m.group("l_t"), bold, italic)
         pos = m.end()
     if pos < len(text):
-        tokens.append((text[pos:], False, False, False))
+        tokens.append((text[pos:], bold, italic, False))
     return tokens
+
+
+def parse_inline(text: str):
+    text = apply_nbsp(text)
+    text = _ESC_RE.sub(lambda m: chr(_ESC_BASE + ord(m.group(1))), text)
+    return [(_unescape(t), b, i, c) for t, b, i, c in _tokenize(text) if t]
 
 
 def inline_to_html(text: str) -> str:
     out = []
     for txt, bold, italic, code in parse_inline(text):
         esc = html.escape(txt)
-        if code:
-            esc = f"<code>{esc}</code>"
         if bold and italic:
             esc = f"<strong><em>{esc}</em></strong>"
         elif bold:
@@ -224,6 +305,30 @@ def inline_to_html(text: str) -> str:
 
 def strip_md_inline(text: str) -> str:
     return "".join(t for t, _, _, _ in parse_inline(text))
+
+
+def content_blocks(blocks):
+    """Inhalt ab der Ueberschrift «Teil 0» (davor liegt Titelmaterial); ohne «Teil 0» (Kurzprobe) alles."""
+    for idx, blk in enumerate(blocks):
+        if blk["type"] == "heading" and blk["level"] == 1 and blk["text"].startswith("Teil 0"):
+            return blocks[idx:]
+    return blocks
+
+
+def in_toc(level: int, plain_text: str) -> bool:
+    """Ebene 1-2 sowie die «Schritt N»-Ueberschriften (Ebene 3) kommen ins Verzeichnis/die Lesezeichen."""
+    return level in (1, 2) or (level == 3 and plain_text.startswith("Schritt"))
+
+
+def toc_headings(blocks):
+    """Ueberschriften fuer das Inhaltsverzeichnis: Liste von (Ebene, Klartext)."""
+    out = []
+    for b in content_blocks(blocks):
+        if b["type"] == "heading":
+            t = strip_md_inline(b["text"])
+            if in_toc(b["level"], t):
+                out.append((b["level"], t))
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -292,11 +397,37 @@ def add_field(paragraph, field_text: str, font_size=9, color=MUTED_RGB):
     run._r.append(fldChar3)
 
 
-def enable_update_fields(doc: Document):
-    settings = doc.settings.element
-    uf = OxmlElement("w:updateFields")
-    uf.set(qn("w:val"), "true")
-    settings.append(uf)
+def add_bookmark(paragraph, name: str, bm_id: int):
+    start = OxmlElement("w:bookmarkStart")
+    start.set(qn("w:id"), str(bm_id))
+    start.set(qn("w:name"), name)
+    end = OxmlElement("w:bookmarkEnd")
+    end.set(qn("w:id"), str(bm_id))
+    paragraph._p.insert(1 if paragraph._p.pPr is not None else 0, start)
+    paragraph._p.append(end)
+
+
+def add_internal_link(paragraph, text: str, anchor: str, font_size, color, bold=False):
+    link = OxmlElement("w:hyperlink")
+    link.set(qn("w:anchor"), anchor)
+    link.set(qn("w:history"), "1")
+    r = OxmlElement("w:r")
+    rPr = OxmlElement("w:rPr")
+    if bold:
+        rPr.append(OxmlElement("w:b"))
+    col = OxmlElement("w:color")
+    col.set(qn("w:val"), str(color))
+    rPr.append(col)
+    sz = OxmlElement("w:sz")
+    sz.set(qn("w:val"), str(int(font_size * 2)))
+    rPr.append(sz)
+    r.append(rPr)
+    t = OxmlElement("w:t")
+    t.set(qn("xml:space"), "preserve")
+    t.text = text
+    r.append(t)
+    link.append(r)
+    paragraph._p.append(link)
 
 
 def add_inline_runs(p, text: str, font_size=10.5, color=TEXT_RGB, base_italic=False):
@@ -306,14 +437,25 @@ def add_inline_runs(p, text: str, font_size=10.5, color=TEXT_RGB, base_italic=Fa
         r.italic = italic or base_italic
         r.font.size = Pt(font_size)
         r.font.color.rgb = color
-        if code:
-            r.font.name = "Menlo"
-            r.font.size = Pt(font_size - 1)
 
 
 def build_docx(blocks, out_docx: Path, title: str, subtitle: str):
     doc = Document()
-    enable_update_fields(doc)
+
+    # Metadaten
+    cp = doc.core_properties
+    now = datetime.datetime.now()
+    cp.title = title
+    cp.subject = subtitle
+    cp.author = DOC_AUTHOR
+    cp.last_modified_by = DOC_AUTHOR
+    cp.comments = ""
+    cp.keywords = ""
+    cp.category = ""
+    cp.language = "de-CH"
+    cp.created = now
+    cp.modified = now
+    cp.revision = 1
 
     # Seite: A4
     section = doc.sections[0]
@@ -377,7 +519,7 @@ def build_docx(blocks, out_docx: Path, title: str, subtitle: str):
     for _ in range(5):
         doc.add_paragraph("")
     p_kicker = doc.add_paragraph()
-    rk = p_kicker.add_run("PRAXISFASSUNG FÜR LEHRPERSONEN")
+    rk = p_kicker.add_run("HANDBUCH FÜR LEHRPERSONEN")
     rk.font.name = "Helvetica Neue"
     rk.font.size = Pt(10)
     rk.font.bold = True
@@ -411,10 +553,7 @@ def build_docx(blocks, out_docx: Path, title: str, subtitle: str):
     for _ in range(10):
         doc.add_paragraph("")
     p_foot = doc.add_paragraph()
-    rf = p_foot.add_run(
-        "Synthese aus vier Hauptwerken von Hilbert Meyer · "
-        "Aufbereitet nach dem Acht-Punkte-Leitfaden für die Unterrichtspraxis"
-    )
+    rf = p_foot.add_run(COVER_FOOTER)
     rf.font.name = "Helvetica Neue"
     rf.font.size = Pt(9.5)
     rf.font.color.rgb = MUTED_RGB
@@ -430,32 +569,26 @@ def build_docx(blocks, out_docx: Path, title: str, subtitle: str):
     rtoc.font.bold = True
     rtoc.font.color.rgb = ACCENT_RGB
 
-    p_toc_hint = doc.add_paragraph()
-    p_toc_hint.paragraph_format.space_after = Pt(6)
-    rhint = p_toc_hint.add_run(
-        "(Hinweis: In Word beim Öffnen «Felder aktualisieren» bestätigen oder Rechtsklick → «Felder aktualisieren», um die aktuellen Seitenzahlen anzuzeigen.)"
-    )
-    rhint.font.size = Pt(8.5)
-    rhint.font.italic = True
-    rhint.font.color.rgb = MUTED_RGB
-
-    p_toc = doc.add_paragraph()
-    add_field(p_toc, 'TOC \\o "1-3" \\h \\z \\u', font_size=10, color=TEXT_RGB)
+    # Statisches Inhaltsverzeichnis (Ebene 1-2, mit internen Links auf Lesezeichen)
+    toc_list = toc_headings(blocks)
+    for k, (lvl, ttxt) in enumerate(toc_list):
+        pt = doc.add_paragraph()
+        pt.paragraph_format.left_indent = Cm({1: 0.0, 2: 0.6}.get(lvl, 1.3))
+        pt.paragraph_format.space_before = Pt(6 if lvl == 1 else 0)
+        pt.paragraph_format.space_after = Pt(1.5)
+        add_internal_link(
+            pt, ttxt, f"_Toc{k + 1:04d}", 10 if lvl == 1 else 9.5,
+            ACCENT_HEX if lvl == 1 else TEXT_HEX, bold=(lvl == 1),
+        )
     doc.add_page_break()
 
     # --- INHALT ---
     # Ueberspringe die Markdown-Kopfzeilen vor "# Teil 0" (weil Titelseite + TOC schon gebaut sind)
-    skip_intro = True
     first_teil = True
+    toc_idx = 0
 
-    for blk in blocks:
+    for blk in content_blocks(blocks):
         btype = blk["type"]
-
-        if skip_intro:
-            if btype == "heading" and blk["level"] == 1 and blk["text"].startswith("Teil 0"):
-                skip_intro = False
-            else:
-                continue
 
         if btype == "hr":
             continue
@@ -468,6 +601,9 @@ def build_docx(blocks, out_docx: Path, title: str, subtitle: str):
                     doc.add_page_break()
                 first_teil = False
             h = doc.add_heading(txt, level=lvl)
+            if in_toc(lvl, txt):
+                toc_idx += 1
+                add_bookmark(h, f"_Toc{toc_idx:04d}", toc_idx)
             if lvl == 1:
                 # Dezente Linie unter H1
                 pPr = h._p.get_or_add_pPr()
@@ -486,7 +622,7 @@ def build_docx(blocks, out_docx: Path, title: str, subtitle: str):
             p = doc.add_paragraph()
             p.paragraph_format.space_before = Pt(2)
             p.paragraph_format.space_after = Pt(8)
-            raw = blk["text"].strip("*")
+            raw = blk["text"][1:-1]
             add_inline_runs(p, raw, font_size=9.0, color=MUTED_RGB, base_italic=True)
             continue
 
@@ -622,17 +758,11 @@ def build_html_doc(blocks, title: str, subtitle: str, fonts_dir: Path, page_map:
     # Ueberschriften sammeln (ab Teil 0)
     toc_entries = []
     content_html = []
-    skip_intro = True
     first_teil = True
     hid = 0
 
-    for blk in blocks:
+    for blk in content_blocks(blocks):
         btype = blk["type"]
-        if skip_intro:
-            if btype == "heading" and blk["level"] == 1 and blk["text"].startswith("Teil 0"):
-                skip_intro = False
-            else:
-                continue
 
         if btype == "hr":
             continue
@@ -643,7 +773,7 @@ def build_html_doc(blocks, title: str, subtitle: str, fonts_dir: Path, page_map:
             plain_txt = strip_md_inline(raw_txt)
             hid += 1
             anchor = f"sec-{hid}"
-            if lvl in (1, 2) or (lvl == 3 and plain_txt.startswith("Schritt ")):
+            if in_toc(lvl, plain_txt):
                 toc_entries.append((lvl, anchor, plain_txt))
             cls = ""
             if lvl == 1:
@@ -657,7 +787,7 @@ def build_html_doc(blocks, title: str, subtitle: str, fonts_dir: Path, page_map:
             continue
 
         if btype == "meta":
-            raw = blk["text"].strip("*")
+            raw = blk["text"][1:-1]
             content_html.append(f'<p class="meta-line">{inline_to_html(raw)}</p>')
             continue
 
@@ -991,14 +1121,15 @@ def build_html_doc(blocks, title: str, subtitle: str, fonts_dir: Path, page_map:
     tbody tr:nth-child(even) {{
       background: #{ALT_ROW_HEX};
     }}
-    code {{
-      font-family: Menlo, monospace;
-      font-size: 8.8pt;
-      background: #f0f3f6;
-      padding: 1pt 3pt;
-      border-radius: 2pt;
-    }}
     """
+
+    toc_section = (
+        '<section class="toc-page"><div class="toc-heading">Inhaltsverzeichnis</div>'
+        + "".join(toc_rows)
+        + "</section>"
+        if toc_rows
+        else ""
+    )
 
     html_doc = f"""<!DOCTYPE html>
 <html lang="de-CH">
@@ -1009,19 +1140,16 @@ def build_html_doc(blocks, title: str, subtitle: str, fonts_dir: Path, page_map:
 </head>
 <body>
   <section class="cover">
-    <div class="cover-kicker">Praxisfassung für Lehrpersonen</div>
+    <div class="cover-kicker">Handbuch für Lehrpersonen</div>
     <h1 class="cover-title">{html.escape(title)}</h1>
     <p class="cover-sub">{html.escape(subtitle)}</p>
     <div class="cover-rule"></div>
     <div class="cover-footer">
-      Synthese aus vier Hauptwerken von Hilbert Meyer · Aufbereitet nach dem Acht-Punkte-Leitfaden für die Unterrichtspraxis
+      {html.escape(COVER_FOOTER)}
     </div>
   </section>
 
-  <section class="toc-page">
-    <div class="toc-heading">Inhaltsverzeichnis</div>
-    {''.join(toc_rows)}
-  </section>
+  {toc_section}
 
   <main>
     {''.join(content_html)}
@@ -1033,9 +1161,10 @@ def build_html_doc(blocks, title: str, subtitle: str, fonts_dir: Path, page_map:
 
 
 def render_pdf_chrome(html_path: Path, pdf_path: Path):
+    chrome = find_chrome()
     with tempfile.TemporaryDirectory() as profile_dir:
         cmd = [
-            CHROME_PATH,
+            chrome,
             "--headless=new",
             "--disable-gpu",
             "--no-sandbox",
@@ -1053,6 +1182,11 @@ def render_pdf_chrome(html_path: Path, pdf_path: Path):
 
 def extract_toc_pages(pdf_path: Path, toc_entries):
     """Findet die exakten Seitenzahlen der TOC-Eintraege ueber die internen Links im PDF."""
+    try:
+        import pymupdf as fitz  # PyMuPDF (nur fuer das PDF noetig)
+    except ImportError:
+        import fitz
+
     doc = fitz.open(str(pdf_path))
     page_map = {}
 
@@ -1085,6 +1219,11 @@ def extract_toc_pages(pdf_path: Path, toc_entries):
 
 def attach_pdf_bookmarks(pdf_path: Path, toc_entries, page_map: dict):
     """Schreibt native PDF-Lesezeichen (Outline) in die fertige PDF-Datei."""
+    try:
+        import pymupdf as fitz  # PyMuPDF (nur fuer das PDF noetig)
+    except ImportError:
+        import fitz
+
     doc = fitz.open(str(pdf_path))
     outline = []
     for lvl, anchor, title in toc_entries:
@@ -1103,6 +1242,11 @@ def attach_pdf_bookmarks(pdf_path: Path, toc_entries, page_map: dict):
 
 
 def build_pdf(blocks, out_pdf: Path, title: str, subtitle: str, fonts_dir: Path):
+    try:
+        import pymupdf as fitz  # PyMuPDF (nur fuer das PDF noetig)
+    except ImportError:
+        import fitz
+
     with tempfile.TemporaryDirectory() as tmpdir:
         tmp_html = Path(tmpdir) / "book.html"
 
@@ -1129,6 +1273,15 @@ def build_pdf(blocks, out_pdf: Path, title: str, subtitle: str, fonts_dir: Path)
 
         attach_pdf_bookmarks(out_pdf, toc_entries, page_map)
         doc = fitz.open(str(out_pdf))
+        doc.set_metadata({
+            "title": title, "author": DOC_AUTHOR, "subject": subtitle,
+            "keywords": "", "creator": "", "producer": "",
+        })
+        tmp_meta = out_pdf.with_suffix(".tmp.pdf")
+        doc.save(str(tmp_meta), garbage=3, deflate=True)
+        doc.close()
+        os.replace(tmp_meta, out_pdf)
+        doc = fitz.open(str(out_pdf))
         pages = len(doc)
         doc.close()
         return pages, len(page_map), len(toc_entries)
@@ -1138,9 +1291,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("src", help="Pfad zur Markdown-Quelldatei")
     ap.add_argument("out_base", help="Ausgabepfad ohne Dateiendung (.docx / .pdf)")
-    ap.add_argument("--title", default="Hilbert Meyer: Gesamthandbuch mit Praxisleitfaden")
-    ap.add_argument("--subtitle", default="Unterricht planen, gestalten und reflektieren – die Praxisfassung")
+    ap.add_argument("--title", default=DEFAULT_TITLE)
+    ap.add_argument("--subtitle", default=DEFAULT_SUBTITLE)
     ap.add_argument("--fonts-dir", default=None)
+    ap.add_argument("--nur-docx", action="store_true", help="Nur DOCX bauen (kein PDF)")
     args = ap.parse_args()
 
     src = Path(args.src)
@@ -1151,14 +1305,16 @@ def main():
         else Path(__file__).resolve().parent.parent / "pdf-build" / "fonts"
     )
 
-    md_text = src.read_text(encoding="utf-8")
+    md_text = apply_lesefilter(src.read_text(encoding="utf-8"))
     blocks = parse_markdown(md_text)
 
-    out_docx = out_base.with_suffix(".docx")
+    out_docx = Path(str(out_base) + ".docx")
     build_docx(blocks, out_docx, args.title, args.subtitle)
     print(f"DOCX erstellt: {out_docx} ({out_docx.stat().st_size:,} Bytes)")
 
-    out_pdf = out_base.with_suffix(".pdf")
+    if args.nur_docx:
+        return
+    out_pdf = Path(str(out_base) + ".pdf")
     pages, mapped, total = build_pdf(blocks, out_pdf, args.title, args.subtitle, fonts_dir)
     print(f"PDF erstellt:  {out_pdf} ({out_pdf.stat().st_size:,} Bytes, {pages} Seiten, TOC {mapped}/{total} Eintraege)")
 

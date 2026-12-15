@@ -6,10 +6,10 @@
 - **Teil 0:** Einstieg – Wozu dieses Handbuch dient und wie du es nutzt
 - **Teil 1:** Management Summary – Fünf Grundgedanken in zwei Minuten
 - **Teil 2:** Unterrichtsleitfaden – Vier Phasen, elf Schritte (Schritt 0 bis Schritt 10)
-- **Teil 3:** Hintergrund – Meyers Kernaussagen (Kapitel 2.1 bis 2.10, inkl. Kasten «Forschungszahlen richtig lesen»)
+- **Teil 3:** Hintergrund – Meyers Kernaussagen (Kapitel 3.1 bis 3.10, inkl. Kasten «Forschungszahlen richtig lesen»)
 - **Teil 4:** Glossar – 36 zentrale Fachbegriffe
-- **Teil 5:** Werkzeuge – Gesamtcheckliste, Planungsraster, Checklisten und drei Beobachtungsbögen
-- **Teil 6:** Quellen und Literatur
+- **Teil 5:** Werkzeuge – Checklisten, Planungsraster, Beobachtungsbögen und Musterentwürfe
+- **Teil 6:** Belege und Literatur
 
 ---
 
@@ -18,7 +18,7 @@
 ## Wozu dieses Handbuch dient
 Dieses Handbuch bündelt vier Grundlagenwerke von Hilbert Meyer (zwei davon mit Carola Junghans) zu einem kompakten Praxissystem. Es verfolgt zwei Ziele. Erstens verstehst du, was guten Unterricht im Kern ausmacht. Zweitens setzt du diese Prinzipien Schritt für Schritt in deiner eigenen Klasse um.
 
-Das Handbuch richtet sich an Studierende, Referendar*innen, Berufs- und Quereinsteigende sowie erfahrene Lehrkräfte aller Stufen und Fächer. Es ist kein starres Rezeptbuch und verlangt keinen Perfektionismus. Stattdessen folgt es dem Motto «Small is beautiful!»: Führe Neues in kleinen, machbaren Schritten ein und wähle gezielt, was zu deiner Klasse passt.
+Das Handbuch ist ein Arbeitsbuch für deine eigene Unterrichtspraxis – für die Planung einzelner Stunden ebenso wie für die Reflexion danach. Es ist kein starres Rezeptbuch und verlangt keinen Perfektionismus. Stattdessen folgt es dem Motto «Small is beautiful!»: Führe Neues in kleinen, machbaren Schritten ein und wähle gezielt, was zu deiner Klasse passt.
 
 ## Aufbau und Nutzung
 Die Gliederung folgt deinem Arbeitsalltag – vom raschen Überblick bis zur theoretischen Vertiefung:
@@ -46,29 +46,29 @@ Fünf Grundgedanken tragen das gesamte Handbuch. Jeder Gedanke zeigt kurz, worau
 ## 1. Unterricht ist ein Angebot, Lernen bleibt Eigenleistung
 Nach dem **Angebots-Nutzungs-Modell** machst du als Lehrperson lediglich Lernangebote. Ob und wie Schüler*innen sie nutzen, liegt weitgehend bei ihnen selbst. Lernen bleibt unsichtbar und lässt sich nicht mechanisch erzeugen. Zwischen Struktur-, Prozess- und Ergebnisqualität stehen bildlich gesprochen «schwarze Mauern».
 
-*Für deinen Unterricht:* Du kannst Lernen nicht erzwingen. Du kannst aber klare Bedingungen, echte Lernzeit und ein tragfähiges Arbeitsbündnis schaffen (→ Teil 3, Kap. 2.1).
+*Für deinen Unterricht:* Du kannst Lernen nicht erzwingen. Du kannst aber klare Bedingungen, echte Lernzeit und ein tragfähiges Arbeitsbündnis schaffen (→ Teil 3, Kap. 3.1).
 
 ## 2. Qualität entsteht durch Stimmigkeit im Didaktischen Sechseck
 In jeder Stunde greifen sechs Dimensionen ineinander: Ziele, Inhalte, zeitlicher Verlauf, Methoden, Sozialformen und Raum. Nach dem **Wechselwirkungsgesetz** beeinflusst jede Änderung an einer Ecke alle fünf anderen. Methoden sind deshalb nie blosse «Verpackung». Stimmigkeit allein reicht allerdings nicht – auch schlechter Unterricht kann in sich schlüssig sein.
 
-*Für deinen Unterricht:* Wähle Methode und Sozialform stets vom Ziel, Inhalt und Lernstand her. Prüfe danach das Zusammenspiel aller sechs Ecken (→ Teil 3, Kap. 2.1 und 2.4).
+*Für deinen Unterricht:* Wähle Methode und Sozialform stets vom Ziel, Inhalt und Lernstand her. Prüfe danach das Zusammenspiel aller sechs Ecken (→ Teil 3, Kap. 3.1 und 3.4).
 
 ## 3. Führen und Freigeben ausbalancieren
 Guter Unterricht löst Grundspannungen nicht auf, sondern hält sie im Gleichgewicht – etwa Nähe und Distanz, Vertiefung und Besinnung sowie Leitung und Freiheit. «Wer lehrt, lenkt!» Zugleich verlangt Mündigkeit, dass Lernende zunehmend selbstständig arbeiten. Je weiter du öffnest, desto präziser müssen deine abbaubaren **Lerngerüste** sein.
 
-*Für deinen Unterricht:* Baue Selbstständigkeit schrittweise über klare Strukturen und Hilfen auf. Lass deine Klasse nie unvorbereitet mit offenen Aufgaben allein (→ Teil 3, Kap. 2.4 und 2.9).
+*Für deinen Unterricht:* Baue Selbstständigkeit schrittweise über klare Strukturen und Hilfen auf. Lass deine Klasse nie unvorbereitet mit offenen Aufgaben allein (→ Teil 3, Kap. 3.4 und 3.9).
 
 ## 4. Methodentiefe vor Methodenvielfalt
 Guter Unterricht lebt nicht von möglichst vielen Verfahren, sondern von **Methodentiefe**. Gemeint ist ein sicher beherrschter Grundstock, den du und deine Klasse immer selbstständiger nutzen. Für die Mischung der drei Grundformen (Direkte Instruktion, individualisierender und kooperativer Unterricht) gilt: «Mischwald ist besser als Monokultur».
 
-*Für deinen Unterricht:* Übe ein kleines Repertoire bis zur sicheren Routine. Wechsle dabei gezielt zwischen gemeinsamen, individuellen und kooperativen Phasen (→ Teil 3, Kap. 2.5).
+*Für deinen Unterricht:* Übe ein kleines Repertoire bis zur sicheren Routine. Wechsle dabei gezielt zwischen gemeinsamen, individuellen und kooperativen Phasen (→ Teil 3, Kap. 3.5).
 
 ## 5. Realismus und Reflexion statt Perfektionismus
-Niemand erfüllt alle zehn Qualitätsmerkmale zugleich perfekt; starke Lehrkräfte pflegen ihr eigenes Profil. Nach dem Motto «Small is beautiful!» schützt dich **Anspruchsökonomie** vor Überlastung. Die **Sparsamkeitsregel** entlastet deine Vorbereitung: Kläre nur, was für genau diese Klasse und dieses Thema zählt – meist für eine ganze Einheit. Dein Können wächst in der **Aktions-Reflexions-Spirale** aus Ausprobieren und Auswerten.
+Niemand erfüllt alle zehn Qualitätsmerkmale zugleich perfekt; starke Lehrpersonen pflegen ihr eigenes Profil. Nach dem Motto «Small is beautiful!» schützt dich **Anspruchsökonomie** vor Überlastung. Die **Sparsamkeitsregel** entlastet deine Vorbereitung: Kläre nur, was für genau diese Klasse und dieses Thema zählt – meist für eine ganze Einheit. Dein Können wächst in der **Aktions-Reflexions-Spirale** aus Ausprobieren und Auswerten.
 
-*Für deinen Unterricht:* Setze dir pro Phase eine kleine, realistische Entwicklungsaufgabe. Hole gezielt Rückmeldungen ein und schütze dich vor Perfektionismus (→ Teil 3, Kap. 2.9; Teil 2, Schritt 2).
+*Für deinen Unterricht:* Setze dir pro Phase eine kleine, realistische Entwicklungsaufgabe. Hole gezielt Rückmeldungen ein und schütze dich vor Perfektionismus (→ Teil 3, Kap. 3.9; Teil 2, Schritt 2).
 
-*Belege: Meyer, Guter Unterricht, Kap. 2.1–2.2, 3.0, 3.6, 4.2, 5.1–5.2, 5.4, Merkmal 6, S. 26, 29–30, 47, 110, 121, 171, 189, 193, 199–200; Meyer/Junghans, Unterrichtsmethoden I, Lektion 1.1, 1.4, 1.6, 2.5–2.6, 3.5, 7.1, S. 30, 42, 61–62, 66–67, 94, 207, 210; Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.4, 3.2, 3.5, 3.7, 4, 11.4, S. 33–35, 78, 85, 94–95, 124, 440–441; Meyer, Unterrichtsplanung, Lektion 6, Abschn. 1.1, 1.4, Thesen 6.2–6.3; Lektion 7, Abschn. 1.2.*
+*Belege: Meyer, Guter Unterricht, Kap. 2.1–2.2, 3.0, 3.6, 4.2, 5.1–5.2, 5.4, Merkmal 6, S. 26, 29–30, 47, 110, 121, 171, 189, 193, 199–200; Meyer/Junghans, Unterrichtsmethoden I, Lektion 1.1, 1.4, 1.6, 2.5–2.6, 3.5, 7.1, S. 30, 42, 61–62, 66–67, 94, 207, 210; Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.4, 3.2, 3.5, 3.7, 4, 11.4, S. 33–35, 78, 85, 94–95, 124, 440–441; Meyer, Unterrichtsplanung, Lektion 6, Abschn. 1.1, 1.4, These 6.2–6.3, Lektion 7, Abschn. 1.2.*
 
 ---
 
@@ -92,7 +92,15 @@ Auf dem Schreibtisch helfen dir die einseitige Gesamtcheckliste und die ausfüll
 ### Schritt 0: Lernumgebung, Klima und Grundordnung vorbereiten
 
 #### Worum es geht
-Guter Unterricht beginnt lange vor dem Klingelzeichen. Du gestaltest einen funktionalen, einladenden Raum und stellst brauchbares Lernwerkzeug bereit. Zugleich pflegst du klare Regeln und ein tragfähiges Arbeitsbündnis (einen verbindlichen Vertrag über die Zusammenarbeit). Auch die digitale Infrastruktur – etwa verlässlicher Internetzugang – gehört dazu. Ein Klassenraum enthält bildlich gesprochen «eingefrorene» Ziel-, Inhalts- und Methodenentscheidungen, die im Unterricht wieder «aufgetaut» werden. Eine klug vorbereitete Umgebung nach Maria Montessori schafft **gute Ordnung**. Sie stärkt die Identifikation mit dem Raum, spart Zeit und sorgt für inhaltliche, prozessuale und mediale Vorentlastung.
+Guter Unterricht beginnt lange vor dem Klingelzeichen: Du gestaltest einen funktionalen, einladenden Raum, stellst brauchbares Lernwerkzeug bereit und pflegst klare Regeln und ein tragfähiges Arbeitsbündnis (einen verbindlichen Vertrag über die Zusammenarbeit). Ein Klassenraum enthält «eingefrorene» Ziel-, Inhalts- und Methodenentscheidungen, die im Unterricht wieder «aufgetaut» werden. Eine klug vorbereitete Umgebung schafft **gute Ordnung**, stärkt die Identifikation mit dem Raum und spart Zeit.
+
+
+#### Leitfragen
+- Welche Entscheidungen zu Zielen, Inhalten und Methoden stecken schon in meinem Raum?
+- Welche Sozialformen muss der Raum tragen, und wie beweglich ist das Mobiliar?
+- Welche wenigen Regeln und Routinen entlasten uns wirklich?
+- Wo sitzt wer, und wo liegen Lernwerkzeug und Geräte?
+- Wie baue ich Respekt, Gerechtigkeit, Verantwortung und Fürsorge im Arbeitsbündnis auf?
 
 #### So gehst du vor
 1. **Raum beweglich einrichten:** Achte auf Licht, Luft, Akustik und mobiles Mobiliar für alle vier Sozialformen (Plenum, Gruppe, Tandem, Einzelarbeit). Schaffe nach Möglichkeit Funktionsecken (Stuhlkreis, Leseecke) und Pinnwände für Schülerarbeiten.
@@ -120,9 +128,9 @@ Schon kleine Details machen einen nüchternen Raum einladend: ein frischer Blume
 - Hat jede Person einen festen Platz und eine klare Mitverantwortung?
 - Sind alle analogen und digitalen Arbeitsmittel für die Einheit funktionstüchtig und griffbereit?
 
-*Hintergrund: Teil 3, Kap. 2.6 (Klima, Lernumgebung), Kap. 2.4 (Klare Strukturierung) · Glossar: Arbeitsbündnis, Lernförderliches Klima, Vorbereitete Umgebung.*
+*Hintergrund: Teil 3, Kap. 3.6 (Klima, Lernumgebung), Kap. 3.4 (Klare Strukturierung) · Glossar: Arbeitsbündnis, Lernförderliches Klima, Vorbereitete Umgebung.*
 
-*Belege: Meyer, Guter Unterricht, Merkmale 1, 3, 10, S. 81–82, 155–162; Meyer/Junghans, Unterrichtsmethoden II, Lektion 3.2, 5.6, 6, 9.5.4, S. 76–77, 148, 181–182, 332; Meyer, Unterrichtsplanung, Lektion 5 (Station 0), Lektion 7, Abschn. 3.5–3.6.*
+*Belege: Meyer, Guter Unterricht, Merkmale 1, 3, 10, S. 81–82, 155–162; Meyer/Junghans, Unterrichtsmethoden II, Lektion 3.2, 5.6, 6, 9.5.4, S. 76–77, 148, 181–182, 332; Meyer, Unterrichtsplanung, Lektion 5, S. 102–104, Lektion 7, Abschn. 3.5–3.6.*
 
 ---
 
@@ -131,7 +139,15 @@ Schon kleine Details machen einen nüchternen Raum einladend: ein frischer Blume
 ### Schritt 1: Thema und Aufgabenstellung klären
 
 #### Worum es geht
-Sobald das Thema in deiner Unterrichtseinheit verortet ist, formulierst du eine erste, präzise Aufgabenstellung. Das Thema sagt, *worum* es geht – die Aufgabe legt fest, *was* die Klasse konkret tut. Eine gute Aufgabe ist ein «kleines Kunstwerk». Sie verbindet Anfang und Ende der Stunde und verhindert «träges Wissen» (Wissen, das im Alltag ungenutzt bleibt). Zugleich steuert sie fünf Schritte: Aufgabe verstehen, Voraussetzungen klären, Lösungsidee entwickeln, Schritte ausführen und Ergebnisse prüfen. Entscheidend ist die **Passung**: Fehlen deiner Klasse die Voraussetzungen für eine noch so kluge Idee, musst du sie «beerdigen».
+Sobald das Thema in deiner Unterrichtseinheit verortet ist, formulierst du eine präzise Aufgabenstellung. Das Thema sagt, *worum* es geht – die Aufgabe legt fest, *was* die Klasse konkret tut. Eine gute Aufgabe ist ein «kleines Kunstwerk», verbindet Anfang und Ende der Stunde und verhindert «träges Wissen»; entscheidend ist die **Passung** zu den Voraussetzungen deiner Klasse.
+
+
+#### Leitfragen
+- Was ist das Thema, und was genau soll die Klasse tun?
+- Welcher Kern des Stoffs ist für genau diese Klasse bedeutsam?
+- Soll die Aufgabe geschlossen, halboffen oder offen sein?
+- Passen die Voraussetzungen der Klasse zur Aufgabe?
+- Habe ich die Aufgabe selbst durchgespielt?
 
 #### So gehst du vor
 1. **Thema einordnen:** Kläre den Platz der Stunde in der Einheit und im Lehrplan.
@@ -141,14 +157,14 @@ Sobald das Thema in deiner Unterrichtseinheit verortet ist, formulierst du eine 
 5. **Aufgabe selbst lösen (Anfängertipp):** Bearbeite deine geplante Aufgabe genau so, wie es die Lernenden sollen. Dabei fallen fehlende Schritte oder versteckte Hürden sofort auf.
 
 #### Passende Werkzeuge
-- **Checkliste Aufgabenanalyse:** Prüft in sechs Punkten Aufgabenstellung, Sachstruktur, Arbeitsbogen (Schrittfolge), Hilfen, Kontrollen und Persönlichkeitsbildung (→ Teil 5, Werkzeuge).
+- **Checkliste Aufgabenanalyse:** Prüft in sechs Punkten Aufgabenstellung, Sachstruktur, Arbeitsbogen (Schrittfolge), Hilfen, Kontrollen und Persönlichkeitsbildung (→ Teil 5, Kap. 5.3 «Checkliste Aufgaben- und Lernstandsanalyse»).
 - **Methodische Leitfrage nach Gisela Blankertz:** Verdichtet Ziel-, Inhalts- und Methodenentscheidungen auf einen klaren Fokus.
 - **Kastenschema und Prüffragen zur Aufgabenkonstruktion:** Verknüpft Bedingungsanalyse, Leitfrage, Aufträge und Hilfen; prüft Entwicklungslogik, Herausforderung, Aktivierung, Individualisierung, Reflexivität und Transparenz.
 - **Auftragsformate:** Reicht vom Brainstorming-, Sortier-, Recherche- oder Simulationsauftrag bis zum Korrektur- und Auswertungsauftrag.
 
 #### Typische Stolpersteine
 - **Diffuse Aufträge:** Vage Sätze wie «Macht euch Gedanken …» lassen Stunden rasch aus dem Ruder laufen. *Abhilfe:* Formuliere eindeutige Tätigkeitsverben und klare Teilaufträge.
-- **Unterforderung:** Zu schlichte Aufgaben zerstören die Motivation schneller als anspruchsvolle (anders als etwa in Japan neigen Lehrkräfte hier oft zu Unterforderung). *Abhilfe:* Prüfe, ob die Aufgabe wirklich zum Denken herausfordert.
+- **Unterforderung:** Zu schlichte Aufgaben zerstören die Motivation schneller als anspruchsvolle (anders als etwa in Japan neigen Lehrpersonen hier oft zu Unterforderung). *Abhilfe:* Prüfe, ob die Aufgabe wirklich zum Denken herausfordert.
 - **Offene Aufgaben unterschätzen:** Ganz offene Aufträge wirken einfach zu stellen, sind in der Umsetzung aber am schwierigsten. *Abhilfe:* Analysiere die Komplexität vorab und kennzeichne offene Aufträge ausdrücklich als offen.
 - **Aufträge nur mündlich geben:** Besonders in Gruppen- oder Einzelarbeit gehen mündliche Anweisungen sofort verloren. *Abhilfe:* Halte Aufträge immer schriftlich oder an der Tafel sichtbar fest.
 
@@ -161,31 +177,47 @@ In einer 5. Klasse Deutsch bauen die Kinder aus einem Schuhkarton eine «Bücher
 - Passt die Aufgabe zum Lernstand, und habe ich sie einmal selbst durchgespielt?
 - Liegen die Arbeitsaufträge knapp und sichtbar (Tafel/Blatt) vor?
 
-*Hintergrund: Teil 3, Kap. 2.4 (Klare Strukturierung), Kap. 2.5 (Inhaltliche Klarheit), Kap. 2.7 (Aufgabenkonstruktion) · Glossar: Aufgabenanalyse, Methodische Leitfrage.*
+*Hintergrund: Teil 3, Kap. 3.4 (Klare Strukturierung), Kap. 3.5 (Inhaltliche Klarheit), Kap. 3.7 (Aufgabenkonstruktion) · Glossar: Aufgabenanalyse, Methodische Leitfrage.*
 
-*Belege: Meyer, Guter Unterricht, Merkmale 1, 4, 9, S. 54–55, 148; Meyer/Junghans, Unterrichtsmethoden I, Lektion 4, S. 119–122; Meyer/Junghans, Unterrichtsmethoden II, Lektion 4.2, 5.4, 5.7, S. 135, 148–154; Meyer, Unterrichtsplanung, Lektion 5 (Station 1), Lektion 7, Abschn. 2.1–2.4.*
+*Belege: Meyer, Guter Unterricht, Merkmale 1, 4, 9, S. 54–55, 148; Meyer/Junghans, Unterrichtsmethoden I, Lektion 4, S. 119–122; Meyer/Junghans, Unterrichtsmethoden II, Lektion 4.2, 5.4, 5.7, S. 135, 148–154; Meyer, Unterrichtsplanung, Lektion 5, S. 102–104, Lektion 7, Abschn. 2.1–2.4.*
 
 ---
 
 ### Schritt 2: Bedingungsanalyse – die Ausgangslage erfassen
 
 #### Worum es geht
-Hier prüfst du nüchtern und vorurteilsfrei: Können deine Schüler*innen das Geplante überhaupt leisten? Und was bringen du selbst sowie die Rahmenbedingungen mit? Du betrachtest vier Felder: Lernvoraussetzungen der Klasse, deine eigenen Lehrvoraussetzungen, Lehrplanvorgaben und schulische Rahmenbedingungen.
+Hier prüfst du nüchtern, ob deine Klasse das Geplante überhaupt leisten kann und was du selbst und die Rahmenbedingungen mitbringen. Du betrachtest vier Felder: Lernvoraussetzungen der Klasse, deine eigenen Lehrvoraussetzungen, Lehrplanvorgaben und schulische Rahmenbedingungen. Halte dich dabei an die **Sparsamkeitsregel**: Kläre nur, was für diese Klasse und dieses Thema konkrete Folgen hat – meist genügt das einmal pro Unterrichtseinheit.
 
-Entlastung bringt das **Angebots-Nutzungs-Modell** nach Fend und Helmke. Als grober Anhaltspunkt hängen rund 50 % des Lernerfolgs von Vorwissen und familiärem Hintergrund ab. Rund 25 % gehen auf aktive Nutzung und Lernzeit zurück, und rund 25 % auf Lehrkompetenz und Unterrichtsqualität. Genau für diese 25 % lohnt sich jeder Einsatz. Halte dich dabei strikt an die **Sparsamkeitsregel**: Kläre nur, was für diese Klasse und dieses Thema konkrete Folgen hat. Meist genügt das einmal pro Unterrichtseinheit statt vor jeder Einzelstunde.
+
+#### Leitfragen
+- Was weiss und kann die Klasse wirklich – nicht laut Lehrplan?
+- Wer arbeitet selbstständig weiter, wer braucht Auffrischung, wer intensive Hilfe?
+- Welche Interessen bringen die Lernenden mit, und wo kann ich anknüpfen?
+- Was bringe ich selbst an Fachwissen, Methodensicherheit und Sprache mit?
+- Welche Folge hat jeder Befund für meine Planung?
 
 #### So gehst du vor
 1. **Reales Vorwissen erheben:** Prüfe, was die Klasse wirklich kann (nicht, was im Lehrplan steht) – über frühere Arbeiten, kurze Vorab-Abfragen zwei bis drei Tage vorher oder ein kurzes Gespräch mit Kolleg*innen.
 2. **Drei Vorkenntnisgruppen bilden:** Gliedere grob in Lernende, die selbstständig weiterarbeiten, solche mit Auffrischungsbedarf und solche mit intensiver Unterstützung. Beachte auch Sprache, Sozialverhalten und Förderbedarf.
-3. **Kompetenzstufe und Interessen prüfen:** Schätze ein, wie selbstständig die Klasse arbeitet (von unreflektiertem Nachvollziehen bis zur selbstständigen Prozesssteuerung). Unterscheide *subjektive* Interessen (direkt geäussert) und *objektive* Interessen (grundlegende Bedürfnisse wie Lesen, Schreiben, Rechnen). Du wirst nicht zum Büttel spontaner Wünsche, knüpfst aber klug an ihnen an.
-4. **Eigene Voraussetzungen ehrlich prüfen:** Betrachte dein Fachwissen, deine Handlungssicherheit, deine Sprache und dein Lampenfieber. Bei Bedarf hilft ein Abgleich mit dem EMU-Bogen nach Helmke.
+3. **Kompetenzstufe und Interessen prüfen:** Schätze ein, wie selbstständig die Klasse arbeitet (von unreflektiertem Nachvollziehen bis zur selbstständigen Prozesssteuerung). Unterscheide *subjektive* Interessen (direkt geäussert) und *objektive* Interessen (grundlegende Bedürfnisse wie Lesen, Schreiben, Rechnen). Du wirst nicht zum Büttel spontaner Wünsche, knüpfst aber klug an ihnen an. Interessen ermittelst du über drei Wege: eine Vorab-Befragung, eine Befragungsrunde im Einstieg (zum Beispiel mit dem Sprechstein) oder einen handlungsorientierten Einstieg.
+4. **Eigene Voraussetzungen ehrlich prüfen:** Beantworte sechs Leitfragen zu dir selbst:
+   - Bin ich fachlich fit?
+   - Kann ich auf unerwartete Schülerfragen reagieren?
+   - Gelingt es mir, zu motivieren und die Aufmerksamkeit zu halten?
+   - Wo muss ich bei der Klassenführung noch dazulernen?
+   - Ist meine Lehrersprache verständlich?
+   - Wie überwinde ich mein Lampenfieber?
+
+   Bei Bedarf hilft ein Abgleich mit dem EMU-Bogen nach Helmke.
 5. **Richtlinien «kreativ einhalten»:** Du stehst weder über noch unter dem Lehrplan, sondern *neben* ihm als Fachperson, die Vorgaben und Klasse vermittelt.
 6. **Beobachtungen mit «Weil»-Sätzen übersetzen:** Leite aus jedem Befund direkt eine Entscheidung ab – etwa: *Weil die Klasse Think-Pair-Share, Placemat und Partnerpuzzle sicher beherrscht, können wir nun das Gruppenpuzzle einführen.*
 
 #### Passende Werkzeuge
 - **Drei-Etagen-Haus:** Trennt Tiefenstrukturen im Keller (Kompetenzen, Haltungen), sichtbares Handeln im Erdgeschoss, Leitbilder im Obergeschoss und Bildungsstandards im Dachgeschoss. Planbar ist immer nur die Oberfläche.
-- **Checkliste Bedingungsanalyse:** Achtteiliger Fragenfächer (Vorkenntnisse, Sprache, Sozialverhalten, Interessen, Lernkompetenzen, Leistungsstand u. a.) – schrittweise nutzbar (→ Teil 5, Werkzeuge).
+- **Checkliste Bedingungsanalyse:** Kompakter Fragenfächer zu Vorkenntnissen, Sprache, Sozialverhalten, Methodenkompetenz, Interessen und Förderbedarf – meist einmal pro Unterrichtseinheit genutzt (→ Teil 5, Kap. 5.3 «Checkliste Bedingungsanalyse»).
+- **Angebots-Nutzungs-Modell nach Fend und Helmke:** Als grober Anhaltspunkt hängen rund 50 % des Lernerfolgs von Vorwissen und familiärem Hintergrund ab, rund 25 % von aktiver Nutzung und Lernzeit und rund 25 % von Lehrkompetenz und Unterrichtsqualität. Für diese 25 % lohnt sich dein Einsatz.
 - **Kompetenzstufenmodell nach Selbstregulation:** Hilft, die «nächste Zone der Entwicklung» zu treffen (Achtung: je nach Werk wird von 0–3, 1–4 oder im Fuchs-Entwurf von 1–5 gezählt; alle Altersstufen können die höchste Stufe an einfacheren Aufgaben erreichen).
+- **Warnung zu Stufenmodellen:** Unterricht lässt sich nicht Stufe für Stufe aufbauen. Man geht die Stufen immer wieder vor und zurück. Kompetenzstufung und Kompetenzerwerb hängen zwar eng zusammen, du musst sie aber bei der Planung auseinanderhalten.
 
 #### Typische Stolpersteine
 - **Beschreiben ohne Konsequenz:** Lange Klassenporträts ohne Planungsfolge verstossen gegen die Sparsamkeitsregel. *Abhilfe:* Streiche jeden Satz, aus dem kein «Weil …» für die Stunde folgt.
@@ -205,16 +237,24 @@ In Hatties Auswertungen zählt die genaue Einschätzung des Leistungsstands durc
 - Ist klar, wer zusätzliche Stützen und wer anspruchsvollere Freiräume braucht?
 - Führt jede wichtige Beobachtung zu einem konkreten «Weil …, plane ich …»?
 
-*Hintergrund: Teil 3, Kap. 2.1 (Angebots-Nutzungs-Modell), Kap. 2.6 (Individuelles Fördern), Kap. 2.7 (Kompetenzstufenmodelle) · Glossar: Angebots-Nutzungs-Modell, Bedingungsanalyse, Drei-Etagen-Haus, Sparsamkeitsregel.*
+*Hintergrund: Teil 3, Kap. 3.1 (Angebots-Nutzungs-Modell), Kap. 3.6 (Individuelles Fördern), Kap. 3.7 (Kompetenzstufenmodelle) · Glossar: Angebots-Nutzungs-Modell, Bedingungsanalyse, Drei-Etagen-Haus, Sparsamkeitsregel.*
 
-*Belege: Meyer, Guter Unterricht, Kap. 2.4, Merkmal 7, S. 36–37; Meyer/Junghans, Unterrichtsmethoden I, Lektion 2, 3.6, S. 50–52, 98–99; Meyer/Junghans, Unterrichtsmethoden II, Lektion 3.4, 4.3, 5.5, 8.2, S. 83–84, 113–116, 135–140, 256; Meyer, Unterrichtsplanung, Lektion 5, S. 112–114; Lektion 6, Abschn. 1–6; Lektion 7, Abschn. 2.2–2.3.*
+*Belege: Meyer, Guter Unterricht, Kap. 2.4, Merkmal 7, S. 36–37; Meyer/Junghans, Unterrichtsmethoden I, Lektion 2, 3.6, S. 50–52, 98–99; Meyer/Junghans, Unterrichtsmethoden II, Lektion 3.4, 4.3, 5.5, 8.2, S. 83–84, 113–116, 135–140, 256; Meyer, Unterrichtsplanung, Lektion 5, S. 112–114, Lektion 6, Abschn. 1–6, Lektion 7, Abschn. 2.2–2.3.*
 
 ---
 
 ### Schritt 3: Didaktische Strukturierung – Ziele, Inhalte, Methoden und Sozialformen verzahnen
 
 #### Worum es geht
-Die didaktische Strukturierung ist das Herzstück deiner Vorbereitung. Du verknüpfst alle sechs Ecken des **Didaktischen Sechsecks** zu einem begründeten Gesamtplan: Ziele, Inhalte, zeitlicher Verlauf, Handlungsmuster, Sozialformen und Raum. Medien und Hilfen zählen dabei zu Instrumentierung und Raum. Nach dem Wechselwirkungsgesetz verändert jeder Eingriff an einer Ecke alle fünf anderen. Es gibt keine reine Sachanalyse ohne didaktische Brille – und erst das stimmige Zusammenspiel erzeugt **Methodentiefe** statt buntem Aktionismus.
+Die didaktische Strukturierung ist das Herzstück deiner Vorbereitung. Du verknüpfst alle sechs Ecken des **Didaktischen Sechsecks** zu einem begründeten Gesamtplan: Ziele, Inhalte, zeitlicher Verlauf, Handlungsmuster, Sozialformen und Raum. Nach dem Wechselwirkungsgesetz verändert jeder Eingriff an einer Ecke alle fünf anderen – erst das stimmige Zusammenspiel erzeugt **Methodentiefe** statt bunten Aktionismus.
+
+
+#### Leitfragen
+- Worin besteht das besondere Lernpotenzial dieser Stunde, und was können die Lernenden daraus lernen?
+- Welche Haupt- und Teilziele setze ich, und woran erkenne ich sie?
+- Welcher Inhaltsgang passt, und woran knüpfe ich im Vorwissen an?
+- Welche Grundform, Handlungsmuster und Sozialformen passen zum Ziel?
+- Welche Hilfen, Kontrollen und welche Raumordnung brauche ich?
 
 #### So gehst du vor
 1. **Sache und Sinn klären:** Durchdringe den Stoff fachlich sicher (im Langentwurf: Sach-, Didaktische und Methodische Analyse). Prüfe mit Klafkis fünf Grundfragen Gegenwarts-, Zukunfts- und exemplarische Bedeutung und fasse das Lernpotenzial in einem Satz zusammen: *Das besondere Lernpotenzial besteht darin, dass die Schüler*innen lernen können, …*
@@ -228,7 +268,7 @@ Die didaktische Strukturierung ist das Herzstück deiner Vorbereitung. Du verkn�
 - **Das Didaktische Sechseck:** Dein Gesamtkompass (Wozu? Was? Wann? Wie? Wer mit wem? Wo?) – ideal als erste Skizze.
 - **Klafkis fünf Grundfragen:** Gegenwarts-, Zukunfts-, exemplarische Bedeutung, Sachstruktur und Zugänglichkeit (wobei die letzte Frage allein oft zu eng greift).
 - **Drei-Ebenen-Modell der Methodik:** Trennt Makroformen (z. B. Lehrgang, Projekt), Mesoformen (Handlungsmuster, Sozialformen, Verlaufsformen) und Mikroformen (einzelne Operatoren und Inszenierungstechniken).
-- **Checkliste Handlungsmusterwahl:** Prüft jede Methode an vier Fragen: Stimmigkeit, Motivation, Klassenkompetenz und Zeit (→ Teil 5, Werkzeuge).
+- **Checkliste Handlungsmusterwahl:** Prüft jede Methode an vier Fragen: Stimmigkeit, Motivation, Klassenkompetenz und Zeit (→ Teil 5, Kap. 5.3 «Checkliste Handlungsmusterwahl»).
 - **Methodische Linienführungen:** Steuert bewusst Inhalts-, Sozial- und Prozesslinien (z. B. konkret → abstrakt, induktiv → deduktiv, hohe Lenkung → hohe Schüleraktivität).
 
 #### Typische Stolpersteine
@@ -246,16 +286,23 @@ Im Kombinatorik-Entwurf einer 2. Klasse (Melanie Fuchs) greifen alle sechs Ecken
 - Hat die Klasse die nötige Kompetenz für die gewählten Methoden – und reicht die Zeit?
 - Bietet der Plan echte Aktivierung und verschiedene Lernwege oder Niveaus?
 
-*Hintergrund: Teil 3, Kap. 2.1 (Didaktisches Sechseck), Kap. 2.5 (Drei-Säulen-Modell, Methodentiefe), Kap. 2.7 (Didaktische Strukturierung) · Glossar: Didaktische Strukturierung, Didaktisches Sechseck, Handlungsmuster, Methodentiefe, Stimmigkeit.*
+*Hintergrund: Teil 3, Kap. 3.1 (Didaktisches Sechseck), Kap. 3.5 (Drei-Säulen-Modell, Methodentiefe), Kap. 3.7 (Didaktische Strukturierung) · Glossar: Didaktische Strukturierung, Didaktisches Sechseck, Handlungsmuster, Methodentiefe, Stimmigkeit.*
 
-*Belege: Meyer, Guter Unterricht, Kap. 5.2, Merkmale 4, 6, 7; Meyer/Junghans, Unterrichtsmethoden I, Lektion 6, S. 193–199; Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.3, 5.5–5.7, 6, 10–11, S. 31–33, 138–147, 153–154; Meyer, Unterrichtsplanung, Lektion 7, Abschn. 1–3, Abb. 7.3.*
+*Belege: Meyer, Guter Unterricht, Kap. 5.2, Merkmale 4, 6, 7; Meyer/Junghans, Unterrichtsmethoden I, Lektion 6, S. 193–199; Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.3, 5.5–5.7, 6, 10–11, S. 31–33, 138–147, 153–154; Meyer, Unterrichtsplanung, Lektion 7, Abschn. 1–3.*
 
 ---
 
 ### Schritt 4: Stundenverlauf skizzieren und schriftlich festhalten
 
 #### Worum es geht
-Nun bringst du deine Entscheidungen in eine realistische zeitliche Abfolge. Du teilst die Zeit auf Einstieg, Erarbeitung und Ergebnissicherung auf, planst Übergänge (Scharnierstellen) sowie Puffer und hältst den Plan schriftlich fest. Wer seine Gedanken aufschreibt, klärt sie und entdeckt neue Ideen. Jede Stunde besitzt eine **Sichtstruktur** (Minuten, Schritte, Sozialformen) und eine **Tiefenstruktur** – den inneren roten Faden, der erklärt, warum jeder Schritt Lernen auslöst.
+Nun bringst du deine Entscheidungen in eine realistische zeitliche Abfolge: Du teilst die Zeit auf Einstieg, Erarbeitung und Ergebnissicherung auf, planst Übergänge (Scharnierstellen) und Puffer und hältst den Plan schriftlich fest. Das Aufschreiben zwingt dich, Gedanken zu ordnen, und lässt neue Ideen entstehen. Jede Stunde hat eine **Sichtstruktur** (Minuten, Schritte, Sozialformen) und eine **Tiefenstruktur** – den roten Faden, der erklärt, warum jeder Schritt Lernen auslöst.
+
+
+#### Leitfragen
+- Wie verteile ich die Zeit auf Einstieg, Erarbeitung und Ergebnissicherung?
+- Wo brauche ich Scharnierstellen und Puffer, und was kürze ich bei Zeitnot zuerst?
+- Warum löst jeder Schritt Lernen aus (Tiefenstruktur)?
+- Welches Entwurfsformat verlangt der Anlass?
 
 #### So gehst du vor
 1. **Grundrhythmus anlegen:** Strukturiere die Stunde am Dreischritt **Einstieg – Erarbeitung – Ergebnissicherung (EEE)** entlang. Prüfe, ob du bei null startest oder an eine Sicherung vom Vortag anknüpfst.
@@ -269,13 +316,14 @@ Nun bringst du deine Entscheidungen in eine realistische zeitliche Abfolge. Du t
 - **Standardraster (6 Schritte):** Themenstellung, Bedingungsanalyse, Didaktische Analyse (wertfrei), Didaktische Strukturierung (begründet normativ), Verlaufsplanung, Auswertungsvorüberlegungen.
 - **Kompetenzorientiertes Verlaufsraster:** Ergänzt das klassische Raster (Zeit | Phase | Schritte | Sozialform | Medien) um die Spalte **«Aktivierungspotenzial und Sinnstiftungen»**.
 - **Kurzsymbole & Stunden-Mindmap:** Für den Alltag genügen einfache Zeichen (Kasten = Lehrperson, Kreis = Lernende, AA = Auftrag, Raute = Pause, gestrichelt = Puffer) oder eine Mindmap im Uhrzeigersinn ab «13 Uhr».
+- **Vier Prüffragen zur Stimmigkeit:** Folgen die Konsequenzen schlüssig aus der Bedingungsanalyse? Harmonieren Ziele, Inhalte und Methoden miteinander? Leuchtet der methodische Gang ein? Kontrollierst du, was im Zentrum der Stunde stand?
 - **Neun Lockerungsübungen gegen Überplanung:** «Wer gründlich plant, irrt präziser.» Bleibe beweglich: Schülerperspektive einnehmen, Scharnierstellen pflegen, Zeit realistisch schätzen, Weichenstellungen einbauen, Zeitverantwortung abgeben, gelassen mit Schüler- und eigenen Fehlern umgehen, Experimente wagen und Lernende zu Lehrenden machen.
 
 #### Typische Stolpersteine
 - **Ergebnissicherung streichen:** Bei Zeitmangel fällt die Sicherung im Alltag als Erstes weg. *Abhilfe:* Plane feste Puffer und vier Stufen der Zeit-Vorhersagbarkeit ein (von gut planbarer Organisation bis zu grob schätzbarer Gruppen- und Projektarbeit). Minutengenaue Punktlandungen entstehen oft nur durch abgewürgte Schülerimpulse.
 - **«Dellen» im Methodenkreuz:** Routine verführt zu immer gleichen Abläufen. *Abhilfe:* Variiere bewusst den Einstieg oder die Sozialform.
 - **Schema zur «Rennbahn» machen:** Phasenschemata vereinfachen die Planung, dürfen den Unterricht aber nicht starr einengen. *Abhilfe:* Frage zuerst nach der Funktion eines Schritts, dann erst nach seiner Position.
-- **Entwurf nicht auf Gütekriterien prüfen:** Ein fertiger Entwurf braucht vier Qualitäten: *Authentizität*, *Stimmigkeit*, *Offenheit* (Lernende als aktive Mitspieler) und *fachliche Korrektheit*. Kläre in Prüfungen vorab mit Ausbildenden, welche Schwerpunkte zählen.
+- **Entwurf nicht auf Gütekriterien prüfen:** Ein fertiger Entwurf braucht vier Qualitäten: *Authentizität*, *Stimmigkeit*, *Offenheit* (Lernende als aktive Mitspieler) und *fachliche Korrektheit*. *Abhilfe:* Prüfe den Entwurf vor der Abgabe an diesen vier Kriterien und kläre in Prüfungen vorab mit den Ausbildenden, welche Schwerpunkte zählen.
 
 #### Kurzbeispiel
 Eine 45-minütige Deutschstunde («Schreibgeheimnisse», 4. Klasse, *Der Brief* von Bart Moeyaert) verbindet Sicht- und Tiefenstruktur sauber:
@@ -290,9 +338,9 @@ Eine 45-minütige Deutschstunde («Schreibgeheimnisse», 4. Klasse, *Der Brief* 
 - Ist für jede Phase klar, wie sie das Denken aktiviert (Tiefenstruktur)?
 - Habe ich Weichenstellungen und Puffer für unerwartete Wendungen markiert?
 
-*Hintergrund: Teil 3, Kap. 2.1 (Sicht- und Tiefenstruktur), Kap. 2.4 (EEE, echte Lernzeit), Kap. 2.7 (Verlaufsplanung), Kap. 2.9 (Anspruchsökonomie) · Glossar: Anspruchsökonomie, Echte Lernzeit, Scharnierstelle, Sicht- und Tiefenstruktur.*
+*Hintergrund: Teil 3, Kap. 3.1 (Sicht- und Tiefenstruktur), Kap. 3.4 (EEE, echte Lernzeit), Kap. 3.7 (Verlaufsplanung), Kap. 3.9 (Anspruchsökonomie) · Glossar: Anspruchsökonomie, Echte Lernzeit, Scharnierstelle, Sicht- und Tiefenstruktur.*
 
-*Belege: Meyer, Guter Unterricht, Merkmale 1, 2; Meyer/Junghans, Unterrichtsmethoden I, Lektion 5, S. 164–170; Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.3, 5.8, 8.1, 8.3.2, S. 133–134, 155–162, 235–243, 264; Meyer, Unterrichtsplanung, Lektion 5, S. 97–105, 123–128.*
+*Belege: Meyer, Guter Unterricht, Merkmale 1, 2; Meyer/Junghans, Unterrichtsmethoden I, Lektion 5, S. 164–170; Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.3, 5.8, 8.1, 8.3.2, S. 133–134, 155–162, 235–243, 264; Meyer, Unterrichtsplanung, Lektion 5, Abschn. 5, S. 97–105, 123–128.*
 
 ---
 
@@ -301,10 +349,17 @@ Eine 45-minütige Deutschstunde («Schreibgeheimnisse», 4. Klasse, *Der Brief* 
 #### Worum es geht
 Noch vor der Stunde klärst du, woran du und deine Klasse am Ende den Lernerfolg erkennen. Du legst transparente Leistungserwartungen fest, planst begleitendes Feedback und formulierst eine eigene Beobachtungsfrage für die Nachbereitung. Grundlage ist der **pädagogische Leistungsbegriff**: Die Schule steht in der Bringschuld – sie bietet faire Lerngelegenheiten und legt Kriterien offen, bevor sie prüft.
 
+#### Leitfragen
+- Woran erkenne ich am Stundenende, ob die Stunde gelungen ist?
+- Welche Kriterien und Erwartungen kennt die Klasse vorab?
+- Wird zensierungsfrei geübt oder bewertet?
+- Nach welcher Bezugsnorm melde ich zurück?
+- Welche eigene Beobachtungsfrage will ich nach der Stunde prüfen?
+
 #### So gehst du vor
 1. **Erfolgskriterien sichtbar machen:** Beschreibe konkret, wie eine gute Lösung aussieht – für dich und für die Klasse.
 2. **Lernen und Prüfen sauber trennen:** Lege fest, ob zensierungsfrei geübt wird (Fehler willkommen!) oder ob eine Bewertung folgt, und sage das offen an.
-3. **Bezugsnorm bewusst wählen:** Entscheide dich für die *kriteriale* Norm (Aufgabenerfüllung), die *individuelle* Norm (persönlicher Fortschritt) oder die *soziale* Norm (Klassenvergleich). Die ersten beiden stärken die Motivation am meisten.
+3. **Bezugsnorm bewusst wählen:** Entscheide dich für die *kriteriale* Norm (Aufgabenerfüllung), die *individuelle* Norm (persönlicher Fortschritt) oder die *soziale* Norm (Klassenvergleich). Die ersten beiden gelten als pädagogisch besonders stark.
 4. **Formatives Feedback einbauen:** Plane kurze Momente *während* der Arbeit ein, um Lernstände zu sehen und gezielt zurückzumelden.
 5. **Eigene Praktikertheorie formulieren:** Halte deine Erwartung als prüfbare Wenn-Dann-Hypothese fest (z. B.: *Wenn ich die Kriterien auf einem Plakat zeige, fragen die Gruppen seltener nach dem Auftrag.*). Eine gute Praktikertheorie verknüpft Lernvoraussetzungen mit Entscheidungen, gilt auf Widerruf und folgt pädagogischen Werten.
 6. **Auswertungsschwerpunkte begrenzen:** Wähle vorab höchstens drei Schwerpunkte für die Nachbesprechung (etwa deine Hypothese, ein Merkmal des Zehnerkatalogs oder eine Entwicklungsaufgabe).
@@ -334,9 +389,9 @@ In Hatties Auswertungen erreichen klare Leistungserwartungen (`d = 0,60`) und re
 - Ist klar angesagt, ob diese Phase zensierungsfrei ist oder bewertet wird?
 - Habe ich eine eigene Praktikertheorie und höchstens drei Auswertungsschwerpunkte notiert?
 
-*Hintergrund: Teil 3, Kap. 2.4 (Transparente Leistungserwartungen, Bezugsnormen) · Glossar: Pädagogischer Leistungsbegriff, Praktikertheorie.*
+*Hintergrund: Teil 3, Kap. 3.4 (Transparente Leistungserwartungen, Bezugsnormen) · Glossar: Pädagogischer Leistungsbegriff, Praktikertheorie.*
 
-*Belege: Meyer, Guter Unterricht, Kap. 2, 4, Merkmal 9, S. 145, 148–154; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3, S. 90; Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.9, 8.2, S. 163–169, 248; Meyer, Unterrichtsplanung, Lektion 5 (Station 5), Lektion 8, Abschn. 1–2, 4, S. 217–227, 236–237.*
+*Belege: Meyer, Guter Unterricht, Kap. 2, 4, Merkmal 9, S. 145, 148–154; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3, S. 90; Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.9, 8.2, S. 163–169, 248; Meyer, Unterrichtsplanung, Lektion 5, S. 102–104, Lektion 8, Abschn. 1–2, 4, S. 217–227, 236–237.*
 
 
 ---
@@ -346,7 +401,15 @@ In Hatties Auswertungen erreichen klare Leistungserwartungen (`d = 0,60`) und re
 ### Schritt 6: Einstieg gestalten und Arbeitsfähigkeit herstellen
 
 #### Worum es geht
-Ein guter Einstieg holt deine Klasse aus der Pause ab und stellt rasch Arbeitsfähigkeit her. Er leistet eine «doppelseitige Erschliessung»: Er öffnet die Klasse für den Gegenstand und den Gegenstand für die Klasse. Zugleich gewinnst du echte Lernzeit, schaffst ruhige Neugier und machst Vorwissen sichtbar. Das zählt besonders, weil Alltagsvorstellungen – etwa zur Funktion des Auges – oft hartnäckig bleiben. Meist führst du den Einstieg klar an, bevor die Klasse in der Erarbeitung selbst aktiv wird.
+Ein guter Einstieg holt deine Klasse aus der Pause ab und stellt rasch Arbeitsfähigkeit her. Er leistet eine «doppelseitige Erschliessung»: Er öffnet die Klasse für den Gegenstand und den Gegenstand für die Klasse. Zugleich gewinnst du echte Lernzeit und machst Vorwissen sichtbar, denn Alltagsvorstellungen – etwa zur Funktion des Auges – bleiben oft hartnäckig.
+
+
+#### Leitfragen
+- Wie hole ich die Klasse ab und stelle Arbeitsfähigkeit her?
+- Welches Vorwissen will ich sichtbar machen?
+- Führt mein Impuls in den Kern der Sache statt in ein Nebendetail?
+- Wie zeige ich Ziel, Ablauf, erwartetes Produkt und Kriterien?
+- Welche Begriffe oder Arbeitstechniken muss ich vorher klären?
 
 #### So gehst du vor
 1. **Ruhig starten:** Begrüsse die Klasse mit einem festen Ritual und hake Organisatorisches zügig ab. Blickkontakt oder ein gezeigter Gegenstand lenken alle Blicke sofort nach vorn – manchmal gelingt der Start ganz ohne Worte.
@@ -357,8 +420,8 @@ Ein guter Einstieg holt deine Klasse aus der Pause ab und stellt rasch Arbeitsf�
 
 #### Passende Werkzeuge
 - **Informierender Unterrichtseinstieg** *(nach Grell & Grell; Methodenhandbuch T2-12)*: Sachlich, klar und ohne «Motivationsschnickschnack» – du benennst kurz Ziel, Inhalt und Vorgehen.
-- **Eröffnungsritual, Morgenkreis oder Offener Beginn** *(T2-11)*: Beruhigt die Gruppe und gibt sozialen Halt. Der Offene Beginn passt erst bei hoher Selbstständigkeit.
-- **Bildimpuls, Karikatur, Advance Organizer oder Thematische Landkarte** *(T2-15)*: Bilder und Karikaturen spitzen ein Problem sofort zu. Ein Advance Organizer liefert eine Übersicht als Anker für die gesamte Einheit.
+- **Eröffnungsritual, Morgenkreis oder Offener Unterrichtsbeginn** *(T2-02, T2-10, T2-11)*: Beruhigt die Gruppe und gibt sozialen Halt. Der Offene Beginn passt erst bei hoher Selbstständigkeit.
+- **Bildimpuls, Karikatur, Advance Organizer oder Thematische Landkarte:** Bilder und Karikaturen spitzen ein Problem sofort zu. Ein Advance Organizer *(T2-15)* liefert eine Übersicht als Anker für die gesamte Einheit.
 - **Meinungslinie, Sprechsteinrunde, Brainstorming oder Think-Pair-Share** *(T2-03, T2-17, T2-04, T5-03)*: Holen Stimmen und Vorerfahrungen aller ein. Nutze sie nur, wenn du die Beiträge gleich weiterverarbeitest.
 - **Wiederholung mit neuem Dreh** *(T2-13)*: Kurz anknüpfen und das Bekannte unter einem neuen Blickwinkel betrachten.
 
@@ -366,11 +429,10 @@ Ein guter Einstieg holt deine Klasse aus der Pause ab und stellt rasch Arbeitsf�
 - **Show-Einstiege:** Ein knalliger Effekt am Randthema weckt falsche Erwartungen; danach kippt die Stimmung. *Abhilfe:* Prüfe immer vier Kriterien: Orientierungsrahmen, Themenkern, Vorverständnis sowie klares Produkt samt Kriterien.
 - **Gesammelte Ideen ignorieren:** Wer Vorwissen abfragt und dann liegen lässt, verliert Vertrauen. *Abhilfe:* Knüpfe im ersten Arbeitsauftrag sichtbar an die Ergebnisse an.
 - **Offene Internetsuche:** «Internetrecherche – nein danke!» Ohne Leitfragen ertrinkt die Klasse in Treffern. *Abhilfe:* Gib enge Fragen oder geprüfte Quellen vor.
-- **Ausgedehnte Hausaufgabenkontrolle:** Im Plenum raubt sie wertvolle Minuten, sofern sie nicht direkt ins Thema führt. *Abhilfe:* Prüfe knapp oder verlagere die Korrektur in die Arbeitsphase.
 - **Provokation ohne Vertrauensbasis:** Bluffs verletzen schnell das Klassenklima. *Abhilfe:* Nur bei eingespielten Klassen einsetzen – und sofort auflösen.
 
 #### Kurzbeispiel
-Ein Lehramtsstudent unterrichtet eine 7. Realschulklasse über Medienmanipulation bei Pressefotos. Drei Wochen zuvor fotografiert er unbemerkt Jugendliche beim Klettern über den Schlossgartenzaun. Zu Stundenbeginn zeigt er nur einen engen Ausschnitt: «Zwei von euch sind erwischt worden: Ella und Kim!» Sofort protestiert die Klasse. Er löst den Bluff umgehend mit dem Gesamtbild auf. Danach schreiben fünf Gruppen Zeitungsartikel aus Sicht von Gärtnerin, Rentner und Schüler. Der Einstieg trifft den Kern – verlangt aber volles Vertrauen und sofortige Aufklärung.
+Ein Lehramtsstudent unterrichtet eine 7. Realschulklasse über Medienmanipulation bei Pressefotos. Drei Wochen zuvor fotografiert er unbemerkt Jugendliche beim Klettern über den Schlossgartenzaun. Zu Stundenbeginn zeigt er nur einen engen Ausschnitt: «Zwei von euch sind erwischt worden: Ella und Kim!» Sofort protestiert die Klasse. Er löst den Bluff umgehend mit dem Gesamtbild auf. Danach schreiben fünf Gruppen Zeitungsartikel aus Sicht von Gärtnerin, Rentner und Schüler. Das Stundenziel ist, Medienmanipulation zu durchschauen. Der Bluff führt die Klasse unmittelbar dorthin und trifft so den Kern – er verlangt aber volles Vertrauen und sofortige Aufklärung.
 
 #### Kurz-Check
 - Ist die Klasse nach wenigen Minuten geistig beim Thema und startklar?
@@ -378,7 +440,7 @@ Ein Lehramtsstudent unterrichtet eine 7. Realschulklasse über Medienmanipulatio
 - Führt der Impuls mitten in den Lerngegenstand statt in ein Nebendetail?
 - Bleibt genug echte Lernzeit für die anschliessende Erarbeitung?
 
-*Hintergrund: Teil 3, Kap. 2.4 (Klare Strukturierung, Echte Lernzeit), Kap. 2.5 (Inhaltliche Klarheit) · Glossar: Echte Lernzeit, Scharnierstelle.*
+*Hintergrund: Teil 3, Kap. 3.4 (Klare Strukturierung, Echte Lernzeit), Kap. 3.5 (Inhaltliche Klarheit) · Glossar: Echte Lernzeit, Scharnierstelle.*
 
 *Belege: Meyer, Guter Unterricht, Merkmale 1, 2, 9, S. 62; Meyer/Junghans, Unterrichtsmethoden I, Lektion 5, S. 161–162; Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.6, 7, 8.2, S. 145–146, 199–203, 218–222, 243–258.*
 
@@ -387,7 +449,15 @@ Ein Lehramtsstudent unterrichtet eine 7. Realschulklasse über Medienmanipulatio
 ### Schritt 7: Erarbeitung inszenieren – Methoden, Sozialformen und Förderung steuern
 
 #### Worum es geht
-In der Erarbeitung werden deine Schüler*innen selbst aktiv, durchdringen den Lerngegenstand und schaffen ein sichtbares Ergebnis. Kompetenzen wachsen nie durch blosses Zuhören: Wer zwanzig Jahre lang Yehudi Menuhin beim Geigen zusieht, spielt beim ersten Versuch trotzdem keine Tonleiter. Entscheidend ist die Balance aus Anleitung und Selbsttätigkeit. Lernen in der Gemeinschaft ist reinem Einzelarbeiten grundsätzlich überlegen – und Selbstregulation entsteht nicht von allein. Du steuerst das Zusammenspiel so, dass alle in ihrer «nächsten Zone der Entwicklung» vorankommen.
+In der Erarbeitung werden deine Schüler*innen selbst aktiv, durchdringen den Lerngegenstand und schaffen ein sichtbares Ergebnis. Kompetenzen wachsen nie durch blosses Zuhören: Wer zwanzig Jahre lang Yehudi Menuhin beim Geigen zusieht, spielt beim ersten Versuch trotzdem keine Tonleiter. Nach Meyers These ist gemeinsames Lernen dem Individualisierenden Unterricht grundsätzlich überlegen. Du steuerst die Balance aus Anleitung und Selbsttätigkeit so, dass alle in ihrer «nächsten Zone der Entwicklung» vorankommen.
+
+
+#### Leitfragen
+- Haben alle den Auftrag verstanden, und ist er sichtbar?
+- Wie balanciere ich Direkte Instruktion, Kooperativen und Individualisierenden Unterricht?
+- Wer braucht kleine Hilfen, wer eine Vertiefung?
+- Was beobachte ich, und wann gebe ich einen Impuls?
+- Welches vorzeigbare Ergebnis soll entstehen?
 
 #### So gehst du vor
 1. **Klaren Arbeitsstart sichern:** Prüfe, ob alle den Auftrag verstanden haben, mache ihn sichtbar und gib einen klaren Zeitrahmen vor.
@@ -401,6 +471,7 @@ In der Erarbeitung werden deine Schüler*innen selbst aktiv, durchdringen den Le
 - **Ideenkiste für Arbeitsergebnisse:** Motivierende Produkte statt ewiger Arbeitsblätter – Wandzeitung, Modell, Fotoreportage, Ausstellung, Podcast oder Video.
 - **Didaktischer Schieberegler & SAMR-Modell:** Steuert beim digitalen Arbeiten das Mass zwischen Struktur und Freiheit sowie synchroner und asynchroner Arbeit; SAMR stuft von blossem Papier-Ersatz (Substitution) bis zu neuen Lernformen.
 - **Sozialformen-Kompass:** Plenum so kurz wie möglich, aber ohne schlechtes Gewissen (T8); Gruppenarbeit nur mit klaren Spielregeln (T9); Tandem und Einzelarbeit gezielt (T10); hybrider Mix mit digitalem Plenum und Teilgruppen (T9-09).
+- **Drei Kriterien der Erarbeitung:** Fördert die Phase Sachkompetenz durch Selbsttätigkeit? Entwickelst du bewusst Methoden- und Sozialkompetenz? Entstehen unterstützende Lernprodukte?
 - **Lernstrategien-Fünfklang:** Elaboration (Beispiele finden), Reduktion (komprimieren), Kontrolle (selbst prüfen), emotionale Stützung und Ressourcenmanagement.
 
 #### Typische Stolpersteine
@@ -421,9 +492,9 @@ Conceptmapping erreicht bei Hattie eine starke Effektstärke (`d = 0,61`), währ
 - Nutze ich meine Beobachtungszeit für kurzes Feedback statt nur für Disziplin?
 - Entsteht ein vorzeigbares Ergebnis für die gemeinsame Sicherung?
 
-*Hintergrund: Teil 3, Kap. 2.5 (Drei-Säulen-Modell, Methodentiefe), Kap. 2.6 (Individuelles Fördern), Kap. 2.8 (Digitalisierung) · Glossar: Direkte Instruktion, Innere Differenzierung, Kooperativer Unterricht, Lerngerüst.*
+*Hintergrund: Teil 3, Kap. 3.5 (Drei-Säulen-Modell, Methodentiefe), Kap. 3.6 (Individuelles Fördern), Kap. 3.8 (Digitalisierung) · Glossar: Direkte Instruktion, Innere Differenzierung, Kooperativer Unterricht, Lerngerüst.*
 
-*Belege: Meyer, Guter Unterricht, Merkmale 1, 2, 4, 6, 7, S. 54–55, 123–124, 128, 131; Meyer/Junghans, Unterrichtsmethoden I, Lektion 2, Anhang Lektion 5, S. 172–175; Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.3, 4.6, 6.2–6.4, 8.3, 9–11, S. 31–33, 122–124, 173–178, 262–272, 324, 365–372, 374–416; Meyer, Unterrichtsplanung, Lektion 6, Abschn. 3.2.*
+*Belege: Meyer, Guter Unterricht, Merkmale 1, 2, 4, 6, 7, S. 54–55, 123–124, 128, 131; Meyer/Junghans, Unterrichtsmethoden I, Lektion 2, 5, S. 172–175; Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.3, 4.6, 6.2–6.4, 8.3, 8.3.1, 9–11, S. 31–33, 122–124, 173–178, 262–272, 324, 365–372, 374–416; Meyer, Unterrichtsplanung, Lektion 6, Abschn. 3.2.*
 
 ---
 
@@ -431,6 +502,13 @@ Conceptmapping erreicht bei Hattie eine starke Effektstärke (`d = 0,61`), währ
 
 #### Worum es geht
 Während der ganzen Stunde hältst du das Lernen stabil, lebendig und menschlich. Du balancierst Führung und Freigabe, wechselst deine Rolle passend zur Arbeitsform, nutzt klare Mikromethodik (Zeigen, Fragen, Gesten) und führst echte, sinnstiftende Gespräche. Klare Führung und hohe Selbststeuerung sind keine Gegensätze – sie ermöglichen einander erst. Durch **sinnstiftendes Kommunizieren** (vom Ich über das Du zum Wir) wird aus Stoff echte Bildung.
+
+#### Leitfragen
+- Welche Rolle übernehme ich in dieser Phase?
+- Wie führe ich mit Sprache, Mimik und Standort klar?
+- Wie löse ich kleine Störungen im Vorbeigehen?
+- Wo markiere ich Übergänge und straffe Organisatorisches?
+- Wo erhalten die Lernenden Raum für eigene Fragen und Urteile?
 
 #### So gehst du vor
 1. **Rolle bewusst wechseln:** Übernimm je nach Arbeitsform eine klare Rolle – Erzieher*in bei der Einrichtungsarbeit, klare*r Instrukteur*in in der Direkten Instruktion, Coach in der Einzelarbeit und zurückhaltende Moderation in kooperativen Phasen.
@@ -452,7 +530,7 @@ Während der ganzen Stunde hältst du das Lernen stabil, lebendig und menschlich
 - **Starr am Plan kleben:** Wenn die Stunde anders läuft als gedacht, «spricht die Situation zurück». *Abhilfe:* Nutze Reflexion in der Handlung und ändere deinen Kurs ruhig.
 
 #### Kurzbeispiel
-Im Mathematikunterricht löst die Frage «Warum ergibt Minus mal Minus Plus?» ein echtes Gespräch aus. Niemand kann einfach eine gelernte Formel abspulen. Alle denken auf Augenhöhe mit – formulieren eigene Ideen (*Ich*), prüfen fremde Argumente (*Du*) und sichern tragfähige Begründungen (*Wir*). Wird eine Ecke unruhig, tritt die Lehrperson leise näher und regelt es im Vorbeigehen, ohne das Gespräch zu unterbrechen.
+Im Mathematikunterricht entfacht «Warum ergibt Minus mal Minus Plus?» ein echtes Gespräch. Niemand kann einfach eine gelernte Formel abspulen. Alle denken auf Augenhöhe mit – formulieren eigene Ideen (*Ich*), prüfen fremde Argumente (*Du*) und sichern tragfähige Begründungen (*Wir*). Wird eine Ecke unruhig, tritt die Lehrperson leise näher und regelt es im Vorbeigehen, ohne das Gespräch zu unterbrechen.
 
 #### Was die Forschung sagt
 Klare Strukturierung und hohe echte Lernzeit zählen zu den stärksten Faktoren. Für die Klarheit der Lehrperson nennt Hattie `d = 0,85`, für echte Schülerdiskussionen `d = 0,82`. Trotzdem fehlen solche Gespräche in 60 % der Klassen monatelang. **Für deinen Unterricht:** Ein klarer roter Faden und echte Gesprächsanlässe zahlen sich doppelt aus. **Kritische Einordnung:** Statistische Spitzenwerte sind Durchschnitte und kein Rezept; entscheidend bleibt, ob deine Klasse wirklich zu Wort kommt (vgl. Kasten «Forschungszahlen richtig lesen»).
@@ -463,7 +541,7 @@ Klare Strukturierung und hohe echte Lernzeit zählen zu den stärksten Faktoren.
 - Kommen die Schüler*innen mit eigenen Fragen, Urteilen und Sinnbezügen zu Wort?
 - Bleibe ich respektvoll, verlässlich und offen für Kurskorrekturen?
 
-*Hintergrund: Teil 3, Kap. 2.1 (Führen und Freigeben), Kap. 2.5 (Sinnstiftendes Kommunizieren), Kap. 2.6 (Lernförderliches Klima) · Glossar: Arbeitsbündnis, Inszenierungstechnik, Ko-Konstruktion.*
+*Hintergrund: Teil 3, Kap. 3.1 (Führen und Freigeben), Kap. 3.5 (Sinnstiftendes Kommunizieren), Kap. 3.6 (Lernförderliches Klima) · Glossar: Arbeitsbündnis, Inszenierungstechnik, Ko-Konstruktion.*
 
 *Belege: Meyer, Guter Unterricht, Kap. 4.4, Merkmale 1, 2, 3, 5, 10, S. 51–54, 59–64, 102–108, 160, 178–181; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3, S. 86–87; Meyer/Junghans, Unterrichtsmethoden II, Lektion 7.3, 7.6–7.7, 8.5, 9.8, S. 196–203, 218–222, 229–230, 284; Meyer, Unterrichtsplanung, Lektion 8, S. 223–225.*
 
@@ -472,7 +550,15 @@ Klare Strukturierung und hohe echte Lernzeit zählen zu den stärksten Faktoren.
 ### Schritt 9: Ergebnisse sichern, intelligent üben und den Ausstieg gestalten
 
 #### Worum es geht
-Am Stundenende machst du die Arbeitsergebnisse sichtbar, würdigst sie solidarisch und verankerst das Neue durch **intelligentes Üben**. Im Alltag sind Lehrkräfte oft «Weltmeister im Abbrechen und Stümper im Fertigwerden». Schliesse stattdessen bewusst mit einer Bilanz und einem Ausblick ab. Zwischen Wissen und Können klafft eine Lücke, die nur praktisches Tun schliesst («Theoretisches Üben gibt es nicht»).
+Am Stundenende machst du die Arbeitsergebnisse sichtbar, würdigst sie solidarisch und verankerst das Neue durch **intelligentes Üben**. Im Alltag sind Lehrpersonen oft «Weltmeister im Abbrechen und Stümper im Fertigwerden» – schliesse stattdessen bewusst mit einer Bilanz und einem Ausblick ab. Zwischen Wissen und Können klafft eine Lücke, die nur praktisches Tun schliesst.
+
+
+#### Leitfragen
+- Welcher Zeitblock ist für die Sicherung unantastbar?
+- Wie werden die Ergebnisse sichtbar und verbindlich gesichert?
+- Welches Sicherungsmuster passt zu Zweck und Zeit?
+- Soll geübt werden, um zu speichern, zu automatisieren, zu vertiefen oder zu übertragen?
+- Wie schliesse ich ehrlich ab und schlage die Brücke zur nächsten Stunde?
 
 #### So gehst du vor
 1. **Ergebnisse verbindlich sichern:** Lass Resultate präsentieren, gib konkretes Lob und halte das Wesentliche als gemeinsame Grundlage in Heft, Tafelbild, Portfolio oder auf dem Schulserver fest.
@@ -489,6 +575,7 @@ Am Stundenende machst du die Arbeitsergebnisse sichtbar, würdigst sie solidaris
   - *Fishbowl* (15–20 Min., T3-07): ideal bei kontroversen Fragen ohne eindeutiges Richtig oder Falsch.
   - *Stummes Schreibgespräch* (20 + 10 Min., T3-08): ruhige Perspektivenvielfalt mit sofortigem Protokoll.
 - **Digitale Übetools (mit Mass):** Lernsoftware und Vokabelchecks stützen individuelle Pfade – aber spare bei künstlichen Belohnungen: Dauerhafte Smileys und Fanfaren schwächen die innere Motivation.
+- **Vier Kriterien der Ergebnissicherung:** Verbindlichkeit, solidarische Kritik, individuelle Bilanz sowie Wiederholen, Vertiefen und Transfer. Prüfe damit, ob deine Sicherung vollständig ist.
 - **Hausaufgaben nach «Wenn schon, denn schon!»:** Nur aufgeben, wenn sie durchdacht sind und die nächste Stunde wirklich weiterbringen.
 
 #### Typische Stolpersteine
@@ -501,7 +588,7 @@ Am Stundenende machst du die Arbeitsergebnisse sichtbar, würdigst sie solidaris
 Nach einer kontroversen Einheit – etwa zu *Fridays for Future* oder zur deutschen Wiedervereinigung – liegen auf vier bis sechs Tischen grosse Packpapierbögen. In der Mitte steht die Leitfrage. Mit der Regel, ab sofort nicht mehr zu sprechen, schreiben und vernetzen alle 20 Minuten lang stumm Kommentare und Pfeile. In den letzten 10 Minuten wertet die Klasse die fertigen Bögen gemeinsam inhaltlich und im Gesprächsverlauf aus.
 
 #### Was die Forschung sagt
-Rhythmisiertes, kurzes Üben erreicht bei Hattie `d = 0,59` bis `0,71`, Feedback insgesamt `d = 0,54`. **Für deinen Unterricht:** Kurze, regelmässige Übefenster und kriteriengeleitete Rückmeldungen tragen spürbar mehr als seltene Marathons. **Kritische Einordnung:** Üben wirkt nur bei Sachinteresse, klarem Sinn, Balance aus Anleitung und Eigenregie sowie passendem Niveau (vgl. Kasten «Forschungszahlen richtig lesen»).
+Rhythmisiertes, kurzes Üben erreicht bei Hattie `d = 0,59` bis `0,71`, Feedback insgesamt `d = 0,54`. **Für deinen Unterricht:** Kurze, regelmässige Übefenster und kriteriengeleitete Rückmeldungen tragen spürbar mehr als seltene Marathons. **Kritische Einordnung:** Üben gelingt, wenn Sachinteresse besteht, der Sinn einsichtig ist, Anleitung und Eigenregie ausbalanciert sind und du den Fortschritt teilweise selbst kontrollieren lässt (vgl. Kasten «Forschungszahlen richtig lesen»).
 
 #### Kurz-Check
 - Sind die wichtigsten Ergebnisse sichtbar und verbindlich festgehalten?
@@ -509,9 +596,9 @@ Rhythmisiertes, kurzes Üben erreicht bei Hattie `d = 0,59` bis `0,71`, Feedback
 - Hatten alle Gelegenheit zu sinnvollem, passendem Üben oder Anwenden?
 - Wissen alle beim Hinausgehen, was geschafft wurde und wie es weitergeht?
 
-*Hintergrund: Teil 3, Kap. 2.4 (Kultur des Zum-Schluss-Kommens), Kap. 2.6 (Merkmal 8: Intelligentes Üben) · Glossar: Ergebnissicherung, Intelligentes Üben.*
+*Hintergrund: Teil 3, Kap. 3.4 (Kultur des Zum-Schluss-Kommens), Kap. 3.6 (Merkmal 8: Intelligentes Üben) · Glossar: Ergebnissicherung, Intelligentes Üben.*
 
-*Belege: Meyer, Guter Unterricht, Merkmale 5, 8, S. 104–108, 134–143; Meyer/Junghans, Unterrichtsmethoden I, Lektion 5, S. 132–133, 161–164; Meyer/Junghans, Unterrichtsmethoden II, Lektion 8.1, 8.4–8.6, 9, S. 242, 274–288, 310.*
+*Belege: Meyer, Guter Unterricht, Merkmale 5, 8, S. 104–108, 134–143; Meyer/Junghans, Unterrichtsmethoden I, Lektion 5, S. 132–133, 161–164; Meyer/Junghans, Unterrichtsmethoden II, Lektion 8.1, 8.4–8.6, 8.4.2, 9, S. 242, 274–288, 310.*
 
 ---
 
@@ -520,23 +607,29 @@ Rhythmisiertes, kurzes Üben erreicht bei Hattie `d = 0,59` bis `0,71`, Feedback
 ### Schritt 10: Unterricht reflektieren, Feedback einholen und Konsequenzen ziehen
 
 #### Worum es geht
-Nach dem Unterricht schliesst du den Kreis: Nach dem Spiel ist vor dem Spiel. Berufserfahrung allein macht noch nicht professionell – das eigentliche Kennzeichen ist **Reflexivität**. Weil wir unseren eigenen Unterricht emotional oft verzerrt sehen, brauchst du neben dem Bauchgefühl regelmässig kriteriengeleitete Beobachtung von aussen. Schüler*innen beobachten ihren Unterricht oft objektiver als ihre Lehrpersonen – nutze sie als Expert*innen für ihr Lernen.
+Nach dem Unterricht schliesst du den Kreis: Nach dem Spiel ist vor dem Spiel. Berufserfahrung allein macht nicht professionell, das Kennzeichen ist **Reflexivität** – und weil wir unseren Unterricht emotional oft verzerrt sehen, brauchst du neben dem Bauchgefühl kriteriengeleitete Beobachtung von aussen. Schüler*innen beobachten ihren Unterricht oft objektiver als ihre Lehrpersonen; nutze sie als Expert*innen für ihr Lernen, und wechsle mit Donald Schön zwischen Wissen in der Handlung, Reflexion in der Handlung und Reflexion über die Handlung (Aktions-Reflexions-Spirale).
 
-Nach Donald Schön wechseln Profis souverän zwischen drei Ebenen: Wissen in der Handlung, Reflexion in der Handlung (*Reframing*) und Reflexion über die Handlung. So wächst dein Können in einer **Aktions-Reflexions-Spirale** statt auf der Stelle zu treten.
+
+#### Leitfragen
+- Was ist sichtbar geschehen, ohne Deutung und Urteil?
+- Hat sich meine Praktikertheorie bestätigt?
+- Von wem hole ich welches Feedback, und wie antworte ich darauf?
+- Nach welchem Bezugssystem beurteile ich?
+- Welche eine Entwicklungsaufgabe wähle ich, und was ist mein erster Schritt?
 
 #### So gehst du vor
 1. **Beobachtung, Deutung und Urteil trennen (Hermeneutischer Dreischritt):** Beschreibe erst nüchtern, was sichtbar geschah (Sichtstruktur). Suche danach vorsichtig im Konjunktiv nach Ursachen (Tiefenstruktur). Urteile erst ganz am Schluss anhand klarer Kriterien – denn schon «Die Klasse war aktiv» mischt Beschreibung und Wertung.
 2. **Praktikertheorie prüfen:** Vergleiche deine Hypothese aus Schritt 5 mit dem echten Verlauf. Hat sie sich bewährt oder musst du sie anpassen?
 3. **Systematisch auswerten (Sechs-Schritte-Schema):** Kläre Ziel, erhebe Daten, bereite sie auf, werte sie aus, deute sie und leite Konsequenzen ab. Lege vorab dein **Bezugssystem** fest (persönliche Leitbilder, Erfahrungswerte, eigene Entwurfsansprüche, didaktische Kriterien oder empirische Daten) und prüfe die sechs W-Fragen (Wozu, wer, was, woran, wie, womit?).
 4. **Regelmässig Schülerfeedback einholen – und antworten:** Hole etwa alle fünf bis sechs Wochen anonymes Feedback ein (z. B. weisse und gelbe Karten), sortiere es nach Themen, spiegle die Ergebnisse in der nächsten Stunde und vereinbare konkrete Schritte.
-5. **Kollegial statt im «Gerichtsmodell» auswerten:** Arbeite ab drei Personen mit klaren Rollen (Unterrichtende*r, Moderation, «Kritische Freunde», 60–90 Min.). Starte mit Stärken, wähle höchstens drei Schwerpunkte und stelle verstehende Fragen statt schneller Ratschläge.
+5. **Kollegial statt im «Gerichtsmodell» auswerten:** Arbeite ab drei Personen mit klaren Rollen (Unterrichtende*r, Moderation, «Kritische Freunde», etwa 60 Min.). Starte mit Stärken, wähle höchstens drei Schwerpunkte und stelle verstehende Fragen statt schneller Ratschläge.
 6. **Eine konkrete Entwicklungsaufgabe wählen:** Optimiere nie alle zehn Merkmale zugleich. Wähle **einen** Schwerpunkt und kläre fünf Leitfragen: Wie formuliere ich das Ziel? Was ist mein erster Schritt? Welche Hürden warten? Welche Ressourcen habe ich? Woran erkenne ich erste Erfolge?
 
 #### Passende Werkzeuge
 - **Hermeneutischer Dreischritt:** Beobachten → Deuten → Bewerten – dein wichtigstes Werkzeug für jede Nachbereitung.
-- **Drei Beobachtungsbögen:** Bogen 1 (Führen) und Bogen 2 (Fördern) für lehrergelenkten Unterricht, Bogen 3 (Selbstständiges Arbeiten) für offene Formen (Vierer-Skala; bei Bogen 1 Merkmal 5 als «Methodentiefe» lesen). Kürze oder ergänze nach Bedarf – **rechne daraus niemals eine Note** (→ Teil 5, Werkzeuge).
+- **Drei Beobachtungsbögen:** Bogen 1 (Führen) und Bogen 2 (Fördern) für lehrergelenkten Unterricht, Bogen 3 (Selbstständiges Arbeiten) für offene Formen (Vierer-Skala; bei Bogen 1 Merkmal 5 als «Methodentiefe» lesen). Kürze oder ergänze nach Bedarf – **rechne daraus niemals eine Note** (→ Teil 5, Kap. 5.4).
 - **Feedbackverfahren:** Blitzlicht für ein schnelles Stimmungsbild; Kartenabfrage (weiss/gelb), Feedbackscheibe oder Ampelfeedback für gründliche Zwischenbilanzen; freiwillige Lerntagebücher (→ Methodenhandbuch T7-09).
-- **Strukturiertes Kreisgespräch / Reflektierender Dialog:** Ritualisiertes Format für Seminare und Kollegien.
+- **Strukturiertes Kreisgespräch / Reflektierender Dialog:** Ritualisiertes Format für Seminare und Kollegien (60–90 Min.).
 - **Entwicklungsviereck & Übung «Top und Flop»:** Verbindet Bestandsaufnahme, Ressourcen, persönliche Theorie und konkrete Entwicklungsaufgabe.
 
 #### Typische Stolpersteine
@@ -546,7 +639,7 @@ Nach Donald Schön wechseln Profis souverän zwischen drei Ebenen: Wissen in der
 - **Bezugssysteme vermischen:** Bauchgefühl, Entwurf und Forschung laufen oft durcheinander. *Abhilfe:* Benenne im Gespräch klar, an welchem Massstab ihr gerade messt.
 
 #### Kurzbeispiel
-Nach einigen Wochen teilt eine Lehrperson weisse Karten (*Was soll bleiben?*) und gelbe Karten (*Was soll sich ändern?*) aus. Antworten lauten etwa, dass der Ablauf an der Tafel gut helfe (weiss), das viele Vokabelabfragen nerve (gelb) und sie nicht so streng sei wie Frau Jodlauch (weiss). Die Lehrperson ordnet alle Karten in Themenkörbe (Klima, Methoden, Lehrerverhalten) und prüft die Tendenzen am Zehnerkatalog. Das Lob «nicht so streng» kann bei *Klare Strukturierung* durchaus ein Warnsignal sein. In der nächsten Stunde spiegelt sie das Ergebnis und ändert gezielt zwei Punkte.
+Nach einigen Wochen teilt eine Lehrperson weisse Karten (*Was soll bleiben?*) und gelbe Karten (*Was soll sich ändern?*) aus. Antworten lauten etwa, dass der Ablauf an der Tafel gut helfe (weiss), das viele Vokabelabfragen nerve (gelb) und sie nicht so streng sei wie Frau Jodlauch (weiss). Die Lehrperson ordnet alle Karten in Themenkörbe (Klima, Methoden, Lehrerverhalten) und prüft die Tendenzen am Zehnerkatalog. Das Lob «nicht so streng» kann bei *Klare Strukturierung* durchaus ein Warnsignal sein. In der nächsten Stunde stellt sie die Ergebnisse vor und vereinbart mit der Klasse konkrete Änderungen.
 
 #### Kurz-Check
 - Habe ich Beobachtung, Deutung und Bewertung sauber getrennt?
@@ -554,25 +647,25 @@ Nach einigen Wochen teilt eine Lehrperson weisse Karten (*Was soll bleiben?*) un
 - Habe ich kürzlich ehrliches Feedback eingeholt – und sichtbar darauf geantwortet?
 - Steht am Schluss genau eine konkrete Entwicklungsaufgabe mit erstem Schritt?
 
-*Hintergrund: Teil 3, Kap. 2.3 (Zehnerkatalog), Kap. 2.9 (Reflexion, Entwicklungsaufgabe) · Glossar: Aktions-Reflexions-Spirale, Entwicklungsaufgabe, Hermeneutischer Dreischritt, Praktikertheorie.*
+*Hintergrund: Teil 3, Kap. 3.3 (Zehnerkatalog), Kap. 3.9 (Reflexion, Entwicklungsaufgabe) · Glossar: Aktions-Reflexions-Spirale, Entwicklungsaufgabe, Hermeneutischer Dreischritt, Praktikertheorie.*
 
-*Belege: Meyer, Guter Unterricht, Kap. 4, Merkmal 5, S. 104, 108–109, 164–185; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3, S. 85–90; Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.9, 9.8, S. 163–169; Meyer, Unterrichtsplanung, Lektion 8, S. 215–237.*
+*Belege: Meyer, Guter Unterricht, Kap. 4, Merkmal 5, S. 104, 108–109, 164–185; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3, S. 85–90; Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.9, 9.8, S. 163–169; Meyer, Unterrichtsplanung, Lektion 8, Abschn. 1–4, S. 215–237.*
 
 ---
 
 # Teil 3: Hintergrund – Meyers Kernaussagen
 
-## 2.1 Grundlagen: Was Unterricht und Methoden im Kern ausmacht
+## 3.1 Grundlagen: Was Unterricht und Methoden im Kern ausmacht
 
-Dieses Kapitel umreisst das gemeinsame theoretische Gerüst vor den einzelnen Qualitätsmerkmalen und Planungsschritten. Es bündelt sechs Denkwerkzeuge: zwei Arbeitsdefinitionen, drei Qualitätsfelder, das didaktische Sechseck, die Trennung von Sicht- und Tiefenstruktur sowie den bildungstheoretischen Rahmen.
+**Kernaussage:** Jede Entscheidung im Unterricht wirkt auf alle anderen, und die Methode macht den Inhalt mit. Darum brauchst du Denkwerkzeuge wie das didaktische Sechseck statt einzelner Rezepte.
 
 ### Was guter Unterricht ist: Die Arbeitsdefinition
 
 Für «guten Unterricht» existiert keine allgemeingültige Formel. Zur Orientierung dient darum eine vorläufige **Arbeitsdefinition**. Kurz gesagt bildet guter Unterricht die Persönlichkeit der Schüler*innen und stärkt ihre Sach-, Methoden- und Sozialkompetenz. Gleichzeitig bietet er Lehrpersonen einen gesunden Arbeitsplatz für professionelles Handeln.
 
-Die ausführliche Fassung vereint acht Bausteine: demokratische Kultur, gelebten Erziehungsauftrag, ein gelingendes Arbeitsbündnis, sachangemessene Inhalte und Sinnstiftung. Hinzu kommen Persönlichkeitsbildung, nachhaltige Kompetenzen sowie ein humaner Arbeitsplatz für Lehrkräfte. Drei Kernbegriffe tragen alle folgenden Kapitel:
+Die ausführliche Fassung vereint acht Bausteine: demokratische Kultur, gelebten Erziehungsauftrag, ein gelingendes Arbeitsbündnis, sachangemessene Inhalte und Sinnstiftung. Hinzu kommen Persönlichkeitsbildung, nachhaltige Kompetenzen sowie ein humaner Arbeitsplatz für Lehrpersonen. Drei Kernbegriffe tragen alle folgenden Kapitel:
 
-- **Arbeitsbündnis:** Lehrkraft und Klasse übernehmen gemeinsam Verantwortung («kollektives Subjekt des Unterrichts» nach Klingberg). Dieser Vertrag regelt Rechte, Freiräume, Regeln, Pflichten und Leistungen. Einseitig verordnete Bündnisse zerbrechen oft rasch.
+- **Arbeitsbündnis:** Lehrperson und Klasse übernehmen gemeinsam Verantwortung («kollektives Subjekt des Unterrichts» nach Klingberg). Dieser Vertrag regelt Rechte, Freiräume, Regeln, Pflichten und Leistungen. Einseitig verordnete Bündnisse zerbrechen oft rasch.
 - **Ko-Konstrukteure:** Lernende bringen eigene Ideen ein und prüfen sie gemeinsam. Methodisches Handeln bleibt kein Lehrerprivileg; beim Gruppenpuzzle unterrichten Schüler*innen etwa selbst.
 - **Unterrichtsinhalte:** Inhalte entstehen erst im gemeinsamen Handeln statt als fertiger «Stoff». Darum trennt die Didaktik zwischen dem vorgegebenen **Thema** und dem erarbeiteten **Inhalt**.
 
@@ -580,11 +673,11 @@ Die ausführliche Fassung vereint acht Bausteine: demokratische Kultur, gelebten
 
 Unterrichtsmethoden bilden die **Verfahren und Formen**, über die Lehrende und Lernende unter Schulbedingungen Weltwissen erschliessen. Als *Verfahren* prägen Verlaufsformen, Inszenierungstechniken (wie Verfremden oder Fragen) und Handlungsmuster (etwa Lehrervortrag, gelenktes Gespräch oder Experiment) den Inhalt. Als *Formen* regeln Sozial- und Kommunikationsformen, Raum, Werkzeuge und Medien, wer wann, wo und mit wem arbeitet.
 
-Methoden wirken stets als «Zwangsjacke und Befreiungsangebot in einem». Lehrkräfte setzen Vorgaben ein – notfalls mit Druck –, weil Lernende Selbstständigkeit zwar wollen, aber noch erlernen. Jede Methodenwahl hat daher eine politische Seite: Sie ermöglicht oder blockiert Erfahrungen von Kompetenz, Autonomie und Solidarität.
+Methoden wirken stets als «Zwangsjacke und Befreiungsangebot in einem». Lehrpersonen setzen Vorgaben ein – notfalls mit Druck –, weil Lernende Selbstständigkeit zwar wollen, aber noch erlernen. Jede Methodenwahl hat daher eine politische Seite: Sie ermöglicht oder blockiert Erfahrungen von Kompetenz, Autonomie und Solidarität.
 
 ### Die Methode macht den Inhalt mit
 
-Die gewählte Methode **konstituiert** den Inhalt. Im Sachunterricht der 3. Klasse («Erste Hilfe bei kleinen Wunden») zeigt sich das deutlich: Ein Arbeitsblatt in Einzelarbeit erzeugt vor allem Sachwissen. Versorgen Kinder in Tandems echte Wunden mit Verbandmaterial, zählen praktische und emotionale Erfahrungen. Das reine Faktenwissen fällt knapper aus, die Handlungskompetenz wächst deutlich stärker. Auch ein ausgestopfter Igel ist noch kein Inhalt; erst Erzählen, Ertasten, Fragen und Schülerprodukte machen die Stunde aus.
+Die gewählte Methode **konstituiert** den Inhalt. Im Sachunterricht der 3. Klasse («Erste Hilfe bei kleinen Wunden») zeigt sich das deutlich: Ein Arbeitsblatt in Einzelarbeit erzeugt vor allem Sachwissen. Üben Kinder in Tandems mit Realmaterial das Verbandanlegen, zählen praktische und emotionale Erfahrungen. Das reine Faktenwissen fällt knapper aus, die Handlungskompetenz wächst deutlich stärker. Auch ein ausgestopfter Igel ist noch kein Inhalt; erst Erzählen, Ertasten, Fragen und Schülerprodukte machen die Stunde aus.
 
 Bei der Lehrplan- und Stundenplanung lenkt der Inhalt die Methode. Im laufenden Unterricht gilt das Gegenteil: Die Methode entscheidet, was Inhalt werden kann. Die Kunst liegt darin, «tiefgefrorenes» Buchwissen aufzutauen – etwa über Experimente zu Erfindungen oder Exkursionen zu Entdeckungen.
 
@@ -592,13 +685,13 @@ Bei der Lehrplan- und Stundenplanung lenkt der Inhalt die Methode. Im laufenden 
 
 Unterrichtsqualität gliedert sich in drei Felder:
 
-- **Strukturqualität:** Sie umfasst Ressourcen wie Zeit, Geld, Räume, Technik, Lehrpläne sowie Aus- und Fortbildung. Optimale Bedingungen – kluge Steuerung, Kooperation, starke Schülervertretung, verlässliche Digitaltechnik, Teamfortbildung und Berufsethos – zeigen Reformbedarf an. Professionelle Lehrkräfte unterrichten allerdings oft auch unter schwierigen Bedingungen gut.
-- **Prozessqualität:** Sie erfasst den realen Ablauf, das Lehrerhandeln und die Nutzung durch Lernende. Alle zehn Merkmale (→ Kap. 2.3) messen allein Prozessqualität; «Lernerfolg» fehlt deshalb als elftes Merkmal.
+- **Strukturqualität:** Sie umfasst Ressourcen wie Zeit, Geld, Räume, Technik, Lehrpläne sowie Aus- und Fortbildung. Optimale Bedingungen – kluge Steuerung, Kooperation, starke Schülervertretung, verlässliche Digitaltechnik, Teamfortbildung und Berufsethos – zeigen Reformbedarf an. Professionelle Lehrpersonen unterrichten allerdings oft auch unter schwierigen Bedingungen gut.
+- **Prozessqualität:** Sie erfasst den realen Ablauf, das Lehrerhandeln und die Nutzung durch Lernende. Alle zehn Merkmale (→ Kap. 3.3) messen allein Prozessqualität; «Lernerfolg» fehlt deshalb als elftes Merkmal.
 - **Ergebnisqualität:** Sie bündelt das Erreichte an Fach-, Methoden- und Sozialkompetenz.
 
 Zwischen den Feldern trennen bildlich «schwarze Mauern» einfache Ursache-Wirkungs-Ketten durch komplexe Wechselwirkungen. Hohe Prozessqualität lohnt sich in aller Regel trotzdem.
 
-Dahinter steht das **Angebots-Nutzungs-Modell**. Als Lehrkraft machst du ein Lernangebot; was Schüler*innen daraus machen, bleibt ihre unsichtbare Eigenleistung in einer Pflichtveranstaltung. Das entlastet dich, mahnt aber zur Vorsicht bei Erfolgs- oder Misserfolgszuschreibungen. Über Ko-Konstruktion schaffst du Raum für Eigeninitiative.
+Dahinter steht das **Angebots-Nutzungs-Modell**. Als Lehrperson machst du ein Lernangebot; was Schüler*innen daraus machen, bleibt ihre unsichtbare Eigenleistung in einer Pflichtveranstaltung. Das entlastet dich, mahnt aber zur Vorsicht bei Erfolgs- oder Misserfolgszuschreibungen. Über Ko-Konstruktion schaffst du Raum für Eigeninitiative.
 
 Passend dazu gelten drei **Standards**: *Implementationsstandards* fordern von Politik und Verwaltung Ressourcen vor neuen Aufgaben. *Unterrichtsstandards* (etwa der Zehnerkatalog) bewerten das Angebot, haben aber kaum geeichte Messinstrumente. *Bildungsstandards* definieren als Ergebnisstandards altersbezogene Zielkompetenzen.
 
@@ -637,11 +730,11 @@ Ein **Planspiel** aus der 11. Klasse in Geografie zeigt Unstimmigkeit konkret. S
 
 ### Sichtstruktur und Tiefenstruktur
 
-**Sichtstrukturen** liegen an der Oberfläche und lassen sich wertfrei erfassen: Sozialformen, Handlungsmuster, Medien, Gesprächsführung oder Melden. **Tiefenstrukturen** meinen unsichtbare Denk- und Beziehungsprozesse, die erst Deutungsfragen erschliessen. Kompetenzen bleiben verborgen; sichtbar ist nur die gezeigte **Performanz** in Prozess und Produkt. Vier Fragen zielen auf diese Tiefe: Aktiviert die Aufgabe kognitiv und sozial? Ist der methodische Gang plausibel? Wirkt die Lehrkraft glaubwürdig? Zeigen sich Kompetenzlücken?
+**Sichtstrukturen** liegen an der Oberfläche und lassen sich wertfrei erfassen: Sozialformen, Handlungsmuster, Medien, Gesprächsführung oder Melden. **Tiefenstrukturen** meinen unsichtbare Denk- und Beziehungsprozesse, die erst Deutungsfragen erschliessen. Kompetenzen bleiben verborgen; sichtbar ist nur die gezeigte **Performanz** in Prozess und Produkt. Vier Fragen zielen auf diese Tiefe: Aktiviert die Aufgabe kognitiv und sozial? Ist der methodische Gang plausibel? Wirkt die Lehrperson glaubwürdig? Zeigen sich Kompetenzlücken?
 
 Daraus folgen zwei praktische Einsichten. Erstens variieren beide Ebenen unabhängig: Verschiedene Methoden können ähnliche Kompetenzen fördern. Zweitens erschliesst erst eine sorgfältig gestaltete Oberfläche echte Tiefe. Berufseinsteigende dürfen sich darum zuerst auf sichere Sichtstrukturen konzentrieren.
 
-Das **PISA-Beispiel Shanghai** warnt vor Kurzschlüssen: Spitzenwerte trotz hoher Lehrerzentriertheit beruhten dort auf Tiefenstrukturen wie Lerneifer, Respekt vor Lehrkräften und klarer Strukturierung.
+Das **PISA-Beispiel Shanghai** warnt vor Kurzschlüssen: Spitzenwerte trotz hoher Lehrerzentriertheit beruhten dort auf Tiefenstrukturen wie Lerneifer, Respekt vor Lehrpersonen und klarer Strukturierung.
 
 ### Drei Ebenen von Qualitätsurteilen
 
@@ -651,9 +744,9 @@ Urteile über Unterricht kennen drei Stufen: *Bauchurteile* (unmittelbares Gefü
 
 Drei Bildungssäulen tragen die Qualitätsmassstäbe: Mündigkeit als selbstständiger Verstandesgebrauch (nach Kant), Weltbegegnung als Sach- und Methodenkompetenz (nach Humboldt) sowie gesellschaftliche Verantwortung als Sozialkompetenz (nach Klafki). Mündigkeit lässt sich nicht testen; man erfährt sie nur an mündigem Handeln.
 
-Daraus wächst Kants Grundfrage: «Wie kultiviere ich die Freiheit bei dem Zwange?» Lehrpersonen fordern Lernende heraus, bis der Funke überspringt. Dann schlägt Führung in Selbsttätigkeit um: Die Klasse forscht weiter, die Lehrkraft berät. Diese Dialektik (nach Klingberg) zählt zu den unauflösbaren **Antinomien** des Berufs (nach Helsper). Lehren wirkt konservativ, Lernen revolutionär. «Wer lehrt, lenkt!» – zugleich verlangt Mündigkeit Selbststeuerung.
+Daraus wächst Kants Grundfrage: «Wie kultiviere ich die Freiheit bei dem Zwange?» Lehrpersonen fordern Lernende heraus, bis der Funke überspringt. Dann schlägt Führung in Selbsttätigkeit um: Die Klasse forscht weiter, die Lehrperson berät. Diese Dialektik (nach Klingberg) zählt zu den unauflösbaren **Antinomien** des Berufs (nach Helsper). Lehren wirkt konservativ, Lernen revolutionär. «Wer lehrt, lenkt!» – zugleich verlangt Mündigkeit Selbststeuerung.
 
-Solche Spannungen lassen sich nur **ausbalancieren**. Professionelles Handeln hält fünf Felder im Gleichgewicht: Führung und Freigabe, Lernen in Gemeinschaft und allein, Vertiefung und Besinnung, Nähe und Distanz sowie lehrgangs- und projektförmiges beziehungsweise individualisierendes Arbeiten. Meisterschaft im Austarieren ersetzt Rezepte – darauf gründet die Ordnung Führen – Bilden – Fördern (→ Kap. 2.3). Solches Theoriewissen schafft **reflexive Distanz** für Gelassenheit bei Erfolg und Misserfolg. Belastbare Reflexionskompetenz wächst aber nicht durch Grübeln, sondern im wiederholten Wechsel zwischen Aktion und Auswertung.
+Solche Spannungen lassen sich nur **ausbalancieren**. Professionelles Handeln hält fünf Felder im Gleichgewicht: Führung und Freigabe, Lernen in Gemeinschaft und allein, Vertiefung und Besinnung, Nähe und Distanz sowie lehrgangs- und projektförmiges beziehungsweise individualisierendes Arbeiten. Meisterschaft im Austarieren ersetzt Rezepte – darauf gründet die Ordnung Führen – Bilden – Fördern (→ Kap. 3.3). Solches Theoriewissen schafft **reflexive Distanz** für Gelassenheit bei Erfolg und Misserfolg. Belastbare Reflexionskompetenz wächst aber nicht durch Grübeln, sondern im wiederholten Wechsel zwischen Aktion und Auswertung.
 
 > **Was heisst das für meinen Unterricht?**
 > - Prüfe bei jeder wichtigen Planungswahl (Ziel, Inhalt, Ablauf, Methode, Sozialform, Raum) ihre Folgen für alle Ecken des Sechsecks (→ Teil 2, Schritt 3).
@@ -666,9 +759,9 @@ Solche Spannungen lassen sich nur **ausbalancieren**. Professionelles Handeln h�
 
 ---
 
-## 2.2 Unterrichtswirklichkeit und Empirie
+## 3.2 Unterrichtswirklichkeit und Empirie
 
-Gute Methodenempfehlungen müssen den realen Schulalltag treffen. Darum beginnt dieses Kapitel mit einer Bestandsaufnahme zum Unterricht an deutschsprachigen Schulen und zeigt danach, wie du Forschungszahlen klug einordnest.
+**Kernaussage:** An deutschsprachigen Schulen überwiegt seit Jahrzehnten der lehrerzentrierte Frontalunterricht. Forschungszahlen helfen dir beim Einordnen, ersetzen dein eigenes Urteil aber nie.
 
 ### Wie Schulen tatsächlich unterrichten: Die Bestandsaufnahme
 
@@ -677,7 +770,7 @@ Empirische Beobachtungen belegen seit Jahrzehnten ein erstaunlich stabiles Muste
 - **Hagener Studie 1985:** Sie analysierte 181 Stunden von 88 Lehrpersonen der Sekundarstufe I in Nordrhein-Westfalen (Deutsch, Gesellschaftslehre, Naturlehre). Frontalunterricht dominierte klar – am Gymnasium deutlicher als an Haupt- und Gesamtschulen. Auf gelenkte Gespräche entfielen bis zu zwei Drittel dieser Frontalzeit. Ein Studiendiagramm weist 76,86 % Frontalunterricht aus; die spätere Zusammenfassung nennt nahezu zwei Drittel der Gesamtzeit.
 - **Wiechmann 2004:** In 927 Stunden an Grund- und Sekundarschulen blieb Frontalunterricht führend. Sprachzentrierte Phasen sanken von knapp 70 auf 43 %; Stillarbeit und betreute Schülertätigkeit stiegen – wohl durch mehr Arbeitsblätter – von knapp 15 auf 28 %.
 - **Organisationszeit:** Rutter (Grossbritannien) misst rund 10 %, Wiechmann (2008) rund 17 % für «Klassengeschäfte, kein Unterricht und Sonstiges». In der DESI-Studie (Deutsch, Klasse 9) berichten 14 % der Lehrpersonen von über 11 Minuten pro Stunde für unterrichtsfremde Aufgaben.
-- **Befragungen und Videostudien:** Bohl (2000, Realschulen Baden-Württemberg), Pauli (2003, Deutschschweiz), DESI (2008) sowie die TALIS-Videostudie bestätigen das Bild. Frontalunterricht oder Direkte Instruktion überwiegen; Freiarbeit, Projekt- und Wochenplanarbeit bleiben selten, Schülerbeteiligung gering. Haupt- und Gesamtschulen nutzen vielfältigere Verfahren als Realschulen und Gymnasien.
+- **Befragungen und Videostudien:** Pauli (2003, Deutschschweiz), Bohl (2000, Realschulen Baden-Württemberg), DESI (2008) sowie die TALIS-Videostudie bestätigen das Bild. Frontalunterricht oder Direkte Instruktion überwiegen; Freiarbeit, Projekt- und Wochenplanarbeit bleiben selten, Schülerbeteiligung gering. Haupt- und Gesamtschulen nutzen vielfältigere Verfahren als Realschulen und Gymnasien.
 
 Hagener Forschende nennen dies eine «methodische Monostruktur», Wiechmann spricht von «Methodeneinfalt». Plenums- und Frontalunterricht füllen fast zwei Drittel der Gesamtzeit; das breite Methodenrepertoire liegt brach. Gleichzeitig fehlen flächendeckende, aktuelle Daten über alle Fächer hinweg in Form eines «Methoden-Katasters».
 
@@ -689,13 +782,13 @@ Neben dem offiziellen Ablauf laufen vielfältige **Nebentätigkeiten**. Befragun
 
 In 575 Antworten (Baurmann) nennen Lernende unter anderem «Lust, Spass, Interesse» (81-mal) und «Lehrstoff zu langweilig» (73-mal). Schon Herbart mahnte: «Langweilig zu sein, ist die ärgste Sünde des Unterrichts.» Tiefer betrachtet erzeugt methodische Monostruktur solche Ausweichmanöver. Nachhaltig helfen ganzheitliche Handlungsmuster und mehr Eigenverantwortung. Im Alltag lassen sich Nebentätigkeiten leise eindämmen, bewusst übergehen oder begrenzt erlauben – Mobbing niemals. Solche Aktivitäten bergen kreatives Lernpotenzial, wenngleich empirische Belege fehlen.
 
-Breidensteins ethnografische Studie zum «Schülerjob» bestätigt das Muster: Für Sekundarschüler*innen zählen Sitzplatz, Nachbarn, Melden und Drankommen. Bei Langeweile schwenken sie rasch auf Nebentätigkeiten um; Lernen akzeptieren sie, erwarten aber Unterhaltungswert. Bei Hattie erreicht Langeweile eine negative Effektstärke von `d = -0,49`. **Für deinen Unterricht heisst das:** Sobald Langeweile aufzieht, sinkt der Lernerfolg messbar – durchbrich Eintönigkeit früh. **Kritische Einordnung:** Auch dieser Wert ist ein Durchschnitt und ersetzt keinen genauen Blick auf die Ursachen in deiner Klasse (vgl. Kasten «Forschungszahlen richtig lesen»).
+Breidensteins ethnografische Studie zum «Schülerjob» bestätigt das Muster: Für Sekundarschüler*innen zählen Sitzplatz, Nachbarn, Melden und Drankommen. Bei Langeweile schwenken sie rasch auf Nebentätigkeiten um; Lernen akzeptieren sie, erwarten aber Unterhaltungswert. Bei Hattie erreicht Langeweile eine negative Effektstärke von `d = −0,46`. **Für deinen Unterricht heisst das:** Sobald Langeweile aufzieht, sinkt der Lernerfolg messbar – durchbrich Eintönigkeit früh. **Kritische Einordnung:** Auch dieser Wert ist ein Durchschnitt und ersetzt keinen genauen Blick auf die Ursachen in deiner Klasse (vgl. Kasten «Forschungszahlen richtig lesen»).
 
 ### Lehrersicht und Schülersicht
 
-Routinierte Lehrpersonen erleben ihr Handeln *ganzheitlich*, *ich- und gefühlsbezogen* sowie *körperbezogen*. Starkes Verantwortungsgefühl begünstigt Lehrerzentriertheit und eine typische Selbsttäuschung: *Wenn ich hart gearbeitet habe, hat sich auch bei den Schüler*innen etwas bewegt.* Wirksam bleibt jedoch allein kognitiv aktivierendes Handeln in Balance aus Führung und Selbsttätigkeit.
+Erfahrene Lehrpersonen erleben ihre Arbeit als Ganzes: mit Kopf, Gefühl und Körper. Sie fühlen sich für alles verantwortlich. Das begünstigt Lehrerzentriertheit und eine typische Selbsttäuschung: «Wenn ich hart gearbeitet habe, hat sich auch bei den Schüler*innen etwas bewegt.» Wirkung entfaltet aber nur, wer Lernende kognitiv aktiviert und Führung mit Selbsttätigkeit ausbalanciert.
 
-Schüler*innen bewerten Methodenkompetenz an Mikromethodik (Erklären, Anschaulichkeit, Lob, Humor) sowie Fairness ohne Blossstellen. Nach Schulfreude gefragt, nennen fast alle zuerst Mitschüler*innen statt Methoden. Bei Sozialformen, Redeanteilen und Klima urteilen sie oft treffender als Lehrkräfte, weil sie mehr Vergleichszeit haben; die Tiefenstruktur erkennen sie jedoch kaum.
+Schüler*innen bewerten Methodenkompetenz an Mikromethodik (Erklären, Anschaulichkeit, Lob, Humor) sowie Fairness ohne Blossstellen. Nach Schulfreude gefragt, nennen fast alle zuerst Mitschüler*innen statt Methoden. Bei Sozialformen, Redeanteilen und Klima urteilen sie oft treffender als Lehrpersonen, weil sie mehr Vergleichszeit haben; die Tiefenstruktur erkennen sie jedoch kaum.
 
 ### Historischer Wandel und Systemprobleme
 
@@ -716,17 +809,19 @@ Zudem bildet Empirie den Istzustand ab und wirkt daher konservativ – eine Visi
 
 > ### Kasten: Forschungszahlen richtig lesen
 >
-> Effektstärken wie Hatties Mass `d` geben dir eine erste Orientierung. Dein eigenes Urteil über deine Klasse ersetzen sie nie. Eine Metaanalyse bündelt viele Einzelstudien zu einem weltweiten Durchschnitt. Sie zeigt, wie stark eine Massnahme den Lernerfolg im Vergleich zu Kontrollgruppen hebt.
+> Effektstärken wie Hatties Mass `d` geben dir eine erste Orientierung. Dein eigenes Urteil über deine Klasse ersetzen sie nie. Eine Metaanalyse bündelt viele Einzelstudien zu einem weltweiten Durchschnitt. Dazu vergleicht sie Klassen mit einer Massnahme und Klassen ohne diese Massnahme. Der Unterschied erscheint als Effektstärke.
 >
 > **So liest du Effektstärken**
 >
-> Als Daumenregel gilt ein Kipppunkt bei `d = 0,40`:
-> - **unter 0:** wirkt hemmend (etwa Langeweile mit `d = -0,49`).
-> - **0,00 bis 0,39:** kleiner Effekt; Schüler*innen entwickeln sich ohnehin um etwa `d = 0,14` pro Jahr.
-> - **0,40 bis 0,59:** aussagekräftige, gute Wirkung.
-> - **ab 0,60:** starke bis sehr starke Wirkung.
+> Hatties Daumenregel stuft Effektstärken so ein:
+> - **unter 0:** schadet (etwa Langeweile mit `d = −0,46` bzw. `−0,49`, je nach Werk).
+> - **0,00 bis 0,19:** wirkt nicht.
+> - **0,20 bis 0,39:** wirkt kaum.
+> - **0,40 bis 0,59:** wirkt gut.
+> - **0,60 bis 0,79:** wirkt sehr gut.
+> - **ab 0,80:** hervorragend.
 >
-> Diese Schwellen sind keine Naturgesetze, sondern gesetzte Klugheitsregeln. Zudem sind Effektstärken keine Prozentwerte.
+> Der Kipppunkt liegt bei `d = 0,40`. Er könnte auch etwas höher oder tiefer liegen, denn die Daumenregel beruht auf persönlichen Wertmassstäben. Die Schwellen sind keine Naturgesetze, sondern Klugheitsregeln. Effektstärken sind keine Prozentwerte. *Unterrichtsmethoden II* stuft etwas anders ab: ab 0,60 stark, ab 1,0 sehr stark. Schüler*innen entwickeln sich ohnehin um etwa `d = 0,14` pro Jahr.
 >
 > **Fünf Grenzen jeder Unterrichtsstatistik**
 >
@@ -742,9 +837,9 @@ Zudem bildet Empirie den Istzustand ab und wirkt daher konservativ – eine Visi
 >
 > *Hinweis: Die folgenden zwei Punkte stammen aus der ergänzenden Fachliteratur und gehen über die Darstellung in den Ausgangswerken hinaus.*
 >
-> Die Bildungsforschung kritisiert an Hatties Meta-Metaanalysen vor allem zwei Punkte. Erstens fasst er Primärstudien von sehr unterschiedlicher Qualität und mit verschiedenen Berechnungswegen für `d` zusammen. Methodisch schwache Studien können die Gesamtzahl dadurch verzerren (Terhart 2014; Slavin 2018). Zweitens stützen sich einzelne Spitzenwerte auf eine sehr kleine Studienbasis. Das gilt etwa für das Gruppenpuzzle mit `d = 1,20`, das in der Forschung als stark überschätzter Ausreisser gilt. Nutze Effektstärken deshalb immer als Denkanstoss, nie als Beweis für ein Erfolgsrezept.
+> Die Bildungsforschung kritisiert an Hatties Meta-Metaanalysen vor allem zwei Punkte. Erstens fasst er Primärstudien von sehr unterschiedlicher Qualität und mit verschiedenen Berechnungswegen für `d` zusammen. Methodisch schwache Studien können die Gesamtzahl dadurch verzerren, so Terhart (2014) und Slavin (2018). Zweitens stützen sich einzelne Spitzenwerte auf eine sehr kleine Studienbasis. Nutze Effektstärken deshalb immer als Denkanstoss, nie als Beweis für ein Erfolgsrezept.
 
-*Belege: Meyer, Guter Unterricht, Kap. 1.2, 2.4, 3.0, S. 16–17, 36–40, 44–45; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3.6, 7.2, S. 95–100, 217; Meyer/Junghans, Unterrichtsmethoden II, Lektion 3.3–3.4, S. 82–84, 90. Redaktionelle Ergänzung: Terhart, E. (2014). Die Hattie-Studie in der Diskussion. Klett/Kallmeyer; Slavin, R. E. (2018). John Hattie is wrong. Blog-Beitrag, Robert Slavin's Blog.*
+*Belege: Meyer, Guter Unterricht, Kap. 1.2, 2.4, 3.0, S. 16–17, 36–40, 44–45; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3.6, 7.2, S. 95–100, 217; Meyer/Junghans, Unterrichtsmethoden II, Lektion 3.3–3.4, S. 82–84. Ergänzend: Terhart 2014; Slavin 2018.*
 
 ### Vorurteile auf dem Prüfstand: Was die Zahlen sagen
 
@@ -760,17 +855,19 @@ Manche pädagogische Annahme widerspricht den Messwerten. Die Übersicht stellt 
 | Individualisierender Unterricht | 0,25 | – | – |
 | Jahrgangsgemischter Unterricht | –0,01 | 0,04 | – |
 
+*Unterrichtsmethoden II* nennt für den individualisierenden Unterricht an anderer Stelle 0,23 statt 0,25.
+
 Vier Folgerungen ordnen die Zahlen ein:
 - **Diagnose und Glaubwürdigkeit zählen:** Genaue Leistungseinschätzung (`d = 1,30` bis `1,42`) und Glaubwürdigkeit der Lehrperson (`d = 0,90` bis `1,09`) zählen zu den stärksten Faktoren. **Für deinen Unterricht heisst das:** Erfasse Vorwissen kurz vor neuen Einheiten und bleibe verlässlich. **Kritische Einordnung:** Auch Spitzenwerte sind Durchschnitte und wirken nur, wenn du aus Diagnosen echte Konsequenzen ziehst (vgl. Kasten «Forschungszahlen richtig lesen»).
-- **Gruppenpuzzle kritisch nutzen:** Der Wert (`d = 1,20`) spricht für strukturierte Kooperation mit klaren Rollen. **Für deinen Unterricht heisst das:** Setze das Gruppenpuzzle ein, wenn alle ein Teilgebiet verantworten. **Kritische Einordnung:** In der Forschung gilt `d = 1,20` als stark überschätzter Ausreisser auf schmaler Studienbasis (vgl. Kasten «Forschungszahlen richtig lesen»).
-- **Grundformen mischen statt Dogmen folgen:** Direkte Instruktion (`d = 0,45` bis `0,56`) schneidet besser ab als ihr Ruf, Kleingruppenunterricht (`d = 0,46`) liegt im guten Bereich; individualisierender (`d = 0,25`) und jahrgangsgemischter Unterricht (`d = -0,01` bis `0,04`) fallen ab. **Für deinen Unterricht heisst das:** Kombiniere alle drei Grundformen ausgewogen (→ Kap. 2.3). **Kritische Einordnung:** Niedrige Mittelwerte verbieten kein Konzept an sich, weil sie nichts über das Potenzial guter Umsetzung sagen (vgl. Kasten «Forschungszahlen richtig lesen»).
+- **Gruppenpuzzle kritisch nutzen:** Der Wert (`d = 1,20`) spricht für strukturierte Kooperation mit klaren Rollen. **Für deinen Unterricht heisst das:** Setze das Gruppenpuzzle ein, wenn alle ein Teilgebiet verantworten. **Kritische Einordnung:** Einzelne Spitzenwerte stützen sich auf eine sehr kleine Studienbasis (redaktionelle Ergänzung nach Terhart 2014 und Slavin 2018), also lies auch `d = 1,20` als Denkanstoss (vgl. Kasten «Forschungszahlen richtig lesen»).
+- **Grundformen mischen statt Dogmen folgen:** Direkte Instruktion (`d = 0,45` bis `0,56`) schneidet besser ab als ihr Ruf, Kleingruppenunterricht (`d = 0,46`) liegt im guten Bereich; individualisierender (`d = 0,25`, in *Unterrichtsmethoden II* `0,23`) und jahrgangsgemischter Unterricht (`d = -0,01` bis `0,04`) fallen ab. **Für deinen Unterricht heisst das:** Kombiniere alle drei Grundformen ausgewogen (→ Kap. 3.3). **Kritische Einordnung:** Niedrige Mittelwerte verbieten kein Konzept an sich, weil sie nichts über das Potenzial guter Umsetzung sagen (vgl. Kasten «Forschungszahlen richtig lesen»).
 - **Kein Rezept aus Einzelwerten:** Einzelne Top-Variablen lassen sich nicht mechanisch zu einer guten Stunde aufreihen.
 
 ### SCHOLASTIK: Viele Wege führen nach Rom
 
-Besonders alltagsnah ist die SCHOLASTIK-Studie (Weinert und Helmke 1997). Sie beobachtete in Mathematik und Deutsch zwei Jahre lang 51 beziehungsweise 52 Grundschulklassen und setzte sechs Qualitätsmerkmale ins Verhältnis zu den Leistungen. Selbst die sechs besten Klassen zeigten «recht bizarre Merkmalsprofile». Eine Lehrperson verzichtete auf fachliche Unterstützung, eine andere auf Methodenvielfalt, eine dritte auf besondere Motivation – trotzdem lagen ihre Klassen vorn.
+Besonders alltagsnah ist die SCHOLASTIK-Studie (Weinert und Helmke 1997). Sie beobachtete in Mathematik und Deutsch zwei Jahre lang Grundschulklassen (*Guter Unterricht* nennt 51, *Unterrichtsmethoden I* 52 Klassen) und setzte sechs Qualitätsmerkmale ins Verhältnis zu den Leistungen. Selbst die sechs besten Klassen zeigten «recht bizarre Merkmalsprofile». Eine Lehrperson verzichtete auf fachliche Unterstützung, eine andere auf Methodenvielfalt, eine dritte auf besondere Motivation – trotzdem lagen ihre Klassen vorn.
 
-Die Lehre heisst: «Viele Wege führen nach Rom.» Starke Lehrkräfte entwickeln ihr eigenes Profil und gleichen Schwächen durch Stärken aus. Alle zehn Merkmale nach dem «Giesskannenprinzip» gleichzeitig zu erzwingen, überlastet nur. Drei Grenzen gelten aber: In allen Spitzenklassen war die **Klarheit der Lehrperson** hoch, jedes Merkmal braucht eine Mindestschwelle, und Übertreibung – wie ständiger Methodenwechsel oder exzessives Üben – schadet.
+Die Lehre heisst: «Viele Wege führen nach Rom.» Starke Lehrpersonen entwickeln ihr eigenes Profil und gleichen Schwächen durch Stärken aus. Alle zehn Merkmale nach dem «Giesskannenprinzip» gleichzeitig zu erzwingen, überlastet nur. Drei Grenzen gelten aber: In allen Spitzenklassen war die **Klarheit der Lehrperson** hoch, jedes Merkmal braucht eine Mindestschwelle, und Übertreibung – wie ständiger Methodenwechsel oder exzessives Üben – schadet.
 
 > **Was heisst das für meinen Unterricht?**
 > - Prüfe nüchtern: Wie viel Zeit hören Schüler*innen bloss zu, wie oft handeln sie selbst? Brich endlose Frage-Antwort-Routinen gezielt auf (→ Teil 2, Schritt 3 und Schritt 7).
@@ -779,17 +876,19 @@ Die Lehre heisst: «Viele Wege führen nach Rom.» Starke Lehrkräfte entwickeln
 > - Nutze Studienzahlen als Denkanstoss im Kollegium statt als starre Vorschrift.
 > - Verzichte auf Perfektionismus: Wähle ein bis zwei Entwicklungsziele und stärke deine Stärken (→ Teil 2, Schritt 10).
 
-*Belege: Meyer, Guter Unterricht, Kap. 2.4, 3.0, 5.2, S. 36–37, 45–47, 194–195; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3.6, 7.1–7.2, S. 95–100, 208–209, 217; Meyer/Junghans, Unterrichtsmethoden II, Lektion 2, 2.1–2.4, 2.6–2.7, 3.4, S. 42–57, 61–70, 82–84, 90.*
+*Belege: Meyer, Guter Unterricht, Kap. 2.4, 3.0, 5.2, S. 36–37, 45–47, 194–195; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3.6, 7.1–7.2, S. 95–100, 208–209, 217; Meyer/Junghans, Unterrichtsmethoden II, Lektion 2, 2.1–2.4, 2.6–2.7, 3.4, S. 42–57, 61–70, 83–84, 90.*
 
 ---
 
-## 2.3 Der Zehnerkatalog guten Unterrichts im Überblick
+## 3.3 Der Zehnerkatalog guten Unterrichts im Überblick
 
-Zehn empirisch gestützte und bildungstheoretisch gewichtete Qualitätsmerkmale bilden das Kernstück zur Beurteilung guten Unterrichts. Die Fassung von 2024 aktualisiert den internationalen Forschungsstand anhand neuerer Metaanalysen und verdichtet ihn auf zehn Kriterien. Endlose Kataloge mit 300 oder 400 Einzelpunkten, wie sie bei Hattie vorliegen, bleiben unhandlich. Niemand behält so viele Punkte im Kopf oder nutzt sie flüssig bei der Auswertung.
+**Kernaussage:** Zehn empirisch gestützte und bildungstheoretisch gewichtete Merkmale beschreiben die Prozessqualität guten Unterrichts. Sie dienen dir als Aufmerksamkeitsbarometer, nicht als Rezept.
+
+Die Fassung von 2024 aktualisiert den internationalen Forschungsstand anhand neuerer Metaanalysen und verdichtet ihn auf zehn Kriterien. Endlose Kataloge mit 300 oder 400 Einzelpunkten, wie sie bei Hattie vorliegen, bleiben unhandlich. Niemand behält so viele Punkte im Kopf oder nutzt sie flüssig bei der Auswertung.
 
 ### Funktion und Grenzen
 
-Der Zehnerkatalog dient als Aufmerksamkeitsbarometer und zeigt dir, wo ein genauerer Blick lohnt. Stärkst du mehrere Merkmale zugleich, entsteht ein stabiles Qualitätsnetzwerk. Die zehn Punkte legen sich kranzartig um das didaktische Sechseck (→ Kap. 2.1). Benachbarte Merkmale beeinflussen einander, während im Zentrum Lehrende und Lernende handeln. Jedes Kriterium hat eine sichtbare äussere Seite (Sichtstruktur) und eine innere Lernseite (Tiefenstruktur).
+Der Zehnerkatalog dient als Aufmerksamkeitsbarometer und zeigt dir, wo ein genauerer Blick lohnt. Stärkst du mehrere Merkmale zugleich, entsteht ein stabiles Qualitätsnetzwerk. Die zehn Punkte legen sich kranzartig um das didaktische Sechseck (→ Kap. 3.1). Benachbarte Merkmale beeinflussen einander, während im Zentrum Lehrende und Lernende handeln. Jedes Kriterium hat eine sichtbare äussere Seite (Sichtstruktur) und eine innere Lernseite (Tiefenstruktur).
 
 Dabei schliesst der Katalog drei Missverständnisse aus:
 
@@ -826,21 +925,21 @@ Unter dem Dach «Führen – Bilden – Fördern» ordnen sich alle Merkmale zu 
 
 | Nr. | Merkmal | Kernidee | Dach | Vertiefung |
 |---|---|---|---|---|
-| 1 | Klare Strukturierung | Balance von Führung und Freigabe | Führen | Kap. 2.4 |
-| 2 | Hoher Anteil echter Lernzeit | Steigerung der Unterrichtseffizienz | Führen | Kap. 2.4 |
-| 9 | Transparente Leistungserwartungen und -rückmeldungen | Stärkung der Leistungsbereitschaft | Führen | Kap. 2.4 |
-| 4 | Inhaltliche Klarheit | Systematischer Wissensaufbau als Grundlage für tiefes Verstehen | Bilden | Kap. 2.5 |
-| 5 | Sinnstiftendes Kommunizieren | Bildung für eine komplizierter und unübersichtlicher gewordene Welt | Bilden | Kap. 2.5 |
-| 6 | Methodentiefe und Methodenvielfalt | Aufbau von Methodenkompetenz | Bilden | Kap. 2.5 |
-| 3 | Lernförderliches Klima | Vertrauensbildung als Grundlage für ein Arbeitsbündnis | Fördern | Kap. 2.6 |
-| 7 | Individuelles Fördern im gemeinsamen Unterricht | Personalisierung der Bildungsprozesse | Fördern | Kap. 2.6 |
-| 8 | Intelligentes Üben | Sicherung der Nachhaltigkeit der Kompetenzentwicklung | Fördern | Kap. 2.6 |
-| 10 | Vorbereitete Umgebung | Herstellen einer guten Ordnung | Fundament | Kap. 2.6 |
+| 1 | Klare Strukturierung | Balance von Führung und Freigabe | Führen | Kap. 3.4 |
+| 2 | Hoher Anteil echter Lernzeit | Steigerung der Unterrichtseffizienz | Führen | Kap. 3.4 |
+| 9 | Transparente Leistungserwartungen und -rückmeldungen | Stärkung der Leistungsbereitschaft | Führen | Kap. 3.4 |
+| 4 | Inhaltliche Klarheit | Systematischer Wissensaufbau als Grundlage für tiefes Verstehen | Bilden | Kap. 3.5 |
+| 5 | Sinnstiftendes Kommunizieren | Bildung in einer Welt, die komplizierter und unübersichtlicher geworden ist | Bilden | Kap. 3.5 |
+| 6 | Methodentiefe und Methodenvielfalt | Aufbau von Methodenkompetenz | Bilden | Kap. 3.5 |
+| 3 | Lernförderliches Klima | Vertrauensbildung als Grundlage für ein Arbeitsbündnis | Fördern | Kap. 3.6 |
+| 7 | Individuelles Fördern im gemeinsamen Unterricht | Personalisierung der Bildungsprozesse | Fördern | Kap. 3.6 |
+| 8 | Intelligentes Üben | Sicherung der Nachhaltigkeit der Kompetenzentwicklung | Fördern | Kap. 3.6 |
+| 10 | Vorbereitete Umgebung | Herstellen einer guten Ordnung | Fundament | Kap. 3.6 |
 | 11 | Joker | Weitere, insbesondere fachdidaktische oder schulform- und schulstufenspezifische Merkmale | – | – |
 
-Manche Titel verschieben sich zwischen den Ausgaben. Merkmal 6 heisst heute «Methodentiefe und Methodenvielfalt», weil übertriebene Vielfalt ohne sichere Routine den Lernerfolg mindert (→ Kap. 2.5). Merkmal 7 wechselt zwischen «Individuelles Fördern im gemeinsamen Unterricht», «Individuelles und gemeinsames Fördern» und «Gemeinsames und individuelles Fördern».
+Manche Titel verschieben sich zwischen den Ausgaben. Merkmal 6 heisst heute «Methodentiefe und Methodenvielfalt», weil übertriebene Vielfalt ohne sichere Routine den Lernerfolg mindert (→ Kap. 3.5). Merkmal 7 wechselt zwischen «Individuelles Fördern im gemeinsamen Unterricht», «Individuelles und gemeinsames Fördern» und «Gemeinsames und individuelles Fördern».
 
-Die Dachstruktur balanciert konkurrierende Ansprüche (Antinomien) aus. **Führen** mit den Merkmalen 1, 2 und 9 regelt das Verhältnis von Führung und Freigabe. **Bilden** mit 5, 4 und 6 verbindet Vertiefung mit Besinnung. **Fördern** mit 3, 7 und 8 verknüpft eigenes mit gemeinschaftlichem Lernen. Als Fundament stützt Merkmal 10 alle drei Säulen. Viele Merkmale verstärken einander. Klare Strukturierung hebt Lernzeit und Klima, während inhaltliche Klarheit transparente Erwartungen stützt. Vorbereitete Räume sparen Zeit, und Methodenvielfalt erleichtert individuelles Fördern. Statt alle zehn zugleich zu maximieren, erreichst du eine Stimmigkeit höherer Ordnung durch Mass und Ordnung. Die Einordnung weiterer Prozessmodelle und Übungsformen unter dieses Dach nimmt dieses Handbuch bündelnd vor.
+Die Dachstruktur balanciert konkurrierende Ansprüche (Antinomien) aus. **Führen** mit den Merkmalen 1, 2 und 9 regelt das Verhältnis von Führung und Freigabe. **Bilden** mit 5, 4 und 6 verbindet Vertiefung mit Besinnung. **Fördern** mit 3, 7 und 8 verknüpft eigenes mit gemeinschaftlichem Lernen. Als Fundament stützt Merkmal 10 alle drei Säulen. Viele Merkmale verstärken einander. Klare Strukturierung hebt Lernzeit und Klima, während inhaltliche Klarheit transparente Erwartungen stützt. Vorbereitete Räume sparen Zeit, und Methodenvielfalt erleichtert individuelles Fördern. Statt alle zehn zugleich zu maximieren, erreichst du eine Stimmigkeit höherer Ordnung durch Mass und Ordnung. Die Ordnung unter dem Dach «Führen – Bilden – Fördern» stammt aus *Guter Unterricht*. Wo dieses Handbuch Inhalte aus *Unterrichtsmethoden I* und *II* darunter einsortiert, ist das seine eigene Zuordnung.
 
 *Belege: Meyer, Guter Unterricht, Kap. 1.3, 2.1, 5.2, 5.4, S. 18, 24–25, 194, 199–200; Meyer/Junghans, Unterrichtsmethoden I, Lektion 7.2, S. 214–215; Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.4, S. 33–35.*
 
@@ -848,7 +947,7 @@ Die Dachstruktur balanciert konkurrierende Ansprüche (Antinomien) aus. **Führe
 
 In allen Schulformen und Stufen eignet sich der Katalog für Stärken-Schwächen-Analysen, eigene Entwicklungsziele, kollegiales Hospitieren, Schülerfeedback, Coaching, Stundennachbesprechungen sowie Inspektion und Schulentwicklung. Für empirische Forschung fehlen ihm dagegen validierte Testitems. Je nach Lerngruppe verschieben sich die Schwerpunkte: Geflüchtete Jugendliche brauchen anfangs besonders klare Strukturen, Hochbegabte profitieren stark von intelligentem Üben.
 
-Konzeptneutral gilt der Katalog für alle Grundformen des Drei-Säulen-Modells: Direkte Instruktion, Individualisierender Unterricht (etwa Wochenplanarbeit) und Kooperativer Unterricht in Teams. Hinzu treten die Einrichtungsarbeit zum Aufbau von Arbeitsfähigkeit sowie die Marktplatzarbeit zur öffentlichen Ergebnispräsentation (→ Kap. 2.5). Die Formen konkurrieren nicht, sondern entfalten gemeinsam ihre Stärke. Auch digitales Lernen verlangt keine neuen Kriterien, weil Lernen stets leibhaftig bleibt; einzig technische Qualität und Verlässlichkeit kommen hinzu (→ Kap. 2.8).
+Konzeptneutral gilt der Katalog für alle Grundformen des Drei-Säulen-Modells: Direkte Instruktion, Individualisierender Unterricht (etwa Wochenplanarbeit) und Kooperativer Unterricht in Teams. Hinzu treten die Einrichtungsarbeit zum Aufbau von Arbeitsfähigkeit sowie die Marktplatzarbeit zur öffentlichen Ergebnispräsentation (→ Kap. 3.5). Die Formen konkurrieren nicht, sondern entfalten gemeinsam ihre Stärke. Auch digitales Lernen verlangt keine neuen Kriterien, weil Lernen stets leibhaftig bleibt; einzig technische Qualität und Verlässlichkeit kommen hinzu (→ Kap. 3.8).
 
 > **Was heisst das für meinen Unterricht?**
 > - Setze den Zehnerkatalog als persönliche Diagnose-Brille ein: Wähle zwei bis drei starke Bereiche und genau ein Entwicklungsfeld statt des Giesskannenprinzips (→ Teil 2, Schritt 10).
@@ -860,13 +959,17 @@ Konzeptneutral gilt der Katalog für alle Grundformen des Drei-Säulen-Modells: 
 
 ---
 
-## 2.4 Führen und Strukturieren
+## 3.4 Führen und Strukturieren
 
-Am Beginn des Dachs «Führen – Bilden – Fördern» steht das Führen mit den Merkmalen 1, 2 und 9 sowie der zeitlichen Stundenstrukturierung. Kompetenzorientierung und Planungslogik folgen anschliessend (→ Kap. 2.7).
+**Kernaussage:** Führen heisst, Struktur und Freiraum auszubalancieren. Dazu gehören die Merkmale 1, 2 und 9 sowie die zeitliche Stundenstrukturierung.
+
+Am Beginn des Dachs «Führen – Bilden – Fördern» steht das Führen. Kompetenzorientierung und Planungslogik folgen anschliessend (→ Kap. 3.7).
 
 ### Merkmal 1: Klare Strukturierung
 
-Empirisch zeigt die klare Strukturierung den stärksten Einfluss auf den Lernerfolg. Klarheit entsteht nicht von selbst, sondern in täglicher Zusammenarbeit mit der Klasse. Drei Bausteine wirken zusammen: eine kooperative Unterrichtsführung, eine geschickte Aufgabenstellung passend zur Lernausgangslage und ein schlüssiger methodischer Gang. Sichtbar wird das in sauberer Regie, klaren Aufträgen und ruhiger Taktung; in der Tiefenstruktur wächst eine gemeinsam getragene Ordnung. Entscheidend bleibt die passende Balance von Führung und Freigabe vor Ort.
+**Kernaussage:** Klarheit entsteht nicht von selbst, sondern in täglicher Zusammenarbeit mit der Klasse. Drei Bausteine wirken zusammen: kooperative Unterrichtsführung, geschickte Aufgabenstellung und schlüssiger methodischer Gang.
+
+Beim Lernerfolg gehört die klare Strukturierung zusammen mit der echten Lernzeit zu den empirisch ermittelten Spitzenreitern unter den zehn Merkmalen. Meyer warnt allerdings davor, solche Durchschnittswerte einfach in die eigene Theorie zu übernehmen. Klarheit entsteht nicht von selbst, sondern in täglicher Zusammenarbeit mit der Klasse. Drei Bausteine wirken zusammen: eine kooperative Unterrichtsführung, eine geschickte Aufgabenstellung passend zur Lernausgangslage und ein schlüssiger methodischer Gang. Sichtbar wird das in sauberer Regie, klaren Aufträgen und ruhiger Taktung; in der Tiefenstruktur wächst eine gemeinsam getragene Ordnung. Entscheidend bleibt die passende Balance von Führung und Freigabe vor Ort.
 
 #### Teilmerkmal 1: Kooperative Unterrichtsführung
 
@@ -905,7 +1008,7 @@ Diese Prinzipien bleiben wertvoll, passen aber primär auf lehrerzentrierten Unt
 
 ### Merkmal 2: Hoher Anteil echter Lernzeit
 
-Die Stundenzahl kannst du nicht ändern, wohl aber deren Nutzung über ein gutes Klima und klare Strukturen.
+**Kernaussage:** Die Stundenzahl kannst du nicht ändern, wohl aber deren Nutzung über ein gutes Klima und klare Strukturen.
 
 #### Drei Zeitmasse und echte Lernzeit
 
@@ -931,13 +1034,13 @@ Schulzeit gliedert sich in die Vorgabe der Stundentafel, den realisierten Unterr
 
 #### Lob der Langsamkeit und Forschung
 
-Schnelles Tempo hat keinen Eigenwert; bewusste Entschleunigung intensiviert das Lernen. Carroll (1963) und Blooms *Mastery Learning* belegen echte Lernzeit breit; Hattie nennt dafür `d = 0,67`. **Für deinen Unterricht heisst das:** Plane ausreichend Zeit für vertiefende Durchdringung statt oberflächlicher Eile. **Kritische Einordnung:** Blosse Zeitverlängerung ohne gute Aufgaben bleibt wirkungslos (vgl. Kasten «Forschungszahlen richtig lesen»). Langeweile wirkt stark negativ mit `d = −0,46`. **Für deinen Unterricht heisst das:** Beuge Unterforderung mit abwechslungsreichen, klug gestaffelten Aufträgen vor. **Kritische Einordnung:** Ein Minuswert warnt vor Monotonie, verrät aber nicht, ob Über- oder Unterforderung dahintersteckt (vgl. Kasten «Forschungszahlen richtig lesen»). Als «Zeitmeister» durch den Stoff zu jagen hilft niemandem, wenn nichts ankommt.
+Schnelles Tempo hat keinen Eigenwert; bewusste Entschleunigung intensiviert das Lernen. Carroll (1963) belegt echte Lernzeit breit; für Blooms *Mastery Learning* nennt Hattie `d = 0,67`. **Für deinen Unterricht heisst das:** Plane ausreichend Zeit für vertiefende Durchdringung statt oberflächlicher Eile. **Kritische Einordnung:** Blosse Zeitverlängerung ohne gute Aufgaben bleibt wirkungslos (vgl. Kasten «Forschungszahlen richtig lesen»). Langeweile wirkt stark negativ mit `d = −0,46`. **Für deinen Unterricht heisst das:** Beuge Unterforderung mit abwechslungsreichen, klug gestaffelten Aufträgen vor. **Kritische Einordnung:** Ein Minuswert warnt vor Monotonie, verrät aber nicht, ob Über- oder Unterforderung dahintersteckt (vgl. Kasten «Forschungszahlen richtig lesen»). Als «Zeitmeister» durch den Stoff zu jagen hilft niemandem, wenn nichts ankommt.
 
 *Belege: Meyer, Guter Unterricht, Kap. 3.2, S. 66–76; Meyer/Junghans, Unterrichtsmethoden II, Lektion 4.6, S. 122–124.*
 
 ### Merkmal 9: Transparente Leistungserwartungen
 
-Gute Erwartungen stützen sich auf einen pädagogischen Leistungsbegriff: Er bewertet Prozess und Produkt und sieht die Schule in der Bringschuld, Leistung erst zu ermöglichen. Gute Vorgaben vereinen Lehrplan samt Ausgangslage, Sachanspruch, offene Ziele in der nächsten Entwicklungszone und faire Lerngelegenheiten.
+**Kernaussage:** Gute Erwartungen stützen sich auf einen pädagogischen Leistungsbegriff: Er bewertet Prozess und Produkt und sieht die Schule in der Bringschuld, Leistung erst zu ermöglichen. Gute Vorgaben vereinen Lehrplan samt Ausgangslage, Sachanspruch, offene Ziele in der nächsten Entwicklungszone und faire Lerngelegenheiten.
 
 #### Vier Teilmerkmale
 
@@ -964,7 +1067,23 @@ Wie gliederst du Stunden oder Einheiten ohne Gängelung? Diese seit dem 19. Jahr
 
 Ein **Unterrichtsschritt** trägt eine bestimmte didaktische Funktion wie Einführung, Erarbeitung, Sicherung oder Vertiefung. Dieselbe Methode kann je nach Platz Verschiedenes leisten. Der **methodische Gang** nach Klingberg meint die innere Prozesslogik zwischen diesen Schritten. Bei Störungen in der Tiefenstruktur steuerst du rechtzeitig um statt durchzubrettern. **Methodische Linienführungen** ordnen zehn Grundformen entlang von Inhalts-, Prozess- und Gefühlslinien stimmig zum Thema.
 
-Sieben bis acht gängige Phasenschemata folgen im Kern dem Grundrhythmus **EEE: Einstieg – Erarbeitung – Ergebnissicherung**. Dazu zählen Modelle von Comenius, Herbart, Rein, Gaudig, Grell und Galperin sowie Cognitive Apprenticeship und AVIVA. Meist führt EEE vom lehreraktiven Einstieg über die schüleraktive Erarbeitung zur gemeinsam verantworteten Sicherung. Auch Lernende können den Einstieg gestalten (→ Teil 2, Schritt 6). Das Muster wirkt fraktal von einer 20-Minuten-Sequenz bis zur mehrwöchigen Einheit. Ein Einstieg dauert manchmal fünf Minuten, eine Erarbeitung eine ganze Woche. Auch offene Formen wie Wochenplan oder Freiarbeit nutzen dieselbe Logik mit veränderten Rollen.
+Sieben bis acht gängige Phasenschemata folgen im Kern dem Grundrhythmus **EEE: Einstieg – Erarbeitung – Ergebnissicherung**. *Unterrichtsmethoden I* prüft acht Schemata von Comenius bis AVIVA; *Unterrichtsmethoden II* zählt sieben. Die Stufen im Überblick:
+
+- *Herbart:* Klarheit, Assoziation, System, Methode.
+- *Rein:* Vorbereitung, Darbietung, Verknüpfung, Zusammenfassung, Anwendung.
+- *Gaudig:* Arbeitsziel festsetzen, Arbeitsplan entwerfen, Arbeitsschritte ausführen, Ergebnis beurteilen und sichern.
+- *Grell und Grell:* lernförderliche Stimmung, informierender Einstieg, Informations-Input, Lernaufgabe, selbstständige Arbeit, Weiterverarbeitung, Auswertung.
+- *Galperin:* Orientierungsgrundlage, materielle Handlung, sprachliche Begleitung, äussere Sprache, Verinnerlichung; die Kontrollhandlung läuft in jeder Etappe mit.
+- *Cognitive Apprenticeship:* Modeling, Coaching, Scaffolding, Fading, Articulation, Reflection, Exploration.
+- *AVIVA:* Ankommen, Vorwissen aktivieren, Informieren, Verarbeiten, Auswerten.
+
+Schweizer Modelle ergänzen die Reihe:
+
+- *PADUA* (Aebli): Problemdarstellung, Aufbau, Durcharbeiten, Üben, Anwenden.
+- *KAFKASAMBA* (Reusser): Kontakt herstellen, Aufbauen, Flexibilisieren, Konsolidieren, Anwenden (Lehrperspektive); Situieren, Anstossen, Modellieren, Begleiten und Beraten, Auswerten (Lernperspektive).
+- *RITA* (Schubiger): Ressourcen aktivieren, Informationen verarbeiten, Transfer anbahnen, Auswerten.
+
+Meist führt EEE vom lehreraktiven Einstieg über die schüleraktive Erarbeitung zur gemeinsam verantworteten Sicherung. Auch Lernende können den Einstieg gestalten (→ Teil 2, Schritt 6). Das Muster wirkt fraktal von einer 20-Minuten-Sequenz bis zur mehrwöchigen Einheit. Ein Einstieg dauert manchmal fünf Minuten, eine Erarbeitung eine ganze Woche. Auch offene Formen wie Wochenplan oder Freiarbeit nutzen dieselbe Logik mit veränderten Rollen.
 
 #### Baukasten-Modell, Methodenkreuz und 45-Minuten-Takt
 
@@ -990,21 +1109,25 @@ Viele Stunden, Wochen und Schuljahre brechen einfach ab – kein persönliches V
 > - Stoppe eine Woche lang Zeitverluste durch Wege, Pausen und Organisatorisches und lagere Zeitfresser aus.
 > - Kläre Aufträge unmissverständlich und benenne vor Prüfungen offen Bezugsnorm und Fehlerkultur (→ Teil 2, Schritt 1 und 5).
 > - Nutze Scharnierstellen für kurze Reflexionen: *Was haben wir erreicht? Was nützt es uns? Wie geht es weiter?* (→ Teil 2, Schritt 4).
-> - Wähle bei Bedarf gezielt eines der zehn Lerngerüste und plane seinen schrittweisen Abbau sofort mit ein (→ Kap. 2.7).
+> - Wähle bei Bedarf gezielt eines der zehn Lerngerüste und plane seinen schrittweisen Abbau sofort mit ein (→ Kap. 3.7).
 
-*Belege: Meyer, Guter Unterricht, Kap. 3.1–3.2, 3.9, 5.4, S. 54, 68–69, 149–150, 200; Meyer/Junghans, Unterrichtsmethoden I, Lektion 5, Landkarte Nr. 3, S. 127–133, 137–168, 170; Meyer/Junghans, Unterrichtsmethoden II, Lektion 4.6, 5.1, 8.1, 8.5, S. 122–128, 235–243, 283–285, 288.*
+*Belege: Meyer, Guter Unterricht, Kap. 3.1–3.2, 3.9, 5.4, S. 54, 68–69, 149–150, 200; Meyer/Junghans, Unterrichtsmethoden I, Lektion 5, S. 127–133, 137–168, 170; Meyer/Junghans, Unterrichtsmethoden II, Lektion 4.6, 5.1, 8.1, 8.5, S. 122–128, 235–243, 283–285, 288.*
 
 ---
 
-## 2.5 Bilden, Vermitteln und Methodik
+## 3.5 Bilden, Vermitteln und Methodik
 
-Drei Qualitätsmerkmale klären gemeinsam, *was* eine Klasse lernt und *wie* dies gelingt. Es sind Inhaltliche Klarheit, Sinnstiftendes Kommunizieren sowie Methodentiefe und Methodenvielfalt – die Merkmale 4 bis 6 des Zehnerkatalogs (→ Kap. 2.3). Sie zielen auf Bildung und ergänzen Führung sowie Förderung. Das Strukturmodell samt Drei-Säulen-Modell ordnet dabei die Methodenvielfalt für deine Planung (→ Teil 2, Schritt 3 und Schritt 7).
+**Kernaussage:** Bilden heisst, Inhalte klar zu machen, persönlichen Sinn zu stiften und ein sicher beherrschtes Methodenrepertoire aufzubauen. Das leisten die Merkmale 4 bis 6 des Zehnerkatalogs (→ Kap. 3.3): Inhaltliche Klarheit, Sinnstiftendes Kommunizieren sowie Methodentiefe und Methodenvielfalt.
+
+Sie zielen auf Bildung und ergänzen Führung sowie Förderung. Das Strukturmodell samt Drei-Säulen-Modell ordnet dabei die Methodenvielfalt für deine Planung (→ Teil 2, Schritt 3 und Schritt 7).
 
 *Belege: Meyer, Guter Unterricht, Kap. 3.5, 5.4, S. 99, 200.*
 
 ### Merkmal 4: Inhaltliche Klarheit
 
-Ohne Klarheit verstehen Lernende nur Bahnhof und lernen nichts. Ein Inhalt ist kein fertiger Stoff zum Portionieren. Auf der Planungsebene formulierst du *Themenstellungen*. Erst im gemeinsamen Handeln entsteht der *Inhalt*: Aus einem ausgestopften Igel machen erst Betasten, Fragen und Berichte der Kinder einen Lerngegenstand.
+**Kernaussage:** Ohne Klarheit verstehen Lernende nur Bahnhof und lernen nichts. Ziel bleibt *tiefes Verstehen*.
+
+Ein Inhalt ist kein fertiger Stoff zum Portionieren. Auf der Planungsebene formulierst du *Themenstellungen*. Erst im gemeinsamen Handeln entsteht der *Inhalt*: Aus einem ausgestopften Igel machen erst Betasten, Fragen und Berichte der Kinder einen Lerngegenstand.
 
 Gleichzeitig wächst Wissen in drei Bereichen:
 - *knowing that:* Faktenwissen wie ein Merkvers;
@@ -1030,7 +1153,7 @@ Hinzu kommen kreis- und spiralförmige Verläufe. Prüfe zudem den Bildungsgehal
 
 #### Was die Forschung sagt
 
-Die Studienlage ist weniger eindeutig als bei den ersten drei Merkmalen. Dennoch erreicht die «Klarheit der Lehrperson» nach Hattie (2024) eine Effektstärke von `d = 0,85`. In der SCHOLASTIK-Studie zeichnete sie als einzige Variable alle Bestklassen aus. Das Aktivieren von Vorwissen liegt bei `d = 0,96`. Dieser Wert gilt ausdrücklich für Vorwissen, nicht für den Advance Organizer; übergeordnete Ankerideen bleiben ein ungemessener Praxistipp.
+Meyer räumt ein: Hier sind die Befunde weniger klar als bei den ersten drei Merkmalen. Dennoch erreicht die «Klarheit der Lehrperson» nach Hattie (2024) eine Effektstärke von `d = 0,85`. In der SCHOLASTIK-Studie zeichnete sie als einzige Variable alle Bestklassen aus. Das Aktivieren von Vorwissen liegt bei `d = 0,96`. Dieser Wert gilt ausdrücklich für Vorwissen, nicht für den Advance Organizer; übergeordnete Ankerideen bleiben ein ungemessener Praxistipp.
 
 **Für deinen Unterricht heisst das:** Schärfe deine Erklärungen in der Vorbereitung und kläre zu Beginn jedes Themas das Vorwissen. **Kritische Einordnung:** Auch hohe Durchschnittswerte ersetzen keine Passung an deine Klasse und mischen teils ungleiche Studien (→ Kasten «Forschungszahlen richtig lesen»).
 
@@ -1044,7 +1167,7 @@ Meide zwei Fehlformen. Die *Abbilddidaktik* kopiert die Fachwissenschaft und ver
 
 ### Merkmal 5: Sinnstiftendes Kommunizieren
 
-Guter Unterricht lässt Klasse und Lehrperson gemeinsam persönlichen Sinn entdecken. Lernende spüren den Gebrauchswert von Wissen, entwickeln Interessen und teilen Überzeugungen. Fachleute schätzen dieses Merkmal oft als das zentralste des gesamten Katalogs. Empirisch ist es schwer messbar, weil Sinn flüchtig bleibt und Familie oder Peergroup oft stärker wirken. Erhoffte Folgen sind kritische Urteilskraft, Kommunikationsfähigkeit und Verantwortung.
+**Kernaussage:** Guter Unterricht lässt Klasse und Lehrperson gemeinsam persönlichen Sinn entdecken. Lernende spüren den Gebrauchswert von Wissen, entwickeln Interessen und teilen Überzeugungen. Fachleute schätzen dieses Merkmal oft als das zentralste des gesamten Katalogs. Empirisch ist es schwer messbar, weil Sinn flüchtig bleibt und Familie oder Peergroup oft stärker wirken. Erhoffte Folgen sind kritische Urteilskraft, Kommunikationsfähigkeit und Verantwortung.
 
 Drei Teilmerkmale tragen diese Kultur:
 1. **Individuelle Sinnkonstruktion:** Sinn lässt sich weder befehlen noch durch Lob oder Tadel verordnen. Jede Person filtert Angebote durch ihr *biografisches Gepäck*. Nur persönlich Bedeutsames überdauert.
@@ -1061,7 +1184,9 @@ Echte Schülerdiskussionen erreichen `d = 0,82`. Dennoch fehlte in 60 % von 3000
 
 ### Merkmal 6: Methodentiefe und Methodenvielfalt
 
-Unterricht stärkt selbstständiges Arbeiten durch Methodenkompetenz und erschliesst durch Vielfalt reiche Ergebnisse. Ältere Entwürfe betonten nur die Vielfalt; heute steht die **Methodentiefe** – ein sicher beherrschter Grundstock – voran. Drei Gründe sprechen dafür: Methoden folgen Zielen und Inhalten, pauschale Vielfalt verpufft, und ständiger Wechsel senkt den Lernerfolg. Der wahre Gegenpol zur Vielfalt heisst nicht Monotonie, sondern *Flachheit*. Weil Plenumsunterricht jedoch den Alltag dominiert, bleibt Methodenvielfalt im Titel wichtig, selbst wenn kompakte Übersichten nur «Methodentiefe» nennen.
+**Kernaussage:** Unterricht stärkt selbstständiges Arbeiten durch Methodenkompetenz und erschliesst durch Vielfalt reiche Ergebnisse. Heute steht die **Methodentiefe** – ein sicher beherrschter Grundstock – voran.
+
+Ältere Entwürfe betonten nur die Vielfalt; heute steht die Methodentiefe voran. Drei Gründe sprechen dafür: Methoden folgen Zielen und Inhalten, pauschale Vielfalt verpufft, und ständiger Wechsel senkt den Lernerfolg. Der wahre Gegenpol zur Vielfalt heisst nicht Monotonie, sondern *Flachheit*. Weil Plenumsunterricht jedoch den Alltag dominiert, bleibt Methodenvielfalt im Titel wichtig, selbst wenn kompakte Übersichten nur «Methodentiefe» nennen.
 
 #### Fünf Teilmerkmale und umgekehrte U-Kurve
 
@@ -1094,7 +1219,11 @@ Kleinste Einheit ist die *Handlungssituation*. Sie dauert Sekunden bis wenige Mi
 - *Operatoren* sind Arbeitsverben in Lehrplänen wie *nennen*, *beschreiben* oder *begründen* (rund 100 und mehr). Sie benennen, *was* Lernende leisten sollen.
 - *Inszenierungstechniken* sind Handgriffe wie Zeigen, Verrätseln, Vergrössern, Vergleichen oder Fragen (über 1000). Sie zeigen, *wie* du Inhalte darstellst, und lassen dir viel Freiheit.
 
-Anders als manche Planungsmodelle trennt die Methodik beide Bausteine klar (→ Glossar). Ein Beispiel aus einer Montessori-Klasse zeigt mehrere Kniffe zugleich. Die Lehrerin legt ein grosses gelbes Tuch als Sonne aus, zeigt eine winzige blaugrüne Glasmurmel und fragt bloss *… und!?* Sofort beginnt ein Gespräch über Grössenverhältnisse – ausgelöst durch Zeigen, Erklären, massstäbliches Verkleinern, Verrätseln und Nahebringen. Das wichtigste Mikrowerkzeug bleibt die Lehrerfrage: Stelle offene Fragen und warte zehn Sekunden, statt die erste Meldung sofort aufzurufen (→ Teil 2, Schritt 8). Auch Melden, Zuhören, Körpersprache und Störungen gehören auf diese Ebene.
+Die Methodik trennt Operatoren und Inszenierungstechniken klar (→ Glossar). *Unterrichtsplanung* tut das nicht.
+
+Ein Beispiel aus einer Montessori-Klasse zeigt mehrere Kniffe zugleich. Die Lehrerin legt ein grosses gelbes Tuch als Sonne aus, zeigt eine winzige blaugrüne Glasmurmel und fragt bloss *… und!?* Sofort beginnt ein Gespräch über Grössenverhältnisse – ausgelöst durch Zeigen, Erklären, massstäbliches Verkleinern, Verrätseln und Nahebringen.
+
+Das wichtigste Mikrowerkzeug bleibt die Lehrerfrage: Stelle offene Fragen und warte zehn Sekunden, statt die erste Meldung sofort aufzurufen (→ Teil 2, Schritt 8). Auch Melden, Zuhören, Körpersprache und Störungen gehören auf diese Ebene.
 
 #### Mesoebene: Handlungsmuster und Sozialformen
 
@@ -1125,9 +1254,9 @@ Oben bündeln sich alle Strukturen zu fünf eigenständigen **Grundformen**:
 4. **Kooperativer Unterricht:** vor allem Projektarbeit und kooperative Lernformen.
 5. **Marktplatzarbeit:** öffentliche Präsentation von Ergebnissen für Feedback und neue Lernimpulse.
 
-Die Grundformen 2 bis 4 bilden das **Drei-Säulen-Modell**. Die Einrichtungsarbeit überspannt sie als Bogen, die Marktplatzarbeit trägt sie als Basis. Gute Praxis verschränkt alle Säulen statt das Plenum abzuschaffen, sonst leiden Klarheit und Sinnstiftung. Das richtige Mass entscheidet der «bunte Tisch der Praxis», nicht der «graue Tisch der Theorie».
+Die Grundformen 2 bis 4 bilden das **Drei-Säulen-Modell**. Die Einrichtungsarbeit überspannt sie als Bogen, die Marktplatzarbeit trägt sie als Basis. Gute Praxis verschränkt alle Säulen statt das Plenum abzuschaffen, sonst leiden Klarheit und Sinnstiftung. Nicht der «graue Tisch der Theorie» bestimmt das richtige Mass, sondern der «bunte Tisch der Praxis».
 
-Die Winterhuder Reformschule in Hamburg zeigt diesen Alltag: Nach dem Morgenkreis in Stammgruppen (Einrichtungsarbeit) folgen knappe Plenumsphasen zur kulturellen Basis, dann Projekt- und Werkstattarbeit. Bei Hattie erreicht kooperatives Lernen `d = 0,47`, direkte Instruktion `d = 0,45` und individualisierender Unterricht nur `d = 0,23`.
+Die Winterhuder Reformschule in Hamburg zeigt diesen Alltag: Nach dem Morgenkreis in Stammgruppen (Einrichtungsarbeit) folgen knappe Plenumsphasen zur kulturellen Basis, dann Projekt- und Werkstattarbeit. Bei Hattie kommt kooperatives Lernen auf `d = 0,47`, direkte Instruktion auf `d = 0,45` und individualisierender Unterricht nur `d = 0,23` (so *Unterrichtsmethoden II*; *Guter Unterricht* nennt für Letzteren 0,25, und im Methodenteil dieses Handbuchs steht für kooperative Lernformen 0,61 nach Hattie und Zierer 2020).
 
 **Für deinen Unterricht heisst das:** Verzichte trotz des tiefen Werts nicht auf individuelle Planarbeit, sondern baue sie schrittweise mit klaren Gerüsten auf. **Kritische Einordnung:** Auch hier messen Durchschnitte bloss ausgewählte Leistungsdaten und blenden den Entwicklungsstand deiner Klasse aus (→ Kasten «Forschungszahlen richtig lesen»). Als Leitmaxime gilt: *Mischwald ist besser als Monokultur.* Monokulturen lohnen kurzfristig, doch erst Mischwald wächst nachhaltig und krisenfest (→ Teil 2, Schritt 3 und Schritt 7).
 
@@ -1140,24 +1269,24 @@ Die Winterhuder Reformschule in Hamburg zeigt diesen Alltag: Nach dem Morgenkrei
 > - Plane pro Quartal eine Sinnkonferenz oder eine gezielte Feedbackrunde zu Arbeitsprozess-Hürden ein (→ Teil 2, Schritt 10).
 > - Prüfe deinen Monatsplan wie einen Mischwald: Ergänze das «Schwarzbrot» Plenum gezielt mit Plan- und Projektarbeit (→ Teil 2, Schritt 3 und Schritt 7; Teil 5).
 
----
+## 3.6 Fördern, Klima, Üben und Lernumgebung
 
-## 2.6 Fördern, Klima, Üben und Lernumgebung
-
-Unter dem Dach «Führen – Bilden – Fördern» stehen hier das Fördern und seine Gelingensbedingungen. Vier Merkmale des Zehnerkatalogs greifen eng ineinander (→ Kap. 2.3). Dazu zählen lernförderliches Klima, individuelles Fördern im gemeinsamen Unterricht, intelligentes Üben sowie die vorbereitete Lernumgebung. Ohne Klima und geordneten Raum bleibt Förderung Wunschdenken. Ohne kluges Üben und Differenzieren wiederum verpufft auch das beste Klima.
+**Kernaussage:** Fördern gelingt im Zusammenspiel von vier Merkmalen des Zehnerkatalogs (→ Kap. 3.3): lernförderliches Klima, individuelles Fördern im gemeinsamen Unterricht, intelligentes Üben und vorbereitete Lernumgebung.
 
 ### Merkmal 3: Lernförderliches Klima und Arbeitsbündnis
 
+**Kernaussage:** Gutes Klima macht niemanden klüger, stützt aber Strukturierung, echte Lernzeit und sinnstiftende Gespräche. Es wirkt *indirekt* auf den Lernerfolg.
+
 #### Was «Klima» bedeutet
 
-Gutes Klima macht niemanden klüger, stützt aber Strukturierung, echte Lernzeit und sinnstiftende Gespräche. Es hebt das Wohlbefinden und macht Menschenwürde sowie Demokratie erlebbar. «Klima» (*classroom climate*) meint die stabile emotionale Grundtönung im Unterschied zum wechselhaften «Wetter». Statt «Kuschelpädagogik» sucht es jene Atmosphäre, die Lernen am wirksamsten trägt.
+Gutes Klima hebt das Wohlbefinden und macht Menschenwürde sowie Demokratie erlebbar. «Klima» (*classroom climate*) meint die stabile emotionale Grundtönung im Unterschied zum wechselhaften «Wetter». Statt «Kuschelpädagogik» sucht es jene Atmosphäre, die Lernen am wirksamsten trägt.
 
 Fünf Teilmerkmale formen diese Kultur:
 1. **Gegenseitiger Respekt:** Achtung meint kein blosses Tolerieren, sondern Wertschätzung trotz erkannter Schwächen. Zuwendung bleibt stabil, auch wenn Lernende anecken. Wer Angst oder Wut trägt, schliesst kein Bündnis und bittet nicht um Hilfe.
-2. **Regeltreue:** Verlässlichkeit wächst aus konsequentem Handeln ohne Härte. Du ziehst klare Grenzen und gewährst aus Fürsorge im Einzelfall Nachsicht.
-3. **Verantwortung:** Du trägst die Hauptlast, doch Lernende übernehmen schrittweise Aufgaben für sich und ihre Klasse.
+2. **Regeltreue:** Verlässlichkeit wächst aus Regeln, die du konsequent, aber nicht sklavisch durchsetzt. Du ziehst klare Grenzen und gewährst aus Fürsorge im Einzelfall Nachsicht.
+3. **Verantwortung:** Die Hauptverantwortung trägst du, doch Lernende übernehmen schrittweise Aufgaben für sich und ihre Klasse.
 4. **Gerechtigkeit:** Gleichbehandlung greift zu kurz; entscheidend sind unterschiedliche Bedürfnisse. Zur *Zugangsgerechtigkeit* tritt die *Teilhabegerechtigkeit*: faire Aufrufe, individuelle Zuwendung, gerechte Noten und rascher Schutz bei Unrecht.
-5. **Fürsorge:** Sie sichert Lernfähigkeit und Bereitschaft. Reichen eigene Kraft und Zeit nicht, ziehst du Team oder Fachstellen bei.
+5. **Fürsorge:** Sie sichert Lernfähigkeit und Bereitschaft. Reichen eigene Kraft und Zeit nicht, arbeitest du im Team oder mit fremder Hilfe weiter.
 
 Diese Ansprüche reiben sich leicht, besonders Fürsorge (Bedürftige stützen) und Gerechtigkeit (Gleichbehandlung). Diesen Gegensatz löst du nie endgültig auf, sondern tarierst ihn laufend aus.
 
@@ -1165,9 +1294,9 @@ Diese Ansprüche reiben sich leicht, besonders Fürsorge (Bedürftige stützen) 
 
 Gutes Klima wirkt *indirekt* auf die Leistung: Es stärkt Gemeinschaft und Motivation, dämpft Schulangst und senkt Störungen. Nach der Daumenregel der Wirkungsforschung zählt ab `d = 0,40` ein Befund als aussagekräftig.
 
-Das Klima insgesamt erreicht jedoch nur `d = 0,29`. **Für deinen Unterricht heisst das:** Verlass dich nie auf gute Stimmung allein, sondern sichere klare Regeln und verlässliche Zuwendung. **Kritische Einordnung:** Der niedrige Wert spiegelt einen weltweiten Schnitt und setzt deiner Klasse kein Limit (→ Kasten «Forschungszahlen richtig lesen»).
+Das Klima insgesamt erreicht jedoch nur `d = 0,29`. **Für deinen Unterricht heisst das:** Verlass dich nicht auf gute Stimmung allein, sondern sichere klare Regeln und verlässliche Zuwendung. **Kritische Einordnung:** Der Wert ist ein weltweiter Durchschnitt. Meyer hält fest, dagegen spreche nichts, wenn du sagst: «In meiner Klasse soll es besser sein.»
 
-Einzelne Faktoren wirken weit stärker: Gute Lehrer-Schüler-Beziehungen liegen bei `d = 0,62`, Glaubwürdigkeit sogar bei `d = 1,09`. **Für deinen Unterricht heisst das:** Halte Versprechen konsequent ein und begegne Lernenden aufrichtig. **Kritische Einordnung:** Solche Spitzenwerte bündeln ungleiche Studien und ersetzen kein Feedback deiner Lerngruppe (→ Kasten «Forschungszahlen richtig lesen»). Mobbing hemmt hingegen mit `d = −0,28`. **Für deinen Unterricht heisst das:** Schreite bei Ausgrenzung sofort ein und schütze Betroffene konsequent. **Kritische Einordnung:** Ein Minuswert warnt vor Schaden, nennt aber keine konkreten Ursachen vor Ort (→ Kasten «Forschungszahlen richtig lesen»).
+Einzelne Faktoren wirken weit stärker: Gute Lehrer-Schüler-Beziehungen liegen bei `d = 0,62`, Glaubwürdigkeit sogar bei `d = 1,09`. **Für deinen Unterricht heisst das:** Halte Versprechen konsequent ein und begegne Lernenden aufrichtig. Mobbing hemmt hingegen mit `d = −0,28`. **Für deinen Unterricht heisst das:** Schreite bei Ausgrenzung sofort ein und schütze Betroffene konsequent.
 
 #### Das Arbeitsbündnis und seine sechs Formen
 
@@ -1176,32 +1305,32 @@ Ein **Arbeitsbündnis** regelt als didaktisch-sozialer Vertrag mit Einzelnen ode
 - *strittige Verhandlung:* Klasse und Lehrperson ringen um Regeln; Lernende testen auf Probe.
 - *explizit:* Zum Schuljahres- oder Kursstart vereinbart ihr offen Erwartungen und Pflichten.
 - *förmlicher Vertrag:* Verbindliche Aufgaben und Termine stehen schriftlich fest.
-- *So-tun-als-ob:* Manche heucheln Aufmerksamkeit oder folgen dem stillen Deal: *Sie lassen mich in Ruhe, dafür störe ich nicht.*
+- *So-tun-als-ob:* Manche heucheln Aufmerksamkeit oder folgen dem stillen Deal: «Sie lassen mich in Ruhe, dafür störe ich nicht.»
 - *Arbeitsverweigerung:* Ein gemeinsames Bündnis scheitert ganz.
 
-Zwölftklässler Markus verkörpert als «Minimax-Lerner» ein Minimalbündnis: Mit dem Deal *nicht stören, Klausur bestehen* schätzt er seinen Geschichtslehrer. Jedes Bündnis verlangt Pflege; einseitig verordnete Verträge brechen oft nach wenigen Stunden. Besonders wichtig wird diese Absprache bei Wochenplanarbeit, Lernzeiten und Silentien. Ob Schüler*innen grundsätzlich bündnisfähig sind, bezweifelt Breidenstein – Grundschulpraxis zeigt jedoch das Gegenteil.
+Zwölftklässler Markus verkörpert als «Minimax-Lerner» ein Minimalbündnis: Mit dem Deal «nicht stören, Klausur bestehen» schätzt er seinen Geschichtslehrer. Jedes Bündnis verlangt Pflege; einseitig durchgedrückte Bündnisse brechen meist nach wenigen Stunden. Besonders wichtig wird diese Absprache bei Wochenplanarbeit, Lernzeiten und Silentien. Ob Schüler*innen überhaupt zu einem Bündnis bereit sind, ist umstritten: Breidenstein hält das für unrealistisch. Meyer sieht es als ehemaliger Grundschullehrer anders.
 
 Vier Gelingensbedingungen stärkst du direkt: Respekt, Verlässlichkeit durch nachvollziehbares Handeln, **Metaunterricht** (Methodenwahl gemeinsam begründen) sowie die didaktische Kompetenz der Klasse. Teamarbeit, Reflexion und kooperative Verfahren machen Lernende schrittweise zu echten Ko-Konstrukteuren.
 
 #### Demokratische Kultur und Metaunterricht
 
-Demokratische Verfahren bauen Vertrauen rasch auf. Dazu eignen sich der Runde Tisch nach Fritz Oser für gleichberechtigte Lösungen oder der Klassenrat nach Heike de Boer. Starte mit höchstens einem dieser Instrumente.
+Demokratische Verfahren bauen Vertrauen auf. Dazu eignen sich der Runde Tisch nach Fritz Oser für gleichberechtigte Lösungen oder der Klassenrat nach Heike de Boer. Starte mit höchstens einem dieser Instrumente.
 
-Die Wartburg-Grundschule Münster zeigt lebendigen Metaunterricht: Nach 60 Minuten «Leisezeit» fragt die Lehrerin täglich: *Was hat euch heute beim Lernen geholfen?* Gerade bei Konflikten klärt diese Frage das Klima (→ Teil 2, Schritt 0 und Schritt 10). Zur Diagnose helfen Schülerfeedback und die geeichten «Landauer Skalen zum Sozialklima» (LASSO).
+Die Wartburg-Grundschule Münster zeigt lebendigen Metaunterricht: Nach 60 Minuten «Leisezeit» fragt die Lehrerin jeden Tag: «Was hat euch heute beim Lernen geholfen?» Meyer empfiehlt Metaunterricht besonders bei gestörtem Klima (→ Teil 2, Schritt 0 und Schritt 10). Zur Einschätzung des Klimas helfen Schülerfeedback und die geeichten «Landauer Skalen zum Sozialklima» (LASSO).
 
-*Belege: Meyer, Guter Unterricht, Kap. 5.4, Merkmal 1, Merkmal 3, S. 63, 77–86, 200; Meyer/Junghans, Unterrichtsmethoden II, Lektion 2.5, 3.4, S. 58–61, 82–83.*
+*Belege: Meyer, Guter Unterricht, Merkmale 1, 3, Kap. 5.4, S. 63, 77–86, 200; Meyer/Junghans, Unterrichtsmethoden II, Lektion 2.5, 3.4, S. 58–61, 82–83.*
 
 ---
 
 ### Merkmal 7: Individuelles Fördern im gemeinsamen Unterricht
 
-*Es ist normal, verschieden zu sein.* Jede Schülerin und jeder Schüler hat denselben Anspruch auf passende Förderung.
+**Kernaussage:** «Es ist normal, verschieden zu sein.» Jede Schülerin und jeder Schüler hat denselben Anspruch auf passende Förderung, und zwar in der Gemeinschaft statt in Isolation.
 
 #### Drei Ebenen, zwei Prinzipien und Forschung
 
-Förderung gelingt auf drei Ebenen. *En passant* helfen kleine Gesten wie ein Blickkontakt, ein neuer Sitzplatz oder längeres Warten. *Systematisch* wirken innere Differenzierung, Planarbeit, Lernzeiten und Tutorensysteme. *Radikal* arbeitet ein Individualcurriculum für jedes Kind wie an der Laborschule Bielefeld. Im Fokus steht die systematische Ebene, die in allen drei Säulen gelingt.
+Förderung gelingt auf drei Ebenen. *En passant* helfen kleine Gesten wie ein Blickkontakt, ein neuer Sitzplatz oder längeres Warten. *Systematisch* wirken innere Differenzierung, Planarbeit, Lernzeiten und Tutorensysteme. *Radikal* arbeitet ein Individualcurriculum für jedes Kind wie an der Laborschule Bielefeld. Hier steht die systematische Ebene im Mittelpunkt. Individuelles Fördern ist dabei nicht dasselbe wie *Individualisierender Unterricht*, sondern in allen drei Säulen möglich.
 
-Lernen in Gemeinschaft schlägt isolierte Einzelarbeit. Fördern braucht deshalb immer auch Fordern, und keine Massnahme darf Betroffene ausgrenzen. Bei Hattie erreicht reine Individualisierung nur `d = 0,23` – sie trägt erst bei eigenem Tempo mit laufendem Feedback. **Für deinen Unterricht heisst das:** Verknüpfe Einzelphasen eng mit Rückmeldungen und gemeinsamem Austausch. **Kritische Einordnung:** Dieser Durchschnitt misst oft unbegleitete Alleinarbeit statt kluger Förderkonzepte (→ Kasten «Forschungszahlen richtig lesen»).
+Meyer vertritt die These, dass Lernen in der Gemeinschaft dem *Individualisierenden Unterricht* grundsätzlich überlegen ist. Fördern und Fordern gehören deshalb zusammen. Das Fördern soll die geförderte Person nicht isolieren. Bei Hattie erreicht Individualisierung nur `d = 0,23`. Sie erhöht den Lernerfolg erst, wenn Lernende im eigenen Tempo arbeiten und regelmässig Rückmeldungen erhalten. **Für deinen Unterricht heisst das:** Verknüpfe Einzelphasen eng mit Rückmeldungen und gemeinsamem Austausch. **Kritische Einordnung:** Für Meyer liefert der Wert keinen Anlass zum Verzicht; entscheidend ist, dass Individualisierung gelingt.
 
 #### Drei Teilmerkmale und «didaktische Wäscheleine»
 
@@ -1209,10 +1338,10 @@ Lernen in Gemeinschaft schlägt isolierte Einzelarbeit. Fördern braucht deshalb
 2. **Didaktik der Vielfalt:** Sie begrüsst Heterogenität als Chance und öffnet Lernwege. Lernende bestimmen wachsend über Tempo, Ort, Partner*innen und Formen mit – etwa mit Lernlandkarten, Lernzeiten statt Hausaufgaben, Lerntagebüchern, Portfolios und Helfersystemen. Offener bleibt ein echter Zielkonflikt: Beratung braucht Zeit, die anderswo fehlt.
 3. **Innere Differenzierung:** Sie bleibt deine wichtigste Strategie.
 
-**Differenzierung** bildet zeitweilige Teilgruppen innerhalb der Klasse – anders als die dauerhafte *äussere* Trennung nach Jahrgang oder Kurs. Ihr Gegenpol heisst **Integration** und sammelt Teilergebnisse wieder im gemeinsamen Plenum ein («didaktischer Rangierbahnhof»). Differenzierung schliesst Lücken und weckt Interessen; Integration lehrt gemeinsames Handeln.
+**Differenzierung** bildet zeitweilige Teilgruppen innerhalb der Klasse – anders als die dauerhafte *äussere* Trennung nach Jahrgang oder Kurs. Ihr Gegenpol heisst **Integration** und sammelt Teilergebnisse wieder im gemeinsamen Plenum ein («didaktischer Rangierbahnhof»). Differenzierung hilft dabei, eigene Interessen zu erkennen und Lernlücken zu schliessen; Integration lehrt gemeinsames Handeln.
 
 Jede Massnahme klärt drei Kriterien:
-- *Personal:* passt Aufgaben an Fähigkeiten und Interessen an.
+- *Personal:* richtet den Unterricht auf Voraussetzungen und Interessen aus.
 - *Didaktisch:* variiert Ziele (zielgleich, zieldifferent, kombiniert), Inhalte (themengleich oder -differenzierend), Methoden oder Medien. Thematische Differenzierung braucht auf Basis einer Sachanalyse eine «didaktische Wäscheleine» samt «Wäscheklammern», die alle Stränge verknüpfen.
 - *Organisatorisch:* ordnet Zeit, Raum, Sozialform und Gruppenstabilität.
 
@@ -1224,22 +1353,22 @@ Melanie Fuchs vertieft mit ihrer 4. Klasse in Oldenburg Grössenbereiche (Geld, 
 - *Gruppe 3 (Stufe 2):* kalkuliert Pflegekosten und Pflegeaufwand pro Tier für einen Tierpark.
 - *Gruppe 4 (Stufe 3):* plant ein Wettrennen über 1 000 Meter und berechnet Zeiten samt Abständen nach dem Sieger.
 
-Gleichbleibende Aufträge zu denselben vier Tieren bilden die «Wäscheleine». Im Plenum führen alle Gruppen ihre Befunde zusammen. Die Stufen 1 bis 3 gelten allein hier; andere Stufenzählungen folgen im nächsten Kapitel (→ Kap. 2.7).
+Gleichbleibende Aufträge zu denselben vier Tieren bilden die «Wäscheleine». Im Plenum führen alle Gruppen ihre Befunde zusammen. Die Stufen 1 bis 3 gelten allein hier; andere Stufenzählungen folgen im nächsten Kapitel (→ Kap. 3.7).
 
 #### Drei Mythen und ein realistischer Start
 
-Drei populäre Annahmen täuschen. Erstens erreichen trotz Zeit und Differenzierung nicht alle dasselbe Ziel – dem widerspricht der Matthäus-Effekt (*wer hat, dem wird gegeben*). Zweitens fördert gemeinsames Lernen nicht bloss Schwächere, sondern stützt die sozial-emotionale Entwicklung aller. Drittens existieren keine festen visuellen oder auditiven Lerntypen für passgenaue Aufgaben.
+Drei populäre Annahmen täuschen: Erstens heisst es, bei kluger Differenzierung und ausreichend Zeit erreichten alle dieselben Lernziele. Dagegen steht der Matthäus-Effekt: «Wer hat, dem wird gegeben.» Zweitens heisst es, in heterogenen Klassen profitierten nur Schwächere. Tatsächlich stützt gemeinsames Lernen die sozial-emotionale Entwicklung aller. Drittens gibt es keine festen visuellen oder auditiven Lerntypen, auf die du Aufgaben zuschneiden solltest. Alle drei Annahmen gelten als empirisch widerlegt.
 
-Differenziere daher gezielt, sichere stets die Integration und begrenze deinen Aufwand realistisch. Ergänze Alltagshilfen um höchstens ein bis zwei Bausteine wie Portfolioarbeit, Lernentwicklungsgespräche oder Profilkurse (→ Teil 2, Schritt 7). Manches gelingt allein, anderes im Kollegium.
+Differenziere daher gezielt, vergiss die Integration nicht und schätze deinen Aufwand nüchtern ein. Ergänze Alltagshilfen um höchstens ein bis zwei Bausteine wie Portfolioarbeit, Lernentwicklungsgespräche oder Profilkurse (→ Teil 2, Schritt 7). Manches gelingt allein, anderes im Kollegium.
 
-*Belege: Meyer, Guter Unterricht, Merkmal 7, S. 123–132; Meyer/Junghans, Unterrichtsmethoden I, Lektion 5.7, S. 171–176; Meyer/Junghans, Unterrichtsmethoden II, Lektion 10.2.1–10.2.2, S. 395–398.*
+*Belege: Meyer, Guter Unterricht, Merkmal 7, S. 123–132; Meyer/Junghans, Unterrichtsmethoden I, Lektion 5.7, S. 171–176; Meyer/Junghans, Unterrichtsmethoden II, Lektion 10.2.1, 10.2.2, S. 395–398.*
 
 ---
 
 ### Merkmal 8: Intelligentes Üben
 
 #### Kernaussage
-Guter Unterricht schiebt das Üben nicht einfach in die Hausaufgaben ab. Er verankert es als festen, durchdachten Baustein im Unterricht. Nicht «Übung macht den Meister», sondern nur *richtiges* Üben. Zwischen Wissen und Können klafft eine Lücke, die allein praktisches Tun schliesst.
+Guter Unterricht schiebt das Üben nicht einfach in die Hausaufgaben ab. Er verankert es als festen, durchdachten Baustein im Unterricht. Nicht «Übung macht den Meister», sondern nur *richtiges* Üben. Üben ist praktisches Tun, denn zwischen Wissen und Können klafft eine Differenz.
 
 #### Warum Üben in den Unterricht gehört
 Im Klassenzimmer erleben Schüler*innen das Üben gemeinsam. Erfolge erhalten Anerkennung, Fehler bieten Anlass zum Weiterlernen. Wer Übungsphasen in die Hausaufgaben auslagert, benachteiligt vor allem schwächere Lernende und Kinder ohne Unterstützung zu Hause. Regelmässiges Üben gehört deshalb in die Schule – ergänzt um geübte Lernstrategien für daheim.
@@ -1255,10 +1384,10 @@ Im Klassenzimmer erleben Schüler*innen das Üben gemeinsam. Erfolge erhalten An
 #### Rhythmus, Haltung und Differenzierung
 Üben trägt Früchte, wenn Interesse am Thema besteht und der Sinn klar ist. Wichtig sind zudem die Balance aus Führung und Eigenregie sowie Möglichkeiten zur Selbstkontrolle. Entscheidend bleibt der Rhythmus: Frische Inhalte wiederholst du anfangs im Minutentakt, danach über Stunden und Tage verteilt. Feste Lernzeiten, Silentien und Wochenplanarbeit geben dafür einen stabilen Rahmen.
 
-Deine eigene Haltung prägt das Klima. Ein resigniertes «Jetzt hilft nur noch üben» macht Üben unattraktiv. Vermeide ausserdem Einheitsaufgaben für alle. Dabei gilt eine klare Drittel-Regel: Ein Drittel braucht die Übung nicht mehr, ein Drittel lernt passend, das untere Drittel wird überfordert. Besser fährst du mit drei bis vier Leistungsgruppen nach einer kurzen Lernstandsanalyse.
+Deine eigene Haltung prägt das Klima. Ein resigniertes «Jetzt hilft nur noch üben» macht Üben unattraktiv. Vermeide ausserdem Einheitsaufgaben für alle. Dabei gilt eine klare Drittel-Regel: Ein Drittel braucht die Übung nicht mehr, ein Drittel lernt passend, das untere Drittel wird überfordert. Meyer empfiehlt als Kompromiss drei oder vier Leistungsgruppen mit gruppenbezogenen Lernstandsanalysen.
 
 #### Arbeitsblätter bewusst drosseln
-Von der ersten Klasse an fluten Arbeitsblätter den Alltag. Sie dienen fünf Zwecken: Erarbeitung, Übung, Vertiefung, Methodenanleitung sowie Beobachtung und Protokoll. Übungsblätter helfen aber nur nach einer Lernstandsanalyse; ohne sie drohen Langeweile oder Überforderung.
+Arbeitsblätter kommen von der ersten Klasse an massenhaft zum Einsatz. Sie dienen fünf Zwecken: Erarbeitung, Übung, Vertiefung, Methodenanleitung sowie Beobachtung und Protokoll. Übungsblätter helfen aber nur nach einer Lernstandsanalyse; ohne sie drohen Langeweile oder Überforderung.
 
 Besonders tückisch ist ein «heimlicher Lehrplan»: der Irrglaube, wer alle Zeilen ausgefüllt habe, habe den Inhalt auch verstanden. Ein einzelnes Blatt schadet nicht, aber die Masse führt zu Kollateralschäden. Drossle Arbeitsblätter deshalb konsequent. Wenn du ein Blatt nutzt, gelten die Massstäbe guter Aufgaben plus sechs Prüfsteine:
 1. Du führst das Blatt so ein, dass Ziel, Inhalt und Vorgehen klar sind.
@@ -1266,10 +1395,10 @@ Besonders tückisch ist ein «heimlicher Lehrplan»: der Irrglaube, wer alle Zei
 3. Es fordert Selbsttätigkeit und lässt eigenständige Lösungen zu.
 4. Es wirkt als Vorbild für Hefte, Mappen und Portfolios (Datum, Fach, Lehrperson, Einheit).
 5. Alle abgedruckten Texte und Bilder tragen einen klaren Quellenverweis.
-6. Das Layout ist übersichtlich und ansprechend gestaltet.
+6. Das Blatt ist ästhetisch ansprechend gestaltet.
 
 #### Was die Forschung sagt
-Rhythmisiertes Üben – kurze, verteilte Phasen statt seltener Marathons – erreicht bei Hattie eine deutliche Effektstärke von `d = 0,59` bis `d = 0,71` (nach Hattie 2013; beide Werte aus verschiedenen Ausgaben weisen in dieselbe Richtung). **Für deinen Unterricht heisst das:** Plane feste, kurze Übungsfenster für Vokabeln oder Kopfrechnen. Komplexe MINT-Aufgaben (Mathematik, Informatik, Naturwissenschaften, Technik) verlangen dagegen längere, konzentrierte Blöcke. **Kritische Einordnung:** Auch starke Effektstärken bleiben Durchschnitte und ersetzen keine Passung an Zweck und Lernstand (vgl. Kasten «Forschungszahlen richtig lesen»).
+Rhythmisiertes Üben – kurze, verteilte Phasen statt seltener Marathons – erreicht bei Hattie `d = 0,59` nach *Guter Unterricht* und `d = 0,71` nach *Unterrichtsmethoden II* (nach Hattie 2013). Beide Werte stammen aus verschiedenen Hattie-Ausgaben und weisen in dieselbe Richtung. **Für deinen Unterricht heisst das:** Plane feste, kurze Übungsfenster für Vokabeln oder Kopfrechnen. Komplexe MINT-Aufgaben (Mathematik, Informatik, Naturwissenschaften, Technik) verlangen dagegen längere, konzentrierte Blöcke.
 
 *Belege: Meyer, Guter Unterricht, Merkmal 8, S. 134–143; Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.7, 8.6, 9.4, S. 285–288, 320–322.*
 
@@ -1277,9 +1406,11 @@ Rhythmisiertes Üben – kurze, verteilte Phasen statt seltener Marathons – er
 
 ### Merkmal 10: Vorbereitete Lernumgebung
 
-Maria Montessori prägte die «vorbereitete Umgebung»: Die Lehrperson tritt zurück und gestaltet einen anregenden Raum. Räume speichern «eingefrorene» didaktische Entscheidungen, die im Handeln «auftauen». Sie tragen das Lernen, sobald Einrichtung, Raumregie (Nutzungssteuerung) und Lernwerkzeug stimmen.
+**Kernaussage:** Klassen- und Fachräume sind vorbereitete Umgebungen, wenn Einrichtung, Raumregie (Steuerung der Raumnutzung) und Lernwerkzeug stimmen.
 
-Laut Hattie beeinflusst Gebäudequalität den Lernerfolg kaum (`d = 0,08`). **Für deinen Unterricht heisst das:** Warte nicht auf Neubauten, sondern gestalte den Raum wohnlich und funktional. **Kritische Einordnung:** Studien messen Bausubstanz, erfassen aber nicht deine tägliche Raumregie (→ Kasten «Forschungszahlen richtig lesen»).
+Maria Montessori prägte die «vorbereitete Umgebung»: Die Lehrperson tritt zurück und gestaltet einen anregenden Raum. Räume speichern «eingefrorene» didaktische Entscheidungen, die im Handeln «auftauen». 
+
+Laut Hattie beeinflusst Gebäudequalität den Lernerfolg kaum (`d = 0,08`). **Für deinen Unterricht heisst das:** Warte nicht auf Neubauten, sondern gestalte den Raum wohnlich und funktional. **Kritische Einordnung:** Meyer widerspricht: Eine gut vorbereitete, ästhetisch ansprechende Umgebung dürfte den Lernerfolg beeinflussen – «im Widerspruch zum Forschungsstand».
 
 #### Drei Teilmerkmale und gute Ordnung
 
@@ -1287,10 +1418,10 @@ Laut Hattie beeinflusst Gebäudequalität den Lernerfolg kaum (`d = 0,08`). **F�
 2. **Kluge Raumregie:** *Ownership* gibt jedem Kind einen festen Platz als emotionalen Anker. Regeln ordnen Herrichten, Medien und Aufräumen. Zudem lohnt der Blick auf eigene «Lokomotionen»: Rainer Winkel zählt acht Bewegungstypen (Heizungswärmer, Stuhlhocker, Tischableger, Tafelständer, Türsteher, Gassenläufer, Rumflitzer, Siebenkämpfer). Entwickle daraus bewusste Mischformen.
 3. **Brauchbares Lernwerkzeug:** Von Tafel bis Internet braucht jedes Medium geübte Routinen.
 
-So wächst «gute Ordnung» mit Identifikation, Effizienz und *didaktischer Vorentlastung* – inhaltlich (Vorwissen gesichert), prozessual (Spielregeln klar) und medial (Material bereit in der gebrauchten Minute). Übertrage Lernenden Verantwortung für ihren Platz und meide «Wanderplätze»: Ab Klasse 8 oder 9 sollten Jugendliche nicht vier- bis sechsmal täglich umziehen. Blumen oder eine Klangschale beleben kühle Räume (→ Teil 2, Schritt 0). Im Alltag gelingt der Umbau in einer knappen Minute, und kleine Unruhe regelst du «im Vorbeigehen».
+So wächst «gute Ordnung» mit Identifikation, Effizienz und *didaktischer Vorentlastung* – inhaltlich (Vorwissen gesichert), prozessual (Spielregeln klar) und medial (Material bereit in der gebrauchten Minute). Übertrage Lernenden Verantwortung für ihren Platz und meide «Wanderplätze»: Ab Klasse 8 oder 9 sollten Jugendliche nicht vier- bis sechsmal täglich umziehen. Blumen oder eine Klangschale beleben kühle Räume (→ Teil 2, Schritt 0). Als Prüfblick dient: Lernende brauchen für das Umstellen der Arbeitsflächen eine knappe Minute, und du regelst kleine Unruhe «im Vorbeigehen».
 
 > **Was heisst das für meinen Unterricht?**
-> - Vereinbare früh ein verlässliches Arbeitsbündnis, halte Abreden ein und kläre Methoden im Metaunterricht, etwa mit *Was hat euch heute beim Lernen geholfen?* (→ Teil 2, Schritt 0 und Schritt 10).
+> - Vereinbare früh ein verlässliches Arbeitsbündnis, halte Abreden ein und kläre Methoden im Metaunterricht, etwa mit «Was hat euch heute beim Lernen geholfen?» (→ Teil 2, Schritt 0 und Schritt 10).
 > - Ergänze kleine Alltagshilfen um ein bis zwei Förderbausteine und führe differenzierte Arbeit an einer «didaktischen Wäscheleine» ins Plenum zurück (→ Teil 2, Schritt 7).
 > - Kläre vor jeder Übung den Zweck, übe kurz in drei bis vier Leistungsgruppen und prüfe Arbeitsblätter gegen die sechs Kriterien (→ Teil 2, Schritt 9; → Methodenhandbuch T5-01).
 > - Richte den Raum beweglich ein: Umbau in einer knappen Minute, feste Plätze und griffbereites Material sichern Ruhe und Tempo (→ Teil 2, Schritt 0).
@@ -1299,32 +1430,34 @@ So wächst «gute Ordnung» mit Identifikation, Effizienz und *didaktischer Vore
 
 ---
 
-## 2.7 Kompetenzorientierung und Unterrichtsplanung
+## 3.7 Kompetenzorientierung und Unterrichtsplanung
 
-Dieses Kapitel verknüpft Theorie und Planung in zwei Teilen. Teil A klärt Kompetenzen, kompetenzorientierten Unterricht und Stufenmodelle. Teil B entfaltet die Planungslogik von der Skizze bis zum Verlauf. Die praktische Anleitung Schritt für Schritt findest du direkt im Leitfaden (→ Teil 2, Schritt 1–4); hier geht es um die leitenden Ideen dahinter.
+**Kernaussage:** Kompetenzorientierter Unterricht gilt (noch) nicht als allgemeindidaktisches Modell, sondern als normatives Unterrichtskonzept. Es verbindet aktivierende Aufgaben, Selbstregulation und genaue Analysen der Lernausgangslage. Die Planung folgt einer Logik von der Skizze bis zum Verlauf.
+
+Das Kapitel gliedert sich in zwei Teile. Teil A klärt Kompetenzen, kompetenzorientierten Unterricht und Stufenmodelle. Teil B entfaltet die Planungslogik von der Skizze bis zum Verlauf. Die praktische Anleitung Schritt für Schritt findest du direkt im Leitfaden (→ Teil 2, Schritt 1–4); hier geht es um die leitenden Ideen dahinter.
 
 ### Teil A: Kompetenzorientierung
 
 #### Warum Kompetenzen und was sie meinen
 
-Seit 2005 gelten in Deutschland die KMK-Bildungsstandards; in der Deutschschweiz setzt der «Lehrplan 21» ähnliche Ziele. Nach dem PISA-Schock 2000 wechselte die Schulsteuerung vom Input (Lehrpläne) auf den Output (Ergebnisse). Da Vergleichsstudien kaum Ideen für guten Unterricht liefern, braucht es praxisnahe Konzepte. Entscheidend bleibt, ob ein Ansatz Reflexivität und Flexibilität stärkt.
+Seit 2005 gelten in Deutschland die KMK-Bildungsstandards; in der Deutschschweiz setzt der «Lehrplan 21» ähnliche Ziele. Nach dem PISA-Schock 2000 wechselte die Schulsteuerung vom Input (Lehrpläne) auf den Output (Ergebnisse). Aus Grossvergleichsstudien ergeben sich kaum Impulse für die Unterrichtsgestaltung; nötig sind dafür Ideen aus innovativer Praxis. Entscheidend bleibt, ob ein Ansatz Reflexivität und Flexibilität stärkt.
 
-Nach Weinert und Klieme verbindet Kompetenz Wissen und Können mit der Bereitschaft, beides in neuen Lagen selbstständig und verantwortlich anzuwenden. Vier Kräfte wirken zusammen: Wissen, Können, Wollen und Haltung als moralische Prüfinstanz gegenüber Klasse, Eltern und Kollegium. Kompetente Menschen meistern auch unbekannte Aufgaben – wie Kleinkinder, die völlig neue Sätze bilden.
+Nach Weinert und Klieme verbindet Kompetenz Wissen und Können mit der Bereitschaft, beides in neuen Lagen selbstständig und verantwortlich anzuwenden. Die Formel lautet: Wissen, dazu Können, dazu Wollen. Quer dazu liegt die Haltung als moralische Kontrollinstanz; du musst sie vor Klasse, Eltern und Kollegium rechtfertigen können. Kompetente Menschen meistern auch unbekannte Aufgaben – wie Kleinkinder, die völlig neue Sätze bilden.
 
 Fünf Denkhilfen orientieren im Alltag:
-- Kompetenzen liegen in der unsichtbaren **Tiefenstruktur**; du planst Handlungen, nicht das Lernen selbst, und prüfst sie nie wie auf einem Kassenzettel ab.
-- Können scheitert ohne das Wollen zur Selbstregulation.
-- Kompetenzen wachsen oder schrumpfen wie Schwimmen oder eine Zweitsprache, gehen aber kaum ganz verloren.
+- Kompetenzen liegen in der unsichtbaren **Tiefenstruktur**; du planst Handlungen, nicht das Lernen selbst. Kompetenz prüfst du nicht wie auf einem Kassenzettel am Stundenende ab.
+- Auch wer selbstreguliert arbeiten kann, tut es nicht immer; hinzukommen muss das Wollen.
+- Kompetenzen wachsen oder schrumpfen wie Schwimmen oder eine Zweitsprache, gehen aber selten ganz verloren.
 - Reflexion vertieft Können – deshalb wirkt Metaunterricht so stark.
 - Jede Kompetenz braucht Inhalt: Schule auf leere Schlüsselkompetenzen wie «Kritikfähigkeit» zu verkürzen ist «reiner Unfug». Statt abstraktem «Lernen des Lernens» zählen konkrete Lernstrategien.
 
-Zur Ordnung dient häufig Roths Vierteilung in Sach-, Methoden-, Sozial- und Selbstkompetenz. Methodenkompetenz steuert dabei das eigene Lernen zielorientiert, ökonomisch und kreativ.
+Als Ordnungsschema nennt das Buch unter anderem Roths Vierteilung in Sach-, Methoden-, Sozial- und Selbstkompetenz. Methodenkompetenz steuert dabei das eigene Lernen zielorientiert, ökonomisch und kreativ.
 
 #### Kompetenzorientierter Unterricht (KoU)
 
-Kompetenzorientierung bildet kein geschlossenes Didaktikmodell, sondern ein normatives Konzept ähnlich dem Handlungsorientierten Unterricht. Als offener, schüleraktiver und teils selbstregulierter Unterricht führt KoU in die nächste Entwicklungszone. Er vernetzt Wissen gegen träges Wissen, erprobt es realitätsnah und stärkt Verantwortung auf Basis genauer Lernstandsanalysen.
+Kompetenzorientierung gilt (noch) nicht als allgemeindidaktisches Modell, sondern als normatives Unterrichtskonzept, vergleichbar dem Handlungsorientierten Unterricht. Als offener, schüleraktiver und teils selbstregulierter Unterricht führt KoU in die nächste Entwicklungszone. Er vernetzt Wissen gegen träges Wissen, erprobt es realitätsnah und stärkt Verantwortung auf Basis genauer Lernstandsanalysen.
 
-Die Grundideen (beim Lernstand abholen, tief verstehen, erproben) sind vertraut. Neu ist das Zusammenspiel aus aktivierenden Aufgaben, Selbstregulation, Lebensnähe (etwa einem Altersheim-Projekt), Reflexion und intakter Fachstruktur. Einzigartig bleibt vor allem der Einsatz empirisch gestützter **Kompetenzstufenmodelle** für Planung und Steuerung. Besondere «kompetenzorientierte Methoden» gibt es dabei nicht – allein die Aufgabenstellung macht den Unterschied. Sozial verantwortliches Handeln üben Lernende direkt im Unterricht, statt es auf später zu vertagen.
+Die Grundideen (beim Lernstand abholen, tief verstehen, erproben) sind vertraut. Neu ist die anspruchsvolle Umsetzung: aktivierende Aufgaben, Selbstregulation, Lebensnähe (etwa einem Altersheim-Projekt), Reflexion und intakter Fachstruktur. Einzigartig bleibt vor allem der Einsatz empirisch gestützter **Kompetenzstufenmodelle** für Planung und Steuerung. Besondere «kompetenzorientierte Methoden» gibt es nicht, denn alle Methoden sind kompetenzbezogen; das Neue liegt bei der Aufgabenstellung. Sozial verantwortliches Handeln üben Lernende direkt im Unterricht, statt es auf später zu vertagen.
 
 #### Gestufte Methodenkompetenz: Kompetenzstufenmodelle
 
@@ -1335,7 +1468,7 @@ Ein **Kompetenzstufenmodell** ordnet Niveaus qualitativ, damit du Lernstände ei
 - **Bruners Repräsentationsmodi:** enaktiv, ikonisch und symbolisch.
 - **Anderson-Matrix:** kreuzt sechs kognitive Prozesse (Erinnern bis Erzeugen) mit vier Wissensarten; Geschichtszahlen lernen fällt unter A1.
 
-Solche Skalen bleiben Hilfsmittel: Was als Stufe gilt, ist Ermessenssache; ob Lernende Stufen überspringen, bleibt offen; zudem sind kognitive Skalen besser erforscht als soziale. Für Methodenkompetenz fehlen empirische Skalen bisher ganz. Deshalb lohnen eigene Modelle – etwa zur Interviewkompetenz (Maida Pech und Hermann Schepers, Helene-Lange-Schule Oldenburg) oder zum Theoriewissen von Bauchgefühl über Vorschriften und Einsicht bis zur eigenen Theoriebildung. Das generalisierte Modell zählt entlang wachsender Selbstregulation die Stufen **0 bis 3** über Reflexion, Handeln und Haltung:
+Solche Skalen bleiben Hilfsmittel: Was als Stufe gilt, ist Ermessenssache; ob Lernende Stufen überspringen, bleibt offen; zudem sind kognitive Skalen besser erforscht als soziale. Für Methodenkompetenz fehlen empirische Skalen bisher ganz. Deshalb lohnen eigene Modelle – etwa zur Interviewkompetenz (Helene-Lange-Schule Oldenburg; Maida Pech und Hermann Schepers) oder zum Umgang mit Theoriewissen, der vom Handeln nach Gefühl und Erfahrung über feste Vorgaben und Einsicht bis zur eigenen Theoriebildung reicht. Das generalisierte Modell zählt entlang wachsender Selbstregulation die Stufen **0 bis 3** über Reflexion, Handeln und Haltung:
 
 | Stufe | Kriterium | Kurz gesagt |
 | --- | --- | --- |
@@ -1344,7 +1477,7 @@ Solche Skalen bleiben Hilfsmittel: Was als Stufe gilt, ist Ermessenssache; ob Le
 | 2 | Handeln nach Einsicht | Prinzip verstehen, fachübergreifend anwenden, Grenzen kennen |
 | 3 | selbstständige Prozesssteuerung | Prozesse für sich und die Klasse eigenständig regulieren |
 
-Diese Zählung **0 bis 3** gilt für Methodenkompetenz (→ Kap. 2.5). Andere Planungsmodelle sowie die Anforderungsbereiche 1 bis 3 zählen abweichend; verwechsle diese Skalen nie (→ Teil 3).
+Diese Zählung **0 bis 3** gilt für Methodenkompetenz (→ Kap. 3.5). Andere Planungsmodelle sowie die Anforderungsbereiche 1 bis 3 zählen abweichend; verwechsle diese Skalen nie (→ Teil 2, Schritt 2).
 
 Für ein **eigenes Stufenmodell** gelten fünf Regeln:
 1. Baue Stufen aufeinander auf («Tektonik»), die Anzahl bleibt frei.
@@ -1357,7 +1490,7 @@ Vermeide drei Stolpersteine: Erstens bildet die Stufentektonik keinen Stundenabl
 
 #### Soziales Gehirn, Metakognition und Metaunterricht
 
-Auch kognitives Lernen verläuft zutiefst sozial. Spiegelneuronen feuern beim Beobachten anderer mit und tragen Nachahmung sowie Empathie. **Metakognition** steuert, plant und prüft das eigene Denken. Bei Hattie erreicht das Bewusstmachen metakognitiver Strategien `d = 0,69`. **Für deinen Unterricht heisst das:** Mache Denkstrategien sichtbar und übe lautes Planen sowie Prüfen gezielt ein. **Kritische Einordnung:** Der hohe Durchschnitt wirkt nur bei regelmässigem, altersgerechtem Training (→ Kasten «Forschungszahlen richtig lesen»). Im **Metaunterricht** berät die Klasse gemeinsam über das Lernen – etwa nach einer Leisezeit mit *Was hat euch heute beim Lernen geholfen?*
+Auch kognitives Lernen verläuft zutiefst sozial. Spiegelneuronen feuern beim Beobachten anderer mit und tragen Nachahmung sowie Empathie. **Metakognition** steuert, plant und prüft das eigene Denken. Bei Hattie erreicht das Bewusstmachen metakognitiver Strategien `d = 0,69`. **Für deinen Unterricht heisst das:** Mache Denkstrategien sichtbar und übe Lautes Denken gezielt ein. Im **Metaunterricht** berät die Klasse gemeinsam über das Lernen – etwa nach einer Leisezeit mit «Was hat euch heute beim Lernen geholfen?»
 
 #### Zehn Bausteine und zehn Lerngerüste
 
@@ -1373,7 +1506,7 @@ Kompetenzorientierung wächst über Jahre entlang von zehn Bausteinen:
 9. **Begleitend rückmelden:** Gib Feedback bereits mitten im Arbeitsprozess.
 10. **Stufengerecht auswerten:** Prüfe Ergebnisse nach Kompetenzstufen, hake bei Lücken nach und würdige Fortschritte.
 
-Zehn abbaubare **Lerngerüste** (*Scaffolding*) von Themenplänen und Lernlandkarten bis zu Portfolios stützen diesen Weg (→ Kap. 2.4). Für den Anfang gilt: «Small is beautiful!»
+Zehn abbaubare **Lerngerüste** (*Scaffolding*) von Themenplänen und Lernlandkarten bis zu Portfolios stützen diesen Weg (→ Kap. 3.4). Für den Anfang gilt: «Small is beautiful!»
 
 *Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 4, S. 97–124.*
 
@@ -1383,7 +1516,7 @@ Zehn abbaubare **Lerngerüste** (*Scaffolding*) von Themenplänen und Lernlandka
 
 #### Entwicklungslogische Didaktik: Planung ohne Millimeterarbeit
 
-Planung verbindet Sicht- und Tiefenstruktur sowie individuelle Wege mit dem gemeinsamen Gegenstand. Alle sollen ihre «nächste Zone der Entwicklung» (Vygotskij) erreichen. Gute Vorbereitung öffnet Lernpfade statt starrer Millimeterarbeit – wer Abweichungen bekämpft, verkennt Lernende als Subjekte. Mit Feuser heisst dies **Entwicklungslogische Didaktik**: wie im Jazzkonzert trägt ein klares Thema die freie Improvisation.
+Planung verbindet Sicht- und Tiefenstruktur sowie individuelle Wege mit dem gemeinsamen Gegenstand. Alle sollen ihre «nächste Zone der Entwicklung» (Vygotskij) erreichen. Gute Vorbereitung öffnet Lernpfade statt starrer Millimeterarbeit – wer sich über jede Abweichung ärgert, übersieht, dass Lernende Subjekte des Unterrichts sind. Mit Feuser heisst dies **Entwicklungslogische Didaktik**: wie im Jazzkonzert trägt ein klares Thema die freie Improvisation.
 
 Vier Leitfragen steuern jeden Entwurf:
 1. *Ausgangslage:* Auf welchem Können und welchen Stufen baut die Stunde auf?
@@ -1397,29 +1530,29 @@ Setze dich nie unter Perfektionsdruck: Niemand startet mit dem Maximalraster. Zu
 
 Plane zweistufig: erst eine knappe **Planungsskizze**, dann den Entwurf (→ Teil 2, Schritt 1–4). Die Skizze klärt fünf Punkte: vorläufiges Thema, Lernausgangslage (am Start gern mit Mentorat), nächste Entwicklungszone, erste Aufgabenidee mit ein bis zwei Methoden sowie drei bis vier Schritte. Stichworte im Lerntagebuch prüfst du Tage später reifer.
 
-Das **Standardraster** umfasst sechs Schritte: (1) Thema fassen, (2) Lernausgangslage und eigene Kompetenzen prüfen, (3) Sach-, Ziel- und methodische Analyse durchführen, (4) Aufgabe, Leitfrage und Konstruktion begründen, (5) Einstieg, Erarbeitung und Sicherung planen sowie (6) Erfolgskriterien vorab festlegen. Zwischen Schritt 3 und 4 liegt eine klare Grenze: Die *Analyse* beschreibt wertfrei, die *Strukturierung* setzt begründete Ziele (→ Teil 2, Schritt 1–5; → Teil 3).
+Das **Standardraster** umfasst sechs Schritte: (1) Thema fassen, (2) Lernausgangslage und eigene Kompetenzen prüfen, (3) Sach-, Ziel- und methodische Analyse durchführen, (4) Aufgabe, Leitfrage und Konstruktion begründen, (5) Einstieg, Erarbeitung und Sicherung planen sowie (6) Erfolgskriterien vorab festlegen. Zwischen Schritt 3 und 4 liegt eine klare Grenze: Die *Analyse* beschreibt wertfrei, die *Strukturierung* setzt begründete Ziele (→ Teil 2, Schritt 1–5).
 
 #### Themenstellung und Bedingungsanalyse
 
-Das **Thema** geben Lehrplan oder Absprachen vor; der eigentliche Inhalt wächst erst durch methodisches Handeln. Ein Thema ersetzt nie die didaktische Analyse.
+Das **Thema** ist der Lerngruppe vorgegeben oder gemeinsam vereinbart; der eigentliche Inhalt wächst erst durch methodisches Handeln. Ein Thema ersetzt nie die didaktische Analyse.
 
-Bei der **Bedingungsanalyse** erzielt die genaue Einschätzung des Leistungsstands bei Hattie die höchste Effektstärke überhaupt. **Für deinen Unterricht heisst das:** Erfasse konkret, was deine Klasse *wirklich* beherrscht – nicht, was der Lehrplan annimmt. **Kritische Einordnung:** Jede Diagnose bleibt eine Momentaufnahme und verlangt Nachsteuern im Unterricht (→ Kasten «Forschungszahlen richtig lesen»). Das Beispiel «Sonne und Planeten» zeigt etwa Gaming-Bilder neben falschen Massstäben, Scheu vor grossen Zahlen und planloser Websuche.
+Bei der **Bedingungsanalyse** hat die genaue Einschätzung des Leistungsstands laut Hattie die höchste Effektstärke. **Für deinen Unterricht heisst das:** Erfasse konkret, was deine Klasse *wirklich* beherrscht – nicht, was der Lehrplan annimmt. Das Beispiel «Sonne und Planeten» zeigt etwa Gaming-Bilder neben falschen Massstäben, Scheu vor grossen Zahlen und planloser Websuche.
 
-Prüfe Interessen, Vorkenntnisse samt Fachwörtern, Methoden-, Arbeits-, Sozial- und Sprachkompetenzen sowie Förderbedarf oder chronische Krankheiten. Mit fortschreitender Einheit triffst du genauer. Verbinde Befund und Planung per *Weil-Satz*: *Weil diese Klasse Think-Pair-Share, Placemat und Partnerpuzzle sicher beherrscht, gelingt nun das Gruppenpuzzle.* Prüfe ebenso nüchtern Fachsicherheit, Schlagfertigkeit und Klassenführung (→ Teil 2, Schritt 2).
+Prüfe Interessen, Vorkenntnisse samt Fachwörtern, Methoden-, Arbeits-, Sozial- und Sprachkompetenzen sowie Förderbedarf oder chronische Krankheiten. Mit fortschreitender Einheit triffst du genauer. Verbinde Befund und Planung per *Weil-Satz*: «Weil diese Klasse Think-Pair-Share, Placemat und Partnerpuzzle sicher beherrscht, gelingt nun das Gruppenpuzzle.» Schätze ebenso nüchtern deine eigenen Lehrkompetenzen ein: Fachwissen, Reaktion auf unerwartete Schülerfragen und Klassenführung (→ Teil 2, Schritt 2).
 
 #### Didaktische Analyse: Sache, Ziel und Methode
 
-Die **Sachanalyse** klärt fachliche Basis und Lernpotenzial gemeinsam mit Zielen und Methoden. Sechs Muster ordnen den *thematischen Gang*: linear, geschichtet, spiralförmig, vom Zentrum in Richtungen und zurück, vom Rand ins Zentrum sowie Stationen. Klafkis Leitfragen (Stellenwert, Sachstruktur, Exemplarik, Gegenwarts- und Zukunftsbezug, Reflexivität) münden in den Satz: *Das besondere Lernpotenzial liegt darin, dass Lernende erkennen und können …*
+Die **Sachanalyse** klärt fachliche Basis und Lernpotenzial gemeinsam mit Zielen und Methoden. Sechs Muster ordnen den *thematischen Gang*: linear, geschichtet, spiralförmig, vom Zentrum in Richtungen und zurück, vom Rand ins Zentrum sowie Stationen. Klafkis Leitfragen (Stellenwert, Sachstruktur, Exemplarik, Gegenwarts- und Zukunftsbezug, Reflexivität) münden in den Satz: «Das besondere Lernpotenzial liegt darin, dass Lernende erkennen und können …»
 
 Die **Zielanalyse** begründet fachliche, methodische, emotionale und haltungsbezogene Ziele. Anspruchsvolle Ziele wirken, wenn Lernende sie annehmen; triviale Aufgaben bleiben «Beschäftigungstherapie». Jede Kompetenz lässt sich in ein konkretes Ziel übersetzen (*kennen, können, beurteilen*).
 
-Die **methodische Analyse** prüft Ablauf, Handlungsmuster, Sozialformen und Raum. Der Grundrhythmus verbindet Einstieg (eher lehreraktiv), Erarbeitung (zwingend schüleraktiv) und Sicherung (gemeinsam). Prüfe Handlungsmuster auf Stimmigkeit, Motivation, Kompetenz und Zeit, bis zwei oder drei Optionen bleiben (*Ich zeige ein Experiment, weil das Neugier weckt*). Vergiss nie den Raum als «dritten Pädagogen» (→ Teil 2, Schritt 3).
+Die **methodische Analyse** prüft Ablauf, Handlungsmuster, Sozialformen und Raum. Der Grundrhythmus verbindet Einstieg (eher lehreraktiv), Erarbeitung (zwingend schüleraktiv) und Sicherung (gemeinsam). Prüfe Handlungsmuster auf Stimmigkeit, Motivation, Kompetenz und Zeit, bis zwei oder drei Optionen bleiben («Ich zeige ein Experiment, weil das Neugier weckt»). Vergiss nie den Raum als «dritten Pädagogen» (→ Teil 2, Schritt 3).
 
 #### Didaktische Strukturierung: Aufgabe, Leitfrage und Konstruktion
 
-Die Strukturierung bündelt Ziele, Inhalte und Methoden. Die **Aufgabenstellung** entsteht als «kleines didaktisches Kunstwerk»: Ziele sagen, *was* gelernt wird; Aufgaben bestimmen das *Tun*. Wähle *geschlossene*, *halb offene* («Kür und Pflicht») oder *offene* Aufträge. Meide vage Formeln wie *Macht euch Gedanken …* und sichere volle Transparenz.
+Die Strukturierung bündelt Ziele, Inhalte und Methoden. Die **Aufgabenstellung** entsteht als «kleines didaktisches Kunstwerk»: Ziele sagen, *was* gelernt wird; Aufgaben bestimmen das *Tun*. Wähle *geschlossene*, *halb offene* («Kür und Pflicht») oder *offene* Aufträge. Meide diffuse Aufträge wie «Macht euch Gedanken …». Entscheidend ist Ziel-, Inhalts- und Methodentransparenz.
 
-Die **methodische Leitfrage** nach Gisela Blankertz fokussiert den Kern für deine Lerngruppe – bei Tuberkulose in der Berufsschule etwa: *Wie schütze ich mich vor Infektion?*
+Die **methodische Leitfrage** nach Gisela Blankertz fokussiert den Kern für deine Lerngruppe – bei Tuberkulose in der Berufsschule etwa: «Wie schütze ich mich vor Infektion?»
 
 Die **Aufgabenkonstruktion** übersetzt dies in Aufträge, Schritte, Methoden, Medien und Kontrollen. Halte sie anfangs schriftlich fest und prüfe sechs Punkte: Entwicklungslogik (nächste Zone treffen), Herausforderung (vernetzt denken), Emotion und Soziales (Teamgeist wecken), Individualisierung (mehrere Wege zulassen), Reflexivität (Denkwege prüfen) sowie Transparenz (Ziel, Inhalt und Ablauf klären). Gerät eine Stunde ins Rutschen, stecken dahinter oft unklare Arbeitsaufträge (→ Teil 2, Schritt 1).
 
@@ -1427,7 +1560,7 @@ Die **Aufgabenkonstruktion** übersetzt dies in Aufträge, Schritte, Methoden, M
 
 Logisch beschliesst der Verlauf die Planung, doch wegen des spiralförmigen Arbeitens startet man oft direkt hier. Neben Zeit, Phase, Schritten, Sozialform und Medien trennt das **kompetenzorientierte Raster** die *Sichtstruktur* von der *Tiefenstruktur* (*Aktivierungspotenzial und Sinnstiftungen*). Diese Zusatzspalte prüft Funktion und Logik jedes Schritts.
 
-Eine inklusive 4. Klasse untersucht in 45 Minuten Deutsch *Der Brief* aus Bart Moeyaerts *Mut für Drei* auf sprachliche «Schreibgeheimnisse». Leitfrage: *Wie weckt der Autor bei uns wie bei Rosie Neugier, aber auch Verbot und schlechtes Gewissen?*
+Eine inklusive 4. Klasse untersucht in 45 Minuten Deutsch *Der Brief* aus Bart Moeyaerts *Mut für Drei* auf sprachliche «Schreibgeheimnisse». Leitfrage: «Wie weckt der Autor bei uns wie bei Rosie Neugier, aber auch Verbot und schlechtes Gewissen?»
 - **Einstieg:** Ein Bild von Rosie aktiviert im gelenkten Gespräch Vorwissen aus Kapitel 1.
 - **Hinführung:** Nach dem Vorlesen klären alle Fragestellung und Ziel.
 - **Erarbeitung:** Leistungshomogene Gruppen lesen textnah mit gestaffelten Aufträgen; in der Tiefe erkennen Kinder bekannte Mittel, belegen Textstellen und benennen neue Funde.
@@ -1437,28 +1570,50 @@ Ein Entwurf beschreibt allerdings nur *intendierte* Tiefenstrukturen; ein planm�
 
 #### Ausblick: Auswertung und weitere Planungslehre
 
-Planung, Unterricht und Auswertung gehören im Sinn von Schöns *reflection-upon-action* zusammen. Fünf W-Fragen (wozu, wer, was, woran, wie) sowie das Strukturierte Kreisgespräch leiten die Rückschau (→ Kap. 2.9; → Teil 2, Schritt 10). Damit bildet diese Planungslogik die Basis für ausführliche Entwurfsformate und weitere Stufenmodelle (→ Teil 3).
+Planung, Unterricht und Auswertung gehören im Sinn von Schöns *reflection-upon-action* zusammen. Fünf W-Fragen (wozu, wer, was, woran, wie) sowie das Strukturierte Kreisgespräch leiten die Rückschau (→ Kap. 3.9; → Teil 2, Schritt 10). Damit bildet diese Planungslogik die Basis für ausführliche Entwurfsformate und weitere Stufenmodelle (→ Teil 2, Schritt 4).
+
+#### Was *Unterrichtsplanung* zusätzlich bietet
+
+Die Lektionen 6 und 7 von *Unterrichtsplanung* liefern weitere Werkzeuge, die der Leitfaden nur verdichtet aufgreift. Checklisten dazu findest du in Teil 5.
+
+**Stufenbeschreibungen der Methodenkompetenz.** *Unterrichtsplanung* zählt vier Stufen:
+1. Lernende ahmen Methoden naiv nach.
+2. Sie setzen eine Methode exakt nach Vorgabe ein.
+3. Sie haben das Prinzip verstanden und arbeiten damit in verschiedenen Fächern.
+4. Sie beherrschen ein festes Repertoire, reflektieren es und moderieren es selbst.
+
+Diese Zählung 1 bis 4 unterscheidet sich von der Skala 0 bis 3 in diesem Kapitel; verwechsle sie nicht.
+
+**Sechs Konstruktionsregeln für eigene Stufenmodelle.** Die Stufen bauen aufeinander auf. Jede Stufe erhält ein eigenes Kriterium, optional ergänzt durch Indikatoren und Ankerbeispiele. Jedes Modell trennt mindestens Reflexion und Handlung; bei komplexen Methoden kommen Planung, Durchführung und Präsentation hinzu. Ein gemeinsames Stufungskriterium gibst du selbst vor, empfohlen ist wachsende Selbstregulation.
+
+**Bildungsstandards und Kernlehrpläne.** Gute Bildungsstandards orientieren sich an einem Modell der Kompetenzentwicklung, sind gestuft und mit geeichten Leistungstests standardisiert. Die Mehrzahl der KMK-Standards erfüllt das bisher nicht. Kernlehrpläne gliedern die Kompetenzbereiche in Stufen und veranschaulichen diese mit Beispielaufgaben.
+
+**Fünf vorstrukturierte Schritte einer Aufgabe.** Lernende verstehen die Aufgabe, klären Voraussetzungen, entwickeln eine Lösungsidee, führen die Arbeitsschritte aus und bewerten ihre Ergebnisse.
+
+**Auftragsformate.** Brainstorming, Problemklärung, Planungs-, Sortier-, Erkundungs-, Imaginations-, Simulations-, Korrektur- und Auswertungsaufträge sowie Multiple-Choice- und Lückentext-Aufgaben stehen zur Wahl. Ganz offene Aufträge wirken einfach, sind aber die schwierigsten; kennzeichne sie klar als offen. In Deutschland fallen Aufträge von Lehrpersonen eher zu schlicht als zu anspruchsvoll aus. Formuliere sie schon im Entwurf ausführlich, und mache sie sichtbar, etwa an der Tafel.
 
 > **Was heisst das für meinen Unterricht?**
 > - Setze bei jeder Vorbereitung zuerst bei realem Können und Einheitsziel an, statt beim Material zu starten (→ Teil 2, Schritt 1–2).
 > - Gestalte Aufgaben als «kleines Kunstwerk» anhand der sechs Prüffragen – bei Unruhe im Unterricht prüfe zuerst die Arbeitsaufträge (→ Teil 2, Schritt 1 und Schritt 3).
 > - Ergänze im Verlaufsplan eine Spalte zur Tiefenstruktur: Was sollen Lernende innerlich denken oder erleben? (→ Teil 2, Schritt 4).
 > - Starte bei Stufenmodellen nach «Small is beautiful!» mit höchstens einem kleinen Modell von 0 bis 3.
-> - Plane regelmässig zwei Minuten für eine Metaunterrichts-Frage wie *Was hat euch heute beim Lernen geholfen?* (→ Teil 2, Schritt 10).
+> - Plane regelmässig eine kurze Metaunterrichts-Frage ein, etwa «Was hat euch heute beim Lernen geholfen?» (→ Teil 2, Schritt 10).
 
-*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 5, S. 126–169.*
+*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 5, S. 126–169; Meyer, Unterrichtsplanung, Lektion 6, Abschn. 3.4, 5.2, 5.3, Lektion 7, Abschn. 2.1, 2.4.*
 
 ---
 
-## 2.8 Digitalisierung und Medienmündigkeit
+## 3.8 Digitalisierung und Medienmündigkeit
 
-Digitalisierung bildet kein separates Merkmal, sondern zieht sich quer durch den gesamten Unterricht. Die Ausgangslage fordert Nüchternheit: Digitale Werkzeuge verdienen weder blinde Euphorie noch pauschale Abwehr.
+**Kernaussage:** Digitalisierung bildet kein separates Merkmal, sondern zieht sich quer durch den gesamten Unterricht. Digitale Werkzeuge sind weder gut noch schlecht; ihr Wert hängt von deinem methodischen Handeln ab.
+
+Der Leitgedanke lautet: Digitalisierung weder überschätzen noch ausblenden.
 
 ### Medien als Funktions- und Relationsbegriff
 
-Das Didaktische Sechseck (→ Glossar) besitzt keine siebte Ecke für Medien. Ob ein Lernspiel, ein Smartphone oder lateinische Grammatik als Inhalt, Methode oder Medium zählt, bestimmt allein das Stundenziel. Medien sind deshalb kein blosser Material-, sondern ein **Funktions- und Relationsbegriff**.
+Das Didaktische Sechseck (→ Glossar) besitzt keine siebte Ecke für Medien. Ob ein Lernspiel, ein Smartphone oder lateinische Grammatik als Inhalt, Methode oder Medium zählt, hängt vom Stundenziel ab. Medien sind deshalb kein blosser Material-, sondern ein **Funktions- und Relationsbegriff**.
 
-Unterrichtsmedien gleichen «tiefgefrorenen» Ziel-, Inhalts- und Methodenarrangements, die erst dein methodisches Handeln wieder auftaut. Digitale Werkzeuge sind für sich genommen weder gut noch schlecht. Sie bilden keine eigene vierte Säule neben Direkter Instruktion, Individualisierendem und Kooperativem Unterricht (→ Kap. 2.5), sondern stärken alle drei Säulen.
+Unterrichtsmedien gleichen «tiefgefrorenen» Ziel-, Inhalts- und Methodenarrangements, die erst dein methodisches Handeln wieder auftaut. Sie bilden keine eigene vierte Säule neben Direkter Instruktion, Individualisierendem und Kooperativem Unterricht (→ Kap. 3.5), sondern stärken alle drei Säulen.
 
 *Belege: Meyer, Guter Unterricht, Kap. 2.3, S. 34–35; Meyer/Junghans, Unterrichtsmethoden I, Lektion 4.5, 6.2, S. 123–126, 182; Meyer/Junghans, Unterrichtsmethoden II, Lektion 6, 6.2, S. 171, 174.*
 
@@ -1468,7 +1623,7 @@ Digitale Unterrichtsmedien umfassen Lernprogramme, Lernplattformen und Informati
 
 #### Vier Arbeitsformen in allen drei Säulen
 
-Vier digitale Arbeitsformen greifen in sämtlichen Grundformen des Unterrichts: suchen, kommunizieren, produzieren oder präsentieren sowie analysieren und reflektieren. Es wäre ein grober Fehler, sie auf Einzelarbeit zu beschränken:
+Vier digitale Arbeitsformen greifen in sämtlichen Grundformen des Unterrichts: suchen, kommunizieren, produzieren oder präsentieren sowie analysieren und reflektieren. Sie ausschliesslich für den Individualisierenden Unterricht einzusetzen, wäre «ganz falsch»:
 
 | Unterrichtssäule | Einsatzbeispiele |
 | --- | --- |
@@ -1499,43 +1654,43 @@ Welche Stufe du erreichst, bestimmt weniger dein technisches Wissen als deine Ha
 
 #### Der hybride Sozialformen-Mix
 
-Digitales Lernen bildet eine mögliche fünfte Sozialform als **hybrider Sozialformen-Mix**. Du steuerst die Klasse im digitalen Plenum, während Teilgruppen synchron oder asynchron arbeiten und ihre Beiträge zusammenführen.
+Digitales Lernen gilt als mögliche fünfte Sozialform. Eine Mischform ist der **hybride Sozialformen-Mix**: Du steuerst die Klasse im digitalen Plenum, während Teilgruppen synchron oder asynchron arbeiten und ihre Beiträge zusammenführen.
 
-Bei kollaborativer Textarbeit im Fernunterricht bleibt die Klasse im Plenum zugeschaltet, während alle am eigenen Gerät arbeiten. Parallel beraten Kleingruppen digital, füllen gemeinsam ein Textdokument, nutzen den Chat und erstellen einzeln ein Glossar. Mündlichkeit und Schriftlichkeit laufen gleichzeitig. Das macht Fortschritte transparent und verdichtet die Arbeit, fordert aber anspruchsvolle Steuerung. Das Potenzial dieser Mischform bleibt bislang kaum ausgelotet.
+Bei kollaborativer Textarbeit im Fernunterricht bleibt die Klasse im Plenum zugeschaltet, während alle am eigenen Gerät arbeiten. Parallel beraten Kleingruppen digital, füllen gemeinsam ein Textdokument, nutzen den Chat und erstellen einzeln ein Glossar. Mündlichkeit und Schriftlichkeit laufen gleichzeitig. Das macht den Arbeitsprozess transparent und verdichtet die Arbeit, fordert aber anspruchsvolle Steuerung. Das Potenzial dieser Mischform bleibt bislang kaum ausgelotet.
 
-*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.2, 6.1–6.2, 10.5, S. 30, 172–176, 414–416.*
+*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.2, 6.1, 6.2, 10.5, S. 30, 172–176, 414–416.*
 
 ### Stolpersteine und empirische Nüchternheit
 
 Im digitalen Alltag treten fünf Stolpersteine auf:
 - **«Kein Mensch lernt digital»** (Lankau 2017): Bildung bleibt leibhaftig und personal. Neue pädagogische Qualitätskriterien entfallen; einzig verlässliche, funktionsfähige Technik kommt hinzu.
-- **Selbstregulation ist kein Selbstläufer:** Eigenständiges Lernen verlangt Kompetenz- und Autonomieerfahrungen sowie soziale Einbindung. Das glückt auch digital: Der Elftklässler Djamil Hamade beschreibt etwa eine WhatsApp-Klassengruppe, in der es freundlicher zugehe als sonst in der Schule.
+- **Selbstregulation ist kein Selbstläufer:** Eigenständiges Lernen verlangt Kompetenz- und Autonomieerfahrungen sowie soziale Einbindung. Digital ist das schwieriger, aber nicht unmöglich: Der Elftklässler Djamil Hamade beschreibt eine WhatsApp-Klassengruppe, die «netter als sonst in der Schule» sei.
 - **Individualisierungsfalle:** Digitale Medien erleichtern innere Differenzierung, erschweren aber den Weg zurück ins gemeinsame Lernen. Jugendliche arbeiten oft zufrieden im Flow, ohne zu merken, ob sie Bekanntes wiederholen oder ihre nächste Entwicklungszone erreichen.
 - **Entsinnlichung des Lernens:** Schütze körperbezogene Fächer wie Sport, Kunst und Musik und verbinde Medienarbeit mit kognitiv wie sozial aktivierenden Tandem- und Teamaufgaben.
-- **Digitale Spaltung:** Subventionierte Technik überbrückt soziale Gräben nicht. Frühes Lesen und Schreiben stärkt Chancengerechtigkeit weit stärker; in Deutschland blieben laut ICILS 2018 genau 33,2 % der Achtklässler auf den unteren beiden Kompetenzstufen.
+- **Digitale Spaltung:** Subventionierte Technik überbrückt soziale Gräben nicht. Mehr für die Chancengerechtigkeit bringt eine frühe Förderung des Lesens und Schreibens; in Deutschland liegen laut ICILS 2018 33,2 % der Achtklässler auf den unteren beiden Kompetenzstufen.
 
 Auch die Empirie mahnt zur Nüchternheit. Der Reiz des Neuen (Novitätseffekt) verfliegt schneller als gedacht. Hattie ermittelt für digitale Medien insgesamt `d = 0,32`, also unter dem Kipppunkt von `0,40`. Smartphones und Tablets erreichen `d = 0,27`, der reine Fernunterricht sinkt auf `d = 0,02`, während nicht westliche Länder `d = 0,91` erzielen.
 
-**Für deinen Unterricht heisst das:** Erwarte keinen automatischen Lernerfolg durch Technik, sondern nutze digitale Werkzeuge als gezielte methodische Ergänzung. **Kritische Einordnung:** Diese Zahlen bilden nur die bisherige Praxis über sehr unterschiedliche Studien hinweg ab und messen kein gutes Umsetzungspotenzial (→ Kasten «Forschungszahlen richtig lesen»). Vier Bedingungen heben die Wirkung deutlich: Methodenvielfalt, gezieltes Lehrertraining vorab, Lernprozesskontrolle bei den Lernenden sowie kooperatives Lernen mit regelmässigem Feedback.
+**Für deinen Unterricht heisst das:** Erwarte keinen automatischen Lernerfolg durch Technik, sondern nutze digitale Werkzeuge als gezielte methodische Ergänzung. **Kritische Einordnung:** Diese Befunde spiegeln nur, wie wirksam digitale Medien bisher genutzt wurden, nicht das Potenzial einer besseren Umsetzung. Vier Bedingungen nach Hattie stärken die Wirkung: Methodenvielfalt, gezieltes Lehrertraining vorab, Lernprozesskontrolle bei den Lernenden sowie kooperatives Lernen mit regelmässigem Feedback.
 
 *Belege: Meyer, Guter Unterricht, Kap. 2.3, S. 34–35; Meyer/Junghans, Unterrichtsmethoden II, Lektion 3.4, 6.3, S. 83–84, 176–179.*
 
 ### Bildungsziel Medienmündigkeit
 
-Oberstes Ziel bleibt **Medienmündigkeit**, also selbstbestimmtes, verantwortliches Urteilen und Handeln. Viele Jugendliche chatten und surfen scheinbar mühelos, durchschauen aber kaum die Folgen intensiver Mediennutzung. Auch «digital literacy» greift ohne tiefes Fachverstehen zu kurz. Medienmündig ist, wer fünf Fähigkeiten vereint:
+Oberstes Ziel bleibt **Medienmündigkeit**, also selbstbestimmtes, verantwortliches Urteilen und Handeln. Viele Lernende wirken medienmündig, sind aber nur beim Surfen, Chatten und Nutzen von Apps souverän, nicht beim Klären der Folgen intensiver Mediennutzung. Die Autoren halten «digital literacy» als Schlüsselkompetenz für einen Irrtum, weil digitale Fertigkeiten ohne tiefes fachliches Verstehen wenig nützen. Medienmündig ist, wer fünf Fähigkeiten vereint:
 1. Technische Wirkungsweisen begreifen und Medien kreativ einsetzen
 2. Politische, ökonomische und soziale Folgen der Digitalisierung erkennen
 3. Reflexive Distanz zum eigenen Medienkonsum wahren
 4. Ethische Spielregeln sozial verantwortlich leben
 5. Lebenslanges Weiterlernen in der digitalen Arbeitswelt annehmen
 
-Acht Massnahmen fördern diese Mündigkeit: Sichere das Arbeitsbündnis und geh als Vorbild voran. Vereinbare ethische Regeln mit neun Leitfragen wie *Wer hat die Verfügungsgewalt über die von mir produzierten Daten?* Trainiere den Umgang mit Fake News, stärke Sprachkompetenz und führe Reflexionsrunden durch. Besprich Datenschutz sowie Selbstschutz und lege regelmässige «digitale Pausen» ein.
+Acht Massnahmen fördern diese Mündigkeit: Sichere das Arbeitsbündnis und geh als Vorbild voran. Vereinbare ethische Regeln mit neun Leitfragen wie «Wer hat die Verfügungsgewalt über die von mir produzierten Daten?» Trainiere den Umgang mit Fake News, stärke Sprachkompetenz und führe Reflexionsrunden durch. Verhalte dich sicher, schütze dich und lege regelmässige «digitale Pausen» ein.
 
 #### Fern- und Hybridunterricht
 
-*Fernunterricht* (distance learning) verlangt Selbstregulation im Schulprogramm; «Homeschooling» trifft nicht zu. *Hybridunterricht* (Blended Learning) verbindet Präsenz- und Fernphasen, fällt aber leicht in eine «Steinzeit-Didaktik» aus Arbeitsblättern zurück. Die Qualitätskriterien guten Unterrichts gelten unverändert. Entlaste das Arbeitsbündnis, durchdenke Aufgaben sorgfältig, drossle Arbeitsblätter und betreue Leistungsschwächere vorrangig. Für deine Feedbackkultur gilt: *Je grösser die Distanz, desto mehr Resonanz ist nötig.*
+*Fernunterricht* (distance learning) setzt Selbstregulation voraus und bleibt ins schulische Programm eingebunden; «Homeschooling» ist der falsche Begriff. *Hybridunterricht* (Blended Learning) verbindet Präsenz- und Fernphasen, fällt aber leicht in eine «Steinzeit-Didaktik» aus Arbeitsblättern zurück. Neu formuliert werden müssen die Qualitätskriterien guten Unterrichts nicht. Nutze das Arbeitsbündnis, das im Fernunterricht stark belastet wird, durchdenke Aufgaben sorgfältig, drossle Arbeitsblätter und betreue Leistungsschwächere vorrangig. Für deine Feedbackkultur gilt: «Je grösser die Distanz, desto mehr Resonanz ist nötig.»
 
-*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 6.4–6.5, S. 179–185.*
+*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 6.4, 6.5, S. 179–185.*
 
 ### Zwölf Prüfsteine für die Arbeit mit digitalen Medien
 
@@ -1548,7 +1703,7 @@ Digitale Schulentwicklung fordert alle Beteiligten, allen voran die Schulleitung
 4. **Ethische Spielregeln:** Haltet ihr Spielregeln ein, sprecht über Mobbing oder Mediensucht und beugt aktiv vor?
 
 **Für die einzelnen Lehrpersonen**
-5. **Sinnstiftendes Kommunizieren:** Gelingt der Austausch über Sinn, Unsinn, Chancen und Gefahren digitaler Medien? Dieser fünfte Punkt ist der wichtigste aller zwölf Prüfsteine, weil Schule hier anderen Vermittlern überlegen bleibt.
+5. **Sinnstiftendes Kommunizieren:** Gelingt der Austausch über Sinn, Unsinn, Chancen und Gefahren digitaler Medien? Meyer und Junghans halten diesen Prüfstein für den wichtigsten aller zwölf, weil der schulische Unterricht hier anderen Formen der Vermittlung überlegen sein dürfte.
 6. **Lehrperson als Vorbild:** Lebst du kreatives Weiterlernen, ethische Regeln und Selbstschutz glaubwürdig vor?
 7. **Umgang mit Heterogenität:** Helfen digitale Werkzeuge inklusiv auch Leistungsschwächeren und greifen verschiedene Interessen auf?
 8. **Zumutbare Arbeitsbelastung:** Bleiben dein Aufwand und der Unterrichtsertrag im Gleichgewicht?
@@ -1561,20 +1716,22 @@ Digitale Schulentwicklung fordert alle Beteiligten, allen voran die Schulleitung
 
 Prophezeiungen vom baldigen Zusammenbruch der Schule bleiben Unsinn. Unterricht als geschützter Raum für sinnstiftendes Kommunizieren gewinnt sogar an Gewicht, und deine Haltung entscheidet über den Erfolg.
 
-*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 6.6, S. 185–187.*
-
 > **Was heisst das für meinen Unterricht?**
 > - Kläre zuerst Ziel, Inhalt und Methode, bevor du ein digitales Werkzeug auswählst (→ Teil 2, Schritt 1 und Schritt 3).
 > - Nutze Medien in allen drei Säulen und führe Einzelphasen bewusst ins gemeinsame Lernen zurück (→ Teil 2, Schritt 7).
 > - Prüfe deine SAMR-Stufe und stelle den didaktischen Schieberegler passend auf deine Klasse ein.
-> - Plane feste Gespräche zu Regeln, Fake News sowie digitalen Pausen ein und geh als Modell voran (→ Teil 2, Schritt 8).
-> - Gehe die zwölf Prüfsteine halbjährlich allein oder im Team durch (→ Teil 2, Schritt 10; Teil 5; Anhang 6.1).
+> - Plane feste Gespräche zu Regeln, Fake News, Selbstschutz sowie digitalen Pausen ein und geh als Modell voran (→ Teil 2, Schritt 8).
+> - Gehe die zwölf Prüfsteine halbjährlich allein oder im Team durch (→ Teil 2, Schritt 10; → Teil 5, 5.1).
+
+*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 6.6, S. 185–187.*
 
 ---
 
-## 2.9 Professionalität, Reflexion und Berufsethik
+## 3.9 Professionalität, Reflexion und Berufsethik
 
-Viele Berufsjahre führen nicht von selbst zu besserem Unterricht. Dieses Kapitel klärt, was Lehrpersonen professionell macht, wie du dein Handeln gezielt prüfst und welche ethischen Leitplanken deine Methodenwahl tragen.
+**Kernaussage:** Viele Berufsjahre führen nicht von selbst zu besserem Unterricht. Professionalität wächst durch kritisch geprüfte Erfahrung und feste Orte der Reflexion.
+
+Dieses Kapitel klärt, was Lehrpersonen professionell macht, wie du dein Handeln gezielt prüfst und welche ethischen Leitplanken deine Methodenwahl tragen.
 
 ### Was Professionalität ausmacht
 
@@ -1595,7 +1752,7 @@ Methodische Qualität zeigt sich in vier Handlungsfeldern:
 | **Individuelles und gemeinsames Fördern** | Lernstände klären, die nächste Entwicklungszone ausleuchten, Einzel- und Teamarbeit am gemeinsamen Thema verbinden, ansprechbar bleiben. |
 | **Leistungsbezogenes Fordern** | Anspruchsvolle Ziele setzen, Erwartungen offenlegen, fair urteilen, über Leistung sprechen und Druck vermeiden. |
 
-Niemand erfüllt alle vier Bereiche von Anfang an perfekt – das ergäbe ein «didaktisches Monster». Deine Lehrerpersönlichkeit verbindet Professionswissen, Handwerkszeug und Haltung. Starke Seiten gleichen schwächere Bereiche im Alltag verlässlich aus.
+Niemand erfüllt alle vier Bereiche von Anfang an perfekt – das ergäbe ein «didaktisches Monster». Deine Lehrerpersönlichkeit verbindet Professionswissen, Handwerkszeug und Haltung. Starke Seiten gleichen Schwächen in anderen Bereichen aus.
 
 #### Drei Wissensformen und der pädagogische Takt
 
@@ -1603,7 +1760,7 @@ Im Schulalltag greifen drei Wissensarten ineinander. **Praxiswissen** wächst du
 
 Theorie steuert eine Stunde nie direkt. Herbarts **pädagogischer Takt** vermittelt zwischen Kopf und Klassenzimmer, sodass du auch unvollständiges Wissen treffend nutzt. Dazu braucht es Shulmans Dreiklang aus fachwissenschaftlichem, fachdidaktischem und allgemeindidaktischem Wissen.
 
-Bei Hattie trägt reines Fachwissen allein nur wenig zum Lernerfolg bei (`d = 0,09`). **Für deinen Unterricht heisst das:** Erst fachdidaktisches und allgemeindidaktisches Geschick macht Fachwissen für Lernende wirksam. **Kritische Einordnung:** Dieser Durchschnittswert isoliert einen einzelnen Baustein und erfasst weder Klassenklima noch Lernvoraussetzungen vor Ort (vgl. Kasten «Forschungszahlen richtig lesen»). Unterrichten bleibt «Handeln unter Unsicherheit». Feste Routinen entlasten deinen Kopf für Überraschungen.
+Bei Hattie trägt reines Fachwissen allein nur wenig zum Lernerfolg bei (`d = 0,09`). **Für deinen Unterricht heisst das:** Erst fachdidaktisches und allgemeindidaktisches Geschick macht Fachwissen für Lernende wirksam. **Kritische Einordnung:** Der Wert isoliert einen einzelnen Baustein, doch keine Methode wirkt allein (→ Kasten «Forschungszahlen richtig lesen»). Unterrichten bleibt «Handeln unter Unsicherheit». Feste Routinen entlasten deinen Kopf für Überraschungen.
 
 #### Drei Professionstheorien im Kern
 
@@ -1619,9 +1776,9 @@ Alle drei Perspektiven fordern vor allem **Reflexivität**: Erst das kritische N
 
 Die Didaktische Landkarte Nr. 1 markiert vier Bahnen didaktischer Lernorte vom Studium über Praktikum, Masterprüfung und Vorbereitungsdienst bis in den Beruf. Doch eigene Unterrichtsstunden prägen nachhaltiger als jede Lektüre.
 
-Mit den Dienstjahren wächst Reflexionsfähigkeit nicht automatisch mit – das ist die **«Erfahrungsfalle»**. Vor ihr schützen feste Strukturorte der Reflexivität in einer **Professionellen Lerngemeinschaft**: kollegiales Hospitieren, *lesson studies* (im Team planen, einzeln unterrichten, gemeinsam auswerten), kollegiale Fallberatung und Forschung an der eigenen Schule.
+Es gibt keinen Nachweis, dass Reflexionskompetenz mit den Dienstjahren steigt – das ist die **«Erfahrungsfalle»**. Dauerhaft helfen feste Strukturorte der Reflexivität in einer **Professionellen Lerngemeinschaft**: kollegiales Hospitieren, *lesson studies* (im Team planen, einzeln unterrichten, gemeinsam auswerten), kollegiale Fallberatung und Forschung an der eigenen Schule.
 
-*Belege: Meyer, Guter Unterricht, Kap. 4, S. 165; Meyer/Junghans, Unterrichtsmethoden I, Lektion 2.1, 2.3–2.4, 3.1, 7.4, S. 47, 50–59, 61, 74–84, 225–227; Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.5, S. 37, 40.*
+*Belege: Meyer, Guter Unterricht, Kap. 4, S. 165; Meyer/Junghans, Unterrichtsmethoden I, Lektion 2.1, 2.3, 2.4, 3.1, 7.4, S. 47, 50–61, 74–84, 225–227; Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.5, S. 37, 40.*
 
 ---
 
@@ -1631,23 +1788,23 @@ Mit den Dienstjahren wächst Reflexionsfähigkeit nicht automatisch mit – das 
 
 Praxiswissen vereint *implizites Wissen* (intuitiv abrufbare Routinen) und *explizites Wissen* (bewusst reflektierte Einsichten). Bewusstes Wissen bewegt im Klassenraum jedoch wenig ohne tragfähigen impliziten Unterbau.
 
-Darunter wirken **Überzeugungen** (*teacher beliefs*) über Ziele und Wirkungen von Schule dreifach: als **Filter**, der Unpassendes abblockt, als **Rahmen**, der Probleme deutet, und als **Richtschnur** für schnelles Handeln. Oft nehmen Lehrpersonen vor allem wahr, was ihre Annahmen ohnehin stützt. Solche Muster lösen sich erst durch **Reframing** nach Donald Schön: Du deutest eine Situation völlig neu. Profis gewinnen genau so bei Störungen kreativen Spielraum, während Neulinge oft erstarren.
+Darunter wirken **Überzeugungen** (*teacher beliefs*) über Ziele und Wirkungen von Schule dreifach: als **Filter**, der Unpassendes abblockt, als **Rahmen**, der Probleme deutet, und als **Richtschnur** für schnelles Handeln. Oft nehmen Lehrpersonen vor allem wahr, was ihre Annahmen ohnehin stützt. Überzeugungen bleiben sehr stabil. Nur ein grundlegender Perspektivwechsel verändert sie; Schön nennt ihn **Reframing**: Du siehst die Dinge in einem neuen Licht. Bei unerwarteten Problemen deuten Experten die Situation neu und schaffen sich damit Raum für kreative Lösungen.
 
 #### Anspruchsökonomie: Schutz vor Überforderung
 
-Kluge Lehrkräfte gehen mit ihren Ansprüchen haushälterisch um. Eine gesunde **Anspruchsökonomie** schützt vor Ausbrennen und vor der Rolle einer «hilflosen Helferin» oder eines «hilflosen Helfers»: Was du allein nicht lösen kannst, lädst du dir nicht auf. Professionalisierung bringt Zufriedenheit, Kollegialität und Reflexivität, spart aber keine Zeit. Guter Unterricht verlangt mehr Vorbereitung und Nacharbeit.
+Kluge Lehrpersonen gehen mit ihren Ansprüchen haushälterisch um. Eine gesunde **Anspruchsökonomie** schützt vor Ausbrennen und vor der Rolle einer «hilflosen Helferin» oder eines «hilflosen Helfers»: Was du allein nicht lösen kannst, lädst du dir nicht auf. Professionalisierung bringt Zufriedenheit, Kollegialität und Reflexivität, spart aber keine Zeit. Guter Unterricht verlangt mehr Vorbereitung und Nacharbeit.
 
 #### Was eine persönliche Theorie ausmacht
 
 Wenn du deine Überzeugungen regelmässig an Praxis und Theorie prüfst, reift eine **persönliche Theorie guten Unterrichts**. Wie eine wissenschaftliche Theorie folgt sie fünf Leitlinien:
 
-1. **Ursache-Wirkungs-Annahmen:** Du testest gezielte Vermutungen (*Setze ich Methode x ein, sollte Wirkung y eintreten*).
+1. **Ursache-Wirkungs-Annahmen:** Du testest gezielte Vermutungen («Setze ich Methode x ein, sollte Wirkung y eintreten»).
 2. **Vorläufigkeit:** Bewährt sich eine Annahme nicht, passt du sie an.
 3. **Fachbindung:** Deine Theorie verankert sich im Fach- und Fachdidaktikwissen.
 4. **Ethischer Kodex:** Sie folgt berufsethischen Regeln, etwa denen des Schweizerischen Lehrerverbands (LCH 2008).
 5. **Freude und Aktivierung:** Unterricht soll dir wie der Klasse Spass machen und zum Mittun anregen.
 
-Persönliche Theorien wachsen durch **Aktions-Reflexions-Spiralen**. Auf Unterricht folgen bewusste Auswertung, Schülerfeedback und Fremdbeobachtung – nicht blosses Bücherlesen. Wenn Grundschullehrerin Eltje Betz Stunden gelungen findet, sobald «etwas schwingt» und Kinder vertieft arbeiten, steckt darin genau solche geprüfte Theorie.
+Persönliche Theorien wachsen durch **Aktions-Reflexions-Spiralen**. Auf Unterricht folgen bewusste Auswertung, Schülerfeedback und Fremdbeobachtung – nicht blosses Bücherlesen. Wenn Grundschullehrerin Eltje Betz Stunden gelungen findet, sobald «etwas schwingt» und Kinder vertieft arbeiten, liest Meyer darin eine persönliche Theorie und keinen blossen Bauchentscheid.
 
 #### Schöns drei Handlungstypen und «Jessica auf dem Schrank»
 
@@ -1664,11 +1821,11 @@ Reflexivität wächst über vier Stufen von 0 bis 3 – gemessen daran, wie selb
 - **Stufe 2:** Einsichtiges Handeln; Regeln werden in Aktions-Reflexions-Spiralen kritisch geprüft.
 - **Stufe 3:** Eigene, biografisch reflektierte Theoriebildung zum guten Unterricht.
 
-Du kannst bei einem Thema auf Stufe 3 und bei einem anderen auf Stufe 1 stehen. Verwechsle diese Skala nicht mit den Kompetenzstufen der Schüler*innen (→ Kap. 2.7).
+Du kannst bei einem Thema auf Stufe 3 und bei einem anderen auf Stufe 1 stehen. Verwechsle diese Skala nicht mit den Kompetenzstufen der Schüler*innen (→ Kap. 3.7).
 
-Auf Lernendenseite entspricht dem die **Metakognition**: das Nachdenken über das eigene Denken und Lernen. Im **Metaunterricht** besprichst du genau das mit deiner Klasse. Weil unser «soziales Gehirn» über Spiegelneuronen Empathie und Nachahmung ermöglicht, bleibt selbst kognitive Arbeit ein sozialer Vorgang (→ Kap. 2.7).
+Auf Lernendenseite entspricht dem die **Metakognition**: das Nachdenken über das eigene Denken und Lernen. Im **Metaunterricht** besprichst du genau das mit deiner Klasse. Weil unser «soziales Gehirn» über Spiegelneuronen Empathie und Nachahmung ermöglicht, bleibt selbst kognitive Arbeit ein sozialer Vorgang (→ Kap. 3.7).
 
-*Belege: Meyer, Guter Unterricht, Kap. 4.2, S. 168–172; Meyer/Junghans, Unterrichtsmethoden I, Lektion 2.5–2.7, 3.2, 3.5, S. 61–68, 71–72, 85–88, 94; Meyer/Junghans, Unterrichtsmethoden II, Lektion 4.4, S. 117–118.*
+*Belege: Meyer, Guter Unterricht, Kap. 4.2, S. 168–172; Meyer/Junghans, Unterrichtsmethoden I, Lektion 2.5, 2.6, 2.7, 3.2, 3.5, S. 61–68, 71–72, 85–88, 94; Meyer/Junghans, Unterrichtsmethoden II, Lektion 4.4, S. 117–118.*
 
 ---
 
@@ -1682,13 +1839,13 @@ Unterrichtsurteile fallen auf drei Ebenen, die sich im Alltag ergänzen:
 2. **Urteile aus persönlicher Theorie:** Im Gespräch benennst du bewusste Merkmale guten Unterrichts auf Basis deiner Überzeugungen und Fachkenntnisse.
 3. **Empirisch abgesicherte Urteile:** Sie sichern Validität, Reliabilität und Objektivität in fünf Schritten: Thema abgrenzen, «Messlatte» bauen, Daten geordnet erheben, nach Kriterien werten und Ausseneinflüsse etwa per Kontrollgruppe abklären.
 
-Gesunde Skepsis gegen eigene Eindrücke lohnt sich. So belegte die **DESI-Studie**, dass Lehrkräfte ihren eigenen Sprechanteil im Unterricht massiv verschätzen.
+Gesunde Skepsis gegen eigene Eindrücke lohnt sich. So belegte die **DESI-Studie**, dass Lehrpersonen ihren eigenen Sprechanteil im Unterricht massiv verschätzen.
 
 #### Der hermeneutische Dreischritt
 
 Bessere Urteile liefert der **hermeneutische Dreischritt**. Wie einen Text deutest du eine beobachtete oder gefilmte Stunde in drei sauberen Stufen. Dabei trennst du **Sichtstruktur** (Beobachtbares) von **Tiefenstruktur** (verborgene Denk- und Motivprozesse) – passend für alle zehn Qualitätsmerkmale:
 
-1. **Beobachten (Sichtstruktur):** Was lief wie geplant, wo hingen Auftrag und Medien schief? Bleib strikt beschreibend. Schon *Die Lernenden waren aktiv bei der Sache* vermengt Tatsache und Wertung.
+1. **Beobachten (Sichtstruktur):** Was lief wie geplant, wo hingen Auftrag und Medien schief? Bleib strikt beschreibend. Schon «Die Lernenden waren aktiv bei der Sache» vermengt Tatsache und Wertung.
 2. **Interpretieren (Tiefenstruktur):** Warum griff die Klassenführung, oder wieso fehlte Motivation? Da du von Äusserem auf Inneres schliesst, bleibt jede Deutung «hoch inferent» – also eine reine Hypothese.
 3. **Bewerten:** Erst jetzt fällst du ein Urteil anhand von Lehrplan, Fachdidaktik oder Zehnerkatalog.
 
@@ -1708,7 +1865,7 @@ Da der Zehnerkatalog Prozessqualität misst, ergänzt ein Blick auf **Ergebnisqu
 
 Zwei Übungen machen den Zehnerkatalog sofort greifbar. Bei **«Top und Flop»** wählst du allein deinen ersten und zweiten Favoriten, nennst eigene Stärken wie Schwächen und klärst, *für wen* deine Spitzenreiter besonders wirken. Bei Bedarf ergänzt du einen eigenen «Joker» (Nr. 11). Übernimm nicht blind die statistischen Spitzenreiter 1 und 2, denn Studien zeigen nur Durchschnittswerte.
 
-Für 9 bis über 90 Personen eignet sich die **Stärken-Schwächen-Analyse in der Dreiergruppe** (60 bis 75 Minuten). Zehn DIN-A4-Blätter und Zettelchen liegen physisch im Kreis – analoges Anfassen wirkt besser als ein Bildschirm:
+Für 9 bis über 90 Personen eignet sich die **Stärken-Schwächen-Analyse in der Dreiergruppe** (60 bis 75 Minuten). Zehn DIN-A4-Blätter und Zettelchen liegen physisch im Kreis – Meyer rät von einer digitalen Variante ab, weil der Reiz des Anfassbaren fehlt:
 
 1. **Einstieg (5 bis 20 Min.):** Moderation legt die zehn Merkmale aus und erläutert sie.
 2. **Wahl (5 Min.):** Jede Person zieht zwei Stärken und zwei Schwächen (Einsteigende oft zwei Stärken, eine Schwäche).
@@ -1729,7 +1886,7 @@ Das **Fünf-Schritte-Schema** (rund 60 Minuten nach 10 Minuten Impuls) macht dar
 4. Ressourcen wie Vorbilder, Fachliteratur oder eigene Stärken klären.
 5. Erfolgszeichen bestimmen – gern gemeinsam mit den Lernenden.
 
-Schon der Einstieg stiftet spürbar Autonomie. Ein privates **Lerntagebuch** begleitet den Prozess: Aufschreiben überführt stilles Erfahrungswissen in klares, handhabbares Wissen.
+Nach Meyer und Junghans stärkt das Schema das Autonomieerleben; meist stellt sich schon nach dem ersten Schritt Zufriedenheit ein. Ein privates **Lerntagebuch** begleitet den Prozess: Aufschreiben überführt stilles Erfahrungswissen in klares, handhabbares Wissen.
 
 Für kollegiale Hospitationen dient das **Strukturierte Kreisgespräch** nach Junghans und Feindt – auch bekannt als **Reflektierender Dialog** mit seinen zehn Gütekriterien. Vier bis 20 Teilnehmende werten moderiert 60 bis 90 Minuten lang aus und trennen Beobachtung, Beschreibung und Wertung:
 
@@ -1742,7 +1899,7 @@ Für kollegiale Hospitationen dient das **Strukturierte Kreisgespräch** nach Ju
 7. **Lösungen im Konjunktiv:** Hypothesen führen schliesslich zu einer neuen Entwicklungsaufgabe auf Basis der Stärken.
 8. **Optional:** Erkenntnisse wandern ins Lerntagebuch.
 
-Wie du einzelne Stunden im Unterrichtsalltag schrittweise auswertest, zeigt der Leitfaden kompakt (→ Teil 2, Schritt 10; zum Planungskreislauf → Kap. 2.7).
+Wie du einzelne Stunden im Unterrichtsalltag schrittweise auswertest, zeigt der Leitfaden kompakt (→ Teil 2, Schritt 10; zum Planungskreislauf → Kap. 3.7).
 
 #### «Mein Methoden-Minimum» für den Start
 
@@ -1752,7 +1909,7 @@ Zum Berufsstart orientieren **12** flexible Bausteine, die **«Mein Methoden-Min
 - **Führung und Verstehen:** Klassen kooperativ führen, klar strukturieren sowie genau beobachten, zuhören und verstehen.
 - **Formen und Raum:** Ein Grundrepertoire beherrschen – von Plenum, Gruppen- und Tandemarbeit über Plan- und Projektarbeit bis zu Feedbackmethoden und vorbereiteter Umgebung.
 
-*Belege: Meyer, Guter Unterricht, Kap. 4.1, 4.3–4.5, S. 165–167, 174–185; Meyer/Junghans, Unterrichtsmethoden I, Lektion 2.2, 3.3–3.4, 7.7, S. 48–50, 89–93, 240–241; Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.9, S. 163–169.*
+*Belege: Meyer, Guter Unterricht, Kap. 4.1, 4.3, 4.4, 4.5, S. 165–167, 174–185; Meyer/Junghans, Unterrichtsmethoden I, Lektion 2.2, 3.3, 3.4, 7.7, S. 48–50, 89–93, 240–241; Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.9, S. 163–169.*
 
 ---
 
@@ -1760,7 +1917,7 @@ Zum Berufsstart orientieren **12** flexible Bausteine, die **«Mein Methoden-Min
 
 #### Acht Prinzipien einer Ethik der Methodik
 
-Methoden wirken erst im Kontext moralisch gut oder schlecht. Eine methodische Ethik unterscheidet vier **konstitutive** Grundprinzipien und vier **regulative** Leitprinzipien. Alle acht gelten **reziprok**: Halten sich auch Lernende daran, fallen sie dir viel leichter.
+Methoden wirken erst im Kontext moralisch gut oder schlecht. Eine methodische Ethik unterscheidet vier **konstitutive** Grundprinzipien und vier **regulative** Leitprinzipien. Alle acht gelten **reziprok**: Halten sich auch Lernende daran, fällt dir die Umsetzung leichter.
 
 *Konstitutive Prinzipien (Fundament):*
 1. **Respekt:** Den anderen annehmen und verstehen, statt ihn je zu demütigen.
@@ -1772,13 +1929,13 @@ Methoden wirken erst im Kontext moralisch gut oder schlecht. Eine methodische Et
 5. **Stellvertretende Verantwortungsübernahme:** Interessen Unmündiger advokatorisch wahren und sie zur Selbstständigkeit führen.
 6. **Anerkennung:** Aktives Wertschätzen über vier Regeln: Vertrauen, Aufrichtigkeit, Verantwortung und Gemeinschaft.
 7. **Freigabe:** Spielräume gewähren, dabei aber Lerngerüste stellen statt niemanden anzuleiten.
-8. **Rechenschaftspflicht:** Beide Seiten erklären sich hin und wieder ihr Handeln durch Metaunterricht und Feedback.
+8. **Rechenschaftspflicht:** Freigabe befreit nicht von der Verantwortung. Lernende legen gegenüber Lehrperson und Klasse über ihr selbstgesteuertes Tun Rechenschaft ab; beide Seiten machen gelegentlich die Beweggründe ihres methodischen Handelns transparent, gestützt durch Metaunterricht und Feedback.
 
 #### Ye Lans fünf «Rückgaben»
 
 Ye Lan überträgt Freigabe in fünf konkrete Rückgaben an die Lernenden:
 
-1. **Lernzeit:** Ein Drittel bis zwei Drittel der Zeit gehört selbstständigem Lernen – Lehrerrede und Frage-Antwort-Spiele schrumpfen entsprechend.
+1. **Lernzeit:** Wenigstens ein Drittel der Zeit gehört selbstständigem Lernen, schrittweise bis zu zwei Dritteln – Lehrerrede und Frage-Antwort-Spiele schrumpfen entsprechend.
 2. **Raum:** Lernende bewegen sich frei statt starr am Platz zu sitzen.
 3. **Werkzeuge:** Klasse erhält Lernhilfen und zentrale Strukturinhalte zur eigenen Nutzung.
 4. **Eigene Fragen:** Kinder formulieren und verfolgen eigene Fragestellungen.
@@ -1797,9 +1954,9 @@ Niemand bringt dieses Niveau schon mit; Lernende entwickeln es schrittweise. Spr
 
 #### Wenn Prinzipien kollidieren – und reflexive Distanz
 
-Ethische Ideale reiben sich im Schulalltag häufig. Vier Regeln helfen bei Konflikten: Haltung zeigen; Zielkonflikte zwischen Fürsorge, Gerechtigkeit und Wahrhaftigkeit erkennen; Probleme im Diskurs am «Runden Tisch» nach Oser lösen; und Themen ethisch am **Beutelsbacher Konsens (1976)** samt **Überwältigungsverbot** prüfen, um niemanden zu indoktrinieren (→ Kap. 2.5).
+Ethische Ideale reiben sich im Schulalltag häufig. Vier Regeln helfen bei Konflikten: Haltung zeigen; Zielkonflikte zwischen Fürsorge, Gerechtigkeit und Wahrhaftigkeit erkennen; Probleme im Diskurs am «Runden Tisch» nach Oser lösen; und Themen ethisch am **Beutelsbacher Konsens (1976)** samt **Überwältigungsverbot** prüfen, um niemanden zu indoktrinieren (→ Kap. 3.5).
 
-Ein eigenes Beispiel von 1966 illustriert das Risiko: Als Junglehrer besserte Hilbert Meyer ein Diktat heimlich mit dem Tintenkiller nach, um einer gestressten Schülerin ein «Ausreichend» zu sichern. Dieser Ausweg verletzte Gerechtigkeit zugunsten falscher Fürsorge. Klüger wären weniger Diktate, weniger Zensuren und mehr binnendifferenzierte Übung gewesen. «Alles ist Dilemma!» mahnt dazu, eigenes Tun immer wieder an eigenen Massstäben zu prüfen.
+Ein eigenes Beispiel von 1966 illustriert das Risiko: Als Junglehrer besserte Hilbert Meyer ein Diktat mit dem Tintenkiller nach, um einer Schülerin, die unter Druck stand, ein «Ausreichend» zu sichern. Er löste damit den Konflikt zwischen Fürsorge und Gerechtigkeit unprofessionell. Klüger wären weniger Diktate, weniger Zensuren und mehr binnendifferenzierte Übung gewesen. «Alles ist Dilemma!» mahnt dazu, eigenes Tun immer wieder an eigenen Massstäben zu prüfen.
 
 Am Ende zählt **reflexive Distanz**: Du blickst dir beim Unterrichten selbst über die Schulter und entscheidest bewusst, an welcher «Strippe» du ziehst. Aus dieser Distanz entstehen ein oder zwei lohnende Entwicklungsaufgaben.
 
@@ -1810,44 +1967,46 @@ Am Ende zählt **reflexive Distanz**: Du blickst dir beim Unterrichten selbst ü
 > - Halte Beobachtungen und Gedanken getrennt in einem eigenen Lerntagebuch fest.
 > - Besprich den Schüler-Zehnerkatalog mit deiner Klasse und wage den nächsten Schritt bei Ye Lans fünf «Rückgaben».
 
-*Belege: Meyer, Guter Unterricht, Kap. 4.5, S. 184–185; Meyer/Junghans, Unterrichtsmethoden I, Lektion 2.7, 7.5–7.6, S. 72, 227–239.*
+*Belege: Meyer, Guter Unterricht, Kap. 4.5, S. 184–185; Meyer/Junghans, Unterrichtsmethoden I, Lektion 2.7, 7.5, 7.6, S. 72, 227–239.*
 
 ---
 
-## 2.10 Ausblick: Spielräume, T.E.A.M.-Schule und Konkrete Utopie
+## 3.10 Ausblick: Spielräume, T.E.A.M.-Schule und Konkrete Utopie
 
-Wohin entwickelt sich gute Schule, und wie viel Veränderung ist im Alltag realistisch? Gute Unterrichtskonzepte entfalten erst dann ihre Kraft, wenn du vorhandene Gestaltungsspielräume erkennst und konsequent nutzt.
+**Kernaussage:** Gute Unterrichtskonzepte wirken nur, wenn du Gestaltungsraum hast und ihn nutzt. Konkrete Utopien dienen als Stachel, und Reflexion braucht feste Orte.
+
+Wohin entwickelt sich gute Schule, und wie viel Veränderung ist im Alltag realistisch?
 
 ### Drei Blickrichtungen in die Zukunft
 
-Zukunftsfragen lassen sich aus drei Blickwinkeln angehen: Das **Wunschbild** entwirft optimistisch eine bessere Schule, ohne die Bodenhaftung zu verlieren. Das **Zerrbild** malt skeptisch bis zynisch ein Schreckensszenario aus. Die **Prognose** rechnet nüchtern und empirisch gestützt weiter. Sinnvoll ist es, Wunschbild und Prognose zu verknüpfen und das Zerrbild beiseitezulassen.
+Zukunftsfragen lassen sich aus drei Blickwinkeln angehen: Das **Wunschbild** entwirft optimistisch eine bessere Schule, ohne die Bodenhaftung zu verlieren. Das **Zerrbild** malt skeptisch bis zynisch ein Schreckensszenario aus. Die **Prognose** rechnet nüchtern und empirisch gestützt weiter. Das Buch verknüpft Wunschbild und Prognose und überlässt das Zerrbild anderen.
 
-Eine ehrliche Bestandsaufnahme fällt gemischt aus. Zwar wächst die Datenmenge in Schulen stetig, doch zur tatsächlichen Methodenpraxis klafft weiterhin eine grosse Lücke. Auf der Habenseite stehen ein anerkanntes allgemeines Bildungsrecht, eine passabel funktionierende Lehrerbildung und das grosse Engagement vieler Lehrpersonen.
+Eine ehrliche Bestandsaufnahme fällt gemischt aus. Die Datenlage ist gut: In deutschen Schulen wurde noch nie so viel gemessen. Bei der Methodenpraxis besteht aber eine eklatante Lücke. Zur Habenseite zählen das anerkannte Recht auf Bildung für alle, eine leidlich funktionierende Lehrerbildung und das grosse Engagement vieler Lehrpersonen.
 
 ### Spielräume erkennen und nutzen
 
-Wie einzelne Lernende durchläuft auch jede Schule eine «nächste Zone der Entwicklung». Weil an Schulen oft zu viele Baustellen gleichzeitig laufen, solltest du neue Vorhaben strikt begrenzen und feststeckende Altprojekte gesichtswahrend beenden.
+Wie einzelne Lernende durchläuft auch jede Schule eine «nächste Zone der Entwicklung». Weil an Schulen oft zu viele Baustellen gleichzeitig laufen, ist es wichtig, neue Projekte in Anzahl und Umfang zu begrenzen. Alte Projekte, die weder leben noch sterben können, sind gesichtswahrend zu beenden.
 
 Unter vergleichbaren Rahmenbedingungen arbeiten Schulen höchst unterschiedlich. Erziehung und Unterricht sind zu komplex geworden, um sie «par ordre du mufti» von oben durchzuregieren. Professionelles Handeln braucht Spielraum. Deshalb haben Schulen das Recht und die Pflicht, Vorgaben pädagogisch zu deuten, kreativ anzupassen oder notfalls sinnvoll umzulenken.
 
-Helmut Fend fasst diesen Mechanismus im **Fend'schen Gesetz** der «Re-Kontextualisierung». Jede Ebene ordnet Vorgaben neu ein, verändert sie oder ignoriert Untaugliches. Daraus folgt keine Beliebigkeit, sondern die Verantwortung, Vorgaben am Wohl der Kinder und Jugendlichen zu messen. Ein nüchterner Blick auf die Schulwirklichkeit gehört jedoch dazu: Kollegien sind ebenso heterogen wie Klassen. Nach der Governance-Forschung steuert am Ende kein einzelner Akteur das Geschehen, sondern die gesamte **Akteurskonstellation** vor Ort.
+Helmut Fend fasst diesen Mechanismus im **Fend'schen Gesetz** der «Re-Kontextualisierung». Vorgaben werden auf jeder Ebene umgedeutet, verändert und manchmal ignoriert. Daraus folgt keine Beliebigkeit, sondern die Verantwortung, Vorgaben am Wohl der Kinder und Jugendlichen zu messen. Ein nüchterner Blick auf die Schulwirklichkeit gehört jedoch dazu: Kollegien sind ebenso heterogen wie Klassen. Nach der Governance-Forschung steuert am Ende kein einzelner Akteur das Geschehen, sondern die gesamte **Akteurskonstellation** vor Ort.
 
-*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 12–12.1, S. 444–447.*
+*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 12, 12.1, S. 444–447.*
 
 ### Die T.E.A.M.-Schule: ein Tagtraum mit Bodenhaftung
 
-Ein bereits 1997 von Carola Junghans und Hilbert Meyer entworfenes Schulmodell dient weiter als Leitbild. Die Abkürzung **T.E.A.M.-Schule** meint eine **t**eilautonome, **e**ntwicklungsorientierte und **a**lternative **M**arktplatzschule. Alle Bausteine existieren bereits irgendwo in Deutschland, Österreich oder der Schweiz – ungewöhnlich ist bloss ihre Bündelung an einem Ort. Das Sinnbild zeigt einen Tempel mit der Überschrift *Schule als Heimat für alle!* Seine drei inklusiven Säulen bilden Planarbeit, Plenumsunterricht und Projektarbeit (→ Kap. 2.5). Davor öffnet sich ein Marktplatz als schulinterne Öffentlichkeit.
+Ein bereits 1997 von Carola Junghans und Hilbert Meyer entworfenes Schulmodell dient weiter als Leitbild. Die Abkürzung **T.E.A.M.-Schule** meint eine **t**eilautonome, **e**ntwicklungsorientierte und **a**lternative **M**arktplatzschule. Alle Bausteine existieren bereits irgendwo in Deutschland, Österreich oder der Schweiz – ungewöhnlich ist bloss ihre Bündelung an einem Ort. Das Sinnbild zeigt einen Tempel mit der Überschrift *Schule als Heimat für alle!* Seine drei inklusiven Säulen bilden Planarbeit, Plenumsunterricht und Projektarbeit (→ Kap. 3.5). Davor öffnet sich ein Marktplatz als schulinterne Öffentlichkeit.
 
 Fünf Organisationsmerkmale prägen diesen Tagtraum:
 - **Grösse und Rhythmus:** Die inklusive Ganztagsschule umfasst die Jahrgänge 1 bis 10 mit rund 500 Kindern und Jugendlichen. Sie bleibt teilautonom und rhythmisiert den Tag mit ruhigen Arbeitsphasen, Pausen sowie viel Bewegung.
 - **Stammgruppen:** Herzstück sind jahrgangsgemischte Stammgruppen mit je 15 Lernenden und einer Lehrperson. Jede Gruppe besitzt einen eigenen Raum, einen Namen und eine Sprecherin oder einen Sprecher. Sitzenbleiben entfällt dank passgenauer Lernangebote.
 - **Marktplatz:** Nach dem Vorbild von Agora und Forum versammeln sich alle in der räumlichen Mitte. Alle vier Wochen präsentieren die Gruppen beim «Wochenmarkt» ihre Ergebnisse, und einmal jährlich diskutiert die Schulgemeinschaft ihr Schulprogramm.
-- **Personal:** Lehrkräfte lassen Lernende «an der langen Leine» arbeiten und greifen ein, sobald Selbstständigkeit überfordert. Eine «pädagogische Arbeitszeit» von 35 Wochenstunden gilt für alle Lehrämter gleich. Hinzu kommen Integrationshelfende, pädagogische Mitarbeitende sowie Fachkräfte für Schulsozialarbeit.
+- **Personal:** Lehrpersonen lassen Lernende «an der langen Leine» arbeiten und greifen ein, sobald Selbstständigkeit überfordert. Eine «pädagogische Arbeitszeit» von 35 Wochenstunden gilt für alle Lehrämter gleich. Hinzu kommen Integrationshelfende, pädagogische Mitarbeitende sowie Fachkräfte für Schulsozialarbeit.
 - **Lernräume und Werkstätten:** Neben Fahrradwerkstatt, Ökostation mit Apfelsaftproduktion und Digitallabor arbeiten Lehr-Lern-Labore eng mit Universität und Studienseminar zusammen. Schülerbüro, Ankommensraum, Ruhe- und Meditationsraum sowie ein Lesegelände auf dem Dachboden runden das Haus ab.
 
 Auch die **Kooperationsstrukturen** greifen ineinander. Lehrpersonen, Leitung, Jugendliche und Eltern tragen gemeinsam Verantwortung. Eine selbstbewusste Schulleitung stimmt sich eng mit der Schulaufsicht ab, bezieht das basisdemokratische Kollegium ein und setzt bei Bedarf klare Leitplanken. Eine **Steuergruppe** koordiniert die Schulentwicklung, ohne Jahrgangs-, Stufen- oder Fachkonferenzen zu beschneiden. Eine starke Schülervertretung darf Konferenzbeschlüsse für 14 Tage stoppen und neu beraten lassen. Zudem begleitet ein achtköpfiger *Rat der jungen Wilden und alten Weisen* die Schule als Kritischer Freund ohne Weisungsrecht.
 
-Die Kinder und Jugendlichen selbst sind keine Überflieger, sondern vertrauen von klein auf einem gemeinsamen Arbeitsbündnis. Sie setzen sich eigene Entwicklungsziele und führen regelmässig Reflexionsrunden durch. Übertrage ein solches Modell jedoch nie eins zu eins auf deinen Standort. Organisiere stattdessen vor Ort eine Zukunftswerkstatt und passe Kritik-, Utopie- und Umsetzungsphase deiner Schulgemeinschaft an.
+Die Kinder und Jugendlichen selbst sind keine Überflieger, sondern normale Lernende. Sie haben seit der ersten Klasse erlebt, dass es sich auszahlt, beim Lernen Hilfe anzunehmen. Mit den Lehrpersonen schliessen sie ein Arbeitsbündnis, stecken sich eigene Entwicklungsaufgaben und bauen regelmässig Reflexionsrunden in ihre Arbeit ein. Übertrage ein solches Modell jedoch nie eins zu eins auf deinen Standort. Organisiere stattdessen vor Ort eine Zukunftswerkstatt und passe Kritik-, Utopie- und Umsetzungsphase deiner Schulgemeinschaft an.
 
 *Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 12.2, S. 447–451.*
 
@@ -1868,16 +2027,16 @@ Unterricht bleibt damit kostbare Lebenszeit für Lernende wie Lehrende. Er biete
 
 Unterricht ist im Kern **antinomisch**, also von unauflösbaren Widersprüchen geprägt. Du sollst liebevoll Macht ausüben, ernsthaft Freude wecken, locker Effizienz sichern und zugleich alle gemeinsam wie jede einzelne Person gerecht fördern. Diese Spannungen lösen sich nie endgültig auf; du musst dich immer wieder an ihnen abarbeiten.
 
-Dazu genügt blosse Selbstreflexion im stillen Kämmerlein nicht. Es braucht «Strukturorte der Reflexivität» (Feindt 2007), etwa professionelle Lerngemeinschaften mit kollegialer Hospitation, Lesson Studies und kooperativer Fallberatung. Hinzu kommen zwei weitere Haltungen: eine **experimentierende Neugier** auf die Ideen deiner Klasse und realer **Handlungsspielraum** in einem System, das konstruktive Kritik ausdrücklich einfordert. Am Ende zählen tragfähige Arbeitsbedingungen, kluge methodische Einfälle und Freude an dieser anspruchsvollen Aufgabe.
-
-*Belege: Meyer/Junghans, Unterrichtsmethoden II, Didaktische Landkarte Nr. 1; Fazit, S. 454.*
+Dazu genügt Selbstreflexion allein nicht; reflexive Distanz stellt sich nicht von selbst ein. Es braucht «Strukturorte der Reflexivität» (nach Feindt), etwa professionelle Lerngemeinschaften mit kollegialer Hospitation, Lesson Studies und kooperativer Fallberatung. Reflexivität allein genügt aber nicht. Hinzu kommen zwei Bedingungen: eine **experimentierende Neugier** auf die Ideen deiner Klasse und realer **Handlungsspielraum** in einem System, das konstruktive Kritik ausdrücklich einfordert. Am Ende zählen tragfähige Arbeitsbedingungen, kluge methodische Einfälle und Freude an dieser anspruchsvollen Aufgabe.
 
 > **Was heisst das für meinen Unterricht?**
 > - Prüfe einschränkende Vorgaben auf deinen pädagogischen Spielraum: Wie setzt du sie für genau deine Klasse sinnvoll um (→ Teil 2, Schritt 3)?
 > - Begrenze im Team neue Vorhaben auf ein bis zwei Schwerpunkte und schliesse überholte Projekte bewusst ab.
-> - Verankere deinen Austausch in einem festen Strukturort der Reflexivität wie einer kollegialen Lerngruppe (→ Kap. 2.9; → Teil 2, Schritt 10).
+> - Verankere deinen Austausch in einem festen Strukturort der Reflexivität wie einer kollegialen Lerngruppe (→ Kap. 3.9; → Teil 2, Schritt 10).
 > - Pflege eine experimentierende Haltung: Teste eine neue Methode und werte sie offen mit deiner Klasse aus (→ Teil 2, Schritt 8).
 > - Übernimm aus dem Leitbild der T.E.A.M.-Schule bloss einen passenden Baustein – etwa einen monatlichen «Wochenmarkt» für Arbeitsergebnisse (→ Teil 5).
+
+*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.5, Fazit, S. 37, 454.*
 
 ---
 
@@ -1937,7 +2096,7 @@ Dieses Auswertungsraster trennt streng drei Schritte: genaues Beobachten sichtba
 Innerhalb derselben Klasse passt sie Aufgaben, Hilfen, Lerntempi und Sozialformen an verschiedene Lernstände und Interessen an. So stützt sie Schwächere gezielt. Gleichzeitig fordert sie stärkere Lernende angemessen heraus.
 
 ### 18. Inszenierungstechnik (Operator)
-Gemeint sind kleine methodische Kniffe und Regieanweisungen wie Fragen stellen, Zeigen, Verfremden oder Schweigen. Sowohl Lehrpersonen als auch Lernende setzen sie ein. Während eine Darstellung beide Begriffe als kleinste Handlungseinheit gleichsetzt, trennt eine andere die Operatoren als eigene Ebene ab.
+Gemeint sind kleine methodische Kniffe und Regieanweisungen wie Fragen stellen, Zeigen, Verfremden oder Schweigen. Sowohl Lehrpersonen als auch Lernende setzen sie ein. Während *Unterrichtsplanung* beide Begriffe als kleinste Handlungseinheit gleichsetzt, trennt *Unterrichtsmethoden II* die Operatoren als eigene Ebene ab.
 
 ### 19. Intelligentes Üben
 Wirksames Üben gehört direkt in die Stunde und verfolgt ein klares Ziel: Wiederholen, Anwenden, Vertiefen oder Übertragen in neue Zusammenhänge. Kurze, gut getaktete und differenzierte Phasen leisten dabei am meisten. Sie wirken deutlich besser als pauschale Hausaufgaben.
@@ -1946,7 +2105,7 @@ Wirksames Üben gehört direkt in die Stunde und verfolgt ein klares Ziel: Wiede
 Lernende nehmen Stoff nicht bloss passiv entgegen. Sie gestalten den Unterricht und ihren eigenen Wissensaufbau aktiv mit. Dazu bringen sie Ideen ein, übernehmen Verantwortung und beeinflussen die didaktische Strukturierung.
 
 ### 21. Kompetenzstufenmodell
-Eine Fähigkeit gliedert sich in aufbauende Stufen: vom unreflektierten Nachvollziehen über Handeln nach Vorgabe und Einsicht bis zur selbstständigen Steuerung. So schätzt du Lernstände realistisch ein und stufst Aufgaben genau. Je nach Zählweise reichen die Skalen von 0 bis 3, von 1 bis 4 oder im Musterentwurf Fuchs von 1 bis 5.
+Eine Fähigkeit gliedert sich in aufbauende Stufen: vom unreflektierten Nachvollziehen über Handeln nach Vorgabe und Einsicht bis zur selbstständigen Steuerung. So schätzt du Lernstände realistisch ein und stufst Aufgaben genau. Je nach Zählweise reichen die Skalen von 0 bis 3 (*Guter Unterricht*, *Unterrichtsmethoden II*), von 1 bis 4 (*Unterrichtsplanung*) oder im Musterentwurf Fuchs von 1 bis 5.
 
 ### 22. Kooperativer Unterricht
 Zwei bis fünf Lernende arbeiten als gleichberechtigte Partner ohne direkte Lenkung durch die Lehrperson zusammen. Vorbereitete Materialien und klare Spielregeln stützen diesen Austausch. Bekannte Beispiele reichen vom Think-Pair-Share über das wechselseitige Lehren und Lernen bis zum Gruppenpuzzle.
@@ -1993,7 +2152,7 @@ Gute Ordnung, funktionale Einrichtung und brauchbares Lernwerkzeug machen Klasse
 ### 36. Zehnerkatalog
 Diese Sammlung vereint zehn Qualitätsmerkmale guten Unterrichts auf empirischer und bildungstheoretischer Basis. Ein elfter, offener Joker lässt Raum für fach- oder stufenspezifische Besonderheiten. Das Raster dient als Aufmerksamkeitsbarometer für Planung und Auswertung, nie als starre Rezeptliste.
 
-*Belege: Meyer, Guter Unterricht, Kap. 1.1–1.2, 2–3, 4.3, 4.5, 5.1–5.2, Merkmale 1–3, 6–10, S. 8–9, 13–14, 22–163, 174–178, 181–184; Meyer/Junghans, Unterrichtsmethoden I, Vorwort, Lektion 1, 1.2, 1.4, 1.6, 2–3, 2.6, 3.3, 3.5, 4.3, 5, 5.4, 7.1–7.2, 7.5–7.6, S. 9, 16, 20, 66–67, 94; Meyer/Junghans, Unterrichtsmethoden II, Vorwort, Lektion 1.1, 1.4, 2.5, 3.2–3.3, 3.5, 3.7, 4.3, 4.6, 5.7, 5.9, 6.2, 7.2–7.3, 8.1, 8.4, 8.6, 9, 11, S. 11, 18–19, 85, 151–152, 286–288; Meyer, Unterrichtsplanung, Lektion 5, S. 99, 102–106, 112–114, 124, 126–128; Lektion 6, Abschn. 1.1, 1.3–1.4, 1.6, 2.3, 3.4, 4.1, 6; Lektion 7, Abschn. 1.1–1.3, 2.2, 3.3–3.6; Lektion 8, S. 222–230.*
+*Belege: Meyer, Guter Unterricht, Kap. 1.1–1.2, 2–3, 4.3, 4.5, 5.1–5.2, Merkmale 1–3, 6–10, S. 8–9, 13–14, 22–163, 174–178, 181–184; Meyer/Junghans, Unterrichtsmethoden I, Vorwort, Lektion 1, 1.2, 1.4, 1.6, 2–3, 2.6, 3.3, 3.5, 4.3, 5, 5.4, 7.1–7.2, 7.5–7.6, S. 9, 16, 20, 66–67, 94; Meyer/Junghans, Unterrichtsmethoden II, Vorwort, Lektion 1.1, 1.4, 2.5, 3.2–3.3, 3.5, 3.7, 4.3, 4.6, 5.7, 5.9, 6.2, 7.2–7.3, 8.1, 8.4, 8.6, 9, 11, S. 11, 18–19, 85, 151–152, 286–288; Meyer, Unterrichtsplanung, Lektion 5, S. 99, 102–106, 112–114, 124, 126–128, Lektion 6, Abschn. 1.1, 1.3–1.4, 1.6, 2.3, 3.4, 4.1, 6, Lektion 7, Abschn. 1.1–1.3, 2.2, 3.3–3.6, Lektion 8, S. 222–230.*
 
 ---
 
@@ -2014,14 +2173,14 @@ Diese Übersicht begleitet dich durch alle vier Phasen einer Unterrichtseinheit 
 | **I. Fundament** | **0. Lernumgebung & Klima** (→ Teil 2, Schritt 0) | Sind Raum, Mobiliar, Material, Regeln und Rituale für alle Sozialformen vorbereitet? | ☐ |
 | **II. Planen** | **1. Thema & Aufgabe** (→ Teil 2, Schritt 1) | Ist klar, *was* Lernende konkret tun – aktivierend, sichtbar formuliert und selbst durchdacht? | ☐ |
 | **II. Planen** | **2. Bedingungsanalyse** (→ Teil 2, Schritt 2) | Kenne ich reale Vorkenntnisse, Sprache, Methodenstand und Förderbedarf mit Planungsfolgen? | ☐ |
-| **II. Planen** | **3. Didaktische Strukturierung** (→ Teil 2, Schritt 3) | Greifen im Didaktischen Sechseck Ziele, Inhalte, Gang, Methoden, Sozialform, Raum und Hilfen ineinander? | ☐ |
+| **II. Planen** | **3. Didaktische Strukturierung** (→ Teil 2, Schritt 3) | Greifen im Didaktischen Sechseck Ziele, Inhalte, Gang, Handlungsmuster, Sozialformen und Raum (samt Hilfen und Medien als Instrumentierung) ineinander? | ☐ |
 | **II. Planen** | **4. Stundenverlauf** (→ Teil 2, Schritt 4) | Stimmt der Dreischritt aus Einstieg, Erarbeitung und Sicherung samt Puffern, Übergängen und rotem Faden? | ☐ |
 | **II. Planen** | **5. Auswertung vorab** (→ Teil 2, Schritt 5) | Stehen Erfolgskriterien, die Trennung von Lernen und Prüfen sowie meine Wenn-Dann-Hypothese fest? | ☐ |
-| **III. Durchführen** | **6. Einstieg** (→ Teil 2, Schritt 6) | Holen die ersten Minuten alle ab, klären Ziel samt Produkt und führen zügig zur Sache? | ☐ |
+| **III. Durchführen** | **6. Einstieg** (→ Teil 2, Schritt 6) | Holen die ersten Minuten alle ab, klären Ziel, Produkt und Kriterien und führen zügig zur Sache? | ☐ |
 | **III. Durchführen** | **7. Erarbeitung** (→ Teil 2, Schritt 7) | Arbeiten die Lernenden selbsttätig und differenziert auf ein klares Lernprodukt hin? | ☐ |
 | **III. Durchführen** | **8. Führen & Kommunizieren** (→ Teil 2, Schritt 8) | Halte ich Rolle, Klarheit, Klima und Lernzeit stabil, regle Störungen leise und fördere Austausch? | ☐ |
 | **III. Durchführen** | **9. Sicherung, Üben, Ausstieg** (→ Teil 2, Schritt 9) | Werden Ergebnisse verbindlich gesichert, gewürdigt, gezielt geübt und sauber übergeleitet? | ☐ |
-| **IV. Auswerten** | **10. Reflexion & Entwicklung** (→ Teil 2, Schritt 10) | Habe ich kriteriengeleitet ausgewertet, Feedback genutzt und **eine** Entwicklungsaufgabe abgeleitet? | ☐ |
+| **IV. Auswerten** | **10. Reflexion & Entwicklung** (→ Teil 2, Schritt 10) | Habe ich kriteriengeleitet ausgewertet (Beobachten → Deuten → Bewerten), Feedback genutzt und **eine** Entwicklungsaufgabe abgeleitet? | ☐ |
 
 *Belege: Meyer, Guter Unterricht, Kap. 3, Merkmale 1–10; Meyer/Junghans, Unterrichtsmethoden I, Lektion 1–6; Meyer/Junghans, Unterrichtsmethoden II, Lektion 1–11; Meyer, Unterrichtsplanung, Lektion 5–8.*
 
@@ -2029,7 +2188,7 @@ Diese Übersicht begleitet dich durch alle vier Phasen einer Unterrichtseinheit 
 
 ## 5.2 Ausfüllbares Planungsraster für deine nächste Stunde
 
-Dieses Raster verbindet deinen Kurzentwurf mit dem Didaktischen Sechseck, dem Verlaufsplan und deiner Praktikertheorie. Kopiere die Vorlage und fülle nur die Felder aus, die für deine Stunde zählen.
+Dieses Raster verbindet deinen Kurzentwurf mit dem Didaktischen Sechseck, dem Verlaufsplan und deiner Praktikertheorie. Kopiere die Vorlage und fülle nur die Felder aus, die für deine Stunde zählen. Einzelne Formulierungshilfen im Raster sind eigene Vorschläge und keine Zitate aus den Büchern.
 
 ### 1. Kopfdaten und Kern der Stunde
 - **Fach / Klasse / Datum / Dauer:** …………………………………………………………………………
@@ -2068,42 +2227,81 @@ Dieses Raster verbindet deinen Kurzentwurf mit dem Didaktischen Sechseck, dem Ve
 - **Beobachtung danach (Sichtstruktur: Was lief rund, wo hakte es?):** ……………………………
 - **Deutung und Konsequenz (1 Schritt für das nächste Mal):** ………………………………………
 
-*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.6, 5.8, S. 145–162; Meyer, Unterrichtsplanung, Lektion 5, S. 110–120; Lektion 6, Abschn. 1.1; Lektion 7, Abschn. 2.2, 3.*
+*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.6, 5.8, S. 144, 155–162; Meyer, Unterrichtsplanung, Lektion 5, S. 104, Lektion 6, Abschn. 1.1, Lektion 7, Abschn. 2.2, 3, Lektion 8, S. 225.*
 
 ---
 
 ## 5.3 Kompakte Planungs- und Auswertungs-Checklisten
 
-Die vier folgenden Checklisten verdichten ausführliche Planungs- und Reflexionsfragen auf das Wesentliche. Setze sie gezielt dort ein, wo eine Stunde besondere Sorgfalt verlangt.
+Die folgenden Checklisten verdichten ausführliche Planungs- und Reflexionsfragen auf das Wesentliche. Setze sie gezielt dort ein, wo eine Stunde besondere Sorgfalt verlangt. Zur Bedingungsanalyse findest du zwei getrennte Achterlisten: die Prüffelder für die Klasse und ihr Umfeld (gleich unten) sowie die acht Leitfragen zu den Lernvoraussetzungen (danach).
 
 ### Checkliste Bedingungsanalyse (8 Punkte)
 
-Halte dich streng an die Sparsamkeitsregel. Erhebe nur jene Voraussetzungen der Klasse, die eine konkrete Planungsentscheidung auslösen. Grob helfen drei Vorkenntnisgruppen. Gruppe 1 arbeitet selbstständig weiter, Gruppe 2 braucht punktuelle Auffrischung und Gruppe 3 benötigt enge Begleitung.
+Dies ist die Liste der acht Prüffelder. Halte dich an die Sparsamkeitsregel: Verarbeite nur Daten, aus denen sich für die Planung konkrete Folgen ergeben können. Grob helfen drei Vorkenntnisgruppen. Gruppe 1 arbeitet selbstständig weiter, Gruppe 2 braucht punktuelle Auffrischung und Gruppe 3 benötigt enge Begleitung.
 
 | Nr. | Prüffeld | Leitfragen für deine Planung | Konsequenz («Weil …, plane ich …») |
 | :---: | :--- | :--- | :--- |
-| **1** | **Klasse & Sprache** | Wer braucht sprachliche Hilfen, wer fällt auf und wer bleibt still? Welche Hintergründe oder Berufspläne prägen die Gruppe? | |
+| **1** | **Klasse & Sprache** | Woher kommen die Lernenden, und welches Sprachvermögen haben sie? Warum fallen manche auf und andere nicht? Welche Berufsperspektiven haben sie? | |
 | **2** | **Vorheriger Unterricht** | Welche Themen liefen zuletzt, wie war die Mitarbeit und welche Richtlinien gelten? | |
 | **3** | **Zeitlicher Rahmen** | Wann liegt die Stunde im Stundenplan und wie viele Stunden hat die Einheit? | |
-| **4** | **Leistungsstand** | Wie streut das Leistungsprofil, welche Hilfen stützen Schwächere und was fordert Starke? | |
-| **5** | **Sozialverhalten** | Gelten klare Regeln, gibt es Klassenämter oder Konflikthilfen und wie reagiert die Klasse auf Unruhe? | |
-| **6** | **Methodenkompetenz** | Welche Arbeitstechniken sitzen sicher? Kennt die Klasse nur Frontalunterricht oder auch freies Arbeiten? | |
+| **4** | **Leistungsstand** | Wie sieht das Leistungsprofil der Klasse aus? Gibt es Angebote für Hochbegabte und Stützsysteme für Langsamere und Leistungsschwache? | |
+| **5** | **Sozialverhalten** | Sind Regeln vereinbart und werden sie eingehalten? Was unternimmt die begleitende erfahrene Lehrperson bei Unruhe? Wer ist Klassensprecher*in, und gibt es Klassenkonferenzen oder Konfliktmoderation? | |
+| **6** | **Methodenkompetenz** | Was ist für diese Stunde wichtig? Kennt die Klasse nur lehrerzentrierten Unterricht oder auch selbstreguliertes Arbeiten? Welche Arbeitstechniken sind eingeführt? | |
 | **7** | **Material & Medien** | Wie intensiv nutzt ihr Lehrbücher? Welche Medien, Modelle oder Fachräume stehen bereit? | |
 | **8** | **Deine Lehrkompetenz** | Beherrschst du Stoff und Methoden sicher, und welche Entwicklungsaufgabe setzt du dir selbst? | |
 
+### Acht Leitfragen zu den Lernvoraussetzungen
+
+Diese zweite Achterliste fragt gezielt nach dem, was die Lernenden mitbringen. Sie ergänzt die Prüffelder oben und eignet sich für den Lernstand der Klasse.
+
+| Nr. | Bereich | Leitfrage für deine Planung | Erledigt? |
+| :---: | :--- | :--- | :---: |
+| **1** | **Vorkenntnisse und Vorerfahrungen** | Welche inhaltlichen Kenntnisse und Erfahrungen zum Thema bringen die Lernenden mit, und wie nutzt du sie in der Stunde? | ☐ |
+| **2** | **Soziokulturelle Voraussetzungen und Sprache** | Was bringt die Klasse soziokulturell mit, und was heisst das für Lernende mit Migrationshintergrund? Reicht das Sprachvermögen, um dem Unterricht zu folgen? | ☐ |
+| **3** | **Arbeits- und Sozialverhalten** | Zeigten die Lernenden in den letzten Stunden das Verhalten, das diese Stunde verlangt? Falls nicht: Was musst du beachten? | ☐ |
+| **4** | **Interessen** | Welche Interessen bringen sie mit, welche sollen neu entstehen, und gibt es Unterschiede zwischen den Geschlechtern? | ☐ |
+| **5** | **Lern- und entwicklungspsychologische Voraussetzungen** | Was ist beim Thema mit Blick auf Lernen und Entwicklung der Altersgruppe zu beachten? | ☐ |
+| **6** | **Lernkompetenzen** | Verfügen die Lernenden über genug Lernkompetenz für die Aufgabe? | ☐ |
+| **7** | **Leistungsstand und Leistungsunterschiede** | Wo steht die Klasse insgesamt, und wie gross sind die Unterschiede? | ☐ |
+| **8** | **Materielle Voraussetzungen** | Sind die materiellen Voraussetzungen da oder lassen sie sich schaffen? Denke an den Raum, die Lernmaterialien, das Arbeitsgerät und sogar an Brille und Pausenbrot. | ☐ |
+
+#### Fragen zum Sprachvermögen (4)
+
+- Wer kann sprachlich folgen, und wer braucht Hilfen?
+- Hat es bei einzelnen Lernenden Sprachtests gegeben?
+- Worauf achtest du beim Grammatikunterricht in einer Zweit- oder Drittsprache, die die Lernenden unterschiedlich gut beherrschen?
+- Wer unterstützt jene, die Schwierigkeiten haben?
+
+#### Fragen zum Arbeits- und Sozialverhalten (6)
+
+Mit Arbeits- und Sozialverhalten sind Konzentration, nutzbare Lernstrategien, Arbeitstechniken und Arbeitstugenden gemeint. Sie helfen den Lernenden, zielorientiert und wirksam zu arbeiten. Beantworte die Fragen so gut es geht, besonders in Langentwürfen.
+
+1. Beherrscht die Klasse die nötigen Arbeitstechniken, oder musst du einzelne neu einführen und üben?
+2. Halten sich die Lernenden an die vereinbarten Spielregeln?
+3. Sind sie tolerant und höflich zueinander oder eher aggressiv?
+4. Gibt es «überraschungsintensive» Lernende, die du besonders im Blick behalten und gelegentlich zur Ordnung rufen musst?
+5. Brauchen einige besondere Betreuung und Ermutigung?
+6. Sind Lernende mit chronischen Krankheiten dabei?
+
+#### Drei Wege, Schülerinteressen zu ermitteln
+
+1. **Vorher fragen:** Befrage die Klasse zwei oder drei Tage vor der Stunde per Kartenabfrage oder in einem Vorgespräch mit zwei oder drei Lernenden.
+2. **Befragungsrunde im Einstieg:** Reiche zum Beispiel einen Sprechstein herum. Dann musst du in der Erarbeitung wirklich auf die genannten Interessen eingehen, etwa mit themendifferenzierten Teilgruppen.
+3. **Handlungsorientierter Einstieg:** Lass die Klasse das neue Thema ausprobieren. So können auch bisher unausgesprochene oder verschüttete Interessen auftauchen und wachsen.
+
 ### Checkliste Aufgaben- und Lernstandsanalyse (6 + 5 Punkte)
 
-Eine gute Aufgabe übersetzt das Thema in konkretes Handeln der Klasse (→ Teil 2, Schritt 1). Prüfe zuerst die Sache selbst und gleiche sie dann mit dem echten Lernstand ab. Wähle bewusst zwischen geschlossenen, halboffenen und offenen Aufträgen. Offene Aufträge fordern hohe Selbstregulation und müssen als offen erkennbar sein. Halte jeden Arbeitsauftrag schriftlich an der Tafel oder auf einem Blatt fest.
+Eine gute Aufgabe übersetzt das Thema in konkretes Handeln der Klasse (→ Teil 2, Schritt 1). Prüfe zuerst die Sache selbst und gleiche sie dann mit dem echten Lernstand ab. Wähle bewusst zwischen geschlossenen, halboffenen und offenen Aufträgen. Ganz offene Aufträge wirken einfach, sind aber in Wirklichkeit die schwierigsten. Kennzeichne sie klar als offen. Es empfiehlt sich, Aufträge an der Tafel oder auf einem Blatt festzuhalten, besonders bei Gruppenarbeit.
 
 #### Aufgabenanalyse (6 Punkte)
 
 | Nr. | Prüfpunkt zur Aufgabe | Erledigt? |
 | :---: | :--- | :---: |
-| **1** | **Aufgabenstellung:** Steht der Auftrag knapp, eindeutig und altersgerecht formuliert fest? | ☐ |
-| **2** | **Sachstruktur:** Habe ich den fachlichen Kern und Denkhürden der Aufgabe durchdrungen? | ☐ |
-| **3** | **Arbeitsschritte:** Sind alle Teilschritte klar – idealerweise durch eigenes Durchspielen geprüft? | ☐ |
+| **1** | **Aufgabenstellung:** Wie lautet die Aufgabe konkret, und ist sie in altersgemässer Sprache ausformuliert? | ☐ |
+| **2** | **Sachstruktur:** Welchen Aufbau hat die zu lösende Aufgabe? | ☐ |
+| **3** | **Arbeitsschritte:** Welche Arbeitsschritte müssen die Lernenden tun, um die Aufgabe zu lösen? | ☐ |
 | **4** | **Hilfen:** Welche Infos, Tipps oder Materialien brauchen Lernende zum Verstehen und Lösen? | ☐ |
-| **5** | **Kontrollen:** Woran erkennen Schüler\*innen ihren Erfolg, und wie prüfe ich die Zielerreichung? | ☐ |
+| **5** | **Kontrollen:** Woran erkennen Schüler*innen ihren Erfolg, und wie prüfe ich die Zielerreichung? | ☐ |
 | **6** | **Persönlichkeitsbildung:** Stärkt die Aufgabe Selbstvertrauen, Kompetenzgefühl oder Solidarität? | ☐ |
 
 #### Lernstandsanalyse (5 Punkte)
@@ -2112,9 +2310,9 @@ Eine gute Aufgabe übersetzt das Thema in konkretes Handeln der Klasse (→ Teil
 | :---: | :--- | :---: |
 | **1** | **Vorkenntnisse:** An welche realen Erfahrungen und Wissensbestände knüpft die Klasse an? | ☐ |
 | **2** | **Methodenkompetenz:** Reicht das Methodenrepertoire, oder braucht es vorab eine kurze Übung? | ☐ |
-| **3** | **Arbeits- & Sozialverhalten:** Hält die Klasse Regeln ein und arbeitet sie verlässlich im Team? | ☐ |
+| **3** | **Arbeits- & Sozialverhalten:** Halten die Lernenden vereinbarte Spielregeln ein? Kommunizieren sie bereitwillig und arbeiten sie im Team? | ☐ |
 | **4** | **Passung:** Stimmt das Anspruchsniveau – und wo braucht es Differenzierung nach oben oder unten? | ☐ |
-| **5** | **Verknüpfungen:** Welche Brücken lassen sich zu Nachbarfächern oder anderen Themen bauen? | ☐ |
+| **5** | **Verknüpfungen:** Zu welchen benachbarten Aufgaben- und Kompetenzbereichen lassen sich Verbindungen herstellen? | ☐ |
 
 ### Checkliste Handlungsmusterwahl (4 Punkte)
 
@@ -2122,10 +2320,10 @@ Kläre vor dem Einsatz einer Methode ihre Haupt- und Nebenfunktionen für diese 
 
 | Nr. | Prüfpunkt | Entscheidungsfrage vor der Festlegung | Passt? |
 | :---: | :--- | :--- | :---: |
-| **1** | **Stimmigkeit** | Passt das Muster zu meinen Zielen, seiner Funktion und der Inhaltsstruktur? | ☐ |
-| **2** | **Motivation** | Spricht dieses Vorgehen die Klasse an oder trägt sie es zumindest mit? | ☐ |
+| **1** | **Stimmigkeit** | Entspricht das Muster meinen Zielen und der Struktur des Inhalts? | ☐ |
+| **2** | **Motivation** | Hat die Klasse eine positive oder zumindest tolerierende Haltung zum Muster? | ☐ |
 | **3** | **Kompetenz** | Beherrschen alle den Ablauf sicher, oder brauchst du vorab eine kurze Einführung? | ☐ |
-| **4** | **Zeit** | Reicht die verfügbare Zeit für Durchführung und Auswertung ohne Hektik? | ☐ |
+| **4** | **Zeit** | Reicht die Zeit, um das Muster vernünftig einzusetzen? | ☐ |
 
 ### Checkliste Unterrichtsauswertung (6 W-Fragen) & Strukturierte Stundennachbesprechung
 
@@ -2136,30 +2334,38 @@ Gute Nachbereitung trennt sauber zwischen Beobachtung, vorsichtiger Deutung und 
 | W-Frage | Prüffrage vor deiner Auswertung | Festlegung |
 | :--- | :--- | :--- |
 | **1. Wozu?** | Mit welchem Ziel und für welche Leitfrage werte ich die Stunde aus? | |
-| **2. Wer?** | Wer wertet aus – ich allein, die Klasse, Kolleg\*innen oder Ausbildende? | |
+| **2. Wer?** | Wer wertet aus – ich, die Klasse, Kolleg*innen, Ausbildende oder alle zusammen? | |
 | **3. Was?** | Was steht im Blick: Plan-Ist-Abgleich, Prozesse oder Ergebnisse? | |
 | **4. Woran?** | Welches Bezugssystem dient ausdrücklich als Qualitätsmassstab? | |
 | **5. Wie?** | Welchen Weg wähle ich: Schülerfeedback, Gespräch oder Arbeitsjournal? | |
-| **6. Womit?** | Welche Instrumente sammeln Daten, und wie viel Zeit kostet die Deutung? | |
+| **6. Womit?** | Mit welchen Instrumenten sammle ich Daten, und wie werte ich sie aus? | |
+
+#### Zusatzfragen zu Datenqualität und Strategie
+
+Bevor du Rückmeldungen auswertest, kläre drei Dinge:
+
+1. Welche Qualität haben die gesammelten Daten?
+2. Mit welcher Strategie wertest du sie aus und deutest sie?
+3. Welche Bewertungskriterien legst du an?
 
 #### Strukturierte Stundennachbesprechung (Rollen und Ablauf)
 
 Für eine kollegiale Nachbesprechung braucht ihr drei Rollen: die **unterrichtende Person**, eine **Moderation** und **kritische Freund\*innen**. Plant rund 60 Minuten sowie gelbe, grüne und weisse Karteikarten ein.
 
-0. **Vorbereitete Umgebung:** Wählt einen ruhigen Raum ohne fremde Zuhörende. Getränke, Schülerprodukte und allfälliges Feedback schaffen eine ruhige Arbeitsatmosphäre.
+0. **Vorbereitete Umgebung:** Wählt einen ruhigen Raum ohne fremde Zuhörende. Getränke, Schülerprodukte und allfälliges schriftliches Schülerfeedback helfen, eine lernförderliche Arbeitsatmosphäre zu schaffen.
 1. **Erstes Wort der unterrichtenden Person:** Du eröffnest kurz mit deinem Eindruck der Stunde und deiner aktuellen Befindlichkeit.
 2. **Perspektiven sammeln:** Alle schreiben Stärken und auffällige Momente auf gelbe Karten, ein Punkt je Karte. Reihum werden sie kurz vorgelesen und im Kreis ausgelegt.
-3. **Schwerpunkte setzen:** Du wählst maximal drei Schwerpunkte – etwa eine Überraschung, deine Praktikertheorie oder ein Qualitätsmerkmal. Sie liegen auf grünen Karten in der Kreismitte.
+3. **Schwerpunkte setzen:** Du wählst maximal drei Schwerpunkte – etwa ein unerwartetes Ereignis, deine Praktikertheorie, ein oder zwei Merkmale des Zehnerkatalogs oder eine selbstgesetzte Entwicklungsaufgabe. Sie liegen auf grünen Karten in der Kreismitte.
 4. **Fragen kritischer Freund\*innen:** Beobachtende notieren reihum je eine Frage zu einer grünen Karte auf eine weisse Karte. Ratschläge und Werturteile bleiben tabu; gefragt sind nur Motive, Erfahrung oder Theorie.
 5. **Antworten:** Du bekommst ausreichend Bedenkzeit, um jede Frage ruhig zu durchdenken und zu beantworten.
 
-*Belege: Meyer, Unterrichtsplanung, Lektion 6, Abschn. 2.1–2.2, 6; Lektion 7, Abschn. 2.2–2.4, 3.3; Lektion 8, Abschn. 1, 4, S. 217–223, 236–237; Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.6, S. 146.*
+*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 5.6, S. 146; Meyer, Unterrichtsplanung, Lektion 6, Abschn. 1.1, 2.1–2.4, 6, Lektion 7, Abschn. 2.2–2.4, 3.3, Lektion 8, S. 217–223, 236–237.*
 
 ---
 
 ## 5.4 Drei kompakte Beobachtungsbögen
 
-Die drei Bögen übersetzen die zehn Merkmale guten Unterrichts in beobachtbare Sätze (→ Teil 2, Schritt 10). **Bogen 1 (Führen)** und **Bogen 2 (Fördern)** passen zu lehrergelenktem Unterricht. **Bogen 3** eignet sich für offene Formen wie Wochenplan, Stationenlernen, Freiarbeit und Werkstattlernen.
+Die drei Bögen übersetzen die zehn Merkmale guten Unterrichts in beobachtbare Sätze (→ Teil 2, Schritt 10). **Bogen 1 (Führen)** und **Bogen 2 (Fördern)** passen zu lehrergelenktem Unterricht. **Bogen 3** passt zu offenen Arbeitsformen, etwa Wochenplanarbeit, Stationenlernen, Freiarbeit oder Werkstattlernen.
 
 Kläre vorab den Zeitraum: einzelne Phasen, eine ganze Stunde oder eine Hospitationswoche. Kürze oder erweitere den Bogen frei und streiche Punkte, die sich nicht beobachten lassen. In Bogen 1 heisst das fünfte Merkmal bewusst **Methodentiefe** statt Methodenvielfalt. Nutze bei jedem Item die Vierer-Skala:
 
@@ -2168,34 +2374,34 @@ Kläre vorab den Zeitraum: einzelne Phasen, eine ganze Stunde oder eine Hospitat
 - `+` = trifft eher zu
 - `++` = trifft voll zu
 
-Verbinde die Kreuze im Anschluss zu einer groben «Fieberkurve» für das Auswertungsgespräch. **Wichtig: Niemals eine Note daraus errechnen!** Diese Bögen liefern subjektive Gesprächsimpulse, keine geprüften und objektiven Testwerte.
+Verbinde die Kreuze im Anschluss zu einer groben «Fieberkurve» für das Auswertungsgespräch. **Errechne daraus keine Note.** Die Urteile bleiben subjektiv. Die Bögen liefern Gesprächsimpulse, keine geprüften und objektiven Testwerte.
 
 ### Bogen 1: Führen (lehrergelenkter Unterricht)
 
 | Merkmal | Nr. | Beobachtungssatz | `--` | `-` | `+` | `++` |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
-| **1. Klare Strukturierung** | 1 | Die Klasse kennt den geplanten Stundenverlauf. | ☐ | ☐ | ☐ | ☐ |
-| | 2 | Die Klassenführung klappt bei Meldungen und Material. | ☐ | ☐ | ☐ | ☐ |
+| **1. Klare Strukturierung** | 1 | Die Lehrperson informiert die Klasse gut über den geplanten Stundenverlauf. | ☐ | ☐ | ☐ | ☐ |
+| | 2 | Die Klassenführung klappt bei Meldungen und Aufgabenverteilung. | ☐ | ☐ | ☐ | ☐ |
 | | 3 | Durch die Stunde zieht sich ein roter Faden. | ☐ | ☐ | ☐ | ☐ |
 | | 4 | Die Lehrperson spricht verständlich und präzise. | ☐ | ☐ | ☐ | ☐ |
 | **2. Echte Lernzeit** | 5 | Das Tempo passt zum Leistungsvermögen. | ☐ | ☐ | ☐ | ☐ |
 | | 6 | Die vorhandene Zeit wird effektiv genutzt. | ☐ | ☐ | ☐ | ☐ |
-| | 7 | Störungen werden rasch und leise behoben. | ☐ | ☐ | ☐ | ☐ |
+| | 7 | Störungen werden rasch behoben. | ☐ | ☐ | ☐ | ☐ |
 | | 8 | *Erst am Schluss:* Zeitplanung passte oder wurde angepasst. | ☐ | ☐ | ☐ | ☐ |
 | **3. Inhaltliche Klarheit** | 9 | Arbeitsaufträge sind klar und verständlich formuliert. | ☐ | ☐ | ☐ | ☐ |
 | | 10 | Fachliche Beiträge der Lehrperson stimmen sachlich. | ☐ | ☐ | ☐ | ☐ |
 | | 11 | Auf Schülerfehler reagiert die Lehrperson konstruktiv. | ☐ | ☐ | ☐ | ☐ |
-| | 12 | Die Klasse verknüpft Neues mit vorhandenem Wissen. | ☐ | ☐ | ☐ | ☐ |
+| | 12 | Die Lehrperson hält die Klasse an, Neues mit vorhandenem Wissen zu verknüpfen. | ☐ | ☐ | ☐ | ☐ |
 | **4. Transparente Erwartungen** | 13 | Leistungserwartungen werden offen und verständlich besprochen. | ☐ | ☐ | ☐ | ☐ |
-| | 14 | Leistungsrückmeldungen erfolgen zügig und förderlich. | ☐ | ☐ | ☐ | ☐ |
+| | 14 | Leistungsrückmeldungen erfolgen zügig. | ☐ | ☐ | ☐ | ☐ |
 | | 15 | Leistungen werden auf verschiedenen Wegen dokumentiert. | ☐ | ☐ | ☐ | ☐ |
-| | 16 | *Vor/nach Stunde klären:* Bezug zu Lehrplänen stimmt. | ☐ | ☐ | ☐ | ☐ |
+| | 16 | *Vor/nach Stunde klären:* Die Lehrperson orientiert sich an Kernlehrplänen und Bildungsstandards. | ☐ | ☐ | ☐ | ☐ |
 | **5. Methodentiefe** | 17 | Die Klasse beherrscht die Methoden ausreichend sicher. | ☐ | ☐ | ☐ | ☐ |
 | | 18 | Die Methoden passen schlüssig zum Thema. | ☐ | ☐ | ☐ | ☐ |
 | | 19 | Die Methoden werden handwerklich sauber eingesetzt. | ☐ | ☐ | ☐ | ☐ |
-| | 20 | Die Klasse reflektiert den Methodeneinsatz gemeinsam. | ☐ | ☐ | ☐ | ☐ |
+| | 20 | Die Lehrperson hält die Klasse an, über den Methodeneinsatz nachzudenken. | ☐ | ☐ | ☐ | ☐ |
 
-*Hinweis zu Bogen 1: Niemals eine Note daraus errechnen!*
+*Hinweis zu Bogen 1: Errechne daraus keine Note.*
 
 ### Bogen 2: Fördern (lehrergelenkter Unterricht)
 
@@ -2209,7 +2415,7 @@ Verbinde die Kreuze im Anschluss zu einer groben «Fieberkurve» für das Auswer
 | | 6 | Interessen der Lernenden fliessen sichtbar ein. | ☐ | ☐ | ☐ | ☐ |
 | | 7 | Die Lernenden stellen selbst Verständnisfragen. | ☐ | ☐ | ☐ | ☐ |
 | | 8 | Sie bringen auch kritische, weiterführende Fragen ein. | ☐ | ☐ | ☐ | ☐ |
-| **8. Individuelles Fördern** | 9 | Aufträge sind an das Leistungsvermögen angepasst. | ☐ | ☐ | ☐ | ☐ |
+| **8. Individuelles Fördern** | 9 | Aufträge sind differenziert und an das individuelle Leistungsvermögen angepasst. | ☐ | ☐ | ☐ | ☐ |
 | | 10 | Die Lehrperson achtet auf Fortschritte Einzelner. | ☐ | ☐ | ☐ | ☐ |
 | | 11 | Leistungsstarke lösen sich aus Routine für eigene Schwerpunkte. | ☐ | ☐ | ☐ | ☐ |
 | | 12 | Lernende mit Sprachhürden oder Handicaps erhalten Hilfen. | ☐ | ☐ | ☐ | ☐ |
@@ -2218,11 +2424,11 @@ Verbinde die Kreuze im Anschluss zu einer groben «Fieberkurve» für das Auswer
 | | 15 | Für Übungsphasen steht genügend Zeit bereit. | ☐ | ☐ | ☐ | ☐ |
 | | 16 | Die Lehrperson hilft beim Finden guter Lernstrategien. | ☐ | ☐ | ☐ | ☐ |
 | **10. Vorbereitete Umgebung** | 17 | Das Klassenzimmer ist freundlich und ansprechend gestaltet. | ☐ | ☐ | ☐ | ☐ |
-| | 18 | Arbeitsflächen, Materialien und Wege sind ordentlich. | ☐ | ☐ | ☐ | ☐ |
+| | 18 | Der Klassenraum ist aufgeräumt. | ☐ | ☐ | ☐ | ☐ |
 | | 19 | Medien und Materialien genügen in Zahl und Qualität. | ☐ | ☐ | ☐ | ☐ |
-| | 20 | Licht, Raumluft und Akustik unterstützen die Arbeit. | ☐ | ☐ | ☐ | ☐ |
+| | 20 | Licht, Akustik und Belüftung sind gut. | ☐ | ☐ | ☐ | ☐ |
 
-*Hinweis zu Bogen 2: Niemals eine Note daraus errechnen!*
+*Hinweis zu Bogen 2: Errechne daraus keine Note.*
 
 ### Bogen 3: Selbstständiges Arbeiten in offenen Unterrichtsformen
 
@@ -2232,45 +2438,215 @@ Anders als in den ersten beiden Bögen sind die sechs Bereiche hier neu von 1 bi
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: |
 | **1. Vorbereitete Umgebung** | 1 | Der Raum bietet Plenumsflächen, Funktionsecken und Stationen. | ☐ | ☐ | ☐ | ☐ |
 | | 2 | Materialien liegen nach Interessen und Leistung gestuft bereit. | ☐ | ☐ | ☐ | ☐ |
-| | 3 | Alle halten Regeln für selbstständige Arbeit ein. | ☐ | ☐ | ☐ | ☐ |
+| | 3 | Die Klasse hält die Regeln für selbstständige Arbeit ein. | ☐ | ☐ | ☐ | ☐ |
 | | 4 | Lernende sorgen selbst für Ordnung im Raum. | ☐ | ☐ | ☐ | ☐ |
 | **2. Lernfreundliches Klima** | 5 | Die Klasse wird ausdrücklich zur Selbstständigkeit ermutigt. | ☐ | ☐ | ☐ | ☐ |
 | | 6 | Lernende helfen sich gegenseitig beim Lernen. | ☐ | ☐ | ☐ | ☐ |
-| | 7 | Bei Tandem- und Gruppenbildung wird niemand ausgeschlossen. | ☐ | ☐ | ☐ | ☐ |
-| | 8 | Unterschiedliche Tempi und Leistungen finden Akzeptanz. | ☐ | ☐ | ☐ | ☐ |
+| | 7 | Die Lernenden achten bei der Tandem- und Gruppenbildung darauf, dass niemand ausgeschlossen wird. | ☐ | ☐ | ☐ | ☐ |
+| | 8 | Die Lernenden akzeptieren unterschiedliche Lerntempi und Leistungen ihrer Mitschüler*innen. | ☐ | ☐ | ☐ | ☐ |
 | **3. Aufgabenklarheit** | 9 | Die Klasse wirkt bei der Aufgabenplanung mit. | ☐ | ☐ | ☐ | ☐ |
 | | 10 | Lernende schätzen Aufgabenschwierigkeiten realistisch ein. | ☐ | ☐ | ☐ | ☐ |
-| | 11 | Sie wählen Aufgaben passend zum eigenen Niveau. | ☐ | ☐ | ☐ | ☐ |
-| | 12 | Sie sprechen sachlich und verständnisvoll über ihren Lernweg. | ☐ | ☐ | ☐ | ☐ |
+| | 11 | Sie setzen sich Aufgaben passend zum eigenen Niveau. | ☐ | ☐ | ☐ | ☐ |
+| | 12 | Sie sprechen verständnisvoll über ihren Lernprozess. | ☐ | ☐ | ☐ | ☐ |
 | **4. Kompetenzorientierung** | 13 | Die Lehrperson nimmt sich Zeit zum ruhigen Beobachten. | ☐ | ☐ | ☐ | ☐ |
 | | 14 | Aufträge lassen sich auf verschiedenen Stufen bearbeiten. | ☐ | ☐ | ☐ | ☐ |
-| | 15 | Die Klasse stärkt gezielt Sozial- und Selbstkompetenz. | ☐ | ☐ | ☐ | ☐ |
+| | 15 | Die Lehrperson unterstützt die Klasse beim Aufbau von Sozial- und Selbstkompetenz. | ☐ | ☐ | ☐ | ☐ |
 | | 16 | *Vor/nach Stunde klären:* Bewertung erfolgt kompetenzstufenbezogen. | ☐ | ☐ | ☐ | ☐ |
 | **5. Selbstregulation** | 17 | Lernende regeln selbst, was sie wann, wie und mit wem tun. | ☐ | ☐ | ☐ | ☐ |
 | | 18 | Sie wählen Lernstrategien passend zur Aufgabe. | ☐ | ☐ | ☐ | ☐ |
-| | 19 | Bei Fragen wenden sie sich zuerst an Mitschüler\*innen, dann an dich. | ☐ | ☐ | ☐ | ☐ |
+| | 19 | Bei Fragen wenden sie sich zuerst an Mitschüler*innen, dann an die Lehrperson. | ☐ | ☐ | ☐ | ☐ |
 | | 20 | Sie kontrollieren Arbeitsergebnisse selbstständig. | ☐ | ☐ | ☐ | ☐ |
-| **6. Individuelles Fördern** | 21 | Gegenseitige Hilfsbereitschaft prägt den Alltag. | ☐ | ☐ | ☐ | ☐ |
+| **6. Individuelles Fördern** | 21 | Lernende helfen sich gegenseitig. | ☐ | ☐ | ☐ | ☐ |
 | | 22 | Für jedes Kompetenzniveau stehen geeignete Materialien bereit. | ☐ | ☐ | ☐ | ☐ |
-| | 23 | Für Kinder mit sonderpädagogischem Bedarf liegt eine Diagnose vor. | ☐ | ☐ | ☐ | ☐ |
-| | 24 | Darauf aufbauend erhalten sie gezielte Förderung. | ☐ | ☐ | ☐ | ☐ |
+| | 23 | Für Lernende mit sonderpädagogischem Förderbedarf liegt eine Lernstandsdiagnose vor. | ☐ | ☐ | ☐ | ☐ |
+| | 24 | Auf Grundlage der Diagnosen gibt es gezielte Förderung. | ☐ | ☐ | ☐ | ☐ |
 
-*Hinweis zu Bogen 3: Niemals eine Note daraus errechnen!*
+*Hinweis zu Bogen 3: Errechne daraus keine Note.*
 
-*Belege: Meyer, Unterrichtsplanung, Lektion 8, Abschn. 3, S. 227–236; Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.4, S. 33–35.*
+*Belege: Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.4, S. 33–35; Meyer, Unterrichtsplanung, Lektion 8, Abschn. 3, S. 227–236.*
 
 ---
 
-# Teil 6: Quellen
+## 5.5 Weitere Planungschecklisten
+
+Diese vier kurzen Listen helfen dir, Kompetenzorientierung und Selbstregulation in der Planung zu prüfen. Nutze sie als Gegencheck, wenn der Entwurf steht.
+
+### Kompetente Schüler*innen: drei Merkmale
+
+Lernende gelten als kompetent, wenn sie drei Dinge können. Prüfe, ob deine Aufgabe Raum dafür lässt.
+
+- ☐ Sie erkennen die wichtigsten Elemente der Aufgabe.
+- ☐ Sie aktivieren vorhandenes Wissen und Können oder beschaffen sich fehlendes Wissen und ergänzen fehlende Teilkompetenzen.
+- ☐ Sie durchdenken Lösungswege, setzen sie um und kontrollieren den Erfolg selbstständig.
+
+### Gelingensbedingungen selbstregulierten Lernens (4)
+
+- ☐ **Selbst organisieren:** Du forderst die Lernenden immer wieder auf, ihre Lernarbeit selbst zu organisieren.
+- ☐ **Über den Fortschritt nachdenken:** In regelmässigen Abständen reflektieren sie ihren Lernfortschritt, etwa im Gespräch, im Lerntagebuch oder im Portfolio (Metakognition).
+- ☐ **Strategien bewusst machen:** Sie klären, mit welchen Lernstrategien sie arbeiten, zum Beispiel mit Eselsbrücken, Elaborations- oder Reduktionsstrategien. Du beobachtest genau oder fragst nach, welche sie wirklich nutzen.
+- ☐ **Lernumgebung zum Erproben:** Allein oder im Team probieren sie aus, was sie schaffen. Kompetenz-, Autonomie- und Solidaritätserfahrungen stärken die Selbstregulation.
+
+### Sieben Bausteine kompetenzorientierter Lehrerarbeit
+
+- ☐ **1. Genau beobachten:** Du analysierst die Grundstufen der Anforderungen, um Schwächeren gezielt zu helfen und Stärkeren Freiräume für selbstreguliertes Lernen zu geben.
+- ☐ **2. Aufgabenkultur:** Deine Aufgaben aktivieren kognitiv und sozial und lassen Arbeit auf verschiedenen Kompetenzstufen zu.
+- ☐ **3. Wissensaufbau:** Du baust Wissen systematisch am Lehrplan entlang auf, förderst vernetztes Lernen und lässt Vorwissen und Anwendungsbezüge einfliessen.
+- ☐ **4. Differenzierung:** Deine Strategien knüpfen an die ermittelten Niveaus an und bieten Wege zur nächsthöheren Stufe.
+- ☐ **5. Ganzheitliche Bildung:** Die Lernsituationen verlangen mehr als Fachwissen: Verantwortung übernehmen, Methoden- und Sozialkompetenz entwickeln.
+- ☐ **6. Metakognition:** Du pflegst eine Reflexions-, Gesprächs- und Feedbackkultur, in der die Lernenden ihre Kompetenzen bewusst wahrnehmen und Aufgaben als sinnvoll erleben.
+- ☐ **7. Ergebnisse stufenbezogen prüfen:** Du fragst nach, wenn erhoffte Ergebnisse ausbleiben, und freust dich über höhere Stufen als erwartet.
+
+### Lehrkompetenz: vier Kompetenzbereiche
+
+Die Lehrkompetenz umfasst vier Bereiche, angelehnt an die vier Dimensionen der Lernkompetenz.
+
+1. **Professionswissen**
+2. **Handlungskompetenz**
+3. **Sozial-kommunikative Kompetenz**
+4. **Selbstkompetenz**
+
+Vier Aussagen helfen bei der Selbsteinschätzung. Zu Lehrkompetenz gehören stets eine Reflexions- und eine Handlungskomponente. Du kannst in den Bereichen auf unterschiedlichen Stufen stehen, ob als Berufseinsteiger*in oder als Profi. Die Kompetenzen lassen sich auf unterschiedliche inhaltliche Kompetenzbereiche beziehen. Trainieren lassen sie sich nicht isoliert: Sie wachsen im wiederholten Wechsel von Aktions- und Reflexionsphasen.
+
+*Belege: Meyer, Unterrichtsplanung, Lektion 6, Abschn. 3.1, 3.2, 4.1, 4.2, S. 154, 224.*
+
+---
+
+## 5.6 Instrumente zur Selbst- und Schülerrückmeldung
+
+Diese Instrumente helfen dir, deinen Unterricht auf der Tiefenstruktur zu prüfen. Sie ergänzen die Beobachtungsbögen aus 5.4.
+
+### Unterrichtsfeedbackbogen «Tiefenstruktur» (11 Items)
+
+Der Bogen stammt von IBBW und ZSL (Version vom 1. Juni 2021). Er bündelt elf Items in drei Bereichen. Der Bogen nennt keine Skala. Du kannst die Vierer-Skala aus 5.4 verwenden: `--` trifft nicht zu, `-` trifft eher nicht zu, `+` trifft eher zu, `++` trifft voll zu.
+
+| Bereich | Nr. | Item | `--` | `-` | `+` | `++` |
+| :--- | :---: | :--- | :---: | :---: | :---: | :---: |
+| **Kognitive Aktivierung** | 1 | Der Unterricht richtet sich klar auf die zentralen Inhalte, die die Lernenden verstehen sollen. | ☐ | ☐ | ☐ | ☐ |
+| | 2 | Die Lehrperson stellt fest, was die Lernenden gerade verstehen. | ☐ | ☐ | ☐ | ☐ |
+| | 3 | Fragen und Aufgaben fordern zu vertiefter Auseinandersetzung mit den Inhalten heraus. | ☐ | ☐ | ☐ | ☐ |
+| | 4 | Die Lernenden beteiligen sich engagiert am Geschehen. | ☐ | ☐ | ☐ | ☐ |
+| **Konstruktive Unterstützung** | 5 | Das Feedback der Lehrperson hilft beim Weiterlernen. | ☐ | ☐ | ☐ | ☐ |
+| | 6 | Die Lehrperson unterstützt die Lernenden individuell. | ☐ | ☐ | ☐ | ☐ |
+| | 7 | Die Lehrperson begegnet den Lernenden mit Wertschätzung und Respekt. | ☐ | ☐ | ☐ | ☐ |
+| | 8 | Die Lernenden begegnen einander und der Lehrperson wertschätzend und respektvoll. | ☐ | ☐ | ☐ | ☐ |
+| **Strukturierte Klassenführung** | 9 | Der Unterricht verläuft weitgehend störungsfrei. | ☐ | ☐ | ☐ | ☐ |
+| | 10 | Die Lehrperson hat einen guten Überblick über das Geschehen. | ☐ | ☐ | ☐ | ☐ |
+| | 11 | Die Unterrichtszeit dient der Auseinandersetzung mit den Lerninhalten. | ☐ | ☐ | ☐ | ☐ |
+
+### Acht Bausteine der vorbereiteten Lernumgebung (nach Seidel und Shavelson)
+
+Die Bausteine 1 bis 4 sind der lernförderliche Organisationsrahmen. Mit den Bausteinen 5 bis 8 entsteht eine Lernspirale, die du immer wieder neu durchläufst.
+
+| Nr. | Baustein | Prüffrage | Erledigt? |
+| :---: | :--- | :--- | :---: |
+| **1** | **Fachbezug** | Ist der Bezug zum Fach klar? | ☐ |
+| **2** | **Zeit** | Gibt es ausreichend Zeit? | ☐ |
+| **3** | **Organisationsstruktur** | Ist die Organisation für alle verbindlich? | ☐ |
+| **4** | **Soziale Einbindung** | Sind alle Lernenden eingebunden? | ☐ |
+| **5** | **Lernziele klären** | Kennt die Klasse die Ziele? | ☐ |
+| **6** | **Lernaktivitäten** | Setzt du die geplanten Aktivitäten um? | ☐ |
+| **7** | **Evaluation** | Prüfst du den Lernfortschritt? | ☐ |
+| **8** | **Monitoring** | Verfolgst du den Lernprozess laufend? | ☐ |
+
+### Fünf Fragen zum Widerspruch von Führung und Selbsttätigkeit
+
+Der Widerspruch lässt sich nicht auflösen, nur immer wieder neu ausbalancieren. Kläre dazu fünf Fragen.
+
+1. Worin besteht bei den Lernenden die nächste Zone der Entwicklung, und worauf bauen sie auf?
+2. Welche und wie viele Hilfen brauchen sie?
+3. Von wem sollen die Hilfen kommen: von dir, von Mitlernenden oder aus dem Internet?
+4. Wie gewinnst du sie für ein Arbeitsbündnis, das Rechte und Pflichten beider Seiten regelt?
+5. Wie veranlasst du die Klasse, über das Verhältnis von Führung und Selbsttätigkeit selbst nachzudenken?
+
+### Prüfraster: Alle sechs Dimensionen in einer Handlungssituation
+
+Selbst ein Satz wie «So! Können wir anfangen?!» enthält alle sechs Grunddimensionen. Nutze das Raster, um eine kurze Situation zu analysieren.
+
+| Dimension | Was sich in der Situation zeigt | Eigene Logik |
+| :--- | :--- | :--- |
+| **Sozialstruktur** | Plenum: Trotz des vereinnahmenden «wir» sind die Lernenden gemeint. | Jede Sozialform erlaubt bestimmte Formen von Kommunikation und Beziehung und sperrt andere. |
+| **Prozessstruktur** | Der Beginn ist förmlich; Intonation, Gestik und Mimik signalisieren die erwartete Aufmerksamkeit. | Der Verlauf folgt der Logik des methodischen Grundrhythmus. |
+| **Handlungsmuster** | Die Lehrperson wendet sich an alle; welches Muster folgt, bleibt offen. | Handlungsmuster entwickeln einen eigenen Zugzwang. |
+| **Raumstruktur** | U-Form, Bus-Form oder Gruppentische bestimmen Standort und Lautstärke der Lehrperson. | Die vorbereitete Lernumgebung sichert eine «gute Ordnung». |
+| **Ziele** | Noch nicht erkennbar, aber Grundlage des Handelns. | Ziele hängen von Lernausgangslage und nächster Entwicklungszone ab und lassen sich nicht millimetergenau planen. |
+| **Inhalte** | Noch nicht erkennbar, aber ebenfalls Grundlage des Handelns. | Jeder Inhalt hat eine Sachstruktur: additiv, geschichtet oder spiralförmig. Zerstöre sie nicht. |
+
+*Belege: Meyer/Junghans, Unterrichtsmethoden I, Lektion 1, S. 28–29, 31, 33, 42.*
+
+---
+
+## 5.7 Zwei Musterentwürfe in Kurzform
+
+Beide Entwürfe zeigen, wie ein Entwurf aufgebaut sein kann. Lies sie als Anregung für dein eigenes Raster aus 5.2.
+
+### Kattmann: «Spinnen mit und ohne Netz» (Biologie, Klasse 6)
+
+Der Entwurf folgt der Didaktischen Rekonstruktion: Schülervorstellungen und Fachwissen werden abgeglichen, daraus entsteht der Unterricht. Ziel ist unter anderem, den verbreiteten Ekel vor Spinnen durch Distanz schaffende Medien und ökologische Einsichten zu relativieren.
+
+**Einheitsbausteine**
+
+0. **Einordnung** der Stunde in die Einheit.
+1. **Einstiegsstunde «Apollo trifft Luna»** zu den Kennzeichen des Lebendigen.
+2. **«Netzbau der Kreuzspinne»:** ein Film mit Auswertungsgespräch zu Netzbau, Netzfunktion, Beinzahl, Abgrenzung zu Insekten, Körpergliederung und Ernährung.
+3. **Exkursion auf eine Wiese (Doppelstunde):** Netztypen und «Bewohner» mit Digitalkameras fotografieren; du fängst Exemplare verschiedener Arten ein.
+4. **Beobachtung im Klassenzimmer:** Spinnen in verschlossenen Petrischalen, mit und ohne Lupe. Danach setzt ihr sie am Fundort wieder aus.
+5. **«Spinnen weltweit»:** Filmauszüge zu Beutefang und Nahrungsaufnahme.
+
+**Verlauf «Apollo trifft Luna»**
+
+| Phase | Zeit | Geschehen | Sozialform / Medien |
+| :--- | :--- | :--- | :--- |
+| Einstieg I | 8.45–8.55 | Du erzählst den ersten Teil der Geschichte; die Klasse zeichnet «Spinne auf dem Mond». | Plenum, Einzelarbeit; Buntstifte, Papier |
+| Einstieg II | 8.55–9.00 | Du erzählst die Geschichte zu Ende. | Plenum |
+| Aufgabenstellung | 9.00–9.05 | Reflexionsauftrag: Luna kennt das Leben auf der Erde nicht. Was kann sie allein aus dem Netz der Kreuzspinne folgern? | Plenum; Tafel |
+| Erarbeitung I | 9.05–9.10 | Die Tandems formulieren Vermutungen. | Tandemgespräch |
+| Erarbeitung II | 9.10–9.25 | Nun trägt die Klasse die Vermutungen vor und prüft sie. Annahmen, die nur Erdbewohner kennen, scheiden aus. Die tragfähigen sammelt die Klasse für die ganze Einheit in einem «Fragenspeicher». | Plenumsgespräch; Wandzeitung |
+| Zusammenfassung | 9.25–9.30 | Kein Lebewesen lebt für sich allein; die Lebensgemeinschaft der Erde trägt das Leben, nicht das einzelne Lebewesen, und Spinnen gehören dazu. | Plenumsgespräch |
+
+### Fuchs: Kombinatorik «Insel der begrenzten Möglichkeiten» (Mathematik, 2. Klasse)
+
+Dieser Entwurf zeigt, wie eine Einzelstunde in eine Einheit eingeordnet und in Teilziele zerlegt wird.
+
+**Einordnung.** Die beschriebene Stunde ist die vierte von neun. In Stunde 1 lernt die Klasse die Rahmengeschichte kennen und bearbeitet eine zweistufige Aufgabe. In Stunde 2 legt, ordnet und vervollständigt sie Kombinationen. In Stunde 3 lernt sie das Baumdiagramm kennen. In Stunde 4 bearbeitet sie eine dreistufige Aufgabe: Welche Möglichkeiten haben die Bewohner der Insel, sich anzuziehen? In Stunde 5 bis 8 wird je nach Lernfortschritt weitergearbeitet. Stunde 9 bringt eine selbstständige dreistufige Abschlussaufgabe.
+
+**Teilziele (acht).** Die Schüler*innen sollen …
+
+1. Kombinationen von Mütze, Pullover und Hose legen und auf Karten übertragen,
+2. gleiche Kombinationen erkennen und als «Doppelte» aussortieren,
+3. die Kombinationen nach vorgegebenen Kriterien ordnen,
+4. die Ordnungskriterien benennen und begründen,
+5. nachvollziehen, dass beim zweidimensionalen Ordnen ein Merkmal «abwechseln» muss, damit das Raster vollständig wird,
+6. ein Baumdiagramm nachvollziehen oder mitgestalten und Pfade bestimmten Kombinationen zuordnen,
+7. mit den Pfaden prüfen, ob ihre Kombinationen vollständig sind,
+8. Mitschüler*innen ihre Vorgehensweise erklären.
+
+**Stundenverlaufsplan**
+
+| Phase / Zeit | Lernsituation | Sozialform / Medien |
+| :--- | :--- | :--- |
+| Einstieg, 8.15 | Lied zur Begrüssung. Die Lehrerin erzählt den zweiten Teil der Königsgeschichte: Der König weiss nicht, auf wie viele Arten sich seine Untertanen anziehen können. Seine Statistik braucht Anzahl und Bilder. Die Klasse schätzt die Anzahl. Kinder halten Kleidungsstücke vor der Klasse, ein Kind zieht sich an, die Klasse entscheidet. | frontal; Tafel, Kleider |
+| Arbeitsauftrag, 8.25 | Sie zeigt die Materialkisten. Paare finden alle Kombinationen, legen sie aus und malen sie ab. Nach einigen Minuten unterbricht sie für eine weitere Aufgabe. | frontal |
+| Erarbeitung I, 8.27 | Die Paare arbeiten mit Pappfigur, vier Pullovern, zwei Hosen, zwei Mützen und zunächst achtzehn Figurenkärtchen. So lässt sich die Zahl nicht abzählen. | Partnerarbeit; Materialkisten |
+| Zwischenreflexion, 8.35 | Im «Tafelkino» heften die Paare Lieblingskombinationen an, doppelte fallen weg. Nach Anweisung der Klasse ordnet die Lehrerin die Karten zum Raster. Die Paare sollen Fehlendes ergänzen (wohl fünf Minuten). | frontal; Tafel, Karten |
+| Erarbeitung II, 8.45 | Die Paare ergänzen die fehlenden Kombinationen. | Partnerarbeit |
+| Präsentation / Reflexion, 8.50 | Gemeinsam entsteht ein Baumdiagramm zum Anziehproblem. Die Klasse vergleicht es mit dem Baumdiagramm zum Häuserbauen, benennt Gemeinsamkeiten und Unterschiede und räumt auf. | frontal, Tafelkino |
+
+**Schwierigkeitsregelung.** Weglassen des dritten Merkmals (der Mütze) vereinfacht die Aufgabe. Schwerer wird sie mit einem vierten Merkmal, zum Beispiel Schuhen, oder mit einer fünften Pulloverfarbe. Die Autorin rechnet nicht damit, dass die Klasse so weit kommt. Zusätzlich vereinfacht sie, indem unterschiedliche Merkmale nie dieselbe Farbe haben.
+
+*Belege: Meyer, Unterrichtsplanung, Lektion 5, S. 106–109, 110–112, 115, 119–120.*
+
+---
+
+# Teil 6: Belege und Literatur
 
 ## Grundlagenwerke
 
 - **Meyer, Hilbert:** *Was ist guter Unterricht?* 16., komplett überarbeitete Neuauflage. Berlin: Cornelsen 2025. Vorwort vom 2. September 2024; 201 Textseiten. Kurztitel in den Belegen: *Meyer, Guter Unterricht*.
 - **Meyer, Hilbert / Junghans, Carola:** *Unterrichtsmethoden I – Theorieband.* 20., komplett überarbeitete Neuauflage. Berlin: Cornelsen 2022. ISBN 978-3-589-20604-9. Reihe «Alle Schulformen»; Literatur ab S. 243, Register ab S. 262. Kurztitel in den Belegen: *Meyer/Junghans, Unterrichtsmethoden I*.
 - **Meyer, Hilbert / Junghans, Carola:** *Unterrichtsmethoden II – Praxisband.* 17., komplett überarbeitete Neuauflage (3. Druck 2026). Berlin: Cornelsen 2021. ISBN 978-3-589-20701-5. Erstauflage 1987; 454 Textseiten, Literatur ab S. 455, Register ab S. 479, zwei Didaktische Landkarten. Kurztitel in den Belegen: *Meyer/Junghans, Unterrichtsmethoden II*.
-- **Meyer, Hilbert:** *Unterrichtsplanung* (Leitfaden zur Unterrichtsvorbereitung), Teil II «Technik der Unterrichtsplanung», Fünfte bis Achte Lektion, S. 97–128 und 215–237; Angaben zu Verlag, Auflage und Erscheinungsjahr liegen nicht vor. Kurztitel in den Belegen: *Meyer, Unterrichtsplanung*.
+- **Meyer, Hilbert:** *Unterrichtsplanung* (Leitfaden zur Unterrichtsvorbereitung). Ausgewertet ist Teil II «Technik der Unterrichtsplanung», Fünfte bis Achte Lektion, S. 97–128 und 215–237. Kurztitel in den Belegen: *Meyer, Unterrichtsplanung*.
 
-*Hinweis zu den Belegen:* Alle Fundstellen stehen gebündelt am Ende jedes grösseren Abschnitts. Die Seiten- und Lektionsangaben beziehen sich auf die genannten Ausgaben. Wo bei Lektionen von *Unterrichtsplanung* Seitenmarken fehlen, verweisen die Belege auf Lektion und Abschnitt.
+*Hinweis zu den Belegen:* Alle Fundstellen stehen gebündelt am Ende jedes grösseren Abschnitts. Die Seiten- und Lektionsangaben beziehen sich auf die genannten Ausgaben.
 
 ## Redaktionelle Ergänzungen zur kritischen Einordnung
 

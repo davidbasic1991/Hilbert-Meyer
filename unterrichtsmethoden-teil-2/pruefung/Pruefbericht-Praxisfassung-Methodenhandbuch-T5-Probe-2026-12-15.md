@@ -158,7 +158,7 @@ Bewertung: in der Probe nur für (a) prüfbar. Lesetest mit David und einer Lehr
 
 1. Vorlagenänderungen M1, M2, G4 mit David klären und im Plan festhalten (AP0/AP2); erst dann weitere Kapitel.
 2. Word-Probe nachliefern (M3); Gender-Stern-Fehler des Gesamthandbuch-Builds vermeiden (gleicher Regex-Typ).
-3. Kasten «Forschungszahlen richtig lesen» ins Methodenhandbuch übernehmen, in der korrigierten Fassung (Gesamthandbuch-Bericht K1/K2) (M4).
+3. Kasten «Forschungszahlen richtig lesen» ins Methodenhandbuch übernehmen, in der korrigierten Fassung (Gesamthandbuch-Bericht K2 und G22) (M4).
 4. Einordnungen M5–M9 und G3 korrigieren; M10, M11 zurückholen.
 5. Zitate in T5-05 und T5-04 reduzieren (M12, G6); Fundstellenformat vereinheitlichen (G1, G2).
 6. Danach `pruefung/werkzeuge/pruefe_erweitert.py mh` erneut laufen lassen.

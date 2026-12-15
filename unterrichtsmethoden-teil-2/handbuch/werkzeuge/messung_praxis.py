@@ -2,7 +2,7 @@
 """Einheitliches Messskript fuer Praxisfassung und Arbeitsfassung (Methodenhandbuch & Gesamthandbuch).
 
 Verwendung:
-    python3 messung_praxis.py <ziel.md|.docx> [--quelle <arbeitsfassung.md>] [--modus mh|gh]
+    python3 messung_praxis.py <ziel.md|.docx> [--quelle <arbeitsfassung.md>]
 
 Misst die gebuendelten Tests P1-P6 und P8 fuer beide Fassungen nach denselben Regeln:
 - P1 Interna

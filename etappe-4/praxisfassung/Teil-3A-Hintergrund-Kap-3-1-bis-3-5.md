@@ -1,16 +1,16 @@
-# Teil 3: Hintergrund – Meyers Kernaussagen (Kapitel 2.1 bis 2.5)
+# Teil 3: Hintergrund – Meyers Kernaussagen (Kapitel 3.1 bis 3.5)
 
-## 2.1 Grundlagen: Was Unterricht und Methoden im Kern ausmacht
+## 3.1 Grundlagen: Was Unterricht und Methoden im Kern ausmacht
 
-Dieses Kapitel umreisst das gemeinsame theoretische Gerüst vor den einzelnen Qualitätsmerkmalen und Planungsschritten. Es bündelt sechs Denkwerkzeuge: zwei Arbeitsdefinitionen, drei Qualitätsfelder, das didaktische Sechseck, die Trennung von Sicht- und Tiefenstruktur sowie den bildungstheoretischen Rahmen.
+**Kernaussage:** Jede Entscheidung im Unterricht wirkt auf alle anderen, und die Methode macht den Inhalt mit. Darum brauchst du Denkwerkzeuge wie das didaktische Sechseck statt einzelner Rezepte.
 
 ### Was guter Unterricht ist: Die Arbeitsdefinition
 
 Für «guten Unterricht» existiert keine allgemeingültige Formel. Zur Orientierung dient darum eine vorläufige **Arbeitsdefinition**. Kurz gesagt bildet guter Unterricht die Persönlichkeit der Schüler*innen und stärkt ihre Sach-, Methoden- und Sozialkompetenz. Gleichzeitig bietet er Lehrpersonen einen gesunden Arbeitsplatz für professionelles Handeln.
 
-Die ausführliche Fassung vereint acht Bausteine: demokratische Kultur, gelebten Erziehungsauftrag, ein gelingendes Arbeitsbündnis, sachangemessene Inhalte und Sinnstiftung. Hinzu kommen Persönlichkeitsbildung, nachhaltige Kompetenzen sowie ein humaner Arbeitsplatz für Lehrkräfte. Drei Kernbegriffe tragen alle folgenden Kapitel:
+Die ausführliche Fassung vereint acht Bausteine: demokratische Kultur, gelebten Erziehungsauftrag, ein gelingendes Arbeitsbündnis, sachangemessene Inhalte und Sinnstiftung. Hinzu kommen Persönlichkeitsbildung, nachhaltige Kompetenzen sowie ein humaner Arbeitsplatz für Lehrpersonen. Drei Kernbegriffe tragen alle folgenden Kapitel:
 
-- **Arbeitsbündnis:** Lehrkraft und Klasse übernehmen gemeinsam Verantwortung («kollektives Subjekt des Unterrichts» nach Klingberg). Dieser Vertrag regelt Rechte, Freiräume, Regeln, Pflichten und Leistungen. Einseitig verordnete Bündnisse zerbrechen oft rasch.
+- **Arbeitsbündnis:** Lehrperson und Klasse übernehmen gemeinsam Verantwortung («kollektives Subjekt des Unterrichts» nach Klingberg). Dieser Vertrag regelt Rechte, Freiräume, Regeln, Pflichten und Leistungen. Einseitig verordnete Bündnisse zerbrechen oft rasch.
 - **Ko-Konstrukteure:** Lernende bringen eigene Ideen ein und prüfen sie gemeinsam. Methodisches Handeln bleibt kein Lehrerprivileg; beim Gruppenpuzzle unterrichten Schüler*innen etwa selbst.
 - **Unterrichtsinhalte:** Inhalte entstehen erst im gemeinsamen Handeln statt als fertiger «Stoff». Darum trennt die Didaktik zwischen dem vorgegebenen **Thema** und dem erarbeiteten **Inhalt**.
 
@@ -18,11 +18,11 @@ Die ausführliche Fassung vereint acht Bausteine: demokratische Kultur, gelebten
 
 Unterrichtsmethoden bilden die **Verfahren und Formen**, über die Lehrende und Lernende unter Schulbedingungen Weltwissen erschliessen. Als *Verfahren* prägen Verlaufsformen, Inszenierungstechniken (wie Verfremden oder Fragen) und Handlungsmuster (etwa Lehrervortrag, gelenktes Gespräch oder Experiment) den Inhalt. Als *Formen* regeln Sozial- und Kommunikationsformen, Raum, Werkzeuge und Medien, wer wann, wo und mit wem arbeitet.
 
-Methoden wirken stets als «Zwangsjacke und Befreiungsangebot in einem». Lehrkräfte setzen Vorgaben ein – notfalls mit Druck –, weil Lernende Selbstständigkeit zwar wollen, aber noch erlernen. Jede Methodenwahl hat daher eine politische Seite: Sie ermöglicht oder blockiert Erfahrungen von Kompetenz, Autonomie und Solidarität.
+Methoden wirken stets als «Zwangsjacke und Befreiungsangebot in einem». Lehrpersonen setzen Vorgaben ein – notfalls mit Druck –, weil Lernende Selbstständigkeit zwar wollen, aber noch erlernen. Jede Methodenwahl hat daher eine politische Seite: Sie ermöglicht oder blockiert Erfahrungen von Kompetenz, Autonomie und Solidarität.
 
 ### Die Methode macht den Inhalt mit
 
-Die gewählte Methode **konstituiert** den Inhalt. Im Sachunterricht der 3. Klasse («Erste Hilfe bei kleinen Wunden») zeigt sich das deutlich: Ein Arbeitsblatt in Einzelarbeit erzeugt vor allem Sachwissen. Versorgen Kinder in Tandems echte Wunden mit Verbandmaterial, zählen praktische und emotionale Erfahrungen. Das reine Faktenwissen fällt knapper aus, die Handlungskompetenz wächst deutlich stärker. Auch ein ausgestopfter Igel ist noch kein Inhalt; erst Erzählen, Ertasten, Fragen und Schülerprodukte machen die Stunde aus.
+Die gewählte Methode **konstituiert** den Inhalt. Im Sachunterricht der 3. Klasse («Erste Hilfe bei kleinen Wunden») zeigt sich das deutlich: Ein Arbeitsblatt in Einzelarbeit erzeugt vor allem Sachwissen. Üben Kinder in Tandems mit Realmaterial das Verbandanlegen, zählen praktische und emotionale Erfahrungen. Das reine Faktenwissen fällt knapper aus, die Handlungskompetenz wächst deutlich stärker. Auch ein ausgestopfter Igel ist noch kein Inhalt; erst Erzählen, Ertasten, Fragen und Schülerprodukte machen die Stunde aus.
 
 Bei der Lehrplan- und Stundenplanung lenkt der Inhalt die Methode. Im laufenden Unterricht gilt das Gegenteil: Die Methode entscheidet, was Inhalt werden kann. Die Kunst liegt darin, «tiefgefrorenes» Buchwissen aufzutauen – etwa über Experimente zu Erfindungen oder Exkursionen zu Entdeckungen.
 
@@ -30,13 +30,13 @@ Bei der Lehrplan- und Stundenplanung lenkt der Inhalt die Methode. Im laufenden 
 
 Unterrichtsqualität gliedert sich in drei Felder:
 
-- **Strukturqualität:** Sie umfasst Ressourcen wie Zeit, Geld, Räume, Technik, Lehrpläne sowie Aus- und Fortbildung. Optimale Bedingungen – kluge Steuerung, Kooperation, starke Schülervertretung, verlässliche Digitaltechnik, Teamfortbildung und Berufsethos – zeigen Reformbedarf an. Professionelle Lehrkräfte unterrichten allerdings oft auch unter schwierigen Bedingungen gut.
-- **Prozessqualität:** Sie erfasst den realen Ablauf, das Lehrerhandeln und die Nutzung durch Lernende. Alle zehn Merkmale (→ Kap. 2.3) messen allein Prozessqualität; «Lernerfolg» fehlt deshalb als elftes Merkmal.
+- **Strukturqualität:** Sie umfasst Ressourcen wie Zeit, Geld, Räume, Technik, Lehrpläne sowie Aus- und Fortbildung. Optimale Bedingungen – kluge Steuerung, Kooperation, starke Schülervertretung, verlässliche Digitaltechnik, Teamfortbildung und Berufsethos – zeigen Reformbedarf an. Professionelle Lehrpersonen unterrichten allerdings oft auch unter schwierigen Bedingungen gut.
+- **Prozessqualität:** Sie erfasst den realen Ablauf, das Lehrerhandeln und die Nutzung durch Lernende. Alle zehn Merkmale (→ Kap. 3.3) messen allein Prozessqualität; «Lernerfolg» fehlt deshalb als elftes Merkmal.
 - **Ergebnisqualität:** Sie bündelt das Erreichte an Fach-, Methoden- und Sozialkompetenz.
 
 Zwischen den Feldern trennen bildlich «schwarze Mauern» einfache Ursache-Wirkungs-Ketten durch komplexe Wechselwirkungen. Hohe Prozessqualität lohnt sich in aller Regel trotzdem.
 
-Dahinter steht das **Angebots-Nutzungs-Modell**. Als Lehrkraft machst du ein Lernangebot; was Schüler*innen daraus machen, bleibt ihre unsichtbare Eigenleistung in einer Pflichtveranstaltung. Das entlastet dich, mahnt aber zur Vorsicht bei Erfolgs- oder Misserfolgszuschreibungen. Über Ko-Konstruktion schaffst du Raum für Eigeninitiative.
+Dahinter steht das **Angebots-Nutzungs-Modell**. Als Lehrperson machst du ein Lernangebot; was Schüler*innen daraus machen, bleibt ihre unsichtbare Eigenleistung in einer Pflichtveranstaltung. Das entlastet dich, mahnt aber zur Vorsicht bei Erfolgs- oder Misserfolgszuschreibungen. Über Ko-Konstruktion schaffst du Raum für Eigeninitiative.
 
 Passend dazu gelten drei **Standards**: *Implementationsstandards* fordern von Politik und Verwaltung Ressourcen vor neuen Aufgaben. *Unterrichtsstandards* (etwa der Zehnerkatalog) bewerten das Angebot, haben aber kaum geeichte Messinstrumente. *Bildungsstandards* definieren als Ergebnisstandards altersbezogene Zielkompetenzen.
 
@@ -75,11 +75,11 @@ Ein **Planspiel** aus der 11. Klasse in Geografie zeigt Unstimmigkeit konkret. S
 
 ### Sichtstruktur und Tiefenstruktur
 
-**Sichtstrukturen** liegen an der Oberfläche und lassen sich wertfrei erfassen: Sozialformen, Handlungsmuster, Medien, Gesprächsführung oder Melden. **Tiefenstrukturen** meinen unsichtbare Denk- und Beziehungsprozesse, die erst Deutungsfragen erschliessen. Kompetenzen bleiben verborgen; sichtbar ist nur die gezeigte **Performanz** in Prozess und Produkt. Vier Fragen zielen auf diese Tiefe: Aktiviert die Aufgabe kognitiv und sozial? Ist der methodische Gang plausibel? Wirkt die Lehrkraft glaubwürdig? Zeigen sich Kompetenzlücken?
+**Sichtstrukturen** liegen an der Oberfläche und lassen sich wertfrei erfassen: Sozialformen, Handlungsmuster, Medien, Gesprächsführung oder Melden. **Tiefenstrukturen** meinen unsichtbare Denk- und Beziehungsprozesse, die erst Deutungsfragen erschliessen. Kompetenzen bleiben verborgen; sichtbar ist nur die gezeigte **Performanz** in Prozess und Produkt. Vier Fragen zielen auf diese Tiefe: Aktiviert die Aufgabe kognitiv und sozial? Ist der methodische Gang plausibel? Wirkt die Lehrperson glaubwürdig? Zeigen sich Kompetenzlücken?
 
 Daraus folgen zwei praktische Einsichten. Erstens variieren beide Ebenen unabhängig: Verschiedene Methoden können ähnliche Kompetenzen fördern. Zweitens erschliesst erst eine sorgfältig gestaltete Oberfläche echte Tiefe. Berufseinsteigende dürfen sich darum zuerst auf sichere Sichtstrukturen konzentrieren.
 
-Das **PISA-Beispiel Shanghai** warnt vor Kurzschlüssen: Spitzenwerte trotz hoher Lehrerzentriertheit beruhten dort auf Tiefenstrukturen wie Lerneifer, Respekt vor Lehrkräften und klarer Strukturierung.
+Das **PISA-Beispiel Shanghai** warnt vor Kurzschlüssen: Spitzenwerte trotz hoher Lehrerzentriertheit beruhten dort auf Tiefenstrukturen wie Lerneifer, Respekt vor Lehrpersonen und klarer Strukturierung.
 
 ### Drei Ebenen von Qualitätsurteilen
 
@@ -89,9 +89,9 @@ Urteile über Unterricht kennen drei Stufen: *Bauchurteile* (unmittelbares Gefü
 
 Drei Bildungssäulen tragen die Qualitätsmassstäbe: Mündigkeit als selbstständiger Verstandesgebrauch (nach Kant), Weltbegegnung als Sach- und Methodenkompetenz (nach Humboldt) sowie gesellschaftliche Verantwortung als Sozialkompetenz (nach Klafki). Mündigkeit lässt sich nicht testen; man erfährt sie nur an mündigem Handeln.
 
-Daraus wächst Kants Grundfrage: «Wie kultiviere ich die Freiheit bei dem Zwange?» Lehrpersonen fordern Lernende heraus, bis der Funke überspringt. Dann schlägt Führung in Selbsttätigkeit um: Die Klasse forscht weiter, die Lehrkraft berät. Diese Dialektik (nach Klingberg) zählt zu den unauflösbaren **Antinomien** des Berufs (nach Helsper). Lehren wirkt konservativ, Lernen revolutionär. «Wer lehrt, lenkt!» – zugleich verlangt Mündigkeit Selbststeuerung.
+Daraus wächst Kants Grundfrage: «Wie kultiviere ich die Freiheit bei dem Zwange?» Lehrpersonen fordern Lernende heraus, bis der Funke überspringt. Dann schlägt Führung in Selbsttätigkeit um: Die Klasse forscht weiter, die Lehrperson berät. Diese Dialektik (nach Klingberg) zählt zu den unauflösbaren **Antinomien** des Berufs (nach Helsper). Lehren wirkt konservativ, Lernen revolutionär. «Wer lehrt, lenkt!» – zugleich verlangt Mündigkeit Selbststeuerung.
 
-Solche Spannungen lassen sich nur **ausbalancieren**. Professionelles Handeln hält fünf Felder im Gleichgewicht: Führung und Freigabe, Lernen in Gemeinschaft und allein, Vertiefung und Besinnung, Nähe und Distanz sowie lehrgangs- und projektförmiges beziehungsweise individualisierendes Arbeiten. Meisterschaft im Austarieren ersetzt Rezepte – darauf gründet die Ordnung Führen – Bilden – Fördern (→ Kap. 2.3). Solches Theoriewissen schafft **reflexive Distanz** für Gelassenheit bei Erfolg und Misserfolg. Belastbare Reflexionskompetenz wächst aber nicht durch Grübeln, sondern im wiederholten Wechsel zwischen Aktion und Auswertung.
+Solche Spannungen lassen sich nur **ausbalancieren**. Professionelles Handeln hält fünf Felder im Gleichgewicht: Führung und Freigabe, Lernen in Gemeinschaft und allein, Vertiefung und Besinnung, Nähe und Distanz sowie lehrgangs- und projektförmiges beziehungsweise individualisierendes Arbeiten. Meisterschaft im Austarieren ersetzt Rezepte – darauf gründet die Ordnung Führen – Bilden – Fördern (→ Kap. 3.3). Solches Theoriewissen schafft **reflexive Distanz** für Gelassenheit bei Erfolg und Misserfolg. Belastbare Reflexionskompetenz wächst aber nicht durch Grübeln, sondern im wiederholten Wechsel zwischen Aktion und Auswertung.
 
 > **Was heisst das für meinen Unterricht?**
 > - Prüfe bei jeder wichtigen Planungswahl (Ziel, Inhalt, Ablauf, Methode, Sozialform, Raum) ihre Folgen für alle Ecken des Sechsecks (→ Teil 2, Schritt 3).
@@ -104,9 +104,9 @@ Solche Spannungen lassen sich nur **ausbalancieren**. Professionelles Handeln h�
 
 ---
 
-## 2.2 Unterrichtswirklichkeit und Empirie
+## 3.2 Unterrichtswirklichkeit und Empirie
 
-Gute Methodenempfehlungen müssen den realen Schulalltag treffen. Darum beginnt dieses Kapitel mit einer Bestandsaufnahme zum Unterricht an deutschsprachigen Schulen und zeigt danach, wie du Forschungszahlen klug einordnest.
+**Kernaussage:** An deutschsprachigen Schulen überwiegt seit Jahrzehnten der lehrerzentrierte Frontalunterricht. Forschungszahlen helfen dir beim Einordnen, ersetzen dein eigenes Urteil aber nie.
 
 ### Wie Schulen tatsächlich unterrichten: Die Bestandsaufnahme
 
@@ -115,7 +115,7 @@ Empirische Beobachtungen belegen seit Jahrzehnten ein erstaunlich stabiles Muste
 - **Hagener Studie 1985:** Sie analysierte 181 Stunden von 88 Lehrpersonen der Sekundarstufe I in Nordrhein-Westfalen (Deutsch, Gesellschaftslehre, Naturlehre). Frontalunterricht dominierte klar – am Gymnasium deutlicher als an Haupt- und Gesamtschulen. Auf gelenkte Gespräche entfielen bis zu zwei Drittel dieser Frontalzeit. Ein Studiendiagramm weist 76,86 % Frontalunterricht aus; die spätere Zusammenfassung nennt nahezu zwei Drittel der Gesamtzeit.
 - **Wiechmann 2004:** In 927 Stunden an Grund- und Sekundarschulen blieb Frontalunterricht führend. Sprachzentrierte Phasen sanken von knapp 70 auf 43 %; Stillarbeit und betreute Schülertätigkeit stiegen – wohl durch mehr Arbeitsblätter – von knapp 15 auf 28 %.
 - **Organisationszeit:** Rutter (Grossbritannien) misst rund 10 %, Wiechmann (2008) rund 17 % für «Klassengeschäfte, kein Unterricht und Sonstiges». In der DESI-Studie (Deutsch, Klasse 9) berichten 14 % der Lehrpersonen von über 11 Minuten pro Stunde für unterrichtsfremde Aufgaben.
-- **Befragungen und Videostudien:** Bohl (2000, Realschulen Baden-Württemberg), Pauli (2003, Deutschschweiz), DESI (2008) sowie die TALIS-Videostudie bestätigen das Bild. Frontalunterricht oder Direkte Instruktion überwiegen; Freiarbeit, Projekt- und Wochenplanarbeit bleiben selten, Schülerbeteiligung gering. Haupt- und Gesamtschulen nutzen vielfältigere Verfahren als Realschulen und Gymnasien.
+- **Befragungen und Videostudien:** Pauli (2003, Deutschschweiz), Bohl (2000, Realschulen Baden-Württemberg), DESI (2008) sowie die TALIS-Videostudie bestätigen das Bild. Frontalunterricht oder Direkte Instruktion überwiegen; Freiarbeit, Projekt- und Wochenplanarbeit bleiben selten, Schülerbeteiligung gering. Haupt- und Gesamtschulen nutzen vielfältigere Verfahren als Realschulen und Gymnasien.
 
 Hagener Forschende nennen dies eine «methodische Monostruktur», Wiechmann spricht von «Methodeneinfalt». Plenums- und Frontalunterricht füllen fast zwei Drittel der Gesamtzeit; das breite Methodenrepertoire liegt brach. Gleichzeitig fehlen flächendeckende, aktuelle Daten über alle Fächer hinweg in Form eines «Methoden-Katasters».
 
@@ -127,13 +127,13 @@ Neben dem offiziellen Ablauf laufen vielfältige **Nebentätigkeiten**. Befragun
 
 In 575 Antworten (Baurmann) nennen Lernende unter anderem «Lust, Spass, Interesse» (81-mal) und «Lehrstoff zu langweilig» (73-mal). Schon Herbart mahnte: «Langweilig zu sein, ist die ärgste Sünde des Unterrichts.» Tiefer betrachtet erzeugt methodische Monostruktur solche Ausweichmanöver. Nachhaltig helfen ganzheitliche Handlungsmuster und mehr Eigenverantwortung. Im Alltag lassen sich Nebentätigkeiten leise eindämmen, bewusst übergehen oder begrenzt erlauben – Mobbing niemals. Solche Aktivitäten bergen kreatives Lernpotenzial, wenngleich empirische Belege fehlen.
 
-Breidensteins ethnografische Studie zum «Schülerjob» bestätigt das Muster: Für Sekundarschüler*innen zählen Sitzplatz, Nachbarn, Melden und Drankommen. Bei Langeweile schwenken sie rasch auf Nebentätigkeiten um; Lernen akzeptieren sie, erwarten aber Unterhaltungswert. Bei Hattie erreicht Langeweile eine negative Effektstärke von `d = -0,49`. **Für deinen Unterricht heisst das:** Sobald Langeweile aufzieht, sinkt der Lernerfolg messbar – durchbrich Eintönigkeit früh. **Kritische Einordnung:** Auch dieser Wert ist ein Durchschnitt und ersetzt keinen genauen Blick auf die Ursachen in deiner Klasse (vgl. Kasten «Forschungszahlen richtig lesen»).
+Breidensteins ethnografische Studie zum «Schülerjob» bestätigt das Muster: Für Sekundarschüler*innen zählen Sitzplatz, Nachbarn, Melden und Drankommen. Bei Langeweile schwenken sie rasch auf Nebentätigkeiten um; Lernen akzeptieren sie, erwarten aber Unterhaltungswert. Bei Hattie erreicht Langeweile eine negative Effektstärke von `d = −0,46`. **Für deinen Unterricht heisst das:** Sobald Langeweile aufzieht, sinkt der Lernerfolg messbar – durchbrich Eintönigkeit früh. **Kritische Einordnung:** Auch dieser Wert ist ein Durchschnitt und ersetzt keinen genauen Blick auf die Ursachen in deiner Klasse (vgl. Kasten «Forschungszahlen richtig lesen»).
 
 ### Lehrersicht und Schülersicht
 
-Routinierte Lehrpersonen erleben ihr Handeln *ganzheitlich*, *ich- und gefühlsbezogen* sowie *körperbezogen*. Starkes Verantwortungsgefühl begünstigt Lehrerzentriertheit und eine typische Selbsttäuschung: *Wenn ich hart gearbeitet habe, hat sich auch bei den Schüler*innen etwas bewegt.* Wirksam bleibt jedoch allein kognitiv aktivierendes Handeln in Balance aus Führung und Selbsttätigkeit.
+Erfahrene Lehrpersonen erleben ihre Arbeit als Ganzes: mit Kopf, Gefühl und Körper. Sie fühlen sich für alles verantwortlich. Das begünstigt Lehrerzentriertheit und eine typische Selbsttäuschung: «Wenn ich hart gearbeitet habe, hat sich auch bei den Schüler*innen etwas bewegt.» Wirkung entfaltet aber nur, wer Lernende kognitiv aktiviert und Führung mit Selbsttätigkeit ausbalanciert.
 
-Schüler*innen bewerten Methodenkompetenz an Mikromethodik (Erklären, Anschaulichkeit, Lob, Humor) sowie Fairness ohne Blossstellen. Nach Schulfreude gefragt, nennen fast alle zuerst Mitschüler*innen statt Methoden. Bei Sozialformen, Redeanteilen und Klima urteilen sie oft treffender als Lehrkräfte, weil sie mehr Vergleichszeit haben; die Tiefenstruktur erkennen sie jedoch kaum.
+Schüler*innen bewerten Methodenkompetenz an Mikromethodik (Erklären, Anschaulichkeit, Lob, Humor) sowie Fairness ohne Blossstellen. Nach Schulfreude gefragt, nennen fast alle zuerst Mitschüler*innen statt Methoden. Bei Sozialformen, Redeanteilen und Klima urteilen sie oft treffender als Lehrpersonen, weil sie mehr Vergleichszeit haben; die Tiefenstruktur erkennen sie jedoch kaum.
 
 ### Historischer Wandel und Systemprobleme
 
@@ -154,17 +154,19 @@ Zudem bildet Empirie den Istzustand ab und wirkt daher konservativ – eine Visi
 
 > ### Kasten: Forschungszahlen richtig lesen
 >
-> Effektstärken wie Hatties Mass `d` geben dir eine erste Orientierung. Dein eigenes Urteil über deine Klasse ersetzen sie nie. Eine Metaanalyse bündelt viele Einzelstudien zu einem weltweiten Durchschnitt. Sie zeigt, wie stark eine Massnahme den Lernerfolg im Vergleich zu Kontrollgruppen hebt.
+> Effektstärken wie Hatties Mass `d` geben dir eine erste Orientierung. Dein eigenes Urteil über deine Klasse ersetzen sie nie. Eine Metaanalyse bündelt viele Einzelstudien zu einem weltweiten Durchschnitt. Dazu vergleicht sie Klassen mit einer Massnahme und Klassen ohne diese Massnahme. Der Unterschied erscheint als Effektstärke.
 >
 > **So liest du Effektstärken**
 >
-> Als Daumenregel gilt ein Kipppunkt bei `d = 0,40`:
-> - **unter 0:** wirkt hemmend (etwa Langeweile mit `d = -0,49`).
-> - **0,00 bis 0,39:** kleiner Effekt; Schüler*innen entwickeln sich ohnehin um etwa `d = 0,14` pro Jahr.
-> - **0,40 bis 0,59:** aussagekräftige, gute Wirkung.
-> - **ab 0,60:** starke bis sehr starke Wirkung.
+> Hatties Daumenregel stuft Effektstärken so ein:
+> - **unter 0:** schadet (etwa Langeweile mit `d = −0,46` bzw. `−0,49`, je nach Werk).
+> - **0,00 bis 0,19:** wirkt nicht.
+> - **0,20 bis 0,39:** wirkt kaum.
+> - **0,40 bis 0,59:** wirkt gut.
+> - **0,60 bis 0,79:** wirkt sehr gut.
+> - **ab 0,80:** hervorragend.
 >
-> Diese Schwellen sind keine Naturgesetze, sondern gesetzte Klugheitsregeln. Zudem sind Effektstärken keine Prozentwerte.
+> Der Kipppunkt liegt bei `d = 0,40`. Er könnte auch etwas höher oder tiefer liegen, denn die Daumenregel beruht auf persönlichen Wertmassstäben. Die Schwellen sind keine Naturgesetze, sondern Klugheitsregeln. Effektstärken sind keine Prozentwerte. *Unterrichtsmethoden II* stuft etwas anders ab: ab 0,60 stark, ab 1,0 sehr stark. Schüler*innen entwickeln sich ohnehin um etwa `d = 0,14` pro Jahr.
 >
 > **Fünf Grenzen jeder Unterrichtsstatistik**
 >
@@ -180,9 +182,9 @@ Zudem bildet Empirie den Istzustand ab und wirkt daher konservativ – eine Visi
 >
 > *Hinweis: Die folgenden zwei Punkte stammen aus der ergänzenden Fachliteratur und gehen über die Darstellung in den Ausgangswerken hinaus.*
 >
-> Die Bildungsforschung kritisiert an Hatties Meta-Metaanalysen vor allem zwei Punkte. Erstens fasst er Primärstudien von sehr unterschiedlicher Qualität und mit verschiedenen Berechnungswegen für `d` zusammen. Methodisch schwache Studien können die Gesamtzahl dadurch verzerren (Terhart 2014; Slavin 2018). Zweitens stützen sich einzelne Spitzenwerte auf eine sehr kleine Studienbasis. Das gilt etwa für das Gruppenpuzzle mit `d = 1,20`, das in der Forschung als stark überschätzter Ausreisser gilt. Nutze Effektstärken deshalb immer als Denkanstoss, nie als Beweis für ein Erfolgsrezept.
+> Die Bildungsforschung kritisiert an Hatties Meta-Metaanalysen vor allem zwei Punkte. Erstens fasst er Primärstudien von sehr unterschiedlicher Qualität und mit verschiedenen Berechnungswegen für `d` zusammen. Methodisch schwache Studien können die Gesamtzahl dadurch verzerren, so Terhart (2014) und Slavin (2018). Zweitens stützen sich einzelne Spitzenwerte auf eine sehr kleine Studienbasis. Nutze Effektstärken deshalb immer als Denkanstoss, nie als Beweis für ein Erfolgsrezept.
 
-*Belege: Meyer, Guter Unterricht, Kap. 1.2, 2.4, 3.0, S. 16–17, 36–40, 44–45; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3.6, 7.2, S. 95–100, 217; Meyer/Junghans, Unterrichtsmethoden II, Lektion 3.3–3.4, S. 82–84, 90. Redaktionelle Ergänzung: Terhart, E. (2014). Die Hattie-Studie in der Diskussion. Klett/Kallmeyer; Slavin, R. E. (2018). John Hattie is wrong. Blog-Beitrag, Robert Slavin's Blog.*
+*Belege: Meyer, Guter Unterricht, Kap. 1.2, 2.4, 3.0, S. 16–17, 36–40, 44–45; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3.6, 7.2, S. 95–100, 217; Meyer/Junghans, Unterrichtsmethoden II, Lektion 3.3–3.4, S. 82–84. Ergänzend: Terhart 2014; Slavin 2018.*
 
 ### Vorurteile auf dem Prüfstand: Was die Zahlen sagen
 
@@ -198,17 +200,19 @@ Manche pädagogische Annahme widerspricht den Messwerten. Die Übersicht stellt 
 | Individualisierender Unterricht | 0,25 | – | – |
 | Jahrgangsgemischter Unterricht | –0,01 | 0,04 | – |
 
+*Unterrichtsmethoden II* nennt für den individualisierenden Unterricht an anderer Stelle 0,23 statt 0,25.
+
 Vier Folgerungen ordnen die Zahlen ein:
 - **Diagnose und Glaubwürdigkeit zählen:** Genaue Leistungseinschätzung (`d = 1,30` bis `1,42`) und Glaubwürdigkeit der Lehrperson (`d = 0,90` bis `1,09`) zählen zu den stärksten Faktoren. **Für deinen Unterricht heisst das:** Erfasse Vorwissen kurz vor neuen Einheiten und bleibe verlässlich. **Kritische Einordnung:** Auch Spitzenwerte sind Durchschnitte und wirken nur, wenn du aus Diagnosen echte Konsequenzen ziehst (vgl. Kasten «Forschungszahlen richtig lesen»).
-- **Gruppenpuzzle kritisch nutzen:** Der Wert (`d = 1,20`) spricht für strukturierte Kooperation mit klaren Rollen. **Für deinen Unterricht heisst das:** Setze das Gruppenpuzzle ein, wenn alle ein Teilgebiet verantworten. **Kritische Einordnung:** In der Forschung gilt `d = 1,20` als stark überschätzter Ausreisser auf schmaler Studienbasis (vgl. Kasten «Forschungszahlen richtig lesen»).
-- **Grundformen mischen statt Dogmen folgen:** Direkte Instruktion (`d = 0,45` bis `0,56`) schneidet besser ab als ihr Ruf, Kleingruppenunterricht (`d = 0,46`) liegt im guten Bereich; individualisierender (`d = 0,25`) und jahrgangsgemischter Unterricht (`d = -0,01` bis `0,04`) fallen ab. **Für deinen Unterricht heisst das:** Kombiniere alle drei Grundformen ausgewogen (→ Kap. 2.3). **Kritische Einordnung:** Niedrige Mittelwerte verbieten kein Konzept an sich, weil sie nichts über das Potenzial guter Umsetzung sagen (vgl. Kasten «Forschungszahlen richtig lesen»).
+- **Gruppenpuzzle kritisch nutzen:** Der Wert (`d = 1,20`) spricht für strukturierte Kooperation mit klaren Rollen. **Für deinen Unterricht heisst das:** Setze das Gruppenpuzzle ein, wenn alle ein Teilgebiet verantworten. **Kritische Einordnung:** Einzelne Spitzenwerte stützen sich auf eine sehr kleine Studienbasis (redaktionelle Ergänzung nach Terhart 2014 und Slavin 2018), also lies auch `d = 1,20` als Denkanstoss (vgl. Kasten «Forschungszahlen richtig lesen»).
+- **Grundformen mischen statt Dogmen folgen:** Direkte Instruktion (`d = 0,45` bis `0,56`) schneidet besser ab als ihr Ruf, Kleingruppenunterricht (`d = 0,46`) liegt im guten Bereich; individualisierender (`d = 0,25`, in *Unterrichtsmethoden II* `0,23`) und jahrgangsgemischter Unterricht (`d = -0,01` bis `0,04`) fallen ab. **Für deinen Unterricht heisst das:** Kombiniere alle drei Grundformen ausgewogen (→ Kap. 3.3). **Kritische Einordnung:** Niedrige Mittelwerte verbieten kein Konzept an sich, weil sie nichts über das Potenzial guter Umsetzung sagen (vgl. Kasten «Forschungszahlen richtig lesen»).
 - **Kein Rezept aus Einzelwerten:** Einzelne Top-Variablen lassen sich nicht mechanisch zu einer guten Stunde aufreihen.
 
 ### SCHOLASTIK: Viele Wege führen nach Rom
 
-Besonders alltagsnah ist die SCHOLASTIK-Studie (Weinert und Helmke 1997). Sie beobachtete in Mathematik und Deutsch zwei Jahre lang 51 beziehungsweise 52 Grundschulklassen und setzte sechs Qualitätsmerkmale ins Verhältnis zu den Leistungen. Selbst die sechs besten Klassen zeigten «recht bizarre Merkmalsprofile». Eine Lehrperson verzichtete auf fachliche Unterstützung, eine andere auf Methodenvielfalt, eine dritte auf besondere Motivation – trotzdem lagen ihre Klassen vorn.
+Besonders alltagsnah ist die SCHOLASTIK-Studie (Weinert und Helmke 1997). Sie beobachtete in Mathematik und Deutsch zwei Jahre lang Grundschulklassen (*Guter Unterricht* nennt 51, *Unterrichtsmethoden I* 52 Klassen) und setzte sechs Qualitätsmerkmale ins Verhältnis zu den Leistungen. Selbst die sechs besten Klassen zeigten «recht bizarre Merkmalsprofile». Eine Lehrperson verzichtete auf fachliche Unterstützung, eine andere auf Methodenvielfalt, eine dritte auf besondere Motivation – trotzdem lagen ihre Klassen vorn.
 
-Die Lehre heisst: «Viele Wege führen nach Rom.» Starke Lehrkräfte entwickeln ihr eigenes Profil und gleichen Schwächen durch Stärken aus. Alle zehn Merkmale nach dem «Giesskannenprinzip» gleichzeitig zu erzwingen, überlastet nur. Drei Grenzen gelten aber: In allen Spitzenklassen war die **Klarheit der Lehrperson** hoch, jedes Merkmal braucht eine Mindestschwelle, und Übertreibung – wie ständiger Methodenwechsel oder exzessives Üben – schadet.
+Die Lehre heisst: «Viele Wege führen nach Rom.» Starke Lehrpersonen entwickeln ihr eigenes Profil und gleichen Schwächen durch Stärken aus. Alle zehn Merkmale nach dem «Giesskannenprinzip» gleichzeitig zu erzwingen, überlastet nur. Drei Grenzen gelten aber: In allen Spitzenklassen war die **Klarheit der Lehrperson** hoch, jedes Merkmal braucht eine Mindestschwelle, und Übertreibung – wie ständiger Methodenwechsel oder exzessives Üben – schadet.
 
 > **Was heisst das für meinen Unterricht?**
 > - Prüfe nüchtern: Wie viel Zeit hören Schüler*innen bloss zu, wie oft handeln sie selbst? Brich endlose Frage-Antwort-Routinen gezielt auf (→ Teil 2, Schritt 3 und Schritt 7).
@@ -217,17 +221,19 @@ Die Lehre heisst: «Viele Wege führen nach Rom.» Starke Lehrkräfte entwickeln
 > - Nutze Studienzahlen als Denkanstoss im Kollegium statt als starre Vorschrift.
 > - Verzichte auf Perfektionismus: Wähle ein bis zwei Entwicklungsziele und stärke deine Stärken (→ Teil 2, Schritt 10).
 
-*Belege: Meyer, Guter Unterricht, Kap. 2.4, 3.0, 5.2, S. 36–37, 45–47, 194–195; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3.6, 7.1–7.2, S. 95–100, 208–209, 217; Meyer/Junghans, Unterrichtsmethoden II, Lektion 2, 2.1–2.4, 2.6–2.7, 3.4, S. 42–57, 61–70, 82–84, 90.*
+*Belege: Meyer, Guter Unterricht, Kap. 2.4, 3.0, 5.2, S. 36–37, 45–47, 194–195; Meyer/Junghans, Unterrichtsmethoden I, Lektion 3.6, 7.1–7.2, S. 95–100, 208–209, 217; Meyer/Junghans, Unterrichtsmethoden II, Lektion 2, 2.1–2.4, 2.6–2.7, 3.4, S. 42–57, 61–70, 83–84, 90.*
 
 ---
 
-## 2.3 Der Zehnerkatalog guten Unterrichts im Überblick
+## 3.3 Der Zehnerkatalog guten Unterrichts im Überblick
 
-Zehn empirisch gestützte und bildungstheoretisch gewichtete Qualitätsmerkmale bilden das Kernstück zur Beurteilung guten Unterrichts. Die Fassung von 2024 aktualisiert den internationalen Forschungsstand anhand neuerer Metaanalysen und verdichtet ihn auf zehn Kriterien. Endlose Kataloge mit 300 oder 400 Einzelpunkten, wie sie bei Hattie vorliegen, bleiben unhandlich. Niemand behält so viele Punkte im Kopf oder nutzt sie flüssig bei der Auswertung.
+**Kernaussage:** Zehn empirisch gestützte und bildungstheoretisch gewichtete Merkmale beschreiben die Prozessqualität guten Unterrichts. Sie dienen dir als Aufmerksamkeitsbarometer, nicht als Rezept.
+
+Die Fassung von 2024 aktualisiert den internationalen Forschungsstand anhand neuerer Metaanalysen und verdichtet ihn auf zehn Kriterien. Endlose Kataloge mit 300 oder 400 Einzelpunkten, wie sie bei Hattie vorliegen, bleiben unhandlich. Niemand behält so viele Punkte im Kopf oder nutzt sie flüssig bei der Auswertung.
 
 ### Funktion und Grenzen
 
-Der Zehnerkatalog dient als Aufmerksamkeitsbarometer und zeigt dir, wo ein genauerer Blick lohnt. Stärkst du mehrere Merkmale zugleich, entsteht ein stabiles Qualitätsnetzwerk. Die zehn Punkte legen sich kranzartig um das didaktische Sechseck (→ Kap. 2.1). Benachbarte Merkmale beeinflussen einander, während im Zentrum Lehrende und Lernende handeln. Jedes Kriterium hat eine sichtbare äussere Seite (Sichtstruktur) und eine innere Lernseite (Tiefenstruktur).
+Der Zehnerkatalog dient als Aufmerksamkeitsbarometer und zeigt dir, wo ein genauerer Blick lohnt. Stärkst du mehrere Merkmale zugleich, entsteht ein stabiles Qualitätsnetzwerk. Die zehn Punkte legen sich kranzartig um das didaktische Sechseck (→ Kap. 3.1). Benachbarte Merkmale beeinflussen einander, während im Zentrum Lehrende und Lernende handeln. Jedes Kriterium hat eine sichtbare äussere Seite (Sichtstruktur) und eine innere Lernseite (Tiefenstruktur).
 
 Dabei schliesst der Katalog drei Missverständnisse aus:
 
@@ -264,21 +270,21 @@ Unter dem Dach «Führen – Bilden – Fördern» ordnen sich alle Merkmale zu 
 
 | Nr. | Merkmal | Kernidee | Dach | Vertiefung |
 |---|---|---|---|---|
-| 1 | Klare Strukturierung | Balance von Führung und Freigabe | Führen | Kap. 2.4 |
-| 2 | Hoher Anteil echter Lernzeit | Steigerung der Unterrichtseffizienz | Führen | Kap. 2.4 |
-| 9 | Transparente Leistungserwartungen und -rückmeldungen | Stärkung der Leistungsbereitschaft | Führen | Kap. 2.4 |
-| 4 | Inhaltliche Klarheit | Systematischer Wissensaufbau als Grundlage für tiefes Verstehen | Bilden | Kap. 2.5 |
-| 5 | Sinnstiftendes Kommunizieren | Bildung für eine komplizierter und unübersichtlicher gewordene Welt | Bilden | Kap. 2.5 |
-| 6 | Methodentiefe und Methodenvielfalt | Aufbau von Methodenkompetenz | Bilden | Kap. 2.5 |
-| 3 | Lernförderliches Klima | Vertrauensbildung als Grundlage für ein Arbeitsbündnis | Fördern | Kap. 2.6 |
-| 7 | Individuelles Fördern im gemeinsamen Unterricht | Personalisierung der Bildungsprozesse | Fördern | Kap. 2.6 |
-| 8 | Intelligentes Üben | Sicherung der Nachhaltigkeit der Kompetenzentwicklung | Fördern | Kap. 2.6 |
-| 10 | Vorbereitete Umgebung | Herstellen einer guten Ordnung | Fundament | Kap. 2.6 |
+| 1 | Klare Strukturierung | Balance von Führung und Freigabe | Führen | Kap. 3.4 |
+| 2 | Hoher Anteil echter Lernzeit | Steigerung der Unterrichtseffizienz | Führen | Kap. 3.4 |
+| 9 | Transparente Leistungserwartungen und -rückmeldungen | Stärkung der Leistungsbereitschaft | Führen | Kap. 3.4 |
+| 4 | Inhaltliche Klarheit | Systematischer Wissensaufbau als Grundlage für tiefes Verstehen | Bilden | Kap. 3.5 |
+| 5 | Sinnstiftendes Kommunizieren | Bildung in einer Welt, die komplizierter und unübersichtlicher geworden ist | Bilden | Kap. 3.5 |
+| 6 | Methodentiefe und Methodenvielfalt | Aufbau von Methodenkompetenz | Bilden | Kap. 3.5 |
+| 3 | Lernförderliches Klima | Vertrauensbildung als Grundlage für ein Arbeitsbündnis | Fördern | Kap. 3.6 |
+| 7 | Individuelles Fördern im gemeinsamen Unterricht | Personalisierung der Bildungsprozesse | Fördern | Kap. 3.6 |
+| 8 | Intelligentes Üben | Sicherung der Nachhaltigkeit der Kompetenzentwicklung | Fördern | Kap. 3.6 |
+| 10 | Vorbereitete Umgebung | Herstellen einer guten Ordnung | Fundament | Kap. 3.6 |
 | 11 | Joker | Weitere, insbesondere fachdidaktische oder schulform- und schulstufenspezifische Merkmale | – | – |
 
-Manche Titel verschieben sich zwischen den Ausgaben. Merkmal 6 heisst heute «Methodentiefe und Methodenvielfalt», weil übertriebene Vielfalt ohne sichere Routine den Lernerfolg mindert (→ Kap. 2.5). Merkmal 7 wechselt zwischen «Individuelles Fördern im gemeinsamen Unterricht», «Individuelles und gemeinsames Fördern» und «Gemeinsames und individuelles Fördern».
+Manche Titel verschieben sich zwischen den Ausgaben. Merkmal 6 heisst heute «Methodentiefe und Methodenvielfalt», weil übertriebene Vielfalt ohne sichere Routine den Lernerfolg mindert (→ Kap. 3.5). Merkmal 7 wechselt zwischen «Individuelles Fördern im gemeinsamen Unterricht», «Individuelles und gemeinsames Fördern» und «Gemeinsames und individuelles Fördern».
 
-Die Dachstruktur balanciert konkurrierende Ansprüche (Antinomien) aus. **Führen** mit den Merkmalen 1, 2 und 9 regelt das Verhältnis von Führung und Freigabe. **Bilden** mit 5, 4 und 6 verbindet Vertiefung mit Besinnung. **Fördern** mit 3, 7 und 8 verknüpft eigenes mit gemeinschaftlichem Lernen. Als Fundament stützt Merkmal 10 alle drei Säulen. Viele Merkmale verstärken einander. Klare Strukturierung hebt Lernzeit und Klima, während inhaltliche Klarheit transparente Erwartungen stützt. Vorbereitete Räume sparen Zeit, und Methodenvielfalt erleichtert individuelles Fördern. Statt alle zehn zugleich zu maximieren, erreichst du eine Stimmigkeit höherer Ordnung durch Mass und Ordnung. Die Einordnung weiterer Prozessmodelle und Übungsformen unter dieses Dach nimmt dieses Handbuch bündelnd vor.
+Die Dachstruktur balanciert konkurrierende Ansprüche (Antinomien) aus. **Führen** mit den Merkmalen 1, 2 und 9 regelt das Verhältnis von Führung und Freigabe. **Bilden** mit 5, 4 und 6 verbindet Vertiefung mit Besinnung. **Fördern** mit 3, 7 und 8 verknüpft eigenes mit gemeinschaftlichem Lernen. Als Fundament stützt Merkmal 10 alle drei Säulen. Viele Merkmale verstärken einander. Klare Strukturierung hebt Lernzeit und Klima, während inhaltliche Klarheit transparente Erwartungen stützt. Vorbereitete Räume sparen Zeit, und Methodenvielfalt erleichtert individuelles Fördern. Statt alle zehn zugleich zu maximieren, erreichst du eine Stimmigkeit höherer Ordnung durch Mass und Ordnung. Die Ordnung unter dem Dach «Führen – Bilden – Fördern» stammt aus *Guter Unterricht*. Wo dieses Handbuch Inhalte aus *Unterrichtsmethoden I* und *II* darunter einsortiert, ist das seine eigene Zuordnung.
 
 *Belege: Meyer, Guter Unterricht, Kap. 1.3, 2.1, 5.2, 5.4, S. 18, 24–25, 194, 199–200; Meyer/Junghans, Unterrichtsmethoden I, Lektion 7.2, S. 214–215; Meyer/Junghans, Unterrichtsmethoden II, Lektion 1.4, S. 33–35.*
 
@@ -286,7 +292,7 @@ Die Dachstruktur balanciert konkurrierende Ansprüche (Antinomien) aus. **Führe
 
 In allen Schulformen und Stufen eignet sich der Katalog für Stärken-Schwächen-Analysen, eigene Entwicklungsziele, kollegiales Hospitieren, Schülerfeedback, Coaching, Stundennachbesprechungen sowie Inspektion und Schulentwicklung. Für empirische Forschung fehlen ihm dagegen validierte Testitems. Je nach Lerngruppe verschieben sich die Schwerpunkte: Geflüchtete Jugendliche brauchen anfangs besonders klare Strukturen, Hochbegabte profitieren stark von intelligentem Üben.
 
-Konzeptneutral gilt der Katalog für alle Grundformen des Drei-Säulen-Modells: Direkte Instruktion, Individualisierender Unterricht (etwa Wochenplanarbeit) und Kooperativer Unterricht in Teams. Hinzu treten die Einrichtungsarbeit zum Aufbau von Arbeitsfähigkeit sowie die Marktplatzarbeit zur öffentlichen Ergebnispräsentation (→ Kap. 2.5). Die Formen konkurrieren nicht, sondern entfalten gemeinsam ihre Stärke. Auch digitales Lernen verlangt keine neuen Kriterien, weil Lernen stets leibhaftig bleibt; einzig technische Qualität und Verlässlichkeit kommen hinzu (→ Kap. 2.8).
+Konzeptneutral gilt der Katalog für alle Grundformen des Drei-Säulen-Modells: Direkte Instruktion, Individualisierender Unterricht (etwa Wochenplanarbeit) und Kooperativer Unterricht in Teams. Hinzu treten die Einrichtungsarbeit zum Aufbau von Arbeitsfähigkeit sowie die Marktplatzarbeit zur öffentlichen Ergebnispräsentation (→ Kap. 3.5). Die Formen konkurrieren nicht, sondern entfalten gemeinsam ihre Stärke. Auch digitales Lernen verlangt keine neuen Kriterien, weil Lernen stets leibhaftig bleibt; einzig technische Qualität und Verlässlichkeit kommen hinzu (→ Kap. 3.8).
 
 > **Was heisst das für meinen Unterricht?**
 > - Setze den Zehnerkatalog als persönliche Diagnose-Brille ein: Wähle zwei bis drei starke Bereiche und genau ein Entwicklungsfeld statt des Giesskannenprinzips (→ Teil 2, Schritt 10).
@@ -298,13 +304,17 @@ Konzeptneutral gilt der Katalog für alle Grundformen des Drei-Säulen-Modells: 
 
 ---
 
-## 2.4 Führen und Strukturieren
+## 3.4 Führen und Strukturieren
 
-Am Beginn des Dachs «Führen – Bilden – Fördern» steht das Führen mit den Merkmalen 1, 2 und 9 sowie der zeitlichen Stundenstrukturierung. Kompetenzorientierung und Planungslogik folgen anschliessend (→ Kap. 2.7).
+**Kernaussage:** Führen heisst, Struktur und Freiraum auszubalancieren. Dazu gehören die Merkmale 1, 2 und 9 sowie die zeitliche Stundenstrukturierung.
+
+Am Beginn des Dachs «Führen – Bilden – Fördern» steht das Führen. Kompetenzorientierung und Planungslogik folgen anschliessend (→ Kap. 3.7).
 
 ### Merkmal 1: Klare Strukturierung
 
-Empirisch zeigt die klare Strukturierung den stärksten Einfluss auf den Lernerfolg. Klarheit entsteht nicht von selbst, sondern in täglicher Zusammenarbeit mit der Klasse. Drei Bausteine wirken zusammen: eine kooperative Unterrichtsführung, eine geschickte Aufgabenstellung passend zur Lernausgangslage und ein schlüssiger methodischer Gang. Sichtbar wird das in sauberer Regie, klaren Aufträgen und ruhiger Taktung; in der Tiefenstruktur wächst eine gemeinsam getragene Ordnung. Entscheidend bleibt die passende Balance von Führung und Freigabe vor Ort.
+**Kernaussage:** Klarheit entsteht nicht von selbst, sondern in täglicher Zusammenarbeit mit der Klasse. Drei Bausteine wirken zusammen: kooperative Unterrichtsführung, geschickte Aufgabenstellung und schlüssiger methodischer Gang.
+
+Beim Lernerfolg gehört die klare Strukturierung zusammen mit der echten Lernzeit zu den empirisch ermittelten Spitzenreitern unter den zehn Merkmalen. Meyer warnt allerdings davor, solche Durchschnittswerte einfach in die eigene Theorie zu übernehmen. Klarheit entsteht nicht von selbst, sondern in täglicher Zusammenarbeit mit der Klasse. Drei Bausteine wirken zusammen: eine kooperative Unterrichtsführung, eine geschickte Aufgabenstellung passend zur Lernausgangslage und ein schlüssiger methodischer Gang. Sichtbar wird das in sauberer Regie, klaren Aufträgen und ruhiger Taktung; in der Tiefenstruktur wächst eine gemeinsam getragene Ordnung. Entscheidend bleibt die passende Balance von Führung und Freigabe vor Ort.
 
 #### Teilmerkmal 1: Kooperative Unterrichtsführung
 
@@ -343,7 +353,7 @@ Diese Prinzipien bleiben wertvoll, passen aber primär auf lehrerzentrierten Unt
 
 ### Merkmal 2: Hoher Anteil echter Lernzeit
 
-Die Stundenzahl kannst du nicht ändern, wohl aber deren Nutzung über ein gutes Klima und klare Strukturen.
+**Kernaussage:** Die Stundenzahl kannst du nicht ändern, wohl aber deren Nutzung über ein gutes Klima und klare Strukturen.
 
 #### Drei Zeitmasse und echte Lernzeit
 
@@ -369,13 +379,13 @@ Schulzeit gliedert sich in die Vorgabe der Stundentafel, den realisierten Unterr
 
 #### Lob der Langsamkeit und Forschung
 
-Schnelles Tempo hat keinen Eigenwert; bewusste Entschleunigung intensiviert das Lernen. Carroll (1963) und Blooms *Mastery Learning* belegen echte Lernzeit breit; Hattie nennt dafür `d = 0,67`. **Für deinen Unterricht heisst das:** Plane ausreichend Zeit für vertiefende Durchdringung statt oberflächlicher Eile. **Kritische Einordnung:** Blosse Zeitverlängerung ohne gute Aufgaben bleibt wirkungslos (vgl. Kasten «Forschungszahlen richtig lesen»). Langeweile wirkt stark negativ mit `d = −0,46`. **Für deinen Unterricht heisst das:** Beuge Unterforderung mit abwechslungsreichen, klug gestaffelten Aufträgen vor. **Kritische Einordnung:** Ein Minuswert warnt vor Monotonie, verrät aber nicht, ob Über- oder Unterforderung dahintersteckt (vgl. Kasten «Forschungszahlen richtig lesen»). Als «Zeitmeister» durch den Stoff zu jagen hilft niemandem, wenn nichts ankommt.
+Schnelles Tempo hat keinen Eigenwert; bewusste Entschleunigung intensiviert das Lernen. Carroll (1963) belegt echte Lernzeit breit; für Blooms *Mastery Learning* nennt Hattie `d = 0,67`. **Für deinen Unterricht heisst das:** Plane ausreichend Zeit für vertiefende Durchdringung statt oberflächlicher Eile. **Kritische Einordnung:** Blosse Zeitverlängerung ohne gute Aufgaben bleibt wirkungslos (vgl. Kasten «Forschungszahlen richtig lesen»). Langeweile wirkt stark negativ mit `d = −0,46`. **Für deinen Unterricht heisst das:** Beuge Unterforderung mit abwechslungsreichen, klug gestaffelten Aufträgen vor. **Kritische Einordnung:** Ein Minuswert warnt vor Monotonie, verrät aber nicht, ob Über- oder Unterforderung dahintersteckt (vgl. Kasten «Forschungszahlen richtig lesen»). Als «Zeitmeister» durch den Stoff zu jagen hilft niemandem, wenn nichts ankommt.
 
 *Belege: Meyer, Guter Unterricht, Kap. 3.2, S. 66–76; Meyer/Junghans, Unterrichtsmethoden II, Lektion 4.6, S. 122–124.*
 
 ### Merkmal 9: Transparente Leistungserwartungen
 
-Gute Erwartungen stützen sich auf einen pädagogischen Leistungsbegriff: Er bewertet Prozess und Produkt und sieht die Schule in der Bringschuld, Leistung erst zu ermöglichen. Gute Vorgaben vereinen Lehrplan samt Ausgangslage, Sachanspruch, offene Ziele in der nächsten Entwicklungszone und faire Lerngelegenheiten.
+**Kernaussage:** Gute Erwartungen stützen sich auf einen pädagogischen Leistungsbegriff: Er bewertet Prozess und Produkt und sieht die Schule in der Bringschuld, Leistung erst zu ermöglichen. Gute Vorgaben vereinen Lehrplan samt Ausgangslage, Sachanspruch, offene Ziele in der nächsten Entwicklungszone und faire Lerngelegenheiten.
 
 #### Vier Teilmerkmale
 
@@ -402,7 +412,23 @@ Wie gliederst du Stunden oder Einheiten ohne Gängelung? Diese seit dem 19. Jahr
 
 Ein **Unterrichtsschritt** trägt eine bestimmte didaktische Funktion wie Einführung, Erarbeitung, Sicherung oder Vertiefung. Dieselbe Methode kann je nach Platz Verschiedenes leisten. Der **methodische Gang** nach Klingberg meint die innere Prozesslogik zwischen diesen Schritten. Bei Störungen in der Tiefenstruktur steuerst du rechtzeitig um statt durchzubrettern. **Methodische Linienführungen** ordnen zehn Grundformen entlang von Inhalts-, Prozess- und Gefühlslinien stimmig zum Thema.
 
-Sieben bis acht gängige Phasenschemata folgen im Kern dem Grundrhythmus **EEE: Einstieg – Erarbeitung – Ergebnissicherung**. Dazu zählen Modelle von Comenius, Herbart, Rein, Gaudig, Grell und Galperin sowie Cognitive Apprenticeship und AVIVA. Meist führt EEE vom lehreraktiven Einstieg über die schüleraktive Erarbeitung zur gemeinsam verantworteten Sicherung. Auch Lernende können den Einstieg gestalten (→ Teil 2, Schritt 6). Das Muster wirkt fraktal von einer 20-Minuten-Sequenz bis zur mehrwöchigen Einheit. Ein Einstieg dauert manchmal fünf Minuten, eine Erarbeitung eine ganze Woche. Auch offene Formen wie Wochenplan oder Freiarbeit nutzen dieselbe Logik mit veränderten Rollen.
+Sieben bis acht gängige Phasenschemata folgen im Kern dem Grundrhythmus **EEE: Einstieg – Erarbeitung – Ergebnissicherung**. *Unterrichtsmethoden I* prüft acht Schemata von Comenius bis AVIVA; *Unterrichtsmethoden II* zählt sieben. Die Stufen im Überblick:
+
+- *Herbart:* Klarheit, Assoziation, System, Methode.
+- *Rein:* Vorbereitung, Darbietung, Verknüpfung, Zusammenfassung, Anwendung.
+- *Gaudig:* Arbeitsziel festsetzen, Arbeitsplan entwerfen, Arbeitsschritte ausführen, Ergebnis beurteilen und sichern.
+- *Grell und Grell:* lernförderliche Stimmung, informierender Einstieg, Informations-Input, Lernaufgabe, selbstständige Arbeit, Weiterverarbeitung, Auswertung.
+- *Galperin:* Orientierungsgrundlage, materielle Handlung, sprachliche Begleitung, äussere Sprache, Verinnerlichung; die Kontrollhandlung läuft in jeder Etappe mit.
+- *Cognitive Apprenticeship:* Modeling, Coaching, Scaffolding, Fading, Articulation, Reflection, Exploration.
+- *AVIVA:* Ankommen, Vorwissen aktivieren, Informieren, Verarbeiten, Auswerten.
+
+Schweizer Modelle ergänzen die Reihe:
+
+- *PADUA* (Aebli): Problemdarstellung, Aufbau, Durcharbeiten, Üben, Anwenden.
+- *KAFKASAMBA* (Reusser): Kontakt herstellen, Aufbauen, Flexibilisieren, Konsolidieren, Anwenden (Lehrperspektive); Situieren, Anstossen, Modellieren, Begleiten und Beraten, Auswerten (Lernperspektive).
+- *RITA* (Schubiger): Ressourcen aktivieren, Informationen verarbeiten, Transfer anbahnen, Auswerten.
+
+Meist führt EEE vom lehreraktiven Einstieg über die schüleraktive Erarbeitung zur gemeinsam verantworteten Sicherung. Auch Lernende können den Einstieg gestalten (→ Teil 2, Schritt 6). Das Muster wirkt fraktal von einer 20-Minuten-Sequenz bis zur mehrwöchigen Einheit. Ein Einstieg dauert manchmal fünf Minuten, eine Erarbeitung eine ganze Woche. Auch offene Formen wie Wochenplan oder Freiarbeit nutzen dieselbe Logik mit veränderten Rollen.
 
 #### Baukasten-Modell, Methodenkreuz und 45-Minuten-Takt
 
@@ -428,21 +454,25 @@ Viele Stunden, Wochen und Schuljahre brechen einfach ab – kein persönliches V
 > - Stoppe eine Woche lang Zeitverluste durch Wege, Pausen und Organisatorisches und lagere Zeitfresser aus.
 > - Kläre Aufträge unmissverständlich und benenne vor Prüfungen offen Bezugsnorm und Fehlerkultur (→ Teil 2, Schritt 1 und 5).
 > - Nutze Scharnierstellen für kurze Reflexionen: *Was haben wir erreicht? Was nützt es uns? Wie geht es weiter?* (→ Teil 2, Schritt 4).
-> - Wähle bei Bedarf gezielt eines der zehn Lerngerüste und plane seinen schrittweisen Abbau sofort mit ein (→ Kap. 2.7).
+> - Wähle bei Bedarf gezielt eines der zehn Lerngerüste und plane seinen schrittweisen Abbau sofort mit ein (→ Kap. 3.7).
 
-*Belege: Meyer, Guter Unterricht, Kap. 3.1–3.2, 3.9, 5.4, S. 54, 68–69, 149–150, 200; Meyer/Junghans, Unterrichtsmethoden I, Lektion 5, Landkarte Nr. 3, S. 127–133, 137–168, 170; Meyer/Junghans, Unterrichtsmethoden II, Lektion 4.6, 5.1, 8.1, 8.5, S. 122–128, 235–243, 283–285, 288.*
+*Belege: Meyer, Guter Unterricht, Kap. 3.1–3.2, 3.9, 5.4, S. 54, 68–69, 149–150, 200; Meyer/Junghans, Unterrichtsmethoden I, Lektion 5, S. 127–133, 137–168, 170; Meyer/Junghans, Unterrichtsmethoden II, Lektion 4.6, 5.1, 8.1, 8.5, S. 122–128, 235–243, 283–285, 288.*
 
 ---
 
-## 2.5 Bilden, Vermitteln und Methodik
+## 3.5 Bilden, Vermitteln und Methodik
 
-Drei Qualitätsmerkmale klären gemeinsam, *was* eine Klasse lernt und *wie* dies gelingt. Es sind Inhaltliche Klarheit, Sinnstiftendes Kommunizieren sowie Methodentiefe und Methodenvielfalt – die Merkmale 4 bis 6 des Zehnerkatalogs (→ Kap. 2.3). Sie zielen auf Bildung und ergänzen Führung sowie Förderung. Das Strukturmodell samt Drei-Säulen-Modell ordnet dabei die Methodenvielfalt für deine Planung (→ Teil 2, Schritt 3 und Schritt 7).
+**Kernaussage:** Bilden heisst, Inhalte klar zu machen, persönlichen Sinn zu stiften und ein sicher beherrschtes Methodenrepertoire aufzubauen. Das leisten die Merkmale 4 bis 6 des Zehnerkatalogs (→ Kap. 3.3): Inhaltliche Klarheit, Sinnstiftendes Kommunizieren sowie Methodentiefe und Methodenvielfalt.
+
+Sie zielen auf Bildung und ergänzen Führung sowie Förderung. Das Strukturmodell samt Drei-Säulen-Modell ordnet dabei die Methodenvielfalt für deine Planung (→ Teil 2, Schritt 3 und Schritt 7).
 
 *Belege: Meyer, Guter Unterricht, Kap. 3.5, 5.4, S. 99, 200.*
 
 ### Merkmal 4: Inhaltliche Klarheit
 
-Ohne Klarheit verstehen Lernende nur Bahnhof und lernen nichts. Ein Inhalt ist kein fertiger Stoff zum Portionieren. Auf der Planungsebene formulierst du *Themenstellungen*. Erst im gemeinsamen Handeln entsteht der *Inhalt*: Aus einem ausgestopften Igel machen erst Betasten, Fragen und Berichte der Kinder einen Lerngegenstand.
+**Kernaussage:** Ohne Klarheit verstehen Lernende nur Bahnhof und lernen nichts. Ziel bleibt *tiefes Verstehen*.
+
+Ein Inhalt ist kein fertiger Stoff zum Portionieren. Auf der Planungsebene formulierst du *Themenstellungen*. Erst im gemeinsamen Handeln entsteht der *Inhalt*: Aus einem ausgestopften Igel machen erst Betasten, Fragen und Berichte der Kinder einen Lerngegenstand.
 
 Gleichzeitig wächst Wissen in drei Bereichen:
 - *knowing that:* Faktenwissen wie ein Merkvers;
@@ -468,7 +498,7 @@ Hinzu kommen kreis- und spiralförmige Verläufe. Prüfe zudem den Bildungsgehal
 
 #### Was die Forschung sagt
 
-Die Studienlage ist weniger eindeutig als bei den ersten drei Merkmalen. Dennoch erreicht die «Klarheit der Lehrperson» nach Hattie (2024) eine Effektstärke von `d = 0,85`. In der SCHOLASTIK-Studie zeichnete sie als einzige Variable alle Bestklassen aus. Das Aktivieren von Vorwissen liegt bei `d = 0,96`. Dieser Wert gilt ausdrücklich für Vorwissen, nicht für den Advance Organizer; übergeordnete Ankerideen bleiben ein ungemessener Praxistipp.
+Meyer räumt ein: Hier sind die Befunde weniger klar als bei den ersten drei Merkmalen. Dennoch erreicht die «Klarheit der Lehrperson» nach Hattie (2024) eine Effektstärke von `d = 0,85`. In der SCHOLASTIK-Studie zeichnete sie als einzige Variable alle Bestklassen aus. Das Aktivieren von Vorwissen liegt bei `d = 0,96`. Dieser Wert gilt ausdrücklich für Vorwissen, nicht für den Advance Organizer; übergeordnete Ankerideen bleiben ein ungemessener Praxistipp.
 
 **Für deinen Unterricht heisst das:** Schärfe deine Erklärungen in der Vorbereitung und kläre zu Beginn jedes Themas das Vorwissen. **Kritische Einordnung:** Auch hohe Durchschnittswerte ersetzen keine Passung an deine Klasse und mischen teils ungleiche Studien (→ Kasten «Forschungszahlen richtig lesen»).
 
@@ -482,7 +512,7 @@ Meide zwei Fehlformen. Die *Abbilddidaktik* kopiert die Fachwissenschaft und ver
 
 ### Merkmal 5: Sinnstiftendes Kommunizieren
 
-Guter Unterricht lässt Klasse und Lehrperson gemeinsam persönlichen Sinn entdecken. Lernende spüren den Gebrauchswert von Wissen, entwickeln Interessen und teilen Überzeugungen. Fachleute schätzen dieses Merkmal oft als das zentralste des gesamten Katalogs. Empirisch ist es schwer messbar, weil Sinn flüchtig bleibt und Familie oder Peergroup oft stärker wirken. Erhoffte Folgen sind kritische Urteilskraft, Kommunikationsfähigkeit und Verantwortung.
+**Kernaussage:** Guter Unterricht lässt Klasse und Lehrperson gemeinsam persönlichen Sinn entdecken. Lernende spüren den Gebrauchswert von Wissen, entwickeln Interessen und teilen Überzeugungen. Fachleute schätzen dieses Merkmal oft als das zentralste des gesamten Katalogs. Empirisch ist es schwer messbar, weil Sinn flüchtig bleibt und Familie oder Peergroup oft stärker wirken. Erhoffte Folgen sind kritische Urteilskraft, Kommunikationsfähigkeit und Verantwortung.
 
 Drei Teilmerkmale tragen diese Kultur:
 1. **Individuelle Sinnkonstruktion:** Sinn lässt sich weder befehlen noch durch Lob oder Tadel verordnen. Jede Person filtert Angebote durch ihr *biografisches Gepäck*. Nur persönlich Bedeutsames überdauert.
@@ -499,7 +529,9 @@ Echte Schülerdiskussionen erreichen `d = 0,82`. Dennoch fehlte in 60 % von 3000
 
 ### Merkmal 6: Methodentiefe und Methodenvielfalt
 
-Unterricht stärkt selbstständiges Arbeiten durch Methodenkompetenz und erschliesst durch Vielfalt reiche Ergebnisse. Ältere Entwürfe betonten nur die Vielfalt; heute steht die **Methodentiefe** – ein sicher beherrschter Grundstock – voran. Drei Gründe sprechen dafür: Methoden folgen Zielen und Inhalten, pauschale Vielfalt verpufft, und ständiger Wechsel senkt den Lernerfolg. Der wahre Gegenpol zur Vielfalt heisst nicht Monotonie, sondern *Flachheit*. Weil Plenumsunterricht jedoch den Alltag dominiert, bleibt Methodenvielfalt im Titel wichtig, selbst wenn kompakte Übersichten nur «Methodentiefe» nennen.
+**Kernaussage:** Unterricht stärkt selbstständiges Arbeiten durch Methodenkompetenz und erschliesst durch Vielfalt reiche Ergebnisse. Heute steht die **Methodentiefe** – ein sicher beherrschter Grundstock – voran.
+
+Ältere Entwürfe betonten nur die Vielfalt; heute steht die Methodentiefe voran. Drei Gründe sprechen dafür: Methoden folgen Zielen und Inhalten, pauschale Vielfalt verpufft, und ständiger Wechsel senkt den Lernerfolg. Der wahre Gegenpol zur Vielfalt heisst nicht Monotonie, sondern *Flachheit*. Weil Plenumsunterricht jedoch den Alltag dominiert, bleibt Methodenvielfalt im Titel wichtig, selbst wenn kompakte Übersichten nur «Methodentiefe» nennen.
 
 #### Fünf Teilmerkmale und umgekehrte U-Kurve
 
@@ -532,7 +564,11 @@ Kleinste Einheit ist die *Handlungssituation*. Sie dauert Sekunden bis wenige Mi
 - *Operatoren* sind Arbeitsverben in Lehrplänen wie *nennen*, *beschreiben* oder *begründen* (rund 100 und mehr). Sie benennen, *was* Lernende leisten sollen.
 - *Inszenierungstechniken* sind Handgriffe wie Zeigen, Verrätseln, Vergrössern, Vergleichen oder Fragen (über 1000). Sie zeigen, *wie* du Inhalte darstellst, und lassen dir viel Freiheit.
 
-Anders als manche Planungsmodelle trennt die Methodik beide Bausteine klar (→ Glossar). Ein Beispiel aus einer Montessori-Klasse zeigt mehrere Kniffe zugleich. Die Lehrerin legt ein grosses gelbes Tuch als Sonne aus, zeigt eine winzige blaugrüne Glasmurmel und fragt bloss *… und!?* Sofort beginnt ein Gespräch über Grössenverhältnisse – ausgelöst durch Zeigen, Erklären, massstäbliches Verkleinern, Verrätseln und Nahebringen. Das wichtigste Mikrowerkzeug bleibt die Lehrerfrage: Stelle offene Fragen und warte zehn Sekunden, statt die erste Meldung sofort aufzurufen (→ Teil 2, Schritt 8). Auch Melden, Zuhören, Körpersprache und Störungen gehören auf diese Ebene.
+Die Methodik trennt Operatoren und Inszenierungstechniken klar (→ Glossar). *Unterrichtsplanung* tut das nicht.
+
+Ein Beispiel aus einer Montessori-Klasse zeigt mehrere Kniffe zugleich. Die Lehrerin legt ein grosses gelbes Tuch als Sonne aus, zeigt eine winzige blaugrüne Glasmurmel und fragt bloss *… und!?* Sofort beginnt ein Gespräch über Grössenverhältnisse – ausgelöst durch Zeigen, Erklären, massstäbliches Verkleinern, Verrätseln und Nahebringen.
+
+Das wichtigste Mikrowerkzeug bleibt die Lehrerfrage: Stelle offene Fragen und warte zehn Sekunden, statt die erste Meldung sofort aufzurufen (→ Teil 2, Schritt 8). Auch Melden, Zuhören, Körpersprache und Störungen gehören auf diese Ebene.
 
 #### Mesoebene: Handlungsmuster und Sozialformen
 
@@ -563,9 +599,9 @@ Oben bündeln sich alle Strukturen zu fünf eigenständigen **Grundformen**:
 4. **Kooperativer Unterricht:** vor allem Projektarbeit und kooperative Lernformen.
 5. **Marktplatzarbeit:** öffentliche Präsentation von Ergebnissen für Feedback und neue Lernimpulse.
 
-Die Grundformen 2 bis 4 bilden das **Drei-Säulen-Modell**. Die Einrichtungsarbeit überspannt sie als Bogen, die Marktplatzarbeit trägt sie als Basis. Gute Praxis verschränkt alle Säulen statt das Plenum abzuschaffen, sonst leiden Klarheit und Sinnstiftung. Das richtige Mass entscheidet der «bunte Tisch der Praxis», nicht der «graue Tisch der Theorie».
+Die Grundformen 2 bis 4 bilden das **Drei-Säulen-Modell**. Die Einrichtungsarbeit überspannt sie als Bogen, die Marktplatzarbeit trägt sie als Basis. Gute Praxis verschränkt alle Säulen statt das Plenum abzuschaffen, sonst leiden Klarheit und Sinnstiftung. Nicht der «graue Tisch der Theorie» bestimmt das richtige Mass, sondern der «bunte Tisch der Praxis».
 
-Die Winterhuder Reformschule in Hamburg zeigt diesen Alltag: Nach dem Morgenkreis in Stammgruppen (Einrichtungsarbeit) folgen knappe Plenumsphasen zur kulturellen Basis, dann Projekt- und Werkstattarbeit. Bei Hattie erreicht kooperatives Lernen `d = 0,47`, direkte Instruktion `d = 0,45` und individualisierender Unterricht nur `d = 0,23`.
+Die Winterhuder Reformschule in Hamburg zeigt diesen Alltag: Nach dem Morgenkreis in Stammgruppen (Einrichtungsarbeit) folgen knappe Plenumsphasen zur kulturellen Basis, dann Projekt- und Werkstattarbeit. Bei Hattie kommt kooperatives Lernen auf `d = 0,47`, direkte Instruktion auf `d = 0,45` und individualisierender Unterricht nur `d = 0,23` (so *Unterrichtsmethoden II*; *Guter Unterricht* nennt für Letzteren 0,25, und im Methodenteil dieses Handbuchs steht für kooperative Lernformen 0,61 nach Hattie und Zierer 2020).
 
 **Für deinen Unterricht heisst das:** Verzichte trotz des tiefen Werts nicht auf individuelle Planarbeit, sondern baue sie schrittweise mit klaren Gerüsten auf. **Kritische Einordnung:** Auch hier messen Durchschnitte bloss ausgewählte Leistungsdaten und blenden den Entwicklungsstand deiner Klasse aus (→ Kasten «Forschungszahlen richtig lesen»). Als Leitmaxime gilt: *Mischwald ist besser als Monokultur.* Monokulturen lohnen kurzfristig, doch erst Mischwald wächst nachhaltig und krisenfest (→ Teil 2, Schritt 3 und Schritt 7).
 
