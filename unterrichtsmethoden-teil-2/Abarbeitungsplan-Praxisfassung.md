@@ -233,15 +233,15 @@ node unterrichtsmethoden-teil-2/handbuch/werkzeuge/build_landkarte_docx.js unter
 python3 unterrichtsmethoden-teil-2/handbuch/werkzeuge/messung.py unterrichtsmethoden-teil-2/handbuch/Methodenhandbuch-Arbeitsfassung.docx
 ```
 
-## 12. Entscheidungen (von David auszufüllen)
+## 12. Entscheidungen (von David, 15. Dezember 2026)
 
 | ID | Entscheid | Datum |
 |---|---|---|
-| E1 | | |
-| E2 | | |
-| E3 | | |
-| E4 | | |
-| E5 | | |
-| E6 | | |
-| E7 | | |
-| E8 | | |
+| E1 | (a) Nur eigener Gebrauch. Keine Weitergabe; volle Detailtiefe zulässig. Vor einer späteren Weitergabe (b/c) ist das Urheberrecht zu klären (B14). | 15.12.2026 |
+| E2 | Zwei Fassungen. Arbeitsfassung (`karten/`, `M2-Methodenlandkarte.md`) bleibt unverändert; Praxisfassung neu in `praxisfassung/`. | 15.12.2026 |
+| E3 | (b) Knapper Hinweiskasten zu den Grenzen von Effektstärken und Meta-Analysen mit 1–2 zusätzlichen Quellen; die Quellen legt David vor der Aufnahme fest (AP7). Ziel T14 ≥ 80 %. | 15.12.2026 |
+| E4 | Eine Fundstelle pro Karte am Ende; zusätzlich «(S. x)» nur bei Effektstärken und Studienergebnissen. | 15.12.2026 |
+| E5 | Ausführliche Karte ≤ 2 Seiten, Kurzkarten 3–5 Sätze, Verweislisten als Register im Anhang. Gesamtziel etwa 200 Seiten (wegen E7 ohne T0 gerechnet). | 15.12.2026 |
+| E6 | Kapitelordnung T1–T11 bleibt; dazu Situationsregister «Ich will …» und die Landkarte als Hauptzugang. | 15.12.2026 |
+| E7 | T0 bleibt vollständig erhalten (nur sprachlich nach R2–R6 überarbeitet, Interna entfernt). AP5 wird damit zu «T0 überarbeiten», nicht kürzen; das Kriterium B12 wird bewusst nicht verfolgt. | 15.12.2026 |
+| E8 | Markdown als Quelle, Word als Ausgabe, PDF bei Bedarf. | 15.12.2026 |
