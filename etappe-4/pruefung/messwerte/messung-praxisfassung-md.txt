@@ -1,0 +1,38 @@
+## Kennzahlen: etappe-4/praxisfassung/Gesamthandbuch-Praxisfassung.md
+
+- K1 Wörter gesamt: 31503
+- K2 Quellenklammern (mit Meyer oder Q1–Q4): 0
+- K3 Seitenangaben «S. …»: 126
+- K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 0
+- K5 Anteil Wörter in Quellenklammern: 0% (0 Wörter)
+- K6 Listenpunkte / Fliesstextabsätze: 558 / 437
+- K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 0.2% (9 Stellen, 67 Wörter)
+- K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 16.3 / 13.0 / 9%
+- K10 Sätze mit Passivmuster: 0%
+- K11 verschiedene Zitierformate (normalisiert) / davon mit ≥ 10 Vorkommen: 0 / 0
+- K12 Hattie-Nennungen / davon mit kritischer Einordnung: 35 / 7
+- K13 Kästen «Was heisst das für meinen Unterricht?»: 10
+- K14 Passagen «im Wortlaut»: 0
+
+## Aufteilung nach Teilen (Wörter)
+
+- Vorspann: 97 (0%)
+- Teil 0: Einstieg: 363 (1%)
+- Teil 1: Management Summary: 500 (2%)
+- Teil 2: Unterrichtsleitfaden: 7297 (23%)
+- Teil 3: Hintergrund – Meyers Kernaussagen: 18512 (58%)
+- Teil 4: Glossar: 1480 (5%)
+- Teil 5: Werkzeuge für deinen Schreibtisch: 3485 (11%)
+- Teil 6: Quellen: 230 (1%)
+
+## Interne Vermerke (Treffer; Ziel in der Praxisfassung: 0)
+
+- PDF-Hinweise: 0
+- Notiz-Kürzel N1–N5: 0
+- Hinweise auf Notizen («laut Notiz»): 0
+- Auszug-Hinweise («im Auszug»): 0
+- Repository / GitHub / Commit: 0
+- Dateipfade (.md): 0
+- Etappe (Projekt): 0
+- Gemini / Sonnet / Agenten: 0
+- Bauplan / Qualitätscheck / Prüfbericht: 0

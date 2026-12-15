@@ -1,0 +1,80 @@
+Teil-0-und-1-Einstieg-Summary.md: - K1 Wörter gesamt: 851
+Teil-0-und-1-Einstieg-Summary.md: - K2 Quellenklammern (mit Meyer oder Q1–Q4): 0
+Teil-0-und-1-Einstieg-Summary.md: - K3 Seitenangaben «S. …»: 7
+Teil-0-und-1-Einstieg-Summary.md: - K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 0
+Teil-0-und-1-Einstieg-Summary.md: - K5 Anteil Wörter in Quellenklammern: 0% (0 Wörter)
+Teil-0-und-1-Einstieg-Summary.md: - K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 0.0% (0 Stellen, 0 Wörter)
+Teil-0-und-1-Einstieg-Summary.md: - K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 17.7 / 13 / 11%
+Teil-0-und-1-Einstieg-Summary.md: - K12 Hattie-Nennungen / davon mit kritischer Einordnung: 0 / 0
+Teil-2-Unterrichtsleitfaden.md: - K1 Wörter gesamt: 7197
+Teil-2-Unterrichtsleitfaden.md: - K2 Quellenklammern (mit Meyer oder Q1–Q4): 0
+Teil-2-Unterrichtsleitfaden.md: - K3 Seitenangaben «S. …»: 35
+Teil-2-Unterrichtsleitfaden.md: - K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 0
+Teil-2-Unterrichtsleitfaden.md: - K5 Anteil Wörter in Quellenklammern: 0% (0 Wörter)
+Teil-2-Unterrichtsleitfaden.md: - K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 0.7% (7 Stellen, 50 Wörter)
+Teil-2-Unterrichtsleitfaden.md: - K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 20.8 / 15.0 / 12%
+Teil-2-Unterrichtsleitfaden.md: - K12 Hattie-Nennungen / davon mit kritischer Einordnung: 5 / 0
+Teil-3A-Hintergrund-Kap-2-1-bis-2-5.md: - K1 Wörter gesamt: 8859
+Teil-3A-Hintergrund-Kap-2-1-bis-2-5.md: - K2 Quellenklammern (mit Meyer oder Q1–Q4): 0
+Teil-3A-Hintergrund-Kap-2-1-bis-2-5.md: - K3 Seitenangaben «S. …»: 35
+Teil-3A-Hintergrund-Kap-2-1-bis-2-5.md: - K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 0
+Teil-3A-Hintergrund-Kap-2-1-bis-2-5.md: - K5 Anteil Wörter in Quellenklammern: 0% (0 Wörter)
+Teil-3A-Hintergrund-Kap-2-1-bis-2-5.md: - K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 0.2% (2 Stellen, 17 Wörter)
+Teil-3A-Hintergrund-Kap-2-1-bis-2-5.md: - K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 15.7 / 13 / 8%
+Teil-3A-Hintergrund-Kap-2-1-bis-2-5.md: - K12 Hattie-Nennungen / davon mit kritischer Einordnung: 19 / 5
+Teil-3B-Hintergrund-Kap-2-6-bis-2-10.md: - K1 Wörter gesamt: 9492
+Teil-3B-Hintergrund-Kap-2-6-bis-2-10.md: - K2 Quellenklammern (mit Meyer oder Q1–Q4): 0
+Teil-3B-Hintergrund-Kap-2-6-bis-2-10.md: - K3 Seitenangaben «S. …»: 33
+Teil-3B-Hintergrund-Kap-2-6-bis-2-10.md: - K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 0
+Teil-3B-Hintergrund-Kap-2-6-bis-2-10.md: - K5 Anteil Wörter in Quellenklammern: 0% (0 Wörter)
+Teil-3B-Hintergrund-Kap-2-6-bis-2-10.md: - K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 0.0% (0 Stellen, 0 Wörter)
+Teil-3B-Hintergrund-Kap-2-6-bis-2-10.md: - K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 16.4 / 13 / 10%
+Teil-3B-Hintergrund-Kap-2-6-bis-2-10.md: - K12 Hattie-Nennungen / davon mit kritischer Einordnung: 8 / 1
+Teil-4-Glossar.md: - K1 Wörter gesamt: 1442
+Teil-4-Glossar.md: - K2 Quellenklammern (mit Meyer oder Q1–Q4): 0
+Teil-4-Glossar.md: - K3 Seitenangaben «S. …»: 5
+Teil-4-Glossar.md: - K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 0
+Teil-4-Glossar.md: - K5 Anteil Wörter in Quellenklammern: 0% (0 Wörter)
+Teil-4-Glossar.md: - K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 0.0% (0 Stellen, 0 Wörter)
+Teil-4-Glossar.md: - K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 12.3 / 11.0 / 2%
+Teil-4-Glossar.md: - K12 Hattie-Nennungen / davon mit kritischer Einordnung: 0 / 0
+Teil-5-Werkzeuge.md: - K1 Wörter gesamt: 3355
+Teil-5-Werkzeuge.md: - K2 Quellenklammern (mit Meyer oder Q1–Q4): 0
+Teil-5-Werkzeuge.md: - K3 Seitenangaben «S. …»: 6
+Teil-5-Werkzeuge.md: - K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 0
+Teil-5-Werkzeuge.md: - K5 Anteil Wörter in Quellenklammern: 0% (0 Wörter)
+Teil-5-Werkzeuge.md: - K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 0.0% (0 Stellen, 0 Wörter)
+Teil-5-Werkzeuge.md: - K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 16.4 / 12.0 / 12%
+Teil-5-Werkzeuge.md: - K12 Hattie-Nennungen / davon mit kritischer Einordnung: 0 / 0
+Teil-6-Quellen.md: - K1 Wörter gesamt: 227
+Teil-6-Quellen.md: - K2 Quellenklammern (mit Meyer oder Q1–Q4): 0
+Teil-6-Quellen.md: - K3 Seitenangaben «S. …»: 5
+Teil-6-Quellen.md: - K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 0
+Teil-6-Quellen.md: - K5 Anteil Wörter in Quellenklammern: 0% (0 Wörter)
+Teil-6-Quellen.md: - K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 0.0% (0 Stellen, 0 Wörter)
+Teil-6-Quellen.md: - K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 12.8 / 13.5 / 0%
+Teil-6-Quellen.md: - K12 Hattie-Nennungen / davon mit kritischer Einordnung: 3 / 1
+Probe-Schritt6-und-Merkmal8.md: - K1 Wörter gesamt: 1294
+Probe-Schritt6-und-Merkmal8.md: - K2 Quellenklammern (mit Meyer oder Q1–Q4): 0
+Probe-Schritt6-und-Merkmal8.md: - K3 Seitenangaben «S. …»: 5
+Probe-Schritt6-und-Merkmal8.md: - K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 0
+Probe-Schritt6-und-Merkmal8.md: - K5 Anteil Wörter in Quellenklammern: 0% (0 Wörter)
+Probe-Schritt6-und-Merkmal8.md: - K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 0.7% (1 Stellen, 9 Wörter)
+Probe-Schritt6-und-Merkmal8.md: - K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 15.8 / 12.0 / 8%
+Probe-Schritt6-und-Merkmal8.md: - K12 Hattie-Nennungen / davon mit kritischer Einordnung: 2 / 0
+Kasten-Forschungszahlen.md: - K1 Wörter gesamt: 415
+Kasten-Forschungszahlen.md: - K2 Quellenklammern (mit Meyer oder Q1–Q4): 0
+Kasten-Forschungszahlen.md: - K3 Seitenangaben «S. …»: 3
+Kasten-Forschungszahlen.md: - K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 0
+Kasten-Forschungszahlen.md: - K5 Anteil Wörter in Quellenklammern: 0% (0 Wörter)
+Kasten-Forschungszahlen.md: - K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 0.0% (0 Stellen, 0 Wörter)
+Kasten-Forschungszahlen.md: - K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 11.7 / 9 / 10%
+Kasten-Forschungszahlen.md: - K12 Hattie-Nennungen / davon mit kritischer Einordnung: 6 / 2
+T5-Arbeitsblaetter-und-Kooperatives-Lernen.md: - K1 Wörter gesamt: 4174
+T5-Arbeitsblaetter-und-Kooperatives-Lernen.md: - K2 Quellenklammern (mit Meyer oder Q1–Q4): 0
+T5-Arbeitsblaetter-und-Kooperatives-Lernen.md: - K3 Seitenangaben «S. …»: 12
+T5-Arbeitsblaetter-und-Kooperatives-Lernen.md: - K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 0
+T5-Arbeitsblaetter-und-Kooperatives-Lernen.md: - K5 Anteil Wörter in Quellenklammern: 0% (0 Wörter)
+T5-Arbeitsblaetter-und-Kooperatives-Lernen.md: - K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 0.7% (4 Stellen, 29 Wörter)
+T5-Arbeitsblaetter-und-Kooperatives-Lernen.md: - K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 17.3 / 13 / 14%
+T5-Arbeitsblaetter-und-Kooperatives-Lernen.md: - K12 Hattie-Nennungen / davon mit kritischer Einordnung: 4 / 0

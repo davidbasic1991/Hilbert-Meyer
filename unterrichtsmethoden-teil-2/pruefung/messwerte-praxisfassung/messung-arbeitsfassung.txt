@@ -1,0 +1,41 @@
+## Kennzahlen am Text der Word-Datei
+
+- K1 Wörter gesamt: 165851
+- K2 Seitenangaben «(S. …)»: 3816
+- K3 voller Quellenname «Meyer/Junghans, Unterrichtsmethoden II»: 905
+- K4 «das Buch» / «laut Buch» / «im Buch»: 1290
+- K5 Anteil Wörter in Quellenklammern: 11% (18220 Wörter)
+- K6 Listenpunkte / Fliesstextabsätze: 3454 / 1959
+- K7 Absätze, die mit Buch/Quelle beginnen: 79 (4%)
+- K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 1.0% (201 Stellen)
+- K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 19.1 / 15 / 14%
+- K10 Sätze mit Passivmuster: 4%
+- K11 Zitierformate: «(S. x)» 3816 · «(Meyer/Junghans, UM II, …, S. x)» 662 · «(9.5.4, S. x)» 446 · «Fundstelle:»-Zeilen 189
+- K12 Hattie-Nennungen / davon mit kritischer Einordnung: 50 / 0
+
+## Aufteilung der Kartendateien T0–T11 nach Abschnittsart (Wörter)
+
+- Ausführliche Karten: 109298 (67%)
+- Kurzkarten: 10936 (7%)
+- Verweislisten: 12336 (8%)
+- Qualitätschecks: 4023 (2%)
+- Lese-/Aufbauhinweise, Übersichten: 5202 (3%)
+- Theorie/Einordnung (v. a. T0): 20423 (13%)
+- Summe: 162218
+
+## Interne Vermerke (Treffer; Ziel in der Praxisfassung: 0)
+
+- PDF-Hinweise: 9
+- Repository / GitHub: 2
+- Commit-Nummern: 3
+- Branch «main»: 1
+- Dateipfade (.md): 20
+- Inventardateien: 59
+- Kürzel Q3 / N7: 7
+- Etappe (Projekt): 1
+- Gemini / Gegenprüfung: 3
+- Qualitätscheck: 15
+- Abgedeckt-Vermerke: 12
+- Lektorats-/Prüfvermerke: 3
+- Platzhalter-Hinweise: 4
+- Skript-Hinweise: 1

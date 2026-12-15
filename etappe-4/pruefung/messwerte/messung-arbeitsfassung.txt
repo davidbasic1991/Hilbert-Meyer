@@ -1,0 +1,38 @@
+## Kennzahlen: etappe-4/Gesamthandbuch_Quellen-Meyer.md
+
+- K1 Wörter gesamt: 70592
+- K2 Quellenklammern (mit Meyer oder Q1–Q4): 1092
+- K3 Seitenangaben «S. …»: 1307
+- K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 125
+- K5 Anteil Wörter in Quellenklammern: 13% (9140 Wörter)
+- K6 Listenpunkte / Fliesstextabsätze: 1004 / 523
+- K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 1.5% (103 Stellen, 1093 Wörter)
+- K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 23.2 / 19 / 31%
+- K10 Sätze mit Passivmuster: 3%
+- K11 verschiedene Zitierformate (normalisiert) / davon mit ≥ 10 Vorkommen: 213 / 11
+- K12 Hattie-Nennungen / davon mit kritischer Einordnung: 30 / 0
+- K13 Kästen «Was heisst das für meinen Unterricht?»: 11
+- K14 Passagen «im Wortlaut»: 24
+
+## Aufteilung nach Teilen (Wörter)
+
+- Vorspann: 368 (1%)
+- Teil 0: Einstieg: 884 (1%)
+- Teil 1: Management Summary: 797 (1%)
+- Teil 2: Die Kernaussagen der drei Meyer-Bücher: 32786 (46%)
+- Teil 3: Die Anforderungen aus Meyers Unterrichtsplanung: 4792 (7%)
+- Teil 4: Glossar: 1972 (3%)
+- Teil 5: Unterrichtsleitfaden: 12553 (18%)
+- Teil 6: Anhang: 16831 (24%)
+
+## Interne Vermerke (Treffer; Ziel in der Praxisfassung: 0)
+
+- PDF-Hinweise: 4
+- Notiz-Kürzel N1–N5: 0
+- Hinweise auf Notizen («laut Notiz»): 2
+- Auszug-Hinweise («im Auszug»): 6
+- Repository / GitHub / Commit: 0
+- Dateipfade (.md): 0
+- Etappe (Projekt): 0
+- Gemini / Sonnet / Agenten: 0
+- Bauplan / Qualitätscheck / Prüfbericht: 1

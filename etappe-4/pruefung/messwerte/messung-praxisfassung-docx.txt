@@ -1,0 +1,27 @@
+## Kennzahlen: etappe-4/praxisfassung/Gesamthandbuch-Praxisfassung.docx
+
+- K1 Wörter gesamt: 30791
+- K2 Quellenklammern (mit Meyer oder Q1–Q4): 0
+- K3 Seitenangaben «S. …»: 0
+- K4 Quelle als Erzähler («Meyer nennt», «so Meyer», «Unterrichtsmethoden II argumentiert», «laut Q2» …): 0
+- K5 Anteil Wörter in Quellenklammern: 0% (0 Wörter)
+- K6 Listenpunkte / Fliesstextabsätze: 573 / 448
+- K8 Anteil längerer wörtlicher Zitate (≥ 6 Wörter in «»): 0.2% (9 Stellen, 67 Wörter)
+- K9 Satzlänge Ø / Median / Anteil > 25 Wörter: 14.5 / 13 / 5%
+- K10 Sätze mit Passivmuster: 0%
+- K11 verschiedene Zitierformate (normalisiert) / davon mit ≥ 10 Vorkommen: 0 / 0
+- K12 Hattie-Nennungen / davon mit kritischer Einordnung: 35 / 7
+- K13 Kästen «Was heisst das für meinen Unterricht?»: 10
+- K14 Passagen «im Wortlaut»: 0
+
+## Interne Vermerke (Treffer; Ziel in der Praxisfassung: 0)
+
+- PDF-Hinweise: 0
+- Notiz-Kürzel N1–N5: 0
+- Hinweise auf Notizen («laut Notiz»): 0
+- Auszug-Hinweise («im Auszug»): 0
+- Repository / GitHub / Commit: 0
+- Dateipfade (.md): 0
+- Etappe (Projekt): 0
+- Gemini / Sonnet / Agenten: 0
+- Bauplan / Qualitätscheck / Prüfbericht: 0
