@@ -236,11 +236,13 @@ python3 unterrichtsmethoden-teil-2/handbuch/werkzeuge/messung.py unterrichtsmeth
 
 | ID | Entscheid | Datum |
 |---|---|---|
-| E1 | | |
-| E2 | | |
-| E3 | | |
-| E4 | | |
-| E5 | | |
-| E6 | | |
-| E7 | | |
-| E8 | | |
+| E1 | (a) Eigener Gebrauch. Ton knapp, Detailgrad und Umfang darauf ausgerichtet. | 15.12.2026 |
+| E2 | Zwei Fassungen. Arbeitsfassung bleibt unverändert; Praxisfassung in `unterrichtsmethoden-teil-2/praxisfassung/`. | 15.12.2026 |
+| E3 | (b) Knapper Hinweiskasten zu Grenzen von Effektstärken und Meta-Analysen mit 1–2 zusätzlichen Quellen; derselbe Kasten wie im Gesamthandbuch. | 15.12.2026 |
+| E4 | Wie empfohlen: eine Fundstelle pro Karte am Ende; «(S. x)» nur bei Effektstärken und Studienergebnissen. | 15.12.2026 |
+| E5 | Wie empfohlen: ausführliche Karte ≤ 2 Seiten, Kurzkarten 3–5 Sätze, Verweislisten als Register im Anhang, gesamt etwa 200 Seiten. | 15.12.2026 |
+| E6 | Wie empfohlen: Kapitelordnung T1–T11, Situationsregister «Ich will …», Landkarte als Hauptzugang. | 15.12.2026 |
+| E7 | Wie empfohlen: T0 auf 10–15 Seiten «Grundlagen der Methodenwahl», Doppelungen mit Teil 5 der Landkarte zusammenführen. | 15.12.2026 |
+| E8 | Wie empfohlen: Markdown als Quelle, Word als Ausgabe (PDF bei Bedarf). | 15.12.2026 |
+
+**Reihenfolge (15.12.2026):** Dieses Buch zuerst, bis zur freigegebenen T5-Probe (AP1, AP2). Danach die Probe im Gesamthandbuch. AP0 ist damit erledigt.
