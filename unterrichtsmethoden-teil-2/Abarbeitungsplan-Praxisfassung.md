@@ -253,6 +253,16 @@ python3 unterrichtsmethoden-teil-2/handbuch/werkzeuge/messung.py unterrichtsmeth
 - E3: Die 1–2 Zusatzquellen werden vorgeschlagen und bibliografisch verifiziert. Sie sind im Schlussbericht zur Bestätigung durch David markiert.
 - AP10: Zuerst eine interne Prüfung nach dem Prüfauftrag in Abschnitt 10. Lesetest T15 und externe Prüfung folgen nach Davids Durchsicht.
 
+### 12.2 Nachentscheide (David, 15. Dezember 2026)
+
+| Punkt | Entscheid |
+|---|---|
+| E3-Quellen | Alle drei Zusatzquellen im Hinweiskasten bleiben: Wecker/Vogel/Hetmanek 2017, Kraft 2020, Simpson 2017. Damit von David festgelegt. |
+| Situationsregister | Steht im Anhang, wie in 6.1 vorgesehen. Vorne nur ein Verweis in der Gebrauchsanleitung. |
+| Fundstellen Teil B | Ausnahme zu E4: In Teil B sind Fundstellen mit zwei Seitenbereichen zulässig, weil die Grundlagen Inhalte aus mehreren Stellen zusammenführen. |
+| Kartentyp T6/T7 | Alle Karten in T6 und T7 bleiben ausführliche Karten. |
+| Prüfskript T4 | Reine Seitenangaben «(S. x)» zählen nicht als Klammerzitat (Umsetzung von E4). Die Änderung im Prüfskript ist hiermit bestätigt. |
+
 ## 13. Stand der Arbeitspakete (15. Dezember 2026)
 
 | AP | Stand | Ergebnis |
