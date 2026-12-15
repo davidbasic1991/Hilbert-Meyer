@@ -1,23 +1,25 @@
 # T5 Arbeitsblätter und kooperatives Lernen
 
-Dieses Kapitel versammelt Methoden, bei denen Lernende allein, zu zweit oder in Kleingruppen an Aufträgen arbeiten. Karte T5-01 behandelt das Arbeitsblatt als Träger schriftlicher Arbeitsaufträge. Karte T5-02 beschreibt den gemeinsamen Rahmen des kooperativen Lernens, in dem sich die Lernenden gegenseitig etwas beibringen. Die Karten T5-03 bis T5-10 stellen einzelne Formen mit festem Ablauf vor, darunter den Freiflug als Teamübung. Sie reichen von kurzen Partnerformen bis zum Gruppenpuzzle, dessen Phasen zusammen 50 bis 65 Minuten oder mehr dauern.
+## Einführung
+
+Dieses Kapitel versammelt Methoden, bei denen Lernende allein, zu zweit oder in Kleingruppen an Aufträgen arbeiten. Karte T5-01 behandelt das Arbeitsblatt als Träger schriftlicher Arbeitsaufträge. Karte T5-02 beschreibt den gemeinsamen Rahmen des kooperativen Lernens, in dem sich die Lernenden gegenseitig etwas beibringen. Die Karten T5-03 bis T5-10 stellen einzelne Formen mit festem Ablauf vor, darunter den Freiflug als Teamübung. Sie reichen von kurzen Partnerformen bis zum Gruppenpuzzle, dessen Phasen zusammen 50 bis 65 Minuten oder mehr dauern. Für kurze Zeiten bieten sich Think-Pair-Share (≈ 10–20 Min.), Partnerinterview (≈ 15–20 Min.) und Partnerpuzzle (≈ 20–30 Min.) an. Gruppenpuzzle und Gruppenrallye brauchen hohe Vorbereitung und mehr Zeit.
 
 ## Auf einen Blick
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
-| T5-01 | Arbeitsblätter (und Arbeitshefte) | Erarbeitung, Übung, Vertiefung · EA, TA · ≈ 10–30 Min. · Vorbereitung mittel bis hoch · Selbstständigkeit mittel |
-| T5-02 | Kooperatives Lernen (Rahmen) | alle · Mix EA / TA / GA / PL |
+| T5-01 | Arbeitsblätter | Erarbeitung, Übung, Vertiefung · EA, TA · ≈ 10–30 Min. · Vorbereitung mittel bis hoch · Selbstständigkeit mittel |
+| T5-02 | Kooperatives Lernen | alle · Mix EA / TA / GA / PL |
 | T5-03 | Think-Pair-Share | Einführung in ein Sachgebiet, vielseitig · EA → TA → PL · ≈ 10–20 Min. · Vorbereitung gering · Selbstständigkeit mittel |
 | T5-04 | Freiflug | neu zusammengesetzte Klassen · EA → Kleingruppen → PL · 45–75 Min. · Vorbereitung mittel · Selbstständigkeit hoch |
-| T5-05 | Learn-Present-Share (LPS-Methode) | Einstieg in ein Thema, Erarbeitung, Reflexion · EA / TA · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit hoch |
+| T5-05 | Learn-Present-Share | Einstieg in ein Thema, Erarbeitung, Reflexion · EA / TA · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit hoch |
 | T5-06 | Partnerpuzzle | Erarbeitung · EA → TA (→ PL) · ≈ 20–30 Min. · Vorbereitung mittel · Selbstständigkeit mittel |
 | T5-07 | Partnerinterview | Vertiefung nach Plenum · EA → TA · ≈ 15–20 Min. · Vorbereitung gering · Selbstständigkeit mittel |
 | T5-08 | Lerntempoduett | Erarbeitung, Übung · EA → TA · mind. 25 Min., bis 1 Lektion · Vorbereitung mittel · Selbstständigkeit hoch |
 | T5-09 | Gruppenpuzzle | Erarbeitung, Sicherung durch Test oder Produkt · EA → GA (Experten- und Stammgruppen) → PL; Test in EA · 50–65 Min. ohne Eröffnung und Auswertung · Vorbereitung hoch · Selbstständigkeit hoch |
-| T5-10 | Gruppenrallye (und Gruppenturnier) | Erarbeitung, Übung mit Quiz · GA (Teams) + EA (Test) · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit mittel |
+| T5-10 | Gruppenrallye | Erarbeitung, Übung mit Quiz · GA (Teams) + EA (Test) · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit mittel |
 
-## T5-01 Arbeitsblätter (und Arbeitshefte)
+## T5-01 Arbeitsblätter
 
 Kurzprofil: Erarbeitung, Übung, Vertiefung · EA, TA · ≈ 10–30 Min. · Vorbereitung mittel bis hoch · Selbstständigkeit mittel
 
@@ -28,12 +30,12 @@ Arbeitsblätter transportieren Arbeitsaufträge in schriftlicher Form, auf Papie
 ### Wann passt es?
 
 - **Erarbeiten:** Ein neuer Inhalt wird in Einzel- oder Tandemarbeit (Zweierteam) erarbeitet. Das Blatt kann dann Lehrervortrag oder Schulbuch ersetzen.
-- **Üben:** Übungsblätter differenzieren, passen sich also unterschiedlichen Lernständen an. Sinnvoll sind sie nur nach einer Lernstandsanalyse, z. B. mit einem Feedback-Instrument.
+- **Üben:** Übungsblätter differenzieren, passen sich also unterschiedlichen Lernständen an. Sinnvoll sind sie nur nach einer Lernstandsanalyse (Feststellen, was die Lernenden schon können), z. B. mit einem Feedback-Instrument.
 - **Vertiefen und Anwenden:** Vertiefungsblätter folgen auf Plenum oder Gruppenarbeit. Sie führen das Durchgenommene mit verschiedenen Anspruchsniveaus weiter, als Weiterführung für schnelle Lernende.
 - **Beobachten und Protokollieren:** Blätter für Experimente oder Beobachtungsaufträge werden in der Erarbeitung ausgefüllt. Im anschliessenden Auswertungsgespräch bilden sie das Fundament.
 - **Methodenanleitung:** Kurzanleitungen helfen den Lernenden, einzelne Handlungsmuster zu nutzen.
 
-Gefördert werden sollen Ziel-, Inhalts- und Prozesstransparenz (Durchschaubarkeit von Ziel, Inhalt und Weg), kognitive Aktivierung, intelligentes Üben (gezieltes, verstehendes Üben), Selbsttätigkeit und eigenständige Lösungen.
+Gefördert werden sollen Ziel-, Inhalts- und Prozesstransparenz (Durchschaubarkeit von Ziel, Inhalt und Weg), kognitive Aktivierung (das Denken anregen), intelligentes Üben (gezieltes, verstehendes Üben), Selbsttätigkeit und eigenständige Lösungen.
 
 Verbreitet sind Arbeitsblätter, weil sie einfach herzustellen und zu vervielfältigen sind. Sie lassen sich an Lehrplan und lokale Bedingungen anpassen, im Fern- und Hybridunterricht ohne Papierverschleiss nutzen und digital archivieren. An der Oberfläche lösen sie das Differenzierungsproblem, denn alle arbeiten im eigenen Tempo. Zudem sind sie leicht zu kontrollieren. Manche Lernende füllen sie gern aus, weil sie dabei das Gefühl haben, etwas erledigt zu haben. Ein Lernziel ist das nicht.
 
@@ -55,16 +57,15 @@ Nötig sind Papier und Kopiermaschine oder Drucker, digital geht es ebenfalls. D
 - **Erklären:** Ein Blatt ohne Erläuterung hilft den Lernenden wenig. Ziel, Inhalt und Weg deshalb erklären.
 - **Lernstand klären:** Ohne Lernstandsanalyse füllen Lernende Übungsblätter aus, bei denen sie nichts Neues lernen oder überfordert sind.
 - **Erledigen ist nicht Begreifen:** Wer alle Aufgaben erledigt hat, hat den Inhalt nicht zwingend verstanden (→ Beispiel).
-- **Wirkung prüfen:** Ob ein kleiner Schritt in die Zone der nächsten Entwicklung gelungen ist, zeigt sich erst später.
+- **Wirkung später prüfen:** Ob ein kleiner Schritt in die Zone der nächsten Entwicklung gelungen ist, zeigt sich erst später.
 - **Selbsttätigkeit zulassen:** Eigenständige Lösungen sollen möglichst oft möglich sein.
-- **Ballung vermeiden:** Das einzelne Blatt ist harmlos, die Masse richtet Schaden an. Blätter werden achtlos abgeheftet oder vergessen, etwa zerknüllt, eingerissen und halb ausgefüllt im Schulranzen. Den Einsatz wo immer möglich reduzieren.
+- **Ballung vermeiden:** Das einzelne Blatt ist harmlos, die Masse richtet Schaden an. Blätter werden achtlos abgeheftet oder vergessen, etwa zerknüllt, eingerissen und halb ausgefüllt im Schulranzen. Den Einsatz dringend wo immer möglich reduzieren.
 - **Eigene Blätter bevorzugen:** Gekaufte Blätter können didaktisch anspruchsvoll sein. Dann geht aber der Vorzug selbst erstellter Blätter verloren, die auf die eigene Klassensituation Rücksicht nehmen.
 
 ### Varianten und Kombinationen
 
 - Digital oder auf Papier. Digitale Ablage im Portfolio ist möglich.
 - Schülerinnen und Schüler stellen Blätter selbst her, in thematisch begrenzten Lernfeldern für Übungszwecke oder für neue Inhalte, auch digital.
-- Arbeitshefte erscheinen nur am Rand, als Angebot der Lehrmittelindustrie.
 
 ### Beispiel
 
@@ -72,7 +73,7 @@ Der Lehrersatz «Und jetzt macht ihr das Arbeitsblatt!» ist eine schwache Formu
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.4, S. 320–322.
 
-## T5-02 Kooperatives Lernen (Rahmen)
+## T5-02 Kooperatives Lernen
 
 Kurzprofil: alle · Mix EA / TA / GA / PL
 
@@ -82,7 +83,7 @@ Kooperatives Lernen kombiniert Einzelarbeit, Tandem (Zweierteam), Gruppenarbeit 
 
 ### Wann passt es?
 
-Johnson & Johnson (2008) formulieren fünf Prinzipien. Sie zeigen zugleich, was gefördert wird:
+Johnson & Johnson (2008) formulieren fünf Prinzipien. Sie zeigen zugleich, was sich fördern lässt:
 
 - gegenseitige Abhängigkeit positiv erleben, weil die Lernenden einander für das Ergebnis brauchen
 - individuelle Verantwortung übernehmen
@@ -94,7 +95,7 @@ Wer einer Partnerin oder einer Gruppe etwas erklären muss, unterstützt damit d
 
 ### So geht's
 
-Es gibt keinen festen Ablauf. Jede Umsetzung erfüllt fünf Merkmale, die sich als Planungs-Checkliste lesen lassen:
+Es gibt keinen festen Ablauf. Jede Umsetzung erfüllt fünf Merkmale:
 
 1. Die Lernenden bilden ein Tandem oder eine kleine Gruppe von zwei, höchstens vier bis fünf Personen.
 2. Vorbereitete Lernmaterialien stehen bereit.
@@ -123,7 +124,7 @@ Gebraucht werden vorbereitete Lernmaterialien. Die Gruppengrösse liegt bei zwei
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61 (S. 171). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Für reziprokes Lernen liegt der Wert mit d = 0,74 höher (S. 323). Nach Huber (2004) unterstützt Erklären den eigenen Lern- und Behaltensprozess, und Krause (2007) hat positive Effekte von Feedback auf kooperatives Lernen untersucht (S. 323). Für den Unterricht heisst das: Lehraufgaben für alle Mitglieder einplanen, denn reziprokes Lernen, bei dem jede Person lehrt, schneidet besser ab als kooperatives Lernen insgesamt.
+Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61. Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Für reziprokes Lernen liegt der Wert mit d = 0,74 höher (S. 323). Nach Huber (2004) unterstützt Erklären den eigenen Lern- und Behaltensprozess, und Krause (2007) hat positive Effekte von Feedback auf kooperatives Lernen untersucht (S. 323). Für den Unterricht heisst das: Lehraufgaben für alle Mitglieder einplanen, denn reziprokes Lernen, bei dem jede Person lehrt, schneidet besser ab als kooperatives Lernen insgesamt.
 
 Zum Weiterlesen: Johnson & Johnson (2008); Hattie & Zierer (2020); Huber (2004); Krause (2007).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5, S. 322–323.
@@ -160,7 +161,7 @@ Bei einem neuen Sachgebiet stellt die Lehrperson im ersten Schritt passende Mate
 - **Reihenfolge einhalten:** Die vier Schritte werden in strenger Reihenfolge durchlaufen. Die Austauschphase setzt voraus, dass zuvor jede Person allein Notizen gemacht hat.
 - **Materialien bereitstellen:** Bei einem neuen Sachgebiet fehlen sonst die Grundlagen für die Einzelarbeit.
 - **Gruppen nicht grösser als fünf:** Grössere Gruppen liegen über der Obergrenze.
-- **Grenze der Methode:** Weil alle gleichzeitig arbeiten, hören sie weniger zu, wie die anderen denken.
+- **Grenze der Methode:** Weil alle selbst arbeiten müssen, wird das Zuhören bei den Gedanken der anderen eingeschränkt.
 - **Gleichberechtigt mitwirken:** Jedes Mitglied übernimmt Lehraufgaben. Nur so entsteht reziprokes Lernen.
 - **Wenig Einübung nötig:** Die Schrittfolge sitzt bei den meisten Lernenden nach ein- oder zweimaligem Gebrauch.
 
@@ -174,7 +175,7 @@ Bei einem neuen Sachgebiet stellt die Lehrperson im ersten Schritt passende Mate
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61 (S. 171), reziprokes Lernen d = 0,74 (S. 323). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Feedback wirkt sich positiv auf kooperatives Lernen aus (→ T5-02). Für den Unterricht heisst das: In der Austauschphase soll jede Person erklären, nicht nur eine, denn dort ist reziprokes Lernen gefragt.
+Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61, reziprokes Lernen d = 0,74 (S. 323). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Feedback wirkt sich positiv auf kooperatives Lernen aus (→ T5-02). Für den Unterricht heisst das: In der Austauschphase soll jede Person erklären, nicht nur eine, denn dort ist reziprokes Lernen gefragt.
 
 Zum Weiterlesen: Becker & Ewering (2021).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.1, S. 324.
@@ -185,27 +186,27 @@ Kurzprofil: neu zusammengesetzte Klassen · EA → Kleingruppen → PL · 45–7
 
 ### Worum geht es?
 
-Der Freiflug ist eine Teamübung in sieben Teilschritten, analog zum Grundmuster Think-Pair-Share (→ T5-03). Sie beginnt mit Einzelarbeit und endet mit Gruppenarbeit. Am Ende steht in jedem Team ein kleines «Gesamtkunstwerk» aus Bild, Text und Spiel. Die Übung zeigt auf spielerische Weise, wie gut eine Gruppe zusammenarbeiten kann, und fördert dies. Entwickelt haben sie Paradies und Meyer vor rund 30 Jahren. Damals kannten sie die heutigen Merkmale kooperativen Lernens noch nicht.
+Der Freiflug ist eine Teamübung in sieben Teilschritten, analog zum Grundmuster Think-Pair-Share (→ T5-03). Sie beginnt mit Einzelarbeit und endet mit Gruppenarbeit. Am Ende steht in jedem Team ein kleines Gesamtkunstwerk aus Bild, Text und Spiel. Die Übung zeigt auf spielerische Weise, wie gut eine Gruppe zusammenarbeiten kann, und fördert dies. Entwickelt haben sie Paradies und Meyer vor rund 30 Jahren. Damals kannten sie die heutigen Merkmale kooperativen Lernens noch nicht.
 
 ### Wann passt es?
 
 - Teamfähigkeit prüfen und weiterentwickeln, besonders in neu zusammengesetzten Klassen und Kursen
 - Erfahrungen in der Zusammenarbeit sammeln: Die Gruppe schafft ein gemeinsames Produkt, mit dem sich alle identifizieren können
 - sich auf verschiedenen Wegen ausdrücken (Symbolisierungsformen), vom stillen Zeichnen über Sprechen und Schreiben bis zum szenischen Spiel
-- keine Vorkenntnisse nötig; meist sehr vergnüglich, auch für Ungeübte
+- keine Vorkenntnisse nötig; meist sehr vergnüglich, auch für ungeübte Schülerinnen, Schüler und Studierende
 
-Nicht geeignet ist die Übung, um Sachinformationen zu vermitteln. Es geht um das Ausprobieren von Teamarbeit.
+Nicht geeignet ist die Übung, um Sachinformationen zu vermitteln.
 
 ### So geht's
 
-Gesamtzeit: 45–75 Min., je nach Anzahl der Teilnehmenden (an anderer Stelle: 45–60 Min.). Die Moderationsleitung gibt allen ein weisses Blatt im Format DIN A4 und einen Stift, der nicht zu dünn und nicht zu blass ist. Sie erklärt kurz, dass die Übung mit Einzelarbeit beginnt und mit Gruppenarbeit endet. Sie erwähnt, dass keine Vorkenntnisse nötig sind. Während der Übung beobachtet sie die Gruppen.
+Gesamtzeit: 45–75 Min., je nach Anzahl der Teilnehmenden (an anderer Stelle: 45–60 Min.). Die Moderationsleitung (die Person, die die Übung leitet) gibt allen ein weisses Blatt im Format DIN A4 und einen Stift, der nicht zu dünn und nicht zu blass ist. Sie erklärt kurz, dass die Übung mit Einzelarbeit beginnt und mit Gruppenarbeit endet. Sie erwähnt, dass keine Vorkenntnisse nötig sind. Während der Übung beobachtet sie die Gruppen.
 
 1. **Zeichnen mit geschlossenen Augen (1 Min.).** Die Teilnehmenden zeichnen mit geschlossenen Augen eine Figur, eine Linie oder einen «Krakel» (ungelenke Kritzelei). Ähnliche Figuren sollen nicht verhindert werden.
 2. **Figur ausmalen (10 Min., alternativ 5 Min.).** Mit offenen Augen führen die Teilnehmenden den Krakel weiter und malen ihn bunt aus. Sie können das Blatt auch in eine Landschaft verwandeln, gegenständlich oder abstrakt. Oft entstehen Öko-Idyllen, also friedliche Naturbilder. Gespräche sind erlaubt und erwünscht.
 3. **Wortassoziationen (5 Min., Einzelarbeit).** Jede Person notiert drei Wörter zum eigenen Bild: ein Nomen, ein Verb und ein Adjektiv.
 4. **Bilder anschauen und vergleichen (8 Min., Dreiergruppe).** Die Mitglieder erklären einander ihre Bilder und ihre Wortassoziationen.
 5. **Einen Text schreiben (12 Min., Dreiergruppe).** Das Team schreibt eine witzige Geschichte von 10 bis 12 Zeilen in vollständigen Sätzen. Alle neun Wörter des Teams kommen vor. Die Reihenfolge ist egal. Verben dürfen zu Nomen werden und umgekehrt. Ein Exemplar genügt.
-6. **Den Text inszenieren (10–15 Min., Dreiergruppe).** Das Team führt den Text als Szene auf. Zur Form gibt es keine Auflagen: Alles ist möglich. Bei Schwierigkeiten gibt die Moderationsleitung Impulse.
+6. **Den Text inszenieren (10–15 Min., Dreiergruppe).** Das Team führt den Text als Szene auf. Zur Form gibt es keine Auflagen: Alles ist möglich. Bei Schwierigkeiten kann die Moderationsleitung Impulse geben.
 7. **Vorführung im Plenum.** Die Teams spielen einander ihre Inszenierungen vor. Danach kann eine kurze Auswertungsrunde folgen.
 
 ### Material und Vorbereitung
@@ -229,11 +230,10 @@ Gesamtzeit: 45–75 Min., je nach Anzahl der Teilnehmenden (an anderer Stelle: 4
 
 - Inszenierungsideen: Der Text wird vorgelesen, während zwei Personen eine Pantomime andeuten. Oder er wird wie ein gregorianischer Kirchengesang intoniert, wozu ein Chor gebildet wird. Oder er wird in zwei oder drei Szenen geteilt, und ein Mitglied kommentiert das Spiel.
 - Der methodische Gang des Freiflugs folgt vier Linien. Die Sozialform wechselt von der Einzel- zur Gruppenarbeit und zum Plenum. Die Aufgaben werden anspruchsvoller. Die Ausdrucksformen führen vom Tasten und stummen Zeichnen über Sprechen und Schreiben zum Inszenieren. Die Gefühle reichen vom ruhigen Nachdenken über den vergnügten Austausch zur grossen Herausforderung der Inszenierung.
-- Grundmuster: → T5-03.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.2, S. 324–327.
 
-## T5-05 Learn-Present-Share (LPS-Methode)
+## T5-05 Learn-Present-Share
 
 Kurzprofil: Einstieg in ein Thema, Erarbeitung, Reflexion · EA / TA · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit hoch
 
@@ -254,7 +254,7 @@ Den Rahmen bildet der Ansatz Universal Design for Learning (universelle Gestaltu
 ### So geht's
 
 1. **Vorlage anpassen.** Die Lehrperson kopiert die offen verfügbare Vorlage und passt sie an. Sie verknüpft die Symbole als Hyperlinks mit Online-Materialien oder Dokumenten.
-2. **Folie 1 öffnen.** Die Lernenden öffnen die Folie *Wie möchtest Du lernen?* und wählen eine Aufgabe. Die Anweisung nennt Spalten, die Folie zeigt drei Zeilen: Lesen, Hören und Sehen als Zugänge.
+2. **Folie 1 öffnen.** Die Lernenden öffnen die Folie *Wie möchtest Du lernen?* und wählen aus jeder Spalte (auf der Folie sind es drei Zeilen: Lesen, Hören, Sehen) eine Aufgabe.
 3. **Material aufrufen.** Per Klick auf das Symbol gelangen die Lernenden zum passenden Material.
 4. **Aufgabe bearbeiten.** Die Lernenden bearbeiten die gewählte Aufgabe.
 5. **Folie 2 beantworten.** Die Lernenden beantworten die Leitfragen der zweiten Folie: Was haben sie gelernt oder entdeckt? Welche Information war überraschend oder neu? Wie lässt sie sich mit dem Vorwissen verbinden? Was ist noch unklar oder verwirrend? Was interessiert sie noch? Gibt es neue Fragen?
@@ -329,7 +329,7 @@ Die Lehrperson teilt ein Thema in zwei gleich schwere Hälften. Jede Person erar
 ### Varianten und Kombinationen
 
 - **Expertenrunden A und B:** Alle mit Text A treffen sich in einer Expertenrunde A, lesen leise und tauschen sich aus. Ebenso arbeitet Runde B. Danach geht jede Person zur Tandempartnerin oder zum Tandempartner aus der anderen Runde. Zuerst lässt sie sich belehren, dann vermittelt sie das eigene Teilthema.
-- **Niveaustufen:** Die Texte werden auf verschiedenen Niveaus angeboten (innere Differenzierung, also Anpassung an unterschiedliche Lernvoraussetzungen). Lernende mit niedriger Lesekompetenz erhalten einen aufbereiteten Text mit markierten Schlüsselbegriffen, Visualisierungen und einfacherem Satzbau. Ein Glossar ergänzt ihn.
+- **Niveaustufen:** Die Texte werden auf verschiedenen Niveaus angeboten (innere Differenzierung, also Anpassung an unterschiedliche Lernvoraussetzungen). Lernende mit niedriger Lesekompetenz erhalten etwa einen aufbereiteten Text mit markierten Schlüsselbegriffen, Visualisierungen, einfacherem Satzbau und einem Glossar als Zusatz.
 - **Partnerinterview:** Sehr ähnliches Verfahren (→ T5-07).
 - **Vorbereitung auf das Gruppenpuzzle:** Die Tandemformen bereiten gut auf das deutlich komplexere Gruppenpuzzle vor (→ T5-09).
 
@@ -389,7 +389,7 @@ Kurzprofil: Erarbeitung, Übung · EA → TA · mind. 25 Min., bis 1 Lektion · 
 
 ### Worum geht es?
 
-Das Lerntempoduett mischt Einzel- und Partnerarbeit. Jede Person eignet sich zuerst allein ein Wissensgebiet an, meist anhand eines Textes. Sie wird so zur Expertin oder zum Experten und darf das Wissen visualisieren. Danach erklären sich zwei Partner*innen (das «Duett») gegenseitig, was sie gelernt haben. Das ist Lernen durch Lehren. Der entscheidende Vorteil: Die Lernenden bestimmen ihr Arbeitstempo selbst.
+Das Lerntempoduett mischt Einzel- und Partnerarbeit. Jede Person eignet sich zuerst allein ein Wissensgebiet an, meist anhand eines Textes. Sie wird so zur Expertin oder zum Experten und darf das Wissen visualisieren. Danach erklären sich zwei Partner*innen (das Duett) gegenseitig, was sie gelernt haben. Das ist Lernen durch Lehren. Der entscheidende Vorteil: Die Lernenden bestimmen ihr Arbeitstempo selbst.
 
 ### Wann passt es?
 
@@ -411,7 +411,7 @@ Das Lerntempoduett mischt Einzel- und Partnerarbeit. Jede Person eignet sich zue
 ### Material und Vorbereitung
 
 - **Zeit:** mindestens 25 Minuten einplanen. Auch eine Stunde lässt sich damit füllen. Die Dauer hängt von der Komplexität der Aufgaben und Texte ab.
-- **Material:** Text A und Text B, die das Thema in zwei Hälften teilen. Die Visualisierung (zum Beispiel Mindmap, Conceptmap, Flussdiagramm, Piktogramm oder Karikatur) ist optional. Sie kann vorgegeben oder frei gewählt sein.
+- **Material:** Text A und Text B, die das Thema in zwei Hälften teilen. Die Visualisierung (zum Beispiel Mindmap, Conceptmap (Begriffsnetz mit beschrifteten Verbindungen), Flussdiagramm, Piktogramm (Bildzeichen) oder Karikatur) ist optional. Sie kann vorgegeben oder frei gewählt sein.
 - **Raum:** eine Ecke im Klassenraum, in der sich die Paare treffen.
 - **Gruppengrösse:** beliebig. Die Partnerarbeit findet zu zweit statt.
 
@@ -423,7 +423,7 @@ Das Lerntempoduett mischt Einzel- und Partnerarbeit. Jede Person eignet sich zue
 
 ### Varianten und Kombinationen
 
-- **Haltestelle:** Das Lerntempoduett dient als Differenzierungsverfahren, um die Arbeitszeit zu «verflüssigen». Jede Person bearbeitet ihre Aufgaben zuerst allein. Wer fertig ist, geht zu einer markierten Haltestelle im Klassenraum und wartet dort auf eine andere fertige Person. Gemeinsam besprechen sie die Aufgaben oder bearbeiten einen nächsten Auftrag.
+- **Haltestelle:** Das Lerntempoduett lässt sich als Differenzierungsverfahren (Aufgaben an unterschiedliche Lernstände anpassen) nutzen, um die Arbeitszeit zu «verflüssigen». Jede Person bearbeitet ihre Aufgaben zuerst allein. Wer fertig ist, geht zu einer markierten Haltestelle im Klassenraum und wartet dort auf eine andere fertige Person. Gemeinsam besprechen sie die Aufgaben oder bearbeiten einen nächsten Auftrag.
 - **Verwandte Tandemformen:** Partnerpuzzle (→ T5-06) und Partnerinterview (→ T5-07).
 - **Vorbereitung auf das Gruppenpuzzle:** Das Lerntempoduett bereitet gut auf das deutlich komplexere Gruppenpuzzle vor (→ T5-09). Dort arbeiten die Lernenden in Stammgruppen, dann in Expertengruppen und wieder in Stammgruppen.
 
@@ -435,45 +435,45 @@ Kurzprofil: Erarbeitung, Sicherung durch Test oder Produkt · EA → GA (Experte
 
 ### Worum geht es?
 
-Ein Lehrtext wird in immer neuen Kleingruppen bearbeitet (englisch: jigsaw, «Puzzle»). Zuerst erarbeitet jede Person in der Stammgruppe (feste Lerngruppe, meist zu viert) einen Textteil. Dann vertieft sie ihn in einer Expertengruppe (Lernende mit demselben Teil aus verschiedenen Stammgruppen). Zuletzt gibt sie ihr Wissen in der Stammgruppe weiter.
+Ein Lehrtext wird in immer neuen Kleingruppen bearbeitet (englisch: jigsaw, Puzzle). Zuerst erarbeitet jede Person in der Stammgruppe (feste Lerngruppe, meist zu viert) einen Textteil. Dann vertieft sie ihn in einer Expertengruppe (Lernende mit demselben Teil aus verschiedenen Stammgruppen). Zuletzt gibt sie ihr Wissen in der Stammgruppe weiter.
 
 ### Wann passt es?
 
 - Ein eingegrenzter, in sich strukturierter Inhalt soll mit hoher Selbstregulation (eigenständiges Steuern des Lernens) erarbeitet werden.
-- Alle tragen Verantwortung für den Erfolg ihrer Stammgruppe und schulen ihre didaktische Kompetenz (verständlich vermitteln).
+- Alle tragen Verantwortung für den Erfolg der Stammgruppe und schulen ihre didaktische Kompetenz (verständlich vermitteln).
 - Lehren beim Lernen und Lernen beim Lehren macht den meisten Spass, und wer Spass hat, lernt mehr.
-- Einsetzbar ab der 5. Klasse und in nahezu jedem Fach. Mit vereinfachten Texten (Elementarisierung, also Reduktion auf das Wesentliche) geht es schon in der Grundschule.
+- Einsetzbar ab der 5. Klasse und in nahezu jedem Fach. Mit vereinfachten Texten (Elementarisierung, Reduktion auf das Wesentliche) geht es schon in der Grundschule.
 
 ### So geht's
 
 Eröffnung: Die Lehrperson erläutert Ziel und Spielregeln, ordnet das Thema ein und aktiviert das Vorwissen.
 
-1. **Einzelarbeit in der Stammgruppe (10–15 Min.).** Die Klasse bildet Vierergruppen (auch Dreier- oder Fünfergruppen). Jede Person erhält eines der vier Expertenblätter A bis D. Sie markiert, notiert Stichworte, zieht Definitionen heraus und hält offene Fragen fest.
-2. **Expertengruppe (10–20 Min., bei komplexen Inhalten eine ganze Stunde).** Alle mit demselben Blatt treffen sich an den Expertentischen A bis D und arbeiten befristet zusammen. Sie vertiefen das Teilthema, diskutieren und machen sich Notizen für ihre Stammgruppe. Fragen an die Lehrperson, Internet und Lexika sind erlaubt. Als Zusatzauftrag überlegen sie zu Beginn, wie sich der Inhalt verständlich weitergeben lässt, etwa mit Definitionen, Mindmap, Conceptmapping (Begriffe in einer Netzkarte verbinden) oder Eselsbrücken (Merkhilfen).
-3. **Lehren und Lernen in der Stammgruppe (ca. 30 Min.).** Die Expert*innen geben der Reihe nach ihr Wissen weiter, etwa 7 Min. je Blatt. Eine Klangschale (kleine Metallschale, die angeschlagen einen Ton gibt) gibt jeweils das Signal zum Wechsel.
+1. **Einzelarbeit in der Stammgruppe (10–15 Min.).** Die Klasse bildet Vierergruppen (auch Dreier- oder Fünfergruppen). Jede Person erhält eines der Expertenblätter A bis D. Sie markiert, notiert Stichworte, zieht Definitionen heraus und hält offene Fragen fest, die sie in die Expertengruppe mitnimmt.
+2. **Expertengruppe (10–20 Min., bei komplexen Inhalten eine ganze Stunde).** Alle mit demselben Blatt treffen sich an den Expertentischen A bis D und arbeiten befristet zusammen. Sie vertiefen das Teilthema, diskutieren und machen sich Notizen für ihre Stammgruppe. Fragen an die Lehrperson, Internet und Lexika sind erlaubt. Zusatzauftrag zu Beginn: Sie überlegen, wie sich der Inhalt verständlich weitergeben lässt. Möglich sind Definitionen, Mindmap (Gedankenlandkarte), Conceptmapping (Begriffe in einer Netzkarte verbinden) oder Eselsbrücken (Merkhilfen).
+3. **Lehren und Lernen in der Stammgruppe (ca. 30 Min.).** Die Expert*innen geben der Reihe nach ihr Wissen weiter, etwa 7 Min. je Blatt. Eine Klangschale (kleine Metallschale, die beim Anschlagen klingt) gibt jeweils das Signal zum Wechsel.
 4. **Auswertung im Plenum.** Erfahrungsaustausch über die Gruppenarbeit. Alternativ: Test oder Arbeitsprodukt (→ Varianten).
 
-Die Zeitangaben der drei Phasen ergeben zusammen 50 bis 65 Minuten. Mit einer ganzen Stunde Expertenarbeit sind es rund 1 Std. 40 bis 45 Minuten, beides ohne Eröffnung und Auswertung.
+Ohne Eröffnung und Auswertung dauern die Phasen 50 bis 65 Minuten, mit einer Stunde Expertenarbeit 1 Std. 40 bis 45 Minuten.
 
 ### Material und Vorbereitung
 
-- Vier Expertenblätter A bis D mit je einem Text zu einem Teilthema.
-- Klangschale. Für einen Test ein Testbogen, für ein Arbeitsprodukt vorab erarbeitete Kriterien.
+- Vier Expertenblätter A bis D, je ein Text zu einem Teilthema.
+- Für ein Arbeitsprodukt vorab erarbeitete Kriterien.
 
 ### Darauf achten
 
-- **Verstandenes Expertenwissen:** Verstehen die Expert*innen ihren Teil nicht, lernt die Stammgruppe zu wenig. Deshalb Zeit zur Vertiefung geben und Nachfragen erlauben.
-- **Sinnerfassendes Lesen:** Die Lernenden müssen einen Text von einer bis anderthalb Seiten verstehen und wiedergeben können. Bei Ungeübten und zur Einführung kürzere Texte und Tandems (Zweiergruppen) einsetzen.
-- **Test:** Höchstens 10 Min. dauern lassen, das hält auch den Auswertungsaufwand in Grenzen. Die Gruppen leistungsheterogen mischen, damit jedes Team gewinnen kann.
-- **Gruppensieger:** Die Methode lebt vom Füreinander-Einstehen. Beim Test konkurrieren Teams, nicht Einzelne: Die Stammgruppen im Kollektiv bewerten, ohne Einzelsieger. Die Testauswertung dürfen auch Lernende übernehmen.
-- **Rückgabe:** Die Gruppenleistung würdigen und Anregungen zu den didaktischen Kompetenzen geben.
+- **Verstandenes Expertenwissen:** Verstehen die Expert*innen ihren Teil nicht, lernt die Stammgruppe zu wenig. Zeit zur Vertiefung geben, Nachfragen erlauben.
+- **Sinnerfassendes Lesen:** Die Lernenden müssen einen Text von einer bis anderthalb Seiten verstehen und wiedergeben können. Zur Einführung dürfen die Texte kürzer sein, auch Tandems (Zweiergruppen) sind möglich.
+- **Test:** Höchstens 10 Min. dauern lassen; das begrenzt auch den Auswertungsaufwand. Die Gruppen leistungsheterogen (stärkere und schwächere gemischt) zusammensetzen, damit jedes Team gewinnen kann.
+- **Gruppensieger:** Beim Test konkurrieren Teams, nicht Einzelne: Die Stammgruppen im Kollektiv bewerten. Die Testauswertung dürfen auch Lernende übernehmen.
+- **Rückgabe:** Die Gruppenleistung würdigen und Anregungen zu den didaktischen Kompetenzen geben. Dazu beobachtet die Lehrperson in der Übung, in welcher Stammgruppe die besten Vermittlungsideen entstehen.
 
 ### Varianten und Kombinationen
 
-- **Test statt Schritt 4:** Alle füllen einen Testbogen individuell aus, der alle Teilthemen etwa gleichgewichtig prüft. Mitglieder einer Stammgruppe sitzen nicht nebeneinander. Die Ergebnisse folgen am nächsten Tag feierlich, etwa mit Urkunde oder Musik.
-- **Arbeitsprodukt statt Schritt 4:** Die Stammgruppen erstellen ein Produkt, das das Thema vertieft und die neu erworbenen Kompetenzen nutzt. Präsentieren lässt es sich im Galeriegang (Ausstellung, durch die alle gehen).
-- **Gruppenrallye und Gruppenturnier:** Leistungsheterogene Teams lernen «um die Wette» (→ T5-10).
-- **Digital:** Vorschlag von Carola Junghans für Referendar*innen, *Digitales Gruppenpuzzle zum digitalen Lernen*.
+- **Test statt Schritt 4:** Jede Person füllt einen Testbogen aus, der alle Teilthemen etwa gleichgewichtig prüft. Mitglieder einer Stammgruppe sitzen nicht nebeneinander. Die Ergebnisse folgen am nächsten Tag feierlich (Urkunde, Musik).
+- **Arbeitsprodukt statt Schritt 4:** Die Stammgruppen erstellen ein Produkt, das das Thema vertieft und die neu erworbenen Kompetenzen nutzt. Präsentieren lässt es sich z. B. im Galeriegang (Ausstellung, durch die alle gehen). Ideen für Arbeitsergebnisse: → T3-13.
+- **Gruppenrallye und Gruppenturnier:** Teams lernen «um die Wette» (→ T5-10).
+- **Digital:** Vorschlag von Carola Junghans, *Digitales Gruppenpuzzle zum digitalen Lernen*.
 
 ### Was die Forschung sagt
 
@@ -481,15 +481,15 @@ Nach Hattie und Zierer (2020) erreicht das Gruppenpuzzle in Hatties Meta-Metaana
 
 ### Beispiel
 
-Claudia Lüchtenborg führte an einer Oldenburger Gesamtschule in einer 8. Klasse im Fach Wirtschaft zwei Gruppenpuzzles durch.
+Claudia Lüchtenborg setzte in einer 8. Klasse (Wirtschaft, Oldenburger Gesamtschule) zwei Gruppenpuzzles ein.
 
-- **«Geschichte des Geldes»** (Einübung): Ware gegen Ware; Vorteile des Naturalgeldes; Metallgeld erobert die Welt; Papiergeld. Abschluss: Arbeitsblatt mit Lösungswort.
-- **Verkaufsstrategien und Warenkennzeichnung:** Mogelpackungen; Verkaufsstrategien; Produktauszeichnungen; Angaben auf den Etiketten. Abschluss: Selbsttest mit Selbsteinschätzung.
+- **«Geschichte des Geldes»** (Einübung): Ware gegen Ware; Vorteile des Naturalgeldes (Waren als Geld); Metallgeld erobert die Welt; Papiergeld. Abschluss: Arbeitsblatt mit Lösungswort.
+- **Verkaufsstrategien und Warenkennzeichnung:** Mogelpackungen; Verkaufsstrategien; Produktauszeichnungen; Angaben auf den Etiketten. Abschluss: Selbsttest am Ende der Stunde mit Selbsteinschätzung.
 
 Zum Weiterlesen: Niggli (2000); Borsch (2015).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.5, S. 332–336.
 
-## T5-10 Gruppenrallye (und Gruppenturnier)
+## T5-10 Gruppenrallye
 
 Kurzprofil: Erarbeitung, Übung mit Quiz · GA (Teams) + EA (Test) · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit mittel
 
@@ -527,7 +527,7 @@ Die Gruppenrallye ist eine Variante des Gruppenpuzzles (→ T5-09), einer Method
 
 ### Varianten und Kombinationen
 
-- **Gruppenturnier:** Zweite Variante des Gruppenpuzzles, ohne nähere Beschreibung.
+- **Gruppenturnier:** Eine zweite Variante des Gruppenpuzzles. Nachlesen: Borsch (2015).
 - **Einstieg:** Per Lehrervortrag oder per Einzelarbeit an einem Sachtext.
 - **Gruppenpuzzle:** Die Rallye ist eine Variante davon (→ T5-09).
 

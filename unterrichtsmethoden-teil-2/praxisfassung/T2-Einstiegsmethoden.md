@@ -2,29 +2,39 @@
 
 ## Einführung
 
-Jede Stunde braucht einen erkennbaren Verlauf, und ihr erster Abschnitt, der Einstieg, legt die Spur. Die Karten dieser Gruppe stellen Methoden für den Stundenbeginn vor: vom Ritual über die Klärung des Vorverständnisses bis zu Aufwärmspielen. Zuerst folgt der Rahmen: wie sich eine Stunde gliedern lässt.
+Jede Stunde braucht einen gegliederten Verlauf, den auch die Lernenden nachvollziehen können. Die Karten dieser Gruppe stellen Methoden für den Stundenbeginn vor: vom Ritual über die Klärung des Vorverständnisses bis zu Aufwärmspielen.
 
-**Verlauf planen.** Für die schriftliche Verlaufsplanung werden zwei Achsen kombiniert. Die senkrechte Zeitachse hält die Abfolge der Unterrichtsschritte fest. Die waagerechte Handlungsachse notiert, was Lehrperson und Lernende tun sollen. Beide Achsen werden so lange gegeneinander verschoben, bis die Kombination plausibel ist. Typische Verbindungen sind nicht zwingend: Ein Lehrervortrag kann auch mittendrin oder am Schluss stehen, ein Rollenspiel am Anfang wie am Ende. Das Raster bildet den inhaltlichen Neuanfang ab. Real beginnt eine Stunde oft mit der Sicherung vom Vortag oder mitten in der Erarbeitung.
+**Verlauf planen.** Für die schriftliche Verlaufsplanung werden zwei Achsen kombiniert. Die senkrechte Zeitachse hält die Abfolge der Unterrichtsschritte fest. Die waagerechte Handlungsachse notiert, was Lehrperson und Lernende tun sollen. Beide Achsen werden so lange gegeneinander verschoben, bis die Kombination plausibel ist. Typische Verbindungen sind nicht zwingend: Wiederholung und Hausaufgabenkontrolle stehen üblicherweise am Anfang, ein Lehrervortrag kann aber auch mittendrin oder am Schluss stehen, ein Rollenspiel am Anfang wie am Ende. Das Raster bildet idealtypisch den inhaltlichen Neuanfang ab. Real beginnt eine Stunde oft mit der Sicherung vom Vortag oder mitten in der Erarbeitung.
 
-**Methodischer Gang.** Er hat zwei Seiten. Die Sichtstruktur umfasst die messbaren Arbeitsschritte und Zeitintervalle. Die Tiefenstruktur ist der rote Faden: Jeder Schritt folgt plausibel aus dem vorigen. In jeder Stunde laufen mehrere Linienführungen nebeneinander, insgesamt zehn Grundformen:
+**Methodischer Gang.** Er hat zwei Seiten. Die Sichtstruktur umfasst die messbaren Arbeitsschritte und Zeitintervalle. Die Tiefenstruktur ist der rote Faden: Jeder Schritt folgt plausibel aus dem vorigen. Linienführungen sind Entwicklungslinien, die in jeder Stunde nebeneinander laufen. Es gibt zehn Grundformen:
 
-- Inhaltslinien: konkret – abstrakt, einfach – komplex, analytisch – synthetisch, eindeutig – mehrdeutig.
-- Prozesslinien: lehrergesteuert – schülergesteuert – gemeinsam, deduktiv – induktiv, theoretisch – praktisch.
+- Inhaltslinien: konkret – abstrakt, einfach – komplex, analytisch (das Ganze zergliedernd) – synthetisch (Teile zu einem Ganzen zusammensetzend), eindeutig – mehrdeutig.
+- Prozesslinien: lehrergesteuert – schülergesteuert – gemeinsam, deduktiv (von der grundsätzlichen Klärung zu Beispielen) – induktiv (von Einzelheiten zu allgemeinen Strukturen), theoretisch – praktisch.
 - Gefühlslinien: fremd – vertraut, intuitiv – reflexiv, provokativ – aufklärend.
 
 Welche Linien passen, hängt von der Sachanalyse, der Lernausgangslage und der nächsten Zone der Entwicklung ab (dem nächsten Lernschritt, den die Lernenden gehen können).
 
 **Grundrhythmus.** Phasenschemata, etwa das AVIVA-Modell (Ankommen, Vorwissen aktivieren, Informieren, Verarbeiten, Auswerten), lassen sich auf drei Phasen zurückführen:
 
-1. **Einstieg:** Die Klasse nimmt die Aufgabe an und gewinnt eine gemeinsame Orientierung. Meist führt die Lehrperson; bei hoher Methodenkompetenz, spannenden Entdeckungen oder eigenen Erfahrungen können Lernende übernehmen.
+1. **Einstieg:** Die Klasse nimmt die Aufgabe an und gewinnt eine gemeinsame Orientierung. Oft führt die Lehrperson; bei hoher Methodenkompetenz, spannenden Entdeckungen oder eigenen Erfahrungen können Lernende übernehmen.
 2. **Erarbeitung:** Die Lernenden arbeiten sich vertiefend ein und führen dabei, abgestuft nach Motivation und Kompetenzen.
 3. **Ergebnissicherung:** Lehrperson und Lernende analysieren die Ergebnisse möglichst nüchtern, üben, vertiefen und wenden an.
 
-Feste Zeiten gibt es nicht: Ein Einstieg kann fünf Minuten dauern, eine Erarbeitung eine Woche, eine Sicherung eine Doppelstunde. Im Alltag wird die Sicherung oft gekürzt oder gestrichen. In längeren Einheiten wiederholt sich der Rhythmus verschachtelt; bei verlorenem Überblick helfen Reflexionsrunden. Auch im offenen Unterricht bleibt er erhalten, nur die Rollen verschieben sich zur Selbstregulation.
+Feste Zeiten gibt es nicht: Ein Einstieg kann fünf Minuten dauern, eine Erarbeitung eine Woche, eine Sicherung eine Doppelstunde. Im Alltag wird die Sicherung oft gekürzt oder gestrichen. In längeren Einheiten wiederholt sich der Rhythmus verschachtelt; bei verlorenem Überblick helfen Reflexionsrunden. Auch im offenen Unterricht bleibt er weitgehend erhalten, nur die Rollen verschieben sich zur Selbstregulation.
 
-**Einstiege wählen.** Ein Einstieg soll Lernende für das Thema aufschliessen und das Thema für sie erschliessen. Sieben Kriterien helfen bei Planung und Beurteilung: Orientierungsrahmen schaffen, zum Kern der Sache kommen, Vorverständnis beachten und aktivieren, das angestrebte Ergebnis und die Bewertungskriterien klären; zusätzlich Vorentlastung, erste handelnde Erfahrungen und eine disziplinierte Arbeitshaltung. Nicht jedes Kriterium zählt bei jedem Einstieg gleich. Die Wahl beruht auf einer didaktischen Analyse, nicht auf Lust, Laune und Lieblingsmethoden.
+**Einstiege wählen.** Ein Einstieg soll Lernende für das Thema aufschliessen und das Thema für sie erschliessen. Sieben Kriterien helfen bei Planung und Beurteilung. Vier davon sind grundlegend: Orientierungsrahmen schaffen, zum Kern der Sache kommen, Vorverständnis beachten und aktivieren, das angestrebte Ergebnis und die Bewertungskriterien klären. Drei weitere zählen nur hin und wieder: Vorentlastung, erste handelnde Erfahrungen und eine disziplinierte Arbeitshaltung. Nicht jedes Kriterium zählt bei jedem Einstieg gleich. Die Wahl soll auf einer didaktischen Analyse beruhen, nicht auf Lust, Laune und Lieblingsmethoden.
 
-Die Karten gruppieren sich nach Funktion: Stundenbeginn und Rituale (→ T2-01, T2-02), Wiederholen und Hausaufgaben, thematische Einführung, Vorverständnis klären (→ T2-03, T2-04), Erfahrungen sichern, Zufallsgenerator und Themenbörse sowie Aufwärmen.
+Die Karten gruppieren sich nach Funktion:
+
+- Stundenbeginn und Rituale (→ T2-01, T2-02, T2-10, T2-11, T2-12)
+- Wiederholen und Hausaufgaben (→ T2-13, T2-14)
+- thematische Einführung (→ T2-15)
+- Vorverständnis klären (→ T2-03, T2-04, T2-16, T2-17)
+- Erfahrungen sichern (→ T2-05, T2-18, T2-19)
+- Zufallsgenerator und Themenbörse (→ T2-06, T2-07)
+- Aufwärmen (→ T2-08, T2-09, T2-20)
+
+Zum Weiterlesen: Greving und Paradies (2018); Mattes (2011); für Deutsch Althoff (2018).
 
 ## Auf einen Blick
 
@@ -39,6 +49,19 @@ Die Karten gruppieren sich nach Funktion: Stundenbeginn und Rituale (→ T2-01, 
 | T2-07 | Themenbörse | Einstieg (Einführung von Planarbeit) · EA oder GA nach Wahl · ≈ 10–20 Min. · Vorbereitung mittel · Selbstständigkeit hoch |
 | T2-08 | Welcome Diversity | Einstieg (Kennenlernen) · PL im Stehkreis · ca. 10 Min. · Vorbereitung gering (ohne Material) · Selbstständigkeit gering |
 | T2-09 | Grosse Maschine | Einstieg (Warm-up) · PL im Stehkreis · ≈ 5–10 Min. · Vorbereitung gering · Selbstständigkeit mittel |
+| T2-10 | Morgenkreis / Stuhlkreis | Einstieg (Tages- oder Einheitsbeginn) · PL im Kreis · ≈ 10–20 Min. · Vorbereitung gering · Selbstständigkeit mittel |
+| T2-11 | Offener Unterrichtsbeginn | Einstieg (Anwärmphase) · frei: EA / TA / GA · 10 oder 15 Min. · Vorbereitung mittel · Selbstständigkeit hoch |
+| T2-12 | Informierender Unterrichtseinstieg | Einstieg · PL, lehrerzentriert · ≈ wenige Min. · Vorbereitung gering · Selbstständigkeit gering |
+| T2-13 | Übende Wiederholung | Einstieg · PL · möglichst kurz · Vorbereitung gering · Selbstständigkeit gering |
+| T2-14 | Hausaufgabenkontrolle | Einstieg · PL · ≈ wenige Min. · Vorbereitung gering · Selbstständigkeit gering |
+| T2-15 | Advance Organizer | Einstieg in einen neuen Block · PL · ≈ 10–15 Min. · Vorbereitung mittel · Selbstständigkeit gering |
+| T2-16 | Mündliches Abfragen | Einstieg · PL · ≈ wenige Min. · Vorbereitung gering · Selbstständigkeit gering |
+| T2-17 | Sprechsteinrunde | Einstieg (auch Reflexion, → T7-02) · PL im Stuhlkreis · ≈ 5–15 Min. · Vorbereitung gering · Selbstständigkeit mittel |
+| T2-18 | Themenbezogene Selbstdarstellung | Einstieg · EA → PL (Galeriegang) · ≈ 20–45 Min. · Vorbereitung gering · Selbstständigkeit mittel |
+| T2-19 | Fantasiereise | Einstieg · PL (inneres Erleben einzeln) · ≈ 10–15 Min. · Vorbereitung mittel · Selbstständigkeit gering |
+| T2-20 | Stadtspaziergang | Einstieg (Warm-up) · PL in Bewegung · ≈ 5–10 Min. · Vorbereitung gering · Selbstständigkeit gering |
+
+EA = Einzelarbeit, TA = Tandem (zu zweit), GA = Gruppenarbeit, PL = Plenum (ganze Klasse).
 
 ## T2-01 Schrotschuss-Einstieg
 
@@ -46,12 +69,12 @@ Kurzprofil: Einstieg · PL · rund 6–7 Min. · Vorbereitung gering · Selbstst
 
 ### Worum geht es?
 
-Der Schrotschuss-Einstieg ist eine Stundeneröffnung, die nicht auf das neue Thema zugeschnitten ist. Sie läuft jedes Mal nach demselben Muster ab. Die Lehrperson holt die Klasse damit emotional ab, lässt Bewegungsdrang abfliessen und führt die Lernenden in eine disziplinierte Arbeitshaltung. Er wirkt vermutlich gerade deshalb, weil er unspezifisch ist und den Stundenbeginn weniger komplex macht. Das Sportbeispiel gilt zugleich als Stundeneröffnungsritual (→ T2-02).
+Der Schrotschuss-Einstieg ist eine Stundeneröffnung, die nicht auf das neue Thema zugeschnitten ist. Sie läuft jedes Mal nach demselben Muster ab. Typisch ist der Beginn einer Sportstunde in der Turnhalle: Die Klasse tobt zuerst und wird dann mit einem Pfiff gesammelt. Mit dem Einstieg holt die Lehrperson die Klasse emotional ab, lässt Bewegungsdrang abfliessen und führt die Lernenden in eine disziplinierte Arbeitshaltung. Der Einstieg wirkt vermutlich gerade deshalb, weil er unspezifisch ist und den Stundenbeginn weniger komplex macht. Dieses Beispiel gilt zugleich als Stundeneröffnungsritual (→ T2-02).
 
 ### Wann passt es?
 
 - **Emotionale Umorientierung:** Die Lernenden wechseln vom Stillsitzen im Plenum zu den Sozial- und Kommunikationsformen der Turnhalle.
-- **Handlungsstau abbauen:** Der Einstieg erfüllt die Erwartung, sich bewegen zu dürfen, etwa nach langem Warten.
+- **Handlungsstau abbauen:** Der Einstieg erfüllt die Erwartung, sich bewegen zu dürfen, etwa nach langem Warten. So löst sich der Handlungsstau, also der aufgestaute Bewegungsdrang.
 - **Mentale Umorientierung:** In Fächern wie Mathematik oder Sprachen bereitet er auf den Fachunterricht vor.
 - **Arbeitshaltung:** Er hilft, eine disziplinierte Arbeitshaltung aufzubauen.
 
@@ -76,14 +99,14 @@ Gesamtdauer bis zur Sammlung: rund 6–7 Minuten. Es braucht drei oder vier Bäl
 ### Darauf achten
 
 - **Immer gleich ablaufen lassen:** Das Ritual spart Stimme und unterstützt den Wechsel von einer Unterrichtsform zur nächsten.
-- **Handlungsstau zuerst lösen:** Ohne diesen Schritt wäre die Bodenturnübung nur mit harten Disziplinierungsmassnahmen umzusetzen.
+- **Handlungsstau zuerst lösen:** Im Beispiel wäre die Bodenturnübung sonst nur mit harten Disziplinierungsmassnahmen zu Stundenbeginn umzusetzen gewesen.
 - **Fachliches Konzept ergänzen:** Der Einstieg bereitet nicht massgeschneidert auf das Thema vor und berücksichtigt die nächste Zone der Entwicklung (den nächsten Lernschritt der Lernenden) nicht. Deshalb die Einstiegsmethode nach genauer didaktischer Analyse wählen, vom angestrebten Arbeitsergebnis her, nicht nach Lust, Laune und Lieblingsmethoden.
-- **Falsche Vorstellungen vermeiden:** Der Einstieg kann die Idee festigen, Sport sei bewusstloses Toben, bei dem der Kopf überflüssig ist.
-- **Bewegung einplanen:** Solange Schul- und Lehrplanvorgaben sinnlich-ganzheitliches Lernen erschweren, holen sich Lernende Bewegung überall, oft auch dort, wo sie nicht erlaubt ist.
+- **Falsche Vorstellungen vermeiden:** Der Einstieg festigt die Idee, Sport sei bewusstloses Toben, bei dem der Kopf überflüssig ist.
+- **Bewegungsdrang:** Solange Schul- und Lehrplanvorgaben sinnlich-ganzheitliches Lernen (mit allen Sinnen, den ganzen Menschen ansprechend) erschweren, holen sich Lernende Bewegung überall, wo es erlaubt ist, und oft auch dort, wo nicht.
 
 ### Varianten und Kombinationen
 
-Einstiege mit gleicher Funktion gibt es auch in anderen Fächern. Beispiele sind Kopfrechnen am Stundenbeginn in Grundschule und Sekundarstufe I, Vokabel- oder Geschichtszahlenabfragen in Sachfächern und ein gesungenes Lied im Musik- oder Religionsunterricht. Verwandt ist das Stundeneröffnungsritual mit festen Begrüssungsformeln, etwa in wechselnden Sprachen (→ T2-02).
+Einstiege mit gleicher Funktion gibt es auch in anderen Fächern. Beispiele sind Kopfrechnen (Mathematik) am Stundenbeginn in Grundschule und Sekundarstufe I, Vokabel- oder Geschichtszahlenabfragen in Sachfächern und ein gesungenes Lied im Musik- oder Religionsunterricht. Verwandt ist das Stundeneröffnungsritual mit festen Begrüssungsformeln, etwa in wechselnden Sprachen, oder mit Morgengebet oder Nationalhymne (→ T2-02).
 
 ### Beispiel
 
@@ -126,19 +149,19 @@ Im Sportbeispiel vergehen rund 6–7 Minuten bis zur Ansage. Es braucht Trillerp
 
 ### Darauf achten
 
-- **Gleichbleibenden Ablauf nutzen:** Das Ritual wirkt, weil es immer gleich abläuft und die Lernenden jede Sekunde zum Austoben nutzen können.
-- **Methode analysieren:** Die Wahl des Einstiegs beruht auf einer genauen didaktischen Analyse, nicht auf Lust, Laune oder Lieblingsmethoden. Das Sportbeispiel lässt kein fachdidaktisches Konzept erkennen.
-- **Kopf nicht ausschalten:** Das Einstiegsritual kann die Vorstellung festigen, im Sport sei der Kopf überflüssig.
+- **Gleichbleibenden Ablauf nutzen:** Das Ritual wirkt offenbar deshalb, weil es immer gleich abläuft und die Lernenden jede Sekunde zum Austoben nutzen können.
+- **Methode analysieren:** Das Sportbeispiel lässt kein fachdidaktisches Konzept erkennen. Deshalb vorab analysieren: Die Wahl des Einstiegs soll auf einer genauen didaktischen Analyse beruhen, nicht auf Lust, Laune oder Lieblingsmethoden.
+- **Kopf nicht ausschalten:** Das Einstiegsritual festigt die Vorstellung, im Sport sei der Kopf überflüssig.
 - **Routinen prüfen:** Unterricht kann in Routinen erstarren.
-- **Form nicht verkümmern lassen:** Die Entwicklung vom Morgengebet zur Kurzeröffnung ist ein Erosionsprozess; die Kurzeröffnung ist die letzte, stark abgeschwächte Stufe (Schwundstufe).
+- **Verkümmernde Form:** Vom Morgengebet bis zur Kurzeröffnung hat sich die Form Schritt für Schritt abgeschwächt (Erosion). Die Kurzeröffnung ist die letzte, stark abgeschwächte Stufe (Schwundstufe).
 
 ### Varianten und Kombinationen
 
 - Begrüssung in selbstgewählten Sprachen, reihum gesprochen und im Chor beantwortet.
 - Historische Formen: Morgengebet mit Kirchenlied; in den USA bis heute das Singen der Nationalhymne; später das kräftig vorgetragene *Guten Morgen, liebe Kinder!*.
 - Heute üblich sind knappe Formeln: *So!*, *Seid ihr so weit?* oder *Können wir anfangen?!*.
-- Anwesenheitskontrolle: Sie gehört oft zur Eröffnung, gilt aber als lästig und wird besser so schnell wie möglich erledigt.
-- Stundenabschluss: Ein festes Abschlussritual, und sei es nur ein freundlicher Satz, der Vorfreude auf die nächste Stunde ausdrückt, rundet die Stunde ab.
+- Anwesenheitskontrolle: Sie gehört oft zur Eröffnung, ist aber eine lästige Aufgabe, die man so schnell wie möglich hinter sich bringen sollte.
+- Stundenabschluss: Empfohlen wird ein festes Abschlussritual, und sei es nur ein freundlicher Satz, der Vorfreude auf die nächste Stunde ausdrückt.
 - Ähnliche Wirkung haben fünf Minuten Kopfrechnen, Vokabel- oder Geschichtszahlenabfragen und ein gesungenes Lied (→ T2-01).
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 249–250.
@@ -159,11 +182,11 @@ Die Methode klärt das Vorverständnis (was die Lernenden schon über ein Thema 
 
 1. **Linie kleben.** Eine Linie von etwa sechs Metern Länge wird mit Kreppband auf den Boden geklebt.
 2. **Personen wählen.** Sechs bis acht Teilnehmende kommen nach vorn.
-3. **Frage nennen.** Die Moderation (die Lehrperson) formuliert die Fragestellung möglichst präzise.
+3. **Frage nennen.** Die Moderation (in der Regel die Lehrperson) formuliert die Fragestellung möglichst präzise.
 4. **Pole kennzeichnen.** An beiden Enden liegen Karton oder Papier im Format DIN A4 oder grösser mit den beiden Positionen in zwei oder drei Wörtern, z. B. *pro/kontra* oder *eher dafür/vielleicht/eher dagegen*.
 5. **Aufstellen.** Auf ein Zeichen der Moderation stellen sich die Teilnehmenden dorthin, wo ihre persönliche Einstellung liegt.
 6. **Haltung einnehmen (Zusatzaufgabe).** Alle nehmen eine Körperhaltung ein, die zu ihrer Position passt.
-7. **Begründen lassen.** Die Moderation fragt alle nacheinander: «Warum stehst du an dieser Stelle?» Jede Person antwortet in ein bis zwei Sätzen.
+7. **Begründen lassen.** Die Moderation fragt alle nacheinander, warum sie an dieser Stelle stehen. Jede Person antwortet in ein bis zwei Sätzen.
 
 ### Material und Vorbereitung
 
@@ -171,7 +194,7 @@ Es braucht eine Rolle Kreppband und Blätter oder Pappen in mindestens DIN A4, b
 
 ### Darauf achten
 
-- **Fragestellung präzise fassen:** Davon hängt ab, ob sich die Teilnehmenden eindeutig verorten können.
+- **Fragestellung präzise fassen:** Die Fragestellung muss möglichst präzise sein.
 - **Nur Themen mit zwei Polen wählen:** Lässt sich ein Thema nicht so eingrenzen, ein Meinungsdreieck oder -viereck aufbauen.
 - **Verwendung klären:** Vorher feststellen, warum die Erfahrungssicherung (die intensive Beschäftigung mit selbst gemachten Erfahrungen) bei diesem Thema wichtig ist und wo die aufbereiteten Erfahrungen in Erarbeitung und Ergebnissicherung genutzt werden.
 - **Auf den Erzähldrang bauen:** Wer vor aller Augen Position bezieht, will meist begründen, warum er dort steht. Daraus entsteht sofort ein Meinungsbild.
@@ -179,7 +202,7 @@ Es braucht eine Rolle Kreppband und Blätter oder Pappen in mindestens DIN A4, b
 ### Varianten und Kombinationen
 
 - Meinungsdreieck oder Meinungsviereck bei drei oder vier Positionen.
-- Digitale Variante: Ein Umfragetool bildet die Antworten auf einer Skala von 1 bis 10 ab, wobei 1 für pro und 10 für kontra steht. Die Liveaufführung hat deutlich mehr Motivationspotenzial.
+- Digitale Variante: Ein Umfragetool bildet die Antworten auf einer Skala von 1 bis 10 ab, wobei 1 für pro und 10 für kontra steht. Die Aufstellung im Raum motiviert deutlich mehr als die digitale Variante.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 254–255.
 
@@ -209,13 +232,13 @@ Es braucht Karteikarten oder eine Tafel. Mitmachen soll die ganze Lerngruppe.
 
 ### Darauf achten
 
-- **Alle zu Wort kommen lassen:** Das ist die wichtigste Bedingung.
+- **Alle zu Wort kommen lassen:** Wichtig ist, dass wirklich alle sich äussern können.
 - **Verwendung vorab klären:** Zuerst feststellen, warum die Erfahrungssicherung (der Umgang mit dem, was die Lernenden selbst erfahren und äussern) bei diesem Thema wichtig ist und wo die Erfahrungen in Erarbeitung und Ergebnissicherung genutzt werden.
 - **Fachlich sattelfest sein:** Wer so einsteigt, muss sicher im Stoff sein. Wesentliche Ergebnisse gehören im nächsten Schritt in die Weiterarbeit, sonst hat das Brainstorming kaum Sinn.
 
 ### Varianten und Kombinationen
 
-Die Abfrage mit Karteikarten lässt sich durch digitale Tools wie Padlet, Mentimeter oder Flinga erweitern. Sie erlauben die Weiterarbeit und Nutzung der Ergebnisse über die Unterrichtseinheit hinaus. Entscheidend ist eine didaktische Zielperspektive: Das Tool soll die Abfrage nicht einfach ersetzen.
+Die Abfrage mit Karteikarten lässt sich durch digitale Tools erweitern, z. B. durch die Programme Padlet, Mentimeter oder Flinga. Sie erlauben die Weiterarbeit und Nutzung der Ergebnisse über die Unterrichtseinheit hinaus. Entscheidend ist eine didaktische Zielperspektive: Das Tool soll die Abfrage nicht einfach ersetzen.
 
 Zum Weiterlesen: Mattes (2011).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 254–256.
@@ -230,19 +253,17 @@ Die Lehrperson eröffnet die Stunde mit einer bewusst zugespitzten Behauptung, d
 
 ### Wann passt es?
 
-- Die Methode gehört zum Block «Erfahrungssicherung». Dort beschäftigen sich die Lernenden intensiv mit selbst gemachten Erfahrungen und verarbeiten sie.
+- Die Methode dient der Erfahrungssicherung: Die Lernenden beschäftigen sich intensiv mit selbst gemachten Erfahrungen und verarbeiten sie.
 - Das fördert die Reflexivität (das Nachdenken über das eigene Denken und Wahrnehmen) und bringt Tiefe in die folgenden Arbeitsschritte.
 - Provozieren und Bluffen gelten als riskante Einstiege. Sinnvoll ist die Methode nur dort, wo die Lehrperson die Klasse sehr gut kennt.
 
 ### So geht's
 
-Der Ablauf des Beispiels (siehe unten) zeigt das Vorgehen.
-
 1. **Provokation (Plenum).** Die Lehrperson behauptet etwas Zugespitztes über einzelne Schülerinnen und Schüler.
 2. **Debatte.** Die Klasse reagiert mit Unruhe und Widerspruch. Die Lehrperson lässt die Debatte weiterlaufen.
-3. **Erster Beleg.** Die Lehrperson legt eine Ausschnittvergrösserung vor, auf der nur die namentlich Genannten zu sehen sind.
+3. **Erster Beleg.** Die Lehrperson legt ein Foto vor, zuerst eine Ausschnittvergrösserung, auf der nur die namentlich Genannten zu sehen sind.
 4. **Zweiter Beleg.** Die Debatte geht weiter, bis die Lehrperson eine zweite Kopie zeigt, auf der alle Beteiligten zu erkennen sind.
-5. **Arbeitsgruppen.** Die Lernenden kommentieren das Foto als Zeitungsartikel aus der Sicht verschiedener Personengruppen.
+5. **Arbeitsgruppen.** Die Lernenden kommentieren das Gesamtfoto als Zeitungsartikel aus der Sicht verschiedener Personengruppen.
 6. **Aufklärung.** Nach dem Einsatz folgt unbedingt sofort die Aufklärung.
 
 ### Material und Vorbereitung
@@ -254,20 +275,19 @@ Der Ablauf des Beispiels (siehe unten) zeigt das Vorgehen.
 ### Darauf achten
 
 - **Klasse sehr gut kennen:** Die Technik nur dort einsetzen, wo die Lehrperson die Reaktionen der Lernenden einschätzen kann. Sonst könnten sie ihrerseits die Lehrperson provozieren und sich einen Spass daraus machen.
-- **Sofort aufklären:** Nach dem Einsatz auf jeden Fall unmittelbar auflösen, was provoziert wurde.
-- **Klima ohne Angst vor Kritik:** Im ganzen Block gilt: Die Lernenden dürfen nicht befürchten, Kritik zu ernten, wenn sie ihre Einstellungen, Gefühle und Träume offenlegen.
-- **Selbstdarstellungen ernst nehmen:** Die Lehrperson kommt im Verlauf der Einheit oft darauf zurück und zeigt, dass sie diese ernst nimmt.
+- **Sofort aufklären:** Nach dem Einsatz auf jeden Fall sofort aufklären.
+- **Klima ohne Angst vor Kritik:** Das gilt für alle Methoden zur Erfahrungssicherung (→ T2-18, T2-19). Die Lernenden dürfen nicht befürchten, Kritik zu ernten, wenn sie ihre Einstellungen, Gefühle und Träume offenlegen.
+- **Gefühle und Einstellungen ernst nehmen:** Die Lehrperson sollte im Verlauf der Einheit oft auf das Geäusserte zurückkommen und zeigen, dass sie es ernst nimmt (→ T2-18).
 
 ### Varianten und Kombinationen
 
-- Auf die Provokation folgt Gruppenarbeit: Die Lernenden kommentieren im Stil eines Zeitungsartikels aus unterschiedlichen Perspektiven.
-- Bluffen ist ebenfalls ein riskanter Einstieg. Ein eigenes Vorgehen ist dafür nicht beschrieben.
+Auch Bluffen gilt als riskanter Einstieg; nach dem Einsatz ist ebenfalls sofort aufzuklären.
 
 ### Beispiel
 
 Ein Oldenburger Student hält seine Prüfungsstunde in einer 7. Realschulklasse. Das Thema ist die Manipulation durch Bilder in der Presse. Drei Wochen vorher war er mit der Klasse im Schlossgarten der Kleinstadt Rastede. Dort fotografierte er unbemerkt, wie viele Lernende über einen hohen Zaun kletterten, statt das Tor zu benutzen. Die Stunde beginnt mit der Behauptung, nur Ella und Kim seien erwischt worden. Die Klasse widerspricht, es seien viel mehr gewesen. Der Student zeigt zuerst die Ausschnittvergrösserung mit Ella und Kim, später die Kopie mit allen Kletternden. Danach kommentieren fünf Arbeitsgruppen das Gesamtfoto als Zeitungsartikel aus der Sicht von Gärtner*in, Rentner*in und Schüler*in. Das gelingt mit Erfolg.
 
-Zum Weiterlesen: Giesecke (1973); Greving und Paradies (2018).
+Zum Weiterlesen: Giesecke (1973; Politikunterricht); Greving und Paradies (2018; gymnasiale Oberstufe).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 256–258.
 
 ## T2-06 Neunerfeld
@@ -280,21 +300,20 @@ Ein grosser Bogen Packpapier mit neun freien Flächen liegt auf dem Boden oder a
 
 ### Wann passt es?
 
-- Das Neunerfeld gehört zum Block «Zufallsgenerator und Themenbörse». Dort werden Arbeitsaufgaben nach Zufall oder nach individueller Wahl zugewiesen.
+- Das Neunerfeld weist Arbeitsaufgaben nach Zufall zu; bei freier Wahl dient die Themenbörse (→ T2-07).
 - Einigen Schülerinnen und Schülern fällt es offensichtlich leichter, den Ansagen eines Zufallsgenerators (eines Verfahrens, das per Zufall auswählt) zu folgen als denen einer Lehrperson.
 - Genannt sind Mathematik, Musik, Deutsch und Sachunterricht. Jede Lernende und jeder Lernende zieht ihre oder seine Aufgabe einzeln.
 
 ### So geht's
 
 1. **Feld herstellen.** Auf einem grossen Bogen Packpapier entstehen neun freie Flächen. Der Bogen liegt auf dem Fussboden oder einem grossen Tisch.
-2. **Flächen füllen.** Die neun Flächen erhalten unterschiedliche fachliche Inhalte, je nach Fach.
-3. **Zufall bestimmen.** In Mathematik werfen die Lernenden aus sportlicher Entfernung ein oder zwei Zwei-Euro-Münzen oder kleine, flache Steine. In Musik, Deutsch und Sachunterricht wird mit einem (grossen) Würfel gewürfelt.
+2. **Flächen füllen.** Die neun Flächen erhalten unterschiedliche fachliche Inhalte, je nach Fach. Optional liegen die Karten mit der Rückseite nach oben und werden erst aufgedeckt, wenn ein Würfel oder Stein darauf gelandet ist; das erhöht die Spannung.
+3. **Zufall bestimmen.** In Mathematik werfen die Lernenden aus sportlicher Entfernung ein oder zwei Zwei-Euro-Münzen oder kleine, flache Steine. In Musik, Deutsch und Sachunterricht wird mit einem (grossen) Würfel gewürfelt. Wie der Würfel den neun Feldern zugeordnet wird, ist offen und muss die Lehrperson festlegen.
 4. **Aufgabe ergibt sich.** Die Inhalte der getroffenen Felder bilden die Arbeitsaufgabe, je nach Fach mit einer oder mehreren Auswahlen:
    - Mathematik: Zwei Steine liefern zwei Zahlen für Plus-Minus- oder Multiplikationsaufgaben. Ein Stein liefert eine Zahl für Multiplikationen mit Primzahlen.
    - Musik: Fünf Würfe ergeben fünf Noten für ein kleines Musikstück.
    - Deutsch: Zwei Würfe ergeben zwei Tiere oder Märchenfiguren, die in einer selbst ausgedachten Geschichte vorkommen.
    - Sachunterricht: Ein Wurf ergibt ein Tier. Dazu sollen möglichst viele Informationen beschafft werden.
-5. **Optional: verdeckt auslegen.** Die Karten liegen mit der Rückseite nach oben und werden erst aufgedeckt, wenn ein Würfel oder Stein darauf gelandet ist.
 
 ### Material und Vorbereitung
 
@@ -307,26 +326,23 @@ Ein grosser Bogen Packpapier mit neun freien Flächen liegt auf dem Boden oder a
 
 ### Darauf achten
 
-- **Spannung erhöhen:** Die Karten verdeckt auslegen und erst aufdecken, wenn der Würfel oder Stein darauf gelandet ist.
-- **Auswahl zur Aufgabe passend wählen:** Je nach Fach entscheidet ein einzelner Wurf oder entscheiden mehrere. Mathematik arbeitet mit einem oder zwei Steinen, Musik mit fünf Würfen, Deutsch mit zwei.
+- **Zahl der Würfe festlegen:** Je nach Fach entscheidet ein einzelner Wurf oder entscheiden mehrere. Mathematik arbeitet mit einem oder zwei Steinen, Musik mit fünf Würfen, Deutsch mit zwei.
 
 ### Varianten und Kombinationen
 
 - **Inhalte:** Das Feld lässt sich mit sehr verschiedenen fachlichen Inhalten füllen und für ganz unterschiedliche Aufgaben nutzen.
 - **Deutsch:** Statt Tierfotos sind Postkarten mit Märchenfiguren möglich.
-- **Spannung:** Die Karten verdeckt auslegen (siehe oben).
 - **Sekundarstufe I:** Selbst zu würfeln ist nicht zwingend. Denkbar ist auch, dass die Lernenden einen digitalen Zufallsgenerator bauen.
-- Ähnlich, aber mit freier Wahl statt Zufall: → T2-07.
 
 ### Beispiel
 
-Im Sachunterricht läuft das Projekt *Lebensraum Wald – Nahrungsketten*. Neun Tierfotos liegen aus. Gezeigt werden Spitzmaus, Käfer und Regenwurm, Eichhörnchen und Kaninchen, Taube und Spatz sowie Maulwurf und Frosch. Alle erwürfeln sich je ein Tier. Der Auftrag lautet, möglichst viele Informationen über das eigene Tier zu beschaffen.
+Im Sachunterricht läuft das Projekt *Lebensraum Wald – Nahrungsketten*. Neun Tierfotos liegen aus. Gezeigt werden Spitzmaus, Käfer, Regenwurm, Eichhörnchen, Kaninchen, Taube, Spatz, Maulwurf und Frosch. Alle erwürfeln sich je ein Tier. Der Auftrag lautet, möglichst viele Informationen über das eigene Tier zu beschaffen.
 
 Weitere Fachbeispiele:
 
-- Mathematik, Plus-Minus-Aufgaben: Zwei Steine bestimmen zwei Zahlen. Die neun Felder tragen 50, 70, 80, 90, 200, 290, 350, 420 und 510.
-- Mathematik, Multiplikationsaufgaben (zwei Steine): Die Felder tragen 0, 3, 4, 5, 6, 7, 8, 9 und 10.
-- Mathematik, Multiplikation mit Primzahlen (Zahlen, die nur durch 1 und sich selbst teilbar sind), mit einem Stein: Die Felder tragen 11, 24, 35, 43, 54, 63, 71, 81 und 92.
+- Mathematik, Plus-Minus-Aufgaben: Zwei Steine bestimmen zwei Zahlen. Die neun Felder tragen 80, 200, 70, 290, 50, 510, 420, 350 und 90.
+- Mathematik, Multiplikationsaufgaben (zwei Steine): Die Felder tragen 0, 5, 7, 3, 8, 4, 9, 6 und 10.
+- Mathematik, Multiplikation mit Primzahlen (Zahlen, die nur durch 1 und sich selbst teilbar sind), mit einem Stein: Die Felder tragen 63, 35, 92, 54, 81, 71, 43, 11 und 24.
 - Musik: Fünfmal nacheinander werden mit einem grossen Würfel Noten ermittelt (Karten mit a, h, c, d, e, f usw.). Daraus entsteht ein kleines Musikstück.
 - Deutsch: Zweimal würfeln bestimmt zwei Tiere oder Märchenfiguren für die eigene Geschichte.
 
@@ -349,7 +365,7 @@ Die Lehrperson möchte bestimmte Themen vergeben, etwa als Schülerreferate (Vor
 ### So geht's
 
 1. **Karten vorbereiten.** Mögliche Themen schreibt die Lehrperson auf Karteikarten. Wo nötig, ergänzt sie diese mit untergliedernden Stichworten (sie gliedern das Thema in Teilbereiche) und mit Lesehilfen.
-2. **Themen zeigen.** Die Klasse sieht die Karten auf dem Tisch, an der Pinnwand oder digital am Whiteboard.
+2. **Themen zeigen.** Die Lehrperson legt die Karten aus, pinnt sie an die Wand oder zeigt sie digital auf dem Whiteboard.
 3. **In Ruhe wählen.** Die Lernenden suchen aus, was sie interessiert. Sie dürfen der Lehrperson Rückfragen stellen. Sie überlegen, ob sie allein oder in Gruppen arbeiten wollen.
 
 ### Material und Vorbereitung
@@ -360,14 +376,13 @@ Die Lehrperson möchte bestimmte Themen vergeben, etwa als Schülerreferate (Vor
 
 ### Darauf achten
 
-- **Hilfen auf die Karten setzen:** Wo ein Thema es verlangt, Stichworte und Lesehilfen ergänzen, damit die Wahl gelingt.
+- **Hilfen auf die Karten setzen:** Wo ein Thema es verlangt, Stichworte und Lesehilfen ergänzen.
 - **Ruhe zum Aussuchen geben:** Die Lernenden wählen in Ruhe und dürfen nachfragen.
 - **Sozialform offenlassen:** Ob allein oder in Gruppen gearbeitet wird, entscheiden die Lernenden selbst.
 
 ### Varianten und Kombinationen
 
-- Die Karten hängen an der Wand oder erscheinen digital am Whiteboard.
-- Als Einführung in die Planarbeit (→ T11-05).
+Als Einführung in die Planarbeit (→ T11-05).
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 258–260.
 
@@ -377,7 +392,7 @@ Kurzprofil: Einstieg (Kennenlernen) · PL im Stehkreis · ca. 10 Min. · Vorbere
 
 ### Worum geht es?
 
-Alle stehen in einem grossen Kreis. Die Moderation nennt ein Merkmal, zum Beispiel «Alle, die schon einmal einen Streik mitorganisiert haben». Wer darauf zutrifft, tritt in die Kreismitte, lässt sich anschauen und geht wortlos in den Kreis zurück. Die anderen dürfen applaudieren. Die Übung stammt aus der Bildungsarbeit der IG Metall und gehört zu den Aufwärmmethoden, also zu körperbezogenen Einstiegen. Diese dienen dem Begrüssen, dem gegenseitigen Kennenlernen und hin und wieder der thematischen Einführung.
+Alle stehen in einem grossen Kreis. Die Moderation nennt ein Merkmal, zum Beispiel «Alle, die schon einmal einen Streik mitorganisiert haben». Wer darauf zutrifft, tritt in die Kreismitte, lässt sich anschauen und geht wortlos in den Kreis zurück. Die anderen dürfen applaudieren. Die Übung ist aus der Bildungsarbeit der IG Metall bekannt und gehört zu den Aufwärmmethoden, also zu körperbezogenen Einstiegen. Diese dienen dem Begrüssen, dem gegenseitigen Kennenlernen und hin und wieder der thematischen Einführung.
 
 ### Wann passt es?
 
@@ -399,7 +414,7 @@ Alle stehen in einem grossen Kreis. Die Moderation nennt ein Merkmal, zum Beispi
 - Zeit: ca. zehn Minuten.
 - Material: keines nötig.
 - Raum: eine Spielfläche, etwa der freie Raum in einem u-förmig gestellten Klassenzimmer oder der Flur davor.
-- Die Moderation wählt vorab die Merkmale aus.
+- Die Moderation wählt die Merkmale aus.
 
 ### Darauf achten
 
@@ -413,7 +428,7 @@ Alle stehen in einem grossen Kreis. Die Moderation nennt ein Merkmal, zum Beispi
 
 ### Beispiel
 
-Ein Uni-Seminar dient als Beispiel. Die Moderation nennt Merkmale wie das Mitorganisieren eines Streiks (siehe oben), einen Aufenthalt in Afrika oder China oder die Befürchtung, den falschen Beruf gewählt zu haben. Wer das von sich sagen kann, tritt in die Mitte, lässt sich anschauen und geht wortlos zurück, während der Stehkreis applaudieren darf.
+Ein Uni-Seminar dient als Beispiel. Die Moderation nennt Merkmale wie das Mitorganisieren eines Streiks, einen Aufenthalt in Afrika oder China oder die Befürchtung, den falschen Beruf gewählt zu haben. Wer das von sich sagen kann, tritt in die Mitte, lässt sich anschauen und geht wortlos zurück, während der Stehkreis applaudieren darf.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 260–261.
 
@@ -423,7 +438,7 @@ Kurzprofil: Einstieg (Warm-up) · PL im Stehkreis · ≈ 5–10 Min. · Vorberei
 
 ### Worum geht es?
 
-Die Gruppe formt aus den eigenen Körpern eine Maschine. Die Spielleitung (auch Regie genannt) holt nacheinander Personen in die Mitte. Jede fügt sich mit einer stets gleichen Bewegung und einem Geräusch ein, bis alle Teil des Gebildes sind. Am Ende steigert die Gruppe die Lautstärke bis zum Orkan, dem *finale furioso* (ein wilder Schlussteil). Die Methode ist ein Begrüssungsritual und gehört zu den Aufwärmmethoden, also zu körperbezogenen Einstiegen, bei denen die ganze Person mitmacht. Sie geht auf Dorothea Vogt zurück, die frühere Leiterin der Deutschen Schule Paris.
+Die Gruppe formt aus den eigenen Körpern eine Maschine. Die Spielleitung (auch Regie genannt) holt nacheinander Personen in die Mitte. Jede fügt sich mit einer stets gleichen Bewegung und einem Geräusch ein, bis alle Teil des Gebildes sind. Am Ende steigert die Gruppe die Lautstärke bis zum Orkan, dem *finale furioso* (ein wilder Schlussteil). Die Methode wird auch als Begrüssungsritual eingesetzt und gehört zu den Aufwärmmethoden, also zu körperbezogenen Einstiegen, bei denen die ganze Person mitmacht. Sie geht auf Dorothea Vogt zurück, die frühere Leiterin der Deutschen Schule Paris.
 
 ### Wann passt es?
 
@@ -431,7 +446,6 @@ Die Gruppe formt aus den eigenen Körpern eine Maschine. Die Spielleitung (auch 
 - Die Methode entlastet kognitiv, denn sie verlangt weniger Nachdenken.
 - Sie symbolisiert, dass alle einzelnen Teile im Gesamtsystem wichtig sind.
 - Aufwärmmethoden dienen dem Begrüssen und dem gegenseitigen Kennenlernen, gelegentlich auch der thematischen Einführung.
-- Einsetzbar ist sie zielbezogen oder *freischwebend*, also ohne Bindung an ein Lernziel.
 
 ### So geht's
 
@@ -454,7 +468,7 @@ Die Gruppe formt aus den eigenen Körpern eine Maschine. Die Spielleitung (auch 
 
 - **Gleichmässigen Takt halten:** Alle Bewegungen richten sich nach dem Takt. Er soll nicht zu schnell sein.
 - **Spielfläche bereitstellen:** Ohne freien Platz gelingt die Übung nicht.
-- **Aufwand einkalkulieren:** Die Methode ist zugegebenermassen aufwendig.
+- **Aufwand:** Die Methode gilt als aufwendig.
 
 ### Varianten und Kombinationen
 
@@ -473,66 +487,69 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 260–
 
 ### T2-10 Morgenkreis / Stuhlkreis
 
-Der Morgenkreis beendet das Ankommen am Morgen: Die Klasse sitzt im Kreis und folgt fest vereinbarten Regeln. Er stammt aus der Grundschule und erfüllt dort vor allem eine sozial-emotionale Funktion, betrifft also das Miteinander und das Befinden der Gruppe. Die Lehrperson begrüsst alle, jede Person sagt einen Satz zum Vortag, ein «Tageskind» leitet die zweite Hälfte der Runde, und zum Schluss erläutert die Lehrperson den Tagesablauf mit einem Piktogramm. In der Sekundarstufe (dort auch Kreisgespräch genannt) dient der Stuhlkreis als fest vereinbarte Sitzordnung der Arbeitsplanung, der Besprechung sozialer Konflikte und dem Erfahrungsaustausch zu Beginn einer neuen Unterrichtseinheit, etwa nach den Ferien oder als Klassenstunde.
+Der Morgenkreis beendet das Ankommen am Morgen: Die Klasse sitzt im Kreis und folgt fest vereinbarten Regeln. Er stammt aus der Grundschule und erfüllt dort vor allem eine sozial-emotionale Funktion, betrifft also das Miteinander und das Befinden der Gruppe. Die Lehrperson begrüsst alle, jede Person darf einen Satz zum Vortag sagen, und ein «Tageskind» leitet die zweite Hälfte der Runde. Zum Schluss erläutert die Lehrperson den Tagesablauf mit einem Piktogramm. In der Sekundarstufe (Kreisgespräch genannt) dient der Stuhlkreis als feste Sitzordnung für Arbeitsplanung, soziale Konflikte und Erfahrungsaustausch, etwa nach den Ferien oder als Klassenstunde.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 250.
 
 ### T2-11 Offener Unterrichtsbeginn
 
-Beim offenen Unterrichtsbeginn sitzen die Lernenden schon früh an ihren Plätzen, reden miteinander oder arbeiten an ihrem Wochenplan, einer Liste von Aufgaben für die Woche. Die Lehrperson nimmt sich in den ersten 10 oder 15 Minuten Zeit für kleine Gespräche, fragt etwa nach erkrankten Geschwistern, schaut mitgebrachte Arbeitsergebnisse an und lobt. Das entlastet den späteren Unterricht, weil viele kleine Sozialkontakte schon erledigt sind. Danach folgt der Plenumsstart, etwa mit dem Morgenkreis (→ T2-10), oder die Gruppen- und Einzelarbeit geht weiter. Voraussetzung: Die Klasse arbeitet insgesamt schon auf hohem Niveau selbstständig, sonst kann sie die Offenheit nicht nutzen.
+Beim offenen Unterrichtsbeginn sitzen die Lernenden früh an ihren Plätzen, reden miteinander oder arbeiten an ihrem Wochenplan, einer Liste von Aufgaben für die Woche. In den ersten 10 oder 15 Minuten führt die Lehrperson kleine Gespräche, fragt etwa nach erkrankten Geschwistern, schaut mitgebrachte Arbeitsergebnisse an und lobt. Das entlastet den späteren Unterricht, weil viele kleine Sozialkontakte schon erledigt sind. Danach folgt der Plenumsstart, etwa mit dem Morgenkreis (→ T2-10), oder die Gruppen- und Einzelarbeit geht weiter. Voraussetzung: Die Klasse arbeitet insgesamt schon auf hohem Niveau selbstständig, sonst kann sie die Offenheit nicht nutzen.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 250.
 
 ### T2-12 Informierender Unterrichtseinstieg
 
-Die Lehrperson sagt zu Beginn einer Stunde, Doppelstunde oder Unterrichtseinheit ohne Umschweife, was das Ziel ist, um welche Inhalte es geht und wie gearbeitet wird. Sie erläutert die Aufgabenstellung und die Arbeitsschritte und verzichtet auf «Motivationsschnickschnack». So wissen die Lernenden, wohin die Reise geht; das schafft Transparenz und geht über die gesetzliche Informationspflicht hinaus. Das Gesetz schreibt keinen Zeitpunkt vor, in aller Regel wird aber zu Beginn einer Einheit informiert. Hilfreich ist ein Tafelanschrieb mit Aufgabe, Arbeitsschritten und Ergebnissen, den die Lehrperson mündlich ergänzt. Bei individualisierendem Unterricht eignen sich auch Lernlandkarten, auf denen die Lernenden Thema, Zeitablauf, Arbeitsmittel, Ziele und Lernkontrolle selbst festhalten.
+Zu Beginn einer Stunde, Doppelstunde oder Unterrichtseinheit nennt die Lehrperson ohne Umschweife Ziel, Inhalte, Aufgabenstellung und Arbeitsschritte, aber ohne «Motivationsschnickschnack». So wissen die Lernenden, wohin die Reise geht, und das schafft Transparenz über die gesetzliche Informationspflicht hinaus. Diese Pflicht der Lehrperson steht in den meisten Schulgesetzen (Deutschland, Österreich, Schweiz) und wird oft gebrochen. Einen Zeitpunkt schreibt das Gesetz nicht vor, Absichten zeitweise zurückzuhalten kann sinnvoll sein, in aller Regel wird aber zu Beginn einer Einheit informiert. Möglich ist ein Tafelanschrieb zu Aufgabe, Arbeitsschritten und angestrebten Ergebnissen, mit mündlich ergänztem Ziel, oder bei individualisierendem Unterricht eine selbst erstellte Lernlandkarte.
 
+Zum Weiterlesen: Grell und Grell (1980); Meyer et al. (2018).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 251.
 
 ### T2-13 Übende Wiederholung
 
-Zu Beginn der Stunde wird das bereits Gelernte wieder ins Gedächtnis gerufen. Wie bei einem Fortsetzungsroman steht eine kurze Information über den bisherigen Verlauf am Anfang. Die Lehrperson hält die Phase möglichst kurz und gibt ihr hin und wieder einen konstruktiven Dreh, etwa durch einen Wechsel der Symbolisierungsform, damit auch leistungsstärkere Lernende nicht gelangweilt werden. Stures Wiederholen des Vortags ist zu vermeiden. Beim Aufrufen ist auf Gerechtigkeit zu achten, und wer durch die Frage überfordert wäre, wird bewusst nicht aufgerufen. Ähnlich wirken Kopfrechnen, Vokabelabfragen oder das Singen eines Lieds: Sie stellen die Klasse mental auf das Fach um.
+Zu Beginn der Stunde wird das bereits Gelernte wieder ins Gedächtnis gerufen, wie bei einem Fortsetzungsroman mit einer kurzen Information über den bisherigen Verlauf. Die Lehrperson hält die Phase möglichst kurz und vermeidet stures Wiederholen des Vortags. Hin und wieder gibt sie ihr einen konstruktiven Dreh, damit auch leistungsstärkere Lernende nicht gelangweilt werden. Beim Aufrufen ist auf Gerechtigkeit zu achten, und wer durch die Frage überfordert wäre, wird bewusst nicht aufgerufen. Ähnlich wirken Kopfrechnen, Vokabelabfragen oder das Singen eines Lieds (→ T2-01): Sie stellen die Klasse mental auf das Fach um.
 
+Zum Weiterlesen: Brüning und Saum (2019).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 252; ergänzend S. 245.
 
 ### T2-14 Hausaufgabenkontrolle
 
-Bei der Hausaufgabenkontrolle prüft die Lehrperson im Unterricht, was die Lernenden zu Hause erledigt haben; für viele erfahrene Lehrpersonen gehört sie zum Standard des Einstiegs. Sie löst aber nicht nur Probleme, sondern schafft auch neue. Im Plenum lohnt sie sich nur, wenn die Hausaufgaben ohne Umweg auf das neue Stundenziel hinführen. Problematisch wird es, wenn nur Vollständigkeit und Korrektheit zählen oder viele Fehler längere Wiederholungen erzwingen. Hausaufgaben ohne Bezug zum neuen Thema werden besser ausserhalb der Stunde kontrolliert, auch mit digitalen Medien. Der Mehraufwand lohnt sich fast immer: Die Lehrperson prüft den Leistungsstand in Ruhe, und die Lernenden erfahren, dass Hausaufgaben ernst genommen werden.
+Bei der Hausaufgabenkontrolle prüft die Lehrperson im Unterricht, was die Lernenden zu Hause erledigt haben; für viele erfahrene Lehrpersonen gehört sie zum Standard des Einstiegs. Sie löst nicht nur Probleme, sondern schafft auch neue, etwa wenn nur Vollständigkeit und Korrektheit zählen oder viele Fehler längere Wiederholungen erzwingen. Im Plenum lohnt sie sich nur, wenn die Hausaufgaben ohne Umweg auf das neue Stundenziel hinführen. Hausaufgaben ohne Bezug zum neuen Thema kontrolliert man besser ausserhalb der Stunde, auch digital, was Mehraufwand bedeutet. Er lohnt sich laut Autorenschaft fast immer: Die Lehrperson prüft in Ruhe den Leistungsstand, die Lernenden erleben, dass Hausaufgaben ernst genommen werden.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 252.
 
 ### T2-15 Advance Organizer
 
-Ein Advance Organizer («Vorwärts-Aufklärer», geprägt vom Kognitionspsychologen David Ausubel) ist eine allgemeine gedankliche Struktur, die die Lehrperson beim Start eines neuen Unterrichtsblocks vorgibt. Er schlägt eine Brücke zum vorhandenen Wissen: Die Lernenden verknüpfen die gebotenen Begriffe, Kategorien und Strukturen miteinander und mit dem Vorwissen. So entstehen «Ankerideen», auf die sie sich später gedanklich stützen können. Bewährt hat sich eine visuelle Darstellung, z. B. als Conceptmap (Begriffsnetz). Nach Hattie (2013) hilft er leistungsstarken Lernenden beim Behalten; die Befunde zum Lernerfolg gehen aber auseinander, und leistungsschwächere Lernende, denen abstrakte Kategorien schwerfallen, haben wenig davon.
+Ein Advance Organizer (locker übersetzt *Vorwärts-Aufklärer*) ist eine allgemeine gedankliche Struktur, die die Lehrperson beim Start eines neuen Unterrichtsblocks vorgibt. Der Begriff stammt von David Ausubel, einem Kognitionspsychologen (Forscher, der untersucht, wie Menschen denken und lernen). Er schlägt eine Brücke zum Vorwissen: Die Lernenden verknüpfen die gebotenen Begriffe, Kategorien und Strukturen miteinander und mit dem Vorwissen, sodass «Ankerideen» entstehen. Es bietet sich an, den Organizer visuell darzustellen, z. B. als Conceptmap (Begriffsnetz; → T3-02). Nach Hattie (2013) hilft er leistungsstarken Lernenden beim Behalten; die Befunde gehen aber auseinander, und leistungsschwächere Lernende, denen abstrakte Kategorien schwerfallen, haben wenig davon.
 
+Zum Weiterlesen: Hattie (2013).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 253.
 
-### T2-16 Mündliches Abfragen mit oder ohne Tafelanschrieb
+### T2-16 Mündliches Abfragen
 
-Die Lehrperson erfragt, was die Klasse schon zum neuen Thema weiss (Vorverständnis). Sie sortiert die Antworten inhaltlich, hält sie als Stichworte an der Tafel fest und versieht sie mit Überschriften; auch ohne Tafelanschrieb ist das möglich. Bei der Variante «Schüler-Lehrer» fragt eine vorher bestimmte Schülerin oder ein Schüler mit vorbereiteten Fragen ab und entscheidet, auch mit Hilfe der Lehrperson, ob eine Antwort stimmt. Die Lernenden dürfen nicht den Eindruck bekommen, nur das Erwünschte werde festgehalten, denn das Vorgehen verläuft meist stark lehrerzentriert. Vorher klären, warum die Erfahrungssicherung wichtig ist und wo die Schülererfahrungen später in Erarbeitung und Ergebnissicherung genutzt werden.
+Die Lehrperson erfragt, was die Klasse schon zum neuen Thema weiss (Vorverständnis). Sie sortiert die Antworten inhaltlich, hält sie als Stichworte an der Tafel fest und versieht sie mit Überschriften; auch ohne Tafelanschrieb ist das möglich. In der Variante «Schüler-Lehrer» stellt eine vorbereitete Schülerin oder ein Schüler die Fragen und entscheidet, auch mit Hilfe der Lehrperson, ob eine Antwort stimmt. Die Lernenden dürfen nicht den Eindruck bekommen, nur das Erwünschte werde festgehalten, denn das Vorgehen verläuft meist stark lehrerzentriert. Vorher klären, warum die Erfahrungssicherung (das Festhalten der Schülererfahrungen) wichtig ist und wo sie später in Erarbeitung und Ergebnissicherung genutzt werden.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 254.
 
 ### T2-17 Sprechsteinrunde
 
-Die Sprechsteinrunde ist eine ritualisierte Alternative zum mündlichen Abfragen (→ T2-16), das oft stark lehrerzentriert verläuft. Sie passt, wenn sich alle zu einer präzise ausformulierten Frage äussern sollen. Ein Sprechstein, z. B. ein Stein, ein gravierter Walzahn oder eine Glaskugel, geht reihum, am besten im Stuhlkreis statt durch die Tischreihen. Nur wer ihn hält, spricht, und zwar in Ich-Form ohne pauschale Betrachtungen. Wer nichts sagen möchte, reicht den Stein ohne Kommentar weiter. Die Lehrperson klärt vorab, wie und wo sie die Schülererfahrungen später in Erarbeitung und Ergebnissicherung nutzt.
+Die Sprechsteinrunde ist eine ritualisierte (nach festen, immer gleichen Regeln ablaufende) Alternative zum mündlichen Abfragen (→ T2-16), das oft stark lehrerzentriert verläuft. Sie passt, wenn sich alle zu einer präzise ausformulierten Frage äussern sollen, auch als Reflexionsform (→ T7-02). Ein Sprechstein, z. B. ein Stein, der gravierte Zahn eines Wals oder eine Glaskugel, geht reihum, am besten im Stuhlkreis statt durch die Tischreihen. Nur wer ihn hält, spricht, und zwar in Ich-Form ohne pauschale Betrachtungen; wer nichts sagen möchte, reicht ihn ohne Kommentar weiter. Die Lehrperson klärt vorab, wie und wo sie die Schülererfahrungen später in Erarbeitung und Ergebnissicherung nutzt.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 256; zum Vergleich mit dem Abfragen S. 254.
 
 ### T2-18 Themenbezogene Selbstdarstellung
 
-Vor der Arbeit an einem Thema machen die Lernenden sichtbar, was sie dazu schon denken. Diese Einstellungen sind meist unvollständig und oft vorurteilsbehaftet; sie sollen unverzerrt auf den Tisch kommen, damit man die nächste Zone der Entwicklung (den nächsten Lernschritt) ansteuern kann. Die Darstellung erfolgt mündlich (z. B. zu Impulsen wie dem eigenen Beruf im Jahr 2030), schriftlich (der Text kommt ins Portfolio) oder bildnerisch (Selbstdarstellungsbogen, anschliessend Galeriegang an der Klassenwand). In neuen Gruppen steht die Person mit ihrer Biografie im Mittelpunkt, in lange vertrauten Klassen die Sicht auf das neue Thema. Nötig ist ein Klima ohne Angst vor Kritik; die Lehrperson greift die Selbstdarstellungen immer wieder auf.
+Vor der Arbeit an einem Thema machen die Lernenden sichtbar, was sie dazu schon denken, und die Lehrperson greift das später wieder auf. Das passt zu sozialkundlichen, historischen, politischen, philosophischen und religiösen Themen, zu denen die Lernenden schon eine Einstellung haben. Mündlich geht das zu Impulsen wie dem eigenen Beruf im Jahr 2030 oder dem, was man vom Test am Ende der Einheit erhofft und befürchtet. Schriftlich entsteht ein Text für das Portfolio, bildnerisch ein Selbstdarstellungsbogen, der mit den anderen im Galeriegang an der Klassenwand betrachtet wird (→ T3-05). In neuen Gruppen zählt die Biografie, in vertrauten Klassen die Sicht auf das neue Thema; wichtig ist ein Klima ohne Angst vor Kritik.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 256–257.
 
 ### T2-19 Fantasiereise
 
-Die Fantasiereise ist eine einfache Meditationstechnik, also ein Verfahren zur inneren Sammlung und Entspannung. Die Lehrperson erzählt eine geschickt gestaltete Reisegeschichte, und die Lernenden tauchen, sofern sie sich darauf einlassen, tief entspannt ins Thema ein und bauen innere Bilder auf. Dabei gelten bestimmte Regeln, die Atemtechnik und die bewusste Wahrnehmung des Körpers; danach werden die persönlichen Bilder behutsam in den Unterricht einbezogen. Bei der geschlossenen Form gibt es genaue räumliche und zeitliche Vorgaben, bei der offenen überlässt man das Erleben stärker der Fantasie. Die Methode ist anspruchsvoll: Die Lehrperson probiert sie vorher mehrfach bei sich selbst und mit anderen aus.
+Die Fantasiereise ist eine einfache Meditationstechnik (ein Verfahren zur inneren Sammlung und Entspannung): Die Lehrperson erzählt eine geschickt gestaltete Reisegeschichte. Lassen sich die Lernenden darauf ein, tauchen sie entspannt ins Thema ein und bauen innere Bilder auf, die danach behutsam einbezogen werden. Dabei werden bestimmte Regeln eingehalten, auf die Atemtechnik geachtet und der eigene Körper bewusst wahrgenommen; welche Regeln das sind, wird nicht ausgeführt. Die geschlossene Form hat genaue räumliche und zeitliche Vorgaben, die offene überlässt das Erleben stärker der Fantasie. Die Methode ist anspruchsvoll: Die Lehrperson sollte sie vorher mehrfach bei sich selbst und mit anderen ausprobieren.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 256–257.
 
 ### T2-20 Stadtspaziergang
 
-Der Stadtspaziergang ist ein Warm-up, also eine körperbezogene Einstiegsübung: Die ganze Klasse «geht» gedanklich gemeinsam durch eine Stadt. Sie dient dem Einstimmen auf Dinge, die in der neuen Einheit genauer angeschaut werden. Alle kommen auf eine Spielfläche von mindestens sechs mal sechs Metern, besser etwas grösser. Die Lehrperson steht in der Mitte und erzählt von erdachten Begegnungen, etwa Wochenmarkt, Strassenmusikant, Regen oder Schulleiterin. Auf jede Beschreibung hin nehmen die Lernenden eine eigene Haltung ein.
+Der Stadtspaziergang ist ein Warm-up, also eine körperbezogene Einstiegsübung: Die ganze Klasse «geht» gedanklich gemeinsam durch eine Stadt. Sie kann auf Dinge einstimmen, die in der neuen Einheit genauer angeschaut werden. Alle kommen auf eine Spielfläche von mindestens sechs mal sechs Metern, besser etwas grösser. Die Lehrperson steht in der Mitte und erzählt von erdachten Begegnungen, etwa Wochenmarkt, Strassenmusikant, Regen oder Schulleiterin. Auf jede Beschreibung hin nehmen die Lernenden eine eigene Haltung ein.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 260–262.

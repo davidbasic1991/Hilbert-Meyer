@@ -2,11 +2,11 @@
 
 ## Einführung
 
-Dieser Grundlagenteil erklärt das Gerüst, in das alle Methodenkarten eingehängt sind. Er enthält selbst keine Methodenkarten. Zuerst zeigt er, wie Unterrichtsmethoden geordnet werden (→ B0). Dann klärt er, was Unterrichtsmethoden sind und warum Methodentiefe wichtiger ist als Methodenvielfalt (→ B1). Die weiteren Abschnitte behandeln Ordnungsmodelle, Denkwerkzeuge und Massstäbe der Methodenwahl, die Didaktischen Landkarten, Stufen der Methodenkompetenz, Planung, Auswertung und digitale Medien. Wer eine Methode sucht, findet sie über die Landkarte und in den Methodenkarten der Kapitel T1 bis T11. Wer eine Methode begründet wählen, planen und auswerten will, liest hier nach.
+Dieser Grundlagenteil erklärt das Gerüst, in das alle Methodenkarten eingehängt sind. Er enthält selbst keine Methodenkarten. Zuerst zeigt er, wie Unterrichtsmethoden geordnet werden (→ B0). Dann klärt er, was Unterrichtsmethoden sind und warum Methodentiefe wichtiger ist als Methodenvielfalt (→ B1). Die weiteren Abschnitte behandeln Ordnungsmodelle, Denkwerkzeuge und Massstäbe der Methodenwahl, die Didaktischen Landkarten, Stufen der Methodenkompetenz, Planung, Auswertung und digitale Medien. Wer eine Methode sucht, findet sie über die Methodenlandkarte und in den Methodenkarten der Kapitel T1 bis T11. Wer eine Methode begründet wählen, planen und auswerten will, liest hier nach.
 
 ## B0 Überblick: Wie Unterrichtsmethoden geordnet werden
 
-Die Methoden dieses Handbuchs folgen einem Ebenenmodell: Mikro-, Meso- und Makromethodik. Meyer und Junghans halten sich daran, aber «nicht sklavisch». Daraus ergibt sich, in welchem Kapitel welche Methoden stehen.
+Die Methoden dieses Handbuchs folgen einem Ebenenmodell: Mikro-, Meso- und Makromethodik. Die Kapitel folgen diesem Modell, aber «nicht sklavisch», wie die Autoren selbst sagen. Daraus ergibt sich, in welchem Kapitel welche Methoden stehen. Das Handbuch endet mit einem Ausblick, der keine Methodenkarten enthält.
 
 | Ebene | Gegenstand | Kapitel mit Methodenkarten |
 |---|---|---|
@@ -47,7 +47,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 1.2, S. 28; Absc
 
 ### Methoden als Verfahren und Formen
 
-Mit Unterrichtsmethoden vermitteln Lehrende und Lernende gemeinsam ein Stück Weltwirklichkeit und eignen es sich an, und zwar unter den Bedingungen von Schule. Methoden sind dafür Verfahren und Formen. Diese Arbeitsdefinition gilt im ganzen Grundlagenteil. Das Ziel ist, dass Schülerinnen und Schüler Wissen und Können entwickeln. Sie stärken ihre Persönlichkeit und Urteilsfähigkeit. Zudem übernehmen sie soziale Verantwortung für sich und die Lerngruppe.
+Mit Unterrichtsmethoden vermitteln Lehrende und Lernende gemeinsam ein Stück Weltwirklichkeit und eignen es sich an, und zwar unter den Bedingungen von Schule. Methoden sind dafür Verfahren und Formen. Diese Arbeitsdefinition liegt dem ganzen Handbuch zugrunde. Das Ziel ist, dass Schülerinnen und Schüler Wissen und Können entwickeln. Sie stärken ihre Persönlichkeit und Urteilsfähigkeit. Zudem übernehmen sie soziale Verantwortung für sich und die Lerngruppe.
 
 Die Definition hat zwei Hälften:
 
@@ -62,9 +62,13 @@ Methoden erfüllen drei didaktische Funktionen: Sie erschliessen den Inhalt, sie
 
 **Inhalte erschliessen.** Das ist die Hauptfunktion. Methoden geben einem Stoff Sinn, etwa durch kognitive Aktivierung (das Denken der Lernenden in Gang bringen), durch Differenzierung oder durch übende Vertiefung.
 
-**Nebenbei lernen.** Methoden haben einen Selbstzweck. Wer mit einer Methode arbeitet, lernt nebenbei, zum Beispiel eine Diskussion zu leiten oder ein Experiment zu protokollieren. Meyer und Junghans halten diesen Nebeneffekt langfristig für den wichtigeren. Dabei entstehen auch Selbstwirksamkeitsüberzeugungen, also die Zuversicht, komplexere Aufgaben zu bewältigen.
-
 **Struktur geben.** Haben alle Beteiligten die Ablaufschemata verinnerlicht, wird der Unterricht berechenbar. Gute Methoden sind deshalb leicht zu lernen. Think-Pair-Share etwa sitzt nach zwei oder drei Durchläufen.
+
+**Auswerten.** Die dritte, evaluative Funktion wird hier nicht weiter ausgeführt. Verfahren der Auswertung stehen in → B8.
+
+Zwei weitere Eigenschaften von Methoden gehören dazu:
+
+**Nebenbei lernen.** Methoden haben einen Selbstzweck. Wer mit einer Methode arbeitet, lernt nebenbei, zum Beispiel eine Diskussion zu leiten oder ein Experiment zu protokollieren. Aus Sicht der Autoren ist dieser Nebeneffekt langfristig der wichtigere. Dabei entstehen auch Selbstwirksamkeitsüberzeugungen, also die Zuversicht, komplexere Aufgaben zu bewältigen.
 
 **Zielgerichtet sein.** Jede Methode folgt einer inneren Logik. Wer ein Rätsel stellt, muss Zeit zum Lösen geben. Wer eine Geschichte erzählt, muss den Spannungsbogen zu Ende führen.
 
@@ -84,7 +88,7 @@ Zwei weitere Grundbegriffe gehören dazu. Der Unterrichtsinhalt ist kein fertige
 
 ### Methodenvielfalt oder Methodentiefe? Der revidierte Zehnerkatalog
 
-Die erste Auflage von 1987 hatte das Motto *Mehr Methodenvielfalt!*. Die Neuauflage fordert *Mehr Reflexivität!*. Hilbert Meyer war damals ein entschiedener Verfechter der Vielfalt. Systematisch hielt er sie schon damals für sinnlos. Er forderte sie aber, weil der Alltagsunterricht nachweislich methodisch einförmig war. Inzwischen kommen viele Studierende im Praxissemester und erst recht viele Referendarinnen und Referendare mit einem vollgepackten Methodenkoffer in den Schulalltag. Es fehlt ihnen eher an der didaktischen Analyse des Inhalts. Deshalb wird die Forderung von 1987 nicht mehr aufrechterhalten.
+1987 lautete das Motto der ersten Auflage von *Unterrichtsmethoden*: *Mehr Methodenvielfalt!* Heute lautet es: *Mehr Reflexivität!* Hilbert Meyer war damals ein entschiedener Verfechter der Vielfalt. Systematisch hielt er sie schon damals für sinnlos. Er forderte sie aber, weil der Alltagsunterricht nachweislich methodisch einförmig war. Inzwischen kämen, so Meyers Beobachtung, viele Studierende im Praxissemester und erst recht viele Referendarinnen und Referendare mit einem vollgepackten Methodenkoffer in den Schulalltag. Es fehle ihnen eher an der didaktischen Analyse des Inhalts. Deshalb wird die Forderung von 1987 nicht mehr aufrechterhalten.
 
 Gegen pauschale Methodenvielfalt sprechen drei systematische Gründe:
 
@@ -107,7 +111,7 @@ Der revidierte Zehnerkatalog nennt zehn Merkmale guten Unterrichts. Er ordnet si
 9. Vorbereitete Umgebung
 10. Transparente Leistungserwartungen
 
-Methodentiefe heisst jetzt, was früher Methodenvielfalt hiess. Die Zählung oben folgt der Grafik. In der Textzählung gilt Methodentiefe als sechstes Merkmal; in der Grafik steht es im Uhrzeigersinn an fünfter Stelle.
+Methodentiefe heisst jetzt, was früher Methodenvielfalt hiess. Im Uhrzeigersinn steht Methodentiefe an fünfter Stelle. In der ursprünglichen Zählung des Katalogs war es das sechste Merkmal.
 
 Vor isoliertem Methodentraining ist zu warnen, etwa vor Trainingstagen zu Beginn der 5. Klasse. Die Lernenden werden dabei zu wenig für das Zusammenspiel von Zielen, Methoden und Inhalten sensibilisiert. Eine Show, in der die Lehrperson als grosser Zampano Methode um Methode vorführt, bringt wenig und kann sogar schaden.
 
@@ -119,7 +123,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 1.1.1, S. 15–3
 
 Über alle Unterrichtsmethoden legt sich ein Ordnungsraster mit drei Ebenen: der Mikro-, der Meso- und der Makroebene. Dieses Ebenenmodell bildet das theoretische Gerüst dieses Methodenhandbuchs.
 
-Zur Einordnung einer Einzelmethode werden drei Kriterien verbunden: ihre didaktische Funktion, ihre Form und ihr Umfang sowie ihre zeitliche Erstreckung. Welches Kriterium zu welcher Ebene gehört, wird nicht festgelegt. Über die Inhalte, die unterrichtet werden sollen, sagt das Modell so gut wie nichts. Das ist Aufgabe der Fachdidaktik.
+Zur Einordnung einer Einzelmethode werden drei Kriterien verbunden: ihre didaktische Funktion, ihre Form und ihr Umfang sowie ihre zeitliche Erstreckung. Es bleibt offen, welches Kriterium zu welcher Ebene gehört. Über die Inhalte, die unterrichtet werden sollen, sagt das Modell so gut wie nichts. Das ist Aufgabe der Fachdidaktik.
 
 Die **Mikroebene** umfasst das, was im Kleinen geschieht.
 - Die kleinste sinnvolle Handlungseinheit des Unterrichts heisst Handlungssituation.
@@ -137,15 +141,15 @@ Die Raumdimension fehlte in der ersten Auflage des Werks und wurde nachträglich
 
 Die **Makroebene** erfasst fünf methodische Grundformen. Sie führen die vielen Lehr-Lernarrangements auf wenige Strukturtypen zurück.
 
-Im Schaubild des Modells liegen die drei Ebenen als Bänder übereinander, durch Pfeile verbunden: oben die Mikro-, in der Mitte die Meso-, unten die Makroebene. Die Mesoebene erscheint mit vier Kästchen. Bei den Handlungsmustern steht die Angabe, es gebe gut 400 davon. Die Makroebene zeigt fünf nummerierte Felder.
+Grafisch ordnet sich das Modell in drei übereinanderliegende Bänder, durch Pfeile verbunden: oben die Mikro-, in der Mitte die Meso-, unten die Makroebene. Die Mesoebene erscheint mit vier Kästchen. Bei den Handlungsmustern steht die Angabe, es gebe gut 400 davon. Die Makroebene zeigt fünf nummerierte Felder.
 
-Das Modell verwirrt beim ersten Lesen eher, als dass es klärt. Nach längerer Beschäftigung soll es helfen, Ordnung und Vollständigkeit in die Vielfalt bekannter und unbekannter Methoden zu bringen. Es schafft zudem Distanz zu den eigenen Vorlieben und Abneigungen. So wird die persönliche Methodentheorie breiter und tiefer. Das erhöht die Planungskompetenz und kommt den Schülerinnen und Schülern zugute.
+Das Modell verwirrt auf den ersten Blick eher, als dass es klärt. Nach längerer Beschäftigung soll es helfen, Ordnung und Vollständigkeit in die Vielfalt bekannter und unbekannter Methoden zu bringen. Es schafft zudem Distanz zu den eigenen Vorlieben und Abneigungen. So wird die persönliche Methodentheorie breiter und tiefer. Das erhöht die Planungskompetenz und kommt den Schülerinnen und Schülern zugute.
 
 ### Die fünf methodischen Grundformen und das Drei-Säulen-Modell
 
 Eine Grundform ist eine idealtypische Gestalt. Man findet sie, indem man viele Lehr-Lernarrangements vergleicht, Gemeinsamkeiten bündelt und alle Zufälligkeiten wegwäscht, bis ein klares Muster übrig bleibt. Grundformen helfen, sich über alte und neue Methodenkonzepte zu verständigen.
 
-Die internationale Forschung kennt oft nur zwei Grundformen: die Direkte Instruktion (lehrerzentriert) und den Offenen Unterricht (viel Einzel-, Partner- und Gruppenarbeit). Meyer und Junghans halten diese Zweiteilung für zu grob und setzen mindestens fünf Grundformen an.
+Die internationale Forschung kennt oft nur zwei Grundformen: die Direkte Instruktion (lehrerzentriert) und den Offenen Unterricht (viel Einzel-, Partner- und Gruppenarbeit). Die Autoren halten diese Zweiteilung für zu grob und setzen mindestens fünf Grundformen an.
 
 | Nr. | Grundform | Kern |
 |---|---|---|
@@ -155,11 +159,11 @@ Die internationale Forschung kennt oft nur zwei Grundformen: die Direkte Instruk
 | 4 | Kooperativer Unterricht | Teamarbeit, vor allem Projektarbeit. |
 | 5 | Marktplatzarbeit | Die Lernenden präsentieren ihre Ergebnisse der Öffentlichkeit und erhalten Rückmeldung. |
 
-**Drei Säulen und zwei Seiten.** Die Grundformen 2 bis 4 sind die Säulen. Weil diese drei parallel gesetzt sind, spricht man vom Drei-Säulen-Modell der Unterrichtsorganisation. Einrichtungs- und Marktplatzarbeit bilden die stützenden Seiten links und rechts. Die drei Säulen stehen nicht in Konkurrenz, sondern ergänzen sich in ihrer Lernwirksamkeit. Das war nicht immer so: In der Reformpädagogik wurde heftig gestritten, welche Säule man stärken und welche man abschaffen sollte. Die Erwartung ist heute, dass kluge Verknüpfung den Lernerfolg verbessert.
+**Drei Säulen und zwei Seiten.** Die Grundformen 2 bis 4 sind die Säulen. Weil diese drei parallel gesetzt sind, spricht man vom Drei-Säulen-Modell der Unterrichtsorganisation. Einrichtungs- und Marktplatzarbeit bilden die stützenden Seiten links und rechts. Die drei Säulen stehen nicht in Konkurrenz, sondern ergänzen sich in ihrer Lernwirksamkeit. Das war nicht immer so: In der Reformpädagogik wurde heftig gestritten, welche Säule man stärken und welche man abschaffen sollte. Die Erwartung ist, dass kluge Verknüpfung den Lernerfolg verbessert.
 
-**Unterscheidungskriterien.** Die Grundformen unterscheiden sich in der bevorzugten Sozialform, im Niveau der Selbstregulation (der Fähigkeit, das eigene Lernen selbst zu steuern) und in den Rollen von Lehrenden und Lernenden. Anderswo lauten sie etwas anders. Dort heissen sie didaktische Funktion, soziale Architektur und Niveau der Selbstregulation. Digitale Formate gelten nicht als eigene Säule. Sie kommen in jeder Grundform vor.
+**Unterscheidungskriterien.** Die Grundformen unterscheiden sich in der bevorzugten Sozialform, im Niveau der Selbstregulation (der Fähigkeit, das eigene Lernen selbst zu steuern) und in den Rollen von Lehrenden und Lernenden. In der Einführung des Modells lauten sie etwas anders: didaktische Funktion, soziale Architektur und Niveau der Selbstregulation. Digitale Formate gelten nicht als eigene Säule. Sie kommen in jeder Grundform vor.
 
-**Typische Arbeitsformen.** Das Schaubild der Grundformen ordnet zu:
+**Typische Arbeitsformen.** Den Grundformen lassen sich folgende Arbeitsformen zuordnen:
 - Einrichtungsarbeit: Klassenstunden und Planungssitzungen.
 - Planarbeit (Individualisierend): Freiarbeit, Wochen- und Themenplanarbeit, Stationenlernen, Helfersysteme und Praktika.
 - Plenum (Direkte Instruktion): Lehrgänge, Vorlesungen, Wahlpflichtkurse und fächerübergreifender Unterricht.
@@ -170,7 +174,7 @@ Die Grundformen gibt es nie in reiner Form. Es gibt Variationen wie den Lehrgang
 
 **Zur Zählweise.** Durchgehend ist von fünf Grundformen die Rede. Die Mesoebene unterscheidet davon getrennt vier Grunddimensionen und fünf Sozialformen. Die fünfte Sozialform ist der hybride Sozialformenmix. Als heissen Kandidaten für eine sechste Grundform gelten Praktika und Praxisphasen. Sie werden aber dem Individualisierenden Unterricht zugeordnet.
 
-**Zur Werkstattarbeit.** Ihre Zuordnung ist uneinheitlich. Im Text steht sie beim Individualisierenden Unterricht, im Schaubild dagegen in der Spalte der Projektarbeit. Im Winterhuder Beispiel (unten) gehört sie zum individualisierenden Teil des Tages.
+**Zur Werkstattarbeit.** Ihre Zuordnung ist uneinheitlich. In der Beschreibung des Individualisierenden Unterrichts steht sie dort, in der Übersicht der Arbeitsformen dagegen in der Spalte der Projektarbeit. Im Winterhuder Beispiel (unten) gehört sie zum individualisierenden Teil des Tages.
 
 ### Unterrichtsentwicklung mit dem Drei-Säulen-Modell und «Mischwald statt Monokultur»
 
@@ -187,11 +191,11 @@ Ein Beispiel für einen Grundformen-Mix ist die Winterhuder Reformschule. Der Ta
 3. Projektarbeit mit Anteilen der Direkten Instruktion.
 4. Werkstattarbeit zum Abschluss des Tages.
 
-Der alte Streit zwischen traditioneller und moderner Lehrweise gilt als überholt. Die Forstwirtschaft liefert das Bild dazu: Monokulturen bringen kurzfristig Gewinn, sind aber anfällig für Sturm und Schädlinge. Ein Mischwald ist stabiler. Die These lautet: «Mischwald ist besser als Monokultur».
+Der alte Streit zwischen traditioneller und moderner Lehrweise ist nach Auffassung der Autoren überholt. Die Forstwirtschaft liefert das Bild dazu: Monokulturen bringen kurzfristig Gewinn, sind aber anfällig für Sturm und Schädlinge. Ein Mischwald ist stabiler. Die These lautet: «Mischwald ist besser als Monokultur».
 
 Die Effektstärken nach Hattie messen, wie stark eine Massnahme den Lernerfolg hebt. Für die Grundformen werden folgende Werte genannt:
 
-| Ansatz | Effektstärke |
+| Ansatz | Effektstärke (S. 441) |
 |---|---|
 | Kooperatives statt individualisiertes Lernen | 0,62 |
 | Kooperatives Lernen | 0,47 |
@@ -216,7 +220,7 @@ Die sechs Ecken sind Grunddimensionen. Sie sind in jeder Sekunde gegeben, in der
 
 Diese vier methodischen Dimensionen entsprechen der Mesomethodik des Ebenenmodells (→ B2). Sie lassen sich zu zwei Gruppen zusammenfassen: Die Zeitdimension umfasst die Prozess- und die Handlungsstruktur, die Sozialdimension die Sozial- und die Raumstruktur. Im Bild stehen die Akteure in der Mitte. Die vier methodischen Dimensionen regeln nämlich, wie Lehrende und Lernende miteinander umgehen. Ohne sie gäbe es das Sechseck nicht.
 
-Das Sechseck ist ein theoretisches Konstrukt, also eine Erfindung. Es wurde nicht aus Beobachtungen abgeleitet. Es führt die Vielfalt des Unterrichts auf wenige Grunddimensionen zurück und lenkt die Aufmerksamkeit der Beobachtenden. Ebenso wichtig ist die Handlungslogik: Jede Dimension folgt einer eigenen Logik, die sich nur über ihre Tiefenstruktur erschliesst (→ nächster Abschnitt). Wer sie missachtet, produziert fast zwangsläufig schlechten Unterricht. Drei Beispiele:
+Das Sechseck ist ein theoretisches Konstrukt, also eine Erfindung. Es wurde nicht aus Beobachtungen abgeleitet. Es führt die Vielfalt des Unterrichts auf wenige Grunddimensionen zurück und lenkt die Aufmerksamkeit der Beobachtenden. Ebenso wichtig ist die Handlungslogik: Jede Dimension folgt einer eigenen Logik, die sich nur über ihre Tiefenstruktur erschliesst (→ Sicht- und Tiefenstruktur, weiter unten). Wer sie missachtet, produziert nach Einschätzung der Autoren fast zwangsläufig schlechten Unterricht. Drei Beispiele:
 - Ziele bauen auf dem Inhalt auf.
 - Die Struktur eines Inhalts darf nicht zerstört werden.
 - Sozialformen lassen bestimmte Beziehungen zu und schliessen andere aus.
@@ -225,9 +229,9 @@ Das Sechseck ist ein theoretisches Konstrukt, also eine Erfindung. Es wurde nich
 
 Ein Beispiel ist das Planspiel einer Studentin in einem Oberstufen-Geografiekurs. Die Klasse sollte als simuliertes Kommunalparlament entscheiden, ob eine Mittelmeerinsel zur Betonbettenburg ausgebaut oder zur ökologischen Idylle zurückgebaut wird. Das Richtziel war, Verständnis für die ökologische Idylle zu entwickeln. Im Spiel setzte sich jedoch der Siegeswille der Fraktionen durch, und die Betonfraktion gewann. Die Methode war gut für Teamarbeit und für das Verständnis politischer Taktik. Für das ökologische Ziel war sie kontraproduktiv.
 
-**Stimmigkeit.** Das Gütekriterium heisst Stimmigkeit. Andere sprechen von Passung oder Adaptivität. Gemeint ist, dass sich die Entscheidungen in den sechs Dimensionen ergänzen und sich nicht gegenseitig neutralisieren oder beschädigen. Erfahrene Lehrkräfte urteilen oft intuitiv darüber. Das Sechseck erlaubt es, solche Bauchurteile zu begründen. Stimmigkeit bedeutet nicht, sich einseitig dem Lernstand anzupassen. Sie bedeutet, mit fordernden Zielen in die nächste Zone der Entwicklung zu führen.
+**Stimmigkeit.** Das Gütekriterium heisst Stimmigkeit. Andere sprechen von Passung oder Adaptivität; die Autoren bevorzugen den Begriff Stimmigkeit. Gemeint ist, dass sich die Entscheidungen in den sechs Dimensionen ergänzen und sich nicht gegenseitig neutralisieren oder beschädigen. Erfahrene Lehrkräfte urteilen oft intuitiv darüber. Das Sechseck erlaubt es, solche Bauchurteile zu begründen. Stimmigkeit bedeutet nicht, sich einseitig dem Lernstand anzupassen. Sie bedeutet, mit fordernden Zielen in die nächste Zone der Entwicklung zu führen.
 
-**Warum kein Siebeneck?** Medien wurden als siebte Ecke erwogen. Sie bilden aber keine eigene Dimension. Sie werden nicht ständig, sondern nur zeitweise eingesetzt. Vor allem gehen sie in der Inhalts-, Ziel- und Handlungsdimension auf. Sie sind tiefgekühlte Ziel-Inhalt-Methoden-Angebote, die erst im methodischen Handeln aufgetaut werden. Auch Leistungsbeurteilung, Beratung, Gesundheitssorge und ästhetische Gestaltung fallen nur hin und wieder an. Sie sind zusätzliche Aspekte, keine Grunddimensionen. Die Raumstruktur zählt dagegen zu den sechs Ecken. Die Raumgestaltung ist direkt in die Darstellung der Sozialformen und der virtuellen Lernräume integriert.
+**Warum kein Siebeneck?** Medien wurden als siebte Ecke erwogen. Sie bilden aber keine eigene Dimension. Sie werden nicht ständig, sondern nur zeitweise eingesetzt. Vor allem gehen sie in der Inhalts-, Ziel- und Handlungsdimension auf. Sie sind tiefgekühlte Ziel-Inhalt-Methoden-Angebote, die erst im methodischen Handeln aufgetaut werden. Auch Leistungsbeurteilung, Beratung, Gesundheitssorge und ästhetische Gestaltung fallen nur hin und wieder an. Sie sind zusätzliche Aspekte, keine Grunddimensionen. Die Raumstruktur zählt dagegen zu den sechs Ecken. Die Raumgestaltung ist direkt in die Darstellung der Sozialformen (→ T8, T9, T10) und der virtuellen Lernräume (→ B9) integriert.
 
 ### Sicht- und Tiefenstruktur
 
@@ -258,11 +262,11 @@ Die Unterrichtsprinzipien stammen nicht aus einem bestimmten Unterrichtskonzept.
 
 **Verschiedenheit nutzen.** Schule soll für Kinder und Jugendliche eine Gemeinschaft sein, in der Verschiedene gleichberechtigt angenommen sind. Die Aufgabe ist, Verschiedenheit didaktisch und methodisch klug zu nutzen.
 
-**Sinnstiftend kommunizieren.** Schule kann Inhalten Sinn und Bedeutung verleihen. Erst dann sind die Inhalte wirklich angeeignet. Sinnvorstellungen von Schülerinnen und Schülern und Bildungsvorstellungen von Lehrenden können auseinanderliegen. Solche Differenzen sollen kritisch-konstruktiv und respektvoll bearbeitet werden.
+**Sinnstiftend kommunizieren.** Die Stärke der Schule liegt darin, Inhalten Sinn und Bedeutung zu verleihen. Erst dann sind die Inhalte wirklich angeeignet. Sinnvorstellungen von Schülerinnen und Schülern und Bildungsvorstellungen von Lehrenden können auseinanderliegen. Solche Differenzen sollen kritisch-konstruktiv und respektvoll bearbeitet werden.
 
 **Visualisieren.** Lerninhalte sollen sichtbar gemacht werden. Visualisierungen fördern das Verstehen und helfen beim Speichern im Arbeits- und Langzeitgedächtnis. Sie schaffen eine gemeinsame Grundlage, denn alle haben denselben Zugriff auf den Inhalt. Für leistungsschwächere Lernende sind sie ein wichtiges Lerngerüst. Es hilft beim Folgen des Gesprächs und erleichtert den Wiedereinstieg nach Abschweifungen.
 
-**Reflexivität stärken.** Der Lernerfolg steigt erheblich, wenn Schülerinnen und Schüler immer wieder angehalten werden, über ihr eigenes Lernen nachzudenken. Dafür eignen sich Handlungsmuster wie Feedback, Lerntagebuch, Reflexionsgespräch und Metaunterricht.
+**Reflexivität stärken.** Nach Einschätzung der Autoren steigt der Lernerfolg erheblich, wenn Schülerinnen und Schüler immer wieder angehalten werden, über ihr eigenes Lernen nachzudenken. Dafür eignen sich Handlungsmuster wie Feedback, Lerntagebuch, Reflexionsgespräch und Metaunterricht.
 
 Solche Prinzipien sind abstrakte Maximen mit hohem Aufforderungscharakter. Der Unterricht des nächsten Morgens lässt sich aus ihnen nicht zwingend herleiten. Sie müssen mit Fantasie und Fachverstand auf das eigene Zielkonzept und die Rahmenbedingungen zugeschnitten werden.
 
@@ -275,23 +279,23 @@ Die sechs Didaktischen Standards haben nichts mit den Bildungsstandards der Kult
 3. Lernen ist immer ein Lernen mit Kopf, Herz und Hand.
 4. Unterricht hat dialogischen Charakter.
 5. Unterricht ist inhaltsbezogen. Ein vorgegebenes oder selbst gewähltes Thema steht im Mittelpunkt.
-6. Lernen muss jede*r für sich allein. Gemeinsames Arbeiten stärkt jedoch den individuellen Lernprozess.
+6. Lernen kann jeder nur für sich. Gemeinsames Arbeiten stärkt jedoch den individuellen Lernprozess.
 
 Die Standards 1 bis 3 werden hier kurz erläutert. Die Standards 4 bis 6 werden an dieser Stelle nicht weiter ausgeführt.
 
 **Standard 1: Führung und Selbsttätigkeit.** Die Formel stammt von Lothar Klingberg. Lehrpersonen bringen Lernende dazu, etwas zu tun, was diese allein nicht oder anders getan hätten. Sie hoffen, dass die Lernenden dadurch selbstständiger werden. Aus diesem Widerspruch folgt, dass Lehren und Lernen von verschiedener Art sind. Lehren ist seiner Struktur nach systematisch und konservativ: Es bewahrt und gibt den Wissensbestand der Gesellschaft weiter. Lernen ist dagegen anarchisch und revolutionär: Es folgt eigenen, oft spontanen Regeln. Darum ist Unterricht ein widersprüchlicher, schöpferischer Prozess. Er lässt sich nur offen planen. Der Widerspruch lässt sich nicht auflösen. Er wird im Unterricht immer wieder neu bearbeitet. Die führende Rolle der Lehrperson gilt vor allem für das Anstossen von Lernprozessen und das Sichern der Ergebnisse. In Erarbeitungsphasen wird sie schrittweise zurückgenommen. Die Kurzformel lautet: «Wer lehrt, lenkt!»
 
-**Standard 2: Mündigkeit.** Das Ziel stammt aus der Aufklärung des 18. Jahrhunderts. Es gilt grundsätzlich. Ein Unterricht, der auf Indoktrination abzielt, würde seine eigenen Ziele verfehlen, denn es wäre ein Widerspruch, Mündigkeit vorzuschreiben. Das Mündigkeitsprinzip hängt mit dem Demokratiegebot zusammen. Der Unterricht muss Gelegenheiten bieten, Mündigkeit zu erproben.
+**Standard 2: Mündigkeit.** Das Ziel stammt aus der Aufklärung des 18. Jahrhunderts. Es gilt grundsätzlich, weil ein Unterricht, der auf Indoktrination abzielt, seine eigenen Ziele verfehlen würde: Es wäre ein Widerspruch, Mündigkeit vorzuschreiben. Das Mündigkeitsprinzip hängt mit dem Demokratiegebot zusammen. Der Unterricht muss Gelegenheiten bieten, Mündigkeit zu erproben.
 
-**Standard 3: Kopf, Herz und Hand.** Gemeint sind die kognitive (denkende), die emotionale (fühlende) und die motorische (handelnde) Dimension des Lernens. Schule ist vor allem in virtuellen Handlungen stark, also im handlungsentlasteten Vermitteln von Wissen. Unterricht wird immer ein Stück weit kopflastig sein. Die Lernenden sollen aber immer wieder mit allen Sinnen arbeiten können. Deshalb haben Theaterarbeit, Musik, Tanz, Sport und Textilarbeit an jeder allgemeinbildenden Schule ihren Platz. Auch in den Hauptfächern soll immer wieder für eine bessere Balance gesorgt werden.
+**Standard 3: Kopf, Herz und Hand.** Gemeint sind die kognitive (denkende), die emotionale (fühlende) und die motorische (handelnde) Dimension des Lernens. Schule ist, so die Autoren, vor allem in virtuellen Handlungen stark, also im handlungsentlasteten Vermitteln von Wissen. Unterricht wird immer ein Stück weit kopflastig sein. Die Lernenden sollen aber immer wieder mit allen Sinnen arbeiten können. Deshalb haben Theaterarbeit, Musik, Tanz, Sport und Textilarbeit an jeder allgemeinbildenden Schule ihren Platz. Auch in den Hauptfächern soll immer wieder für eine bessere Balance gesorgt werden.
 
 ### Ethische Grundlagen methodischen Handelns
 
-Stimmigkeit (→ Sechseck, oben) reicht als Qualitätsmassstab nicht aus. Ein bewusst überspitztes Beispiel zeigt das: Man könnte einen in sich völlig stimmigen Grundkurs für das Dealen mit Rauschgift entwerfen, der Führung und Selbsttätigkeit sowie Kopf- und Handarbeit ideal verbindet. Das widerspräche aber allem, was man von Unterricht erwartet. Insgesamt gibt es acht ethische Massstäbe. Fünf davon lauten:
+Stimmigkeit (→ Sechseck, oben) reicht als Qualitätsmassstab nicht aus. Ein bewusst überspitztes Beispiel zeigt das: Man könnte einen in sich völlig stimmigen Grundkurs für das Dealen mit Rauschgift entwerfen. Er verbände Führung und Selbsttätigkeit sowie Kopf- und Handarbeit ideal. Das widerspräche aber allem, was man von Unterricht erwartet. Insgesamt gibt es acht ethische Massstäbe. Fünf davon lauten:
 
-1. **Anerkennung und Respekt** als Grundlage der Beziehung zwischen Lehrenden und Lernenden, dazu Aufmerksamkeit und Fürsorge gegenüber den Bedürfnissen, Interessen, Stärken und Schwächen der oder des Einzelnen.
-2. **Zugangs- und Teilhabegerechtigkeit:** das Recht, eine Schule eigener Wahl zu besuchen, und die Möglichkeit, das Unterrichtsangebot tatsächlich zu nutzen, trotz unterschiedlicher Herkunft, familiärer Bedingungen, Förderbedarf, Sprachkompetenz oder Migrationshintergrund.
-3. **Freigabe der Lernenden:** die Pflicht, sie zu eigenverantwortlichem Denken, Fühlen und Handeln zu ermutigen.
+1. **Anerkennung und Respekt** als Grundlage der Beziehung zwischen Lehrenden und Lernenden. Dazu kommen Aufmerksamkeit und Fürsorge gegenüber den besonderen Bedürfnissen, Interessen, Stärken und Schwächen der oder des Einzelnen.
+2. **Zugangs- und Teilhabegerechtigkeit:** das Recht, eine Schule eigener Wahl zu besuchen, und die Möglichkeit, das Unterrichtsangebot tatsächlich zu nutzen. Das gilt trotz unterschiedlicher Herkunft, familiärer Bedingungen, Förderbedarf, Sprachkompetenz oder Migrationshintergrund.
+3. **Freigabe der Lernenden:** die Pflicht, sie zu selbstverantwortlichem Denken, Fühlen und Handeln zu ermutigen.
 4. **Ermutigung zum solidarischen Handeln**, denn nur so lernen Menschen, für sich selbst und für andere einzustehen.
 5. **Rechenschaftspflicht:** Die Lernenden legen ihr eigenes Lernen und dessen Ergebnisse gegenüber Lehrperson und Mitlernenden offen. Die Lehrenden erläutern Motive und Absichten ihres Handelns.
 
@@ -301,7 +305,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 3.2, S. 76–96.
 
 ## B4 Die beiden Didaktischen Landkarten
 
-Zwei Landkarten ordnen das Feld der Didaktik und der Methoden. Die erste zeigt, wie Lehrpersonen Methodenkompetenz aufbauen. Die zweite zeigt, welche Handlungsmuster im Unterricht tatsächlich vorkommen. Beide Karten sind Bild-Sprach-Puzzles: Nähe und Abstand der Elemente haben eine Bedeutung. Sie geben Orientierung und liefern keine Rezepte.
+Zwei Landkarten ordnen das Feld der Didaktik und der Methoden. Die erste zeigt, wie Lehrpersonen Methodenkompetenz aufbauen. Die zweite zeigt, welche Handlungsmuster im Unterricht tatsächlich vorkommen. Die erste Karte ist ein Bild-Sprach-Puzzle: Nähe und Abstand der Elemente haben eine Bedeutung. Die zweite ist ein Sprach-Bild-Puzzle. Beide geben Orientierung und liefern keine Rezepte.
 
 ### Landkarte Nr. 1: Wie Lehrpersonen neue Methoden lernen
 
@@ -318,18 +322,18 @@ Die Bahnen 3 und 4 ordnen allgemein- und fachdidaktische Positionen nach ihren w
 
 - **Unten rechts:** die empirisch-analytischen Ansätze. Sie führen oft zu technologischen Lösungen, daher das Symbol des Baukrans.
 - **In der Mitte:** die hermeneutische Geisteswissenschaftliche Didaktik. Ihre Stärke ist die enge Theorie-Praxis-Verknüpfung. Ihre Schwäche ist die geringe empirische Erforschung von Bildungsprozessen.
-- **Oberhalb davon:** Neuansätze wie die Konstruktivistische, die Entwicklungslogische und die Metakognitive Didaktik sowie die Neurodidaktik. Eine Fussnote nennt die Neurodidaktik eine radikale Verkürzung der Didaktik.
+- **Oberhalb davon:** Neuansätze wie die Konstruktivistische, die Entwicklungslogische und die Metakognitive Didaktik sowie die Neurodidaktik. Die Neurodidaktik wird in einer Anmerkung als radikale Verkürzung der Didaktik kritisiert.
 
-Einige Konzepte sind Feiertagsdidaktik. Sie eignen sich eher für Prüfungen als für die tägliche Unterrichtsplanung. Berufserfahrene Lehrpersonen berufen sich so gut wie nie auf diese allgemeindidaktischen Modelle.
+Einige Konzepte gelten den Autoren als *Feiertagsdidaktik*. Sie eignen sich eher für Prüfungen als für die tägliche Unterrichtsplanung. Nach ihrem Hinweis berufen sich berufserfahrene Lehrpersonen so gut wie nie auf diese allgemeindidaktischen Modelle.
 
-**Die vier Rezepte.** Der Mittelteil der Karte ist der *Rezepte-Garten* mit Leitfäden und Ratgebern. Auch dieses Kapitel formuliert an vielen Stellen konkrete Rezepte. Ihre Gefahr ist der Eindruck, man müsse nur die richtigen Kniffe anwenden. Ein Verbot von Rezepten bannt diese Gefahr nicht. Es braucht stattdessen «Rezepte für den Umgang mit Rezepten». Sinngemäss lauten sie nach dem *Leitfaden Unterrichtsvorbereitung* (Meyer 2007):
+**Die vier Rezepte.** Der Mittelteil der Karte ist der *Rezepte-Garten* mit Leitfäden und Ratgebern. Auch dieses Handbuch formuliert an vielen Stellen konkrete Rezepte. Ihre Gefahr ist der Eindruck, man müsse nur die richtigen Kniffe anwenden. Ein Verbot von Rezepten bannt diese Gefahr nicht. Es braucht stattdessen «Rezepte für den Umgang mit Rezepten». Sinngemäss lauten sie nach dem *Leitfaden Unterrichtsvorbereitung* (Meyer 2007):
 
 1. Prüfen, wen man um Rezepte bittet. Viele Köche verderben den Brei.
 2. Prüfen, ob das Rezept die eigene Situation überhaupt trifft.
 3. Das Rezept mit empirischem Wissen absichern.
 4. Prüfen, ob das Rezept zur eigenen persönlichen Theorie guten Unterrichts passt, und diese gegebenenfalls erweitern.
 
-**Fazit.** Sechs Punkte fassen die Landkarte zusammen:
+**Fazit.** Als Fazit halten die Autoren sechs Punkte fest:
 
 - Unterrichtsmethodik erschliesst sich angemessen nur als Teil der Didaktik.
 - Methoden lassen sich in einem Drei-Ebenen-Modell erfassen.
@@ -359,7 +363,7 @@ Darunter sind die Handlungsmuster nach ihrer didaktischen Funktion in drei Bahne
 
 Am unteren Rand liegt die Mikromethodik in acht Familienkästen. Von links nach rechts sind das Zerlegen und Zusammensetzen, Dramatisieren, Veranschaulichen und Zeigen. In der Mitte stehen die drei Mikromethodik-Quallen *Fragen stellen*, *Zuhören* und *Antworten*. Rechts folgen Sprechen und Schreiben, Beobachten (mit dem Sonderkasten *Nutzung der Körpersprache*), Ordnen und Prüfen.
 
-**Häufigkeitsangaben.** Die Prozentangaben stammen vom Kartenrand. Sie gehen auf die Studie *Das Methoden-Repertoire von Lehrern* von Klaus Hage et al. (1985) zurück. Es ist alt, bildet aber immer noch den Forschungsstand ab. Genannt werden unter anderem:
+**Häufigkeitsangaben.** Die Prozentangaben gehen auf die Studie *Das Methoden-Repertoire von Lehrern* von Klaus Hage et al. (1985) zurück. Die Studie ist alt, wird aber weiterhin als Stand der Forschung angeführt. Genannt werden unter anderem:
 
 - Lehrervortrag 8,3 %
 - Schülerreferat 5,56 %
@@ -367,7 +371,7 @@ Am unteren Rand liegt die Mikromethodik in acht Familienkästen. Von links nach 
 - Schülerdiskussion 1,9 %
 - gelenktes Gespräch 49 %
 
-**Quallen-Symbol.** Die eingezeichneten Quallen stehen für Handlungsmuster und Inszenierungstechniken, die nach Einschätzung von Meyer und Junghans zu oft eingesetzt werden. Es ist also eine Wertung der Autoren. Gemeint sind das gelenkte Gespräch und ein Übermass an Lehrerfragen. Die Folge: In vielen Klassen ist Zuhören die mit Abstand häufigste Schülertätigkeit. Sechs Quallen stehen auf der Karte:
+**Quallen-Symbol.** Die eingezeichneten Quallen stehen für Handlungsmuster und Inszenierungstechniken, die nach Einschätzung der Autoren zu oft eingesetzt werden. Gemeint sind das gelenkte Gespräch und ein Übermass an Lehrerfragen. Die Folge: In vielen Klassen ist Zuhören die mit Abstand häufigste Schülertätigkeit. Sechs Quallen stehen auf der Karte:
 
 - Lehrervortrag (8,3 %), gelenktes Gespräch (49 %) und Katechisieren (6,9 %) im Pfeilband *Charakterisierung*
 - die drei Mikromethodik-Quallen *Fragen stellen*, *Zuhören* und *Antworten*
@@ -382,11 +386,11 @@ Am unteren Rand liegt die Mikromethodik in acht Familienkästen. Von links nach 
 **Der Bereich «vor Ort».** Links aussen liegen in einem ebenfalls gestrichelten Halbkreis Handlungsmuster und Grundformen, bei denen die scharfe Grenze zwischen Schule und gesellschaftlicher Wirklichkeit verschwimmt. Lehrende und Lernende sind direkt am Ort des Geschehens und wirken unmittelbar auf gesellschaftliche Entwicklungen ein. Dort stehen unter *Öffnung des Unterrichts* und *Einmischen in gesellschaftliche Prozesse*:
 
 - selbstorganisiertes Lernen
-- der Kreis Fridays for Future (im Text ist Greta Thunberg genannt)
+- der Kreis Fridays for Future (Greta Thunberg)
 - Zukunftswerkstatt (nach Robert Jungk) mit Szenario-Technik
 - Berufs- und Sozialpraktika
 
-Eine Fussnote verweist auf den Beutelsbacher Konsens zur politischen Zurückhaltung.
+Zur politischen Zurückhaltung siehe den Beutelsbacher Konsens.
 
 **Handlungsmuster-Familien.** Die Karte gliedert die Muster in Familien. Die Tabelle gibt die Übersicht, einschliesslich der Mikromethodik.
 
@@ -418,9 +422,11 @@ Eine Fussnote verweist auf den Beutelsbacher Konsens zur politischen Zurückhalt
 | Mikromethodik: Ordnen | sammeln, ein- und aussortieren, zerteilen, ersetzen, vervollständigen, klassifizieren |
 | Mikromethodik: Prüfen | analysieren, erproben, vergleichen, bestätigen, widerlegen, korrigieren |
 
-**Was daraus folgt.** Heute sind sehr viele Handlungsmuster und Inszenierungstechniken bekannt. Das hat Vor- und Nachteile: Unterricht wird für Lehrende komplizierter und anspruchsvoller. Für Lernende wird er abwechslungsreicher, aber auch unübersichtlicher. Eine innere Ordnung des Angebots entfaltet die ausführliche Darstellung der Handlungsmuster. Zwischen den drei senkrechten Bahnen gibt es fliessende Übergänge. Lehrgangsmässiger Unterricht kommt ohne die linken Muster aus. Er gewinnt aber an Qualität und Akzeptanz, wenn er hin und wieder kooperative Formen, Erkundungen oder Planspiele einbezieht.
+Die Methoden der meisten Familien stehen als Karten in den Kapiteln → T1 bis → T11.
 
-Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 2.1, S. 36–44.
+**Was daraus folgt.** Die Karte macht, so die Autoren, den grossen Reichtum bekannter Handlungsmuster und Inszenierungstechniken sichtbar. Das hat Vor- und Nachteile: Unterricht wird für Lehrende komplizierter und anspruchsvoller. Für Lernende wird er abwechslungsreicher, aber auch unübersichtlicher. Eine innere Ordnung des Angebots zeigen die fünf Grundformen (→ B2, → T11). Zwischen den drei senkrechten Bahnen gibt es fliessende Übergänge. Lehrgangsmässiger Unterricht kommt ohne die linken Muster aus. Er gewinnt aber an Qualität und Akzeptanz, wenn er hin und wieder kooperative Formen, Erkundungen oder Planspiele einbezieht.
+
+Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 1.5, S. 36–41; Abschnitt 2.1, S. 43–44.
 
 ## B5 Gestufte Methodenkompetenz: Kompetenzstufenmodelle
 
@@ -438,9 +444,9 @@ Kompetenzstufenmodelle beschreiben, auf welchem Niveau jemand eine Fähigkeit nu
 - Eine Kompetenz lässt sich nicht am Ende einer Stunde wie auf einem Kassenzettel abprüfen. Beobachtbar sind höchstens kleine, äusserlich sichtbare Teile davon.
 - Es gibt keine Kompetenz ohne Inhaltsbezug.
 
-**Methodenkompetenz.** Zur Ordnung der vielen möglichen Einzelkompetenzen gibt es mehrere Schemata. Das bekannteste unterscheidet Sach-, Methoden-, Sozial- und Selbstkompetenz und geht auf den Göttinger Psychologen Heinrich Roth zurück. Methodenkompetenz heisst, das eigene Lernen gezielt, bewusst, sparsam im Aufwand und kreativ zu steuern. Dabei greift man auf ein Repertoire geeigneter Methoden und Lernstrategien zurück.
+**Methodenkompetenz.** Zur Ordnung der vielen möglichen Einzelkompetenzen gibt es mehrere Schemata. Das bekannteste unterscheidet Sach-, Methoden-, Sozial- und Selbstkompetenz und geht auf den Göttinger Psychologen Heinrich Roth zurück. Methodenkompetenz heisst, das eigene Lernen zielorientiert und bewusst, ökonomisch und kreativ zu gestalten. Dabei greift man auf ein Repertoire geeigneter Methoden und Lernstrategien zurück.
 
-**Methoden und Kompetenzorientierung.** Alle Methoden sind per Definition kompetenzbezogen. Wer sich etwas aneignet, nutzt dafür immer schon vorhandene Kompetenz. Darum lässt sich jede Methode im kompetenzorientierten Unterricht (KoU) einsetzen. Das Neue am KoU liegt nach Auffassung von Meyer und Junghans nicht in einzelnen bevorzugten Methoden. Es liegt in der Gestaltung der Aufgabenstellungen. Das erworbene Wissen und Können soll schon im Unterricht sozial verantwortlich genutzt und nicht in eine ferne Zukunft verschoben werden.
+**Methoden und Kompetenzorientierung.** Per Definition sind alle Methoden kompetenzbezogen. Wer sich etwas aneignet, nutzt dafür immer schon vorhandene Kompetenz. Darum lässt sich jede Methode im kompetenzorientierten Unterricht (KoU) einsetzen. Das Neue am KoU liegt nach Auffassung von Meyer und Junghans nicht in einzelnen bevorzugten Methoden. Es liegt in der Gestaltung der Aufgabenstellungen. Das erworbene Wissen und Können soll schon im Unterricht sozial verantwortlich genutzt und nicht in eine ferne Zukunft verschoben werden.
 
 **Kompetenzstufenmodelle als Kern.** Das eigentliche Alleinstellungsmerkmal des KoU ist die Arbeit mit Kompetenzstufenmodellen. Ein solches Modell soll den Lernstand der Schülerinnen und Schüler erfassen. So lässt er sich bei Planung und Durchführung des Unterrichts berücksichtigen.
 
@@ -448,15 +454,15 @@ Kompetenzstufenmodelle beschreiben, auf welchem Niveau jemand eine Fähigkeit nu
 
 Fünf Modelle unterscheiden sich deutlich in ihrer Bauweise.
 
-1. **Anforderungsbereiche:** Statt von Stufen spricht man oft von Anforderungsbereichen, etwa Reproduzieren, Zusammenhänge herstellen sowie Verallgemeinern und Reflektieren. Die Wortwahl ist geeignet, vernebelt aber den Stufungsanspruch ein wenig.
-2. **Kompetenzwürfel:** Ein Würfel stellt inhalts- und prozessbezogene Kompetenzen nebeneinander. Die Höhe zeigt die Niveaustufen. Die Stufen sind qualitativ gemeint, nicht als Prozentskala. Ihre Grenzen sind mehr oder weniger willkürlich.
+1. **Anforderungsbereiche:** Statt von Stufen spricht man oft von Anforderungsbereichen, etwa Reproduzieren, Zusammenhänge herstellen sowie Verallgemeinern und Reflektieren. Die Wortwahl ist geeignet, vernebelt aber nach Ansicht der Autoren den Stufungsanspruch ein wenig.
+2. **Kompetenzwürfel:** Ein Würfel stellt inhalts- und prozessbezogene Kompetenzen nebeneinander. Die Höhe zeigt die Niveaustufen. Die Stufen sind qualitativ gemeint, nicht als Prozentskala. Ihre Grenzen gelten als mehr oder weniger willkürlich.
 3. **Gemeinsamer Europäischer Referenzrahmen für Sprachen:** Sprachfähigkeiten werden in vier Dimensionen auf sechs Stufen von A1 bis C2 geordnet. Praktiker entwickelten das Modell in pragmatischer Absicht. Breite empirische Forschung sichert es nicht ab.
 4. **Repräsentationsmodi nach Bruner:** Der Psychologe Jerome Bruner unterscheidet enaktive (über Handeln), ikonische (bildliche) und symbolische (über Begriffe) Repräsentationen. Beispiel: Ein Kind sortiert Formen, ohne sie zu benennen. Später kann es das Dreieck mit seinen Eigenschaften beschreiben.
-5. **Anderson-Matrix:** Sechs kognitive Prozessstufen (von Erinnern bis Erzeugen) werden mit vier Wissensdimensionen gekreuzt: Faktenwissen sowie konzeptionelles, prozedurales und metakognitives Wissen. Feld A1 steht etwa für das Auswendiglernen von Jahreszahlen, Feld B6 für das eigenhändige Basteln eines Stufenmodells. Meyer und Junghans vermissen darin die Haltungsdimension.
+5. **Anderson-Matrix:** Sechs kognitive Prozessstufen (von Erinnern bis Erzeugen) werden mit vier Wissensdimensionen gekreuzt: Faktenwissen sowie konzeptionelles, prozedurales und metakognitives Wissen. Feld A1 steht etwa für das Auswendiglernen von Jahreszahlen, Feld B6 für das eigenhändige Basteln eines Stufenmodells. Die Autoren vermissen darin die Haltungsdimension.
 
 ### Das unterrichtsmethodische Kompetenzstufenmodell (KSM) und das Allgemeine Stufenmodell Stufe 0–3
 
-**Das KSM.** Die Stufenidee wurde bisher nicht auf die empirische Erfassung von Methodenkompetenz übertragen. Deshalb schlagen die Autoren ein pragmatisches Vorgehen vor: ein **unterrichtsmethodisches Kompetenzstufenmodell (KSM)**. Im Schulalltag ist ein solches Modell ohnehin gängig. Lehrpersonen haben nach Angabe der Autoren mindestens sechs Dutzend persönliche Stufenmodelle zur Steuerung ihres Handelns entwickelt. Ein KSM hilft bei der Differenzierung, wenn der Arbeitsprozess ins Stocken gerät. Es dient auch als Analyseinstrument.
+**Das KSM.** Die Stufenidee ist nach Einschätzung der Autoren bisher nicht auf die empirische Erfassung von Methodenkompetenz übertragen worden. Deshalb schlagen sie ein pragmatisches Vorgehen vor: ein **unterrichtsmethodisches Kompetenzstufenmodell (KSM)**. Im Schulalltag ist ein solches Modell ohnehin gängig. Lehrpersonen haben nach ihrer Zählung mindestens sechs Dutzend persönliche Stufenmodelle zur Steuerung ihres Handelns entwickelt. Ein KSM hilft bei der Differenzierung, wenn der Arbeitsprozess ins Stocken gerät. Es dient auch als Analyseinstrument.
 
 Jedes KSM hat mehrere aufeinander aufbauende Stufen. Eine Leistung auf einer höheren Stufe setzt die Beherrschung der niedrigeren voraus.
 
@@ -466,16 +472,16 @@ Jedes KSM hat mehrere aufeinander aufbauende Stufen. Eine Leistung auf einer hö
 - **Stufe 1:** Zu einem bekannten Thema werden vorgegebene Fragen gestellt und die Antworten festgehalten.
 - **Stufe 2:** Die Lernenden entwickeln die Fragen selbst, bei einem klar eingegrenzten Thema. Sie erkennen, dass gezieltes Fragen zu den gewünschten Informationen führt.
 - **Stufe 3:** Die Lernenden wählen Thema und Dokumentationsform selbst. Sie reflektieren die Qualität ihres Interviews.
-- Darüber führt die Grafik noch eine oberste Stufe. Sie trägt dort die Nummer 4 und heisst *Moderationskompetenz*: Die Lernenden entscheiden selbstständig, wann und wie sie ein Interview führen, und reflektieren ihren Lernerfolg.
+- Das Modell kennt darüber noch eine oberste Stufe, die Nummer 4, *Moderationskompetenz*. Die Lernenden entscheiden selbstständig, wann und wie sie ein Interview führen, und reflektieren ihren Lernerfolg.
 
-**Beispiel Umgang mit Theoriewissen** (Meyer und Junghans, für Studierende und Referendarinnen und Referendare). Hier geht es darum, wie Lehrpersonen mit didaktischer Theorie umgehen.
+**Beispiel Umgang mit Theoriewissen** (Modell der Autoren, für Studierende und Referendarinnen und Referendare). Hier geht es darum, wie Lehrpersonen mit didaktischer Theorie umgehen.
 
 - **Stufe 0:** Orientierung an eigenen Erfahrungen und am Bauchgefühl.
 - **Stufe 1:** Handeln nach vorgegebenen Regeln.
 - **Stufe 2:** Die Regeln einsichtig durchdenken und relativieren.
 - **Stufe 3:** eine selbstständig gebildete, persönliche Theorie guten Unterrichts.
 
-**Das Allgemeine Stufenmodell.** Aus solchen Praktikermodellen haben die Autoren ein allgemeines Modell abgeleitet. Gemeinsames Stufungskriterium ist das wachsende Niveau der **Selbstregulation**, also der Fähigkeit, die eigene Lernarbeit selbst zu steuern. Die Stufen werden in drei Dimensionen beschrieben:
+**Das Allgemeine Stufenmodell.** Aus solchen Praktikermodellen ist ein allgemeines Modell abgeleitet worden. Gemeinsames Stufungskriterium ist das wachsende Niveau der **Selbstregulation**, also der Fähigkeit, die eigene Lernarbeit selbst zu steuern. Die Stufen werden in drei Dimensionen beschrieben:
 
 - **Reflexion:** das Nachdenken über das eigene Tun
 - **Handlung:** das Tun selbst
@@ -492,14 +498,14 @@ Unterrichtsmethoden sind eine gute Grundlage für die Planung. Sie helfen, die n
 
 ### Ein eigenes Stufenmodell bauen: Konstruktionsregeln und Stolpersteine
 
-Die Autoren laden ausdrücklich dazu ein, in einer Examenslehrprobe oder im Unterricht mit einem selbst entworfenen Modell zu arbeiten. Dafür nennen sie vier Konstruktionsregeln:
+Die Autoren laden ausdrücklich dazu ein, in einer Prüfungslehrprobe (in der Schweiz: Prüfungslektion im Praktikum) oder im Unterricht mit einem selbst entworfenen Modell zu arbeiten. Dafür gelten vier Konstruktionsregeln:
 
 1. **Aufeinander aufbauende Stufen:** Die Anzahl ist frei. Drei oder vier sind möglich.
 2. **Ein Stufenkriterium pro Stufe:** Es beschreibt das Niveau der Leistung. Mindestens zwei Dimensionen braucht das Modell: Reflexion und Handlung. Die Haltung sollte mitgedacht werden, muss aber keine eigene Spalte bekommen.
-3. **Ankerbeispiel:** Sollen andere mit dem Modell arbeiten, empfehlen die Autoren eine vierte Spalte mit einem konkreten Beispiel.
-4. **Stufungskriterium:** Für die Abfolge der Stufen empfehlen die Autoren das Kriterium der wachsenden Selbstregulation.
+3. **Ankerbeispiel:** Sollen andere mit dem Modell arbeiten, empfiehlt sich eine vierte Spalte mit einem konkreten Beispiel.
+4. **Stufungskriterium:** Für die Abfolge der Stufen empfiehlt sich das Kriterium der wachsenden Selbstregulation.
 
-Bei den Stolpersteinen nennen die Autoren mehrere Punkte:
+Als Stolpersteine gelten mehrere Punkte:
 
 - **Tektonik und Prozess unterscheiden:** Die Stufenfolge (Tektonik) ist nicht dasselbe wie der Unterrichtsablauf. Unterricht lässt sich nicht so bauen, dass er Schritt für Schritt die Stufen durchläuft. Eine Biografie zu schreiben verlangt auf verschiedenen Arbeitsschritten unterschiedliche Stufen, teils gleichzeitig.
 - **Keine Zuordnung nach Alter:** Das Modell ordnet Stufen nicht dem Lebensalter oder der Jahrgangsstufe zu. So kann auch eine Grundschülerin Stufe 3 erreichen. Die Schülerin Sophie erreicht in der dritten Klasse Stufe 2 mit einer Mindmap. In der vierten Klasse erreicht sie Stufe 3, weil sie die Methode selbst auswählt.
@@ -512,7 +518,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 4.3.3, S. 98–1
 
 ### Metakognition und Metaunterricht
 
-Metakognition ist das Nachdenken über das eigene Denken. Meyer und Junghans zählen sie zu den Kompetenzen, die Lernende bei anspruchsvollen Bildungszielen brauchen. Wer sie besitzt, kann sich bewusst machen, welche Lernstrategien er einsetzt, welche Lernhürden er hat und wie er aus Fehlern lernt. Der Zusammenhang gilt als empirisch gut belegt. Metakognition hilft vor allem bei Problemlöseaufgaben, die sich mit dem vorhandenen Wissen noch nicht lösen lassen. Gemeint ist das Nachdenken «hinter» dem Denken und Handeln, also über das, was man tut und lässt. Metakognitive Kompetenz erlaubt es, vorhandenes Wissen auf einer höheren Ebene neu zu ordnen und zu bewerten. Das hilft auch bei neuen Aufgaben.
+Metakognition ist das Nachdenken über das eigene Denken. Meyer und Junghans zählen sie zu den Kompetenzen, die Lernende bei anspruchsvollen Bildungszielen brauchen. Wer sie besitzt, kann sich bewusst machen, welche Lernstrategien er einsetzt, welche Lernhürden er hat und wie er aus Fehlern lernt. Der Zusammenhang gilt als empirisch gut belegt. Metakognition hilft vor allem bei Problemlöseaufgaben, die sich mit dem vorhandenen Wissen noch nicht lösen lassen. Gemeint ist das Nachdenken hinter dem Denken und Handeln, also über das, was man tut und lässt. Metakognitive Kompetenz erlaubt es, vorhandenes Wissen auf einer höheren Ebene neu zu ordnen und zu bewerten. Das hilft auch bei neuen Aufgaben.
 
 Drei metakognitive Strategien tragen das eigene Lernen von der Planung bis zur Kontrolle:
 
@@ -520,31 +526,31 @@ Drei metakognitive Strategien tragen das eigene Lernen von der Planung bis zur K
 - Steuerung: das nötige Nachdenken in Gang bringen und lenken.
 - Kontrolle: Teil- und Gesamtergebnisse kritisch prüfen und bei Bedarf neu ansetzen.
 
-John Hattie errechnet für das Bewusstmachen solcher Strategien eine Effektstärke von d = 0,69. Eine Effektstärke misst, wie stark eine Massnahme den Lernerfolg im Schnitt verändert. Ein Wert von 0,69 gilt als hoch. Wer Strategien bewusst nutzt, stärkt ausserdem Selbstbewusstsein und Selbstwirksamkeitsüberzeugung, also das Vertrauen, eine Aufgabe selbst zu schaffen.
+John Hattie errechnet für das Bewusstmachen solcher Strategien eine Effektstärke von d = 0,69 (S. 118). Eine Effektstärke misst, wie stark eine Massnahme den Lernerfolg im Schnitt verändert. Ein Wert von 0,69 gilt als hoch. Wer Strategien bewusst nutzt, stärkt ausserdem Selbstbewusstsein und Selbstwirksamkeitsüberzeugung, also das Vertrauen, eine Aufgabe selbst zu schaffen.
 
 **Metaunterricht** ist Unterricht, in dem Lehrperson und Schüler*innen gemeinsam über das Lernen nachdenken. Sie betrachten das Lernen zusammen und werten den Einsatz von Lernstrategien aus. Dafür gibt es drei Formen von Impulsen:
 
 - **Ad-hoc-Situationen:** Ist ein gutes Ergebnis entstanden oder stockt das Lernen, fragt die Lehrperson spontan nach den Gelingensbedingungen. Beispiele sind *Was hat dir geholfen, das herauszubekommen?* und *Wo genau hat es gehakt?*
-- **Reflexionsschleifen:** Lehrperson und Klasse machen von Zeit zu Zeit «Unterricht über Unterricht», etwa nach einer Rückmeldung. Die Klasse prüft dabei Zielklarheit, persönliche Bedeutsamkeit und fachlichen Kompetenzzuwachs.
+- **Reflexionsschleifen:** Lehrperson und Klasse machen von Zeit zu Zeit *Unterricht über Unterricht*, etwa nach einer Rückmeldung. Die Klasse prüft dabei Zielklarheit, persönliche Bedeutsamkeit und fachlichen Kompetenzzuwachs.
 - **Lautes Denken:** Die Lernenden sprechen aus, woran sie gerade denken, etwa beim Lösen einer Matheaufgabe. Kaiser et al. erklären dieses Vorgehen zu einer der wichtigsten Methoden einer metakognitiven Didaktik.
 
 Drei Beispiele zeigen Metaunterricht in der Praxis:
 
 1. **Wartburg-Grundschule Münster (2012):** Nach der 60-minütigen Wochenplanarbeit, die dort *Leisezeit* heisst, fragt die Lehrerin jeden Tag: *Was hat euch heute beim Lernen geholfen?* Die Kinder denken über nützliche Lernstrategien, gelöste Aufgaben und gegenseitige Hilfe nach.
 2. **Deutsche Schule Washington (2013):** In Klasse 7 gliedern die Schüler*innen den Versailler Vertrag mit eigenen Überschriften zu den sieben Absätzen des Geschichtsbuchs. Am Ende fragt der Lehrer, warum. Die Antworten lauten etwa *Dann kann man sich das besser merken* und *Dann wissen wir, was wichtig ist*.
-3. **Stärken-Schwächen-Analyse (Christina Sczesny, kurz vor dem Abitur):** Die Klasse einigt sich im Plenum auf je zwei Stärke- und Schwächekarten zu den zehn Merkmalen des Zehnerkatalogs, einer Liste von zehn Merkmalen guten Unterrichts. Die Lehrerin ist währenddessen nicht im Raum. Strittig wird das Merkmal *Transparente Leistungserwartungen*. Die Lehrerin bietet einen Kompromiss an: Künftig wechseln sich alle zwei Wochen genau vorgegebene und offene Aufgaben ab.
+3. **Stärken-Schwächen-Analyse (Christina Sczesny, kurz vor dem Abitur; → T7-12):** Die Klasse einigt sich im Plenum auf je zwei Stärke- und Schwächekarten zu den zehn Merkmalen des Zehnerkatalogs (→ B1). Das ist eine Liste von zehn Merkmalen guten Unterrichts. Die Lehrerin ist währenddessen nicht im Raum. Strittig wird das Merkmal *Transparente Leistungserwartungen*. Die Lehrerin bietet einen Kompromiss an: Künftig wechseln sich alle zwei Wochen genau vorgegebene und offene Aufgaben ab.
 
-Metaunterricht hängt mit dem **Arbeitsbündnis** zusammen. Das ist ein didaktisch-sozialer Vertrag über Rechte, Regeln, Pflichten und Leistungen zwischen Lehrperson und Klasse. Von den vier Faktoren, die ein Arbeitsbündnis gelingen lassen, ist Metaunterricht der dritte. Die Lehrperson erläutert, warum sie eine bestimmte Methode für Thema und Ziel für richtig hält. Die Schüler*innen lernen, ihre Wünsche methodisch-didaktisch zu begründen. Metaunterricht ist damit der Ort, an dem die Methodenwahl als Teil des Vertrags nachvollziehbar wird und gemeinsam besprochen werden kann.
+Metaunterricht hängt mit dem **Arbeitsbündnis** zusammen. Das ist ein didaktisch-sozialer Vertrag über Rechte, Regeln, Pflichten und Leistungen zwischen Lehrperson und Klasse. Metaunterricht ist einer von vier Faktoren, die ein Arbeitsbündnis gelingen lassen. Die Lehrperson erläutert, warum sie eine bestimmte Methode für Thema und Ziel für richtig hält. Die Schüler*innen lernen, ihre Wünsche methodisch-didaktisch zu begründen. Metaunterricht ist damit der Ort, an dem die Methodenwahl als Teil des Vertrags nachvollziehbar wird und gemeinsam besprochen werden kann.
 
 ### Die zehn Bausteine kompetenzorientierten Unterrichts
 
-Die zehn Bausteine folgen aus der Arbeitsdefinition für Kompetenzorientierten Unterricht (KoU). KoU ist Unterricht, der auf den Erwerb von Fähigkeiten zielt. Die Ansprüche sind sehr hoch. Berufseinsteiger*innen brauchen ein paar Jahre, bis sie alle Bausteine beherrschen.
+Die zehn Bausteine folgen aus der Arbeitsdefinition für Kompetenzorientierten Unterricht (KoU). KoU ist Unterricht, der auf den Erwerb von Fähigkeiten zielt. Die Autoren betonen, die Ansprüche seien sehr hoch, und es dauere ein paar Jahre, bis Berufseinsteiger*innen alle Bausteine beherrschen.
 
 1. **Lernstände beobachten und diagnostizieren:** Die Lehrperson analysiert die basalen (grundlegenden) Stufen der Anforderungsbereiche genau, um leistungsschwächeren Lernenden zu helfen. Zugleich schaut sie auf die höheren Kompetenzstufen, damit stärkeren Lernenden Freiräume für selbstreguliertes Arbeiten offenstehen. Dazu nutzt sie vorhandene Kompetenzstufenmodelle und entwickelt hier und da eigene.
-2. **Kognitiv aktivierende Aufgabenkultur:** Aufgaben sind so gestellt, dass alle auf ihrer eigenen Kompetenzstufe arbeiten können. Trotzdem regen sie zum Denken an, emotional und sozial.
+2. **Kognitiv aktivierende Aufgabenkultur:** Aufgaben sollen so gestellt sein, dass alle auf ihrer eigenen Kompetenzstufe arbeiten können. Trotzdem sollen sie zum Denken, emotional und sozial anregen.
 3. **Differenzierungskonzept:** Die Lehrperson bringt individuelles Fördern, kooperatives Lernen und gemeinsamen Unterricht in ein Gleichgewicht. Sie wechselt zwischen themengleichen und differenzierenden Formen sowie zwischen leistungshomogenen und -heterogenen Gruppen.
-4. **Verantwortung lernen:** Die Schüler*innen erwerben nicht nur Wissen und Können. Sie übernehmen auch Verantwortung für sich, für die Lerngemeinschaft und darüber hinaus.
-5. **Vorwissen und Fächerbezüge:** Die Schüler*innen bringen ihr Vorwissen ein und stellen Bezüge zu anderen Fächern her.
+4. **Verantwortung lernen:** Die Schüler*innen sollen nicht nur Wissen und Können erwerben. Sie sollen auch Verantwortung für sich, für die Lerngemeinschaft und darüber hinaus übernehmen.
+5. **Vorwissen und Fächerbezüge:** Die Schüler*innen bringen ihr Vorwissen ein und lernen, Bezüge zu anderen Fächern herzustellen.
 6. **Systematischer Wissensaufbau:** Der Unterricht folgt dem Lehrplan und baut Wissen planvoll auf.
 7. **Vertiefendes Üben und Anwendung:** Neues Wissen wird in Übungen vertieft und in realitätsnahen Situationen angewendet.
 8. **Gesprächskultur:** Eine Gesprächskultur fördert die metakognitiven Kompetenzen.
@@ -555,18 +561,18 @@ Die zehn Bausteine folgen aus der Arbeitsdefinition für Kompetenzorientierten U
 
 Lerngerüste stützen das Lernen im Kompetenzorientierten Unterricht. Die englischsprachige Unterrichtsforschung nennt den Aufbau solcher Gerüste *scaffolding* (wörtlich: Gerüstbau). Der Begriff stammt aus der konstruktivistischen Unterrichtsforschung, ist heute aber breiter gebräuchlich. In den letzten 30 Jahren sind viele Lerngerüste entstanden, einige davon in anderen Unterrichtskonzepten, die aber gut zum KoU passen. Ihre Funktion: Die Selbstregulation, das selbstständige Steuern des eigenen Lernens, soll wachsen. Dafür sollen Medien und Materialien wie Glossare, Tippkarten oder Erklärvideos bereitliegen. Sie unterstützen den Lernprozess und entlasten die Lehrperson.
 
-1. **Themenpläne:** Wochen- oder Monatspläne, vor allem in der Grundschule. In den Sekundarstufen heisst dies eher Themenplanarbeit oder Planarbeit.
+1. **Themenpläne (→ T11-05):** Wochen- oder Monatspläne, vor allem in der Grundschule. In den Sekundarstufen heisst dies eher Themenplanarbeit oder Planarbeit.
 2. **Lernlandkarten:** Die Schüler*innen zeichnen zu Beginn einer grösseren Einheit selbst Karten, auf denen sie Strukturen, Probleme und Perspektiven sichtbar machen. Daraus leiten sie eigene Lernaufgaben ab, die sie mit der Lehrperson besprechen.
 3. **Förderpläne:** Individuelle Lernpläne, die Lehrperson und einzelne Schüler*innen vereinbaren und mit den Fachkolleg*innen abstimmen.
 4. **Bilanzgespräche:** Sie finden meist kurz vor der Zeugnisverteilung statt und können Eltern einbeziehen. Sie halten den Lernfortschritt fest und bereiten Zielvereinbarungen vor.
 5. **Kompetenzraster und Selbstbeurteilungsbogen:** Ich-Aussagen der Form *Ich kann …* fassen die wichtigsten Fach-, Methoden- und Sozialkompetenzen einer Einheit zusammen. Die Methode darf nicht zur stumpfen Routine werden.
-6. **Lerntagebücher:** Die Schüler*innen reflektieren ihren Fortschritt schriftlich. Die Lehrperson sammelt die Tagebücher freiwillig ein und wertet die Kommentare aus. Zwei Tage später bespricht sie mit der Klasse die Folgen für die weitere Arbeit.
+6. **Lerntagebücher (→ T7-09):** Die Schüler*innen reflektieren ihren Fortschritt schriftlich. Die Lehrperson sammelt die Tagebücher freiwillig ein und wertet die Kommentare aus. Zwei Tage später bespricht sie die Folgen für die weitere Arbeit.
 7. **Feedbackkultur:** Fühlen Schüler*innen ihre Lernprobleme ernst genommen, verbessert sich das Unterrichtsklima, und der Lernerfolg steigt.
-8. **Rückmeldungen während der Lernarbeit:** Die formative Leistungsdiagnostik ist eine laufende Überprüfung, die das weitere Lernen steuert. Sie gibt Rückmeldungen im Prozess und verbindet sie mit individuellem und gemeinsamem Fördern. Hattie errechnet dafür d = 0,90.
+8. **Rückmeldungen während der Lernarbeit:** Die formative Leistungsdiagnostik ist eine laufende Überprüfung, die das weitere Lernen steuert. Sie gibt Rückmeldungen im Prozess und verbindet sie mit individuellem und gemeinsamem Fördern. Hattie errechnet dafür d = 0,90 (S. 123).
 9. **Transparente Leistungserwartungen:** Die Erwartungen sollen nicht nur verstanden, sondern besser gemeinsam mit den Schüler*innen vereinbart werden. Hoher Leistungsdruck und exzessives Kontrollieren verhindern nach Deci und Ryan vertieftes Verstehen.
 10. **Portfolio-Arbeit:** Die Lernenden legen eine Mappe mit eigenen und gemeinsamen Arbeitsergebnissen an, etwa Praktikumsberichte, Fotos, Videos oder schriftliche Rückmeldungen.
 
-Für die Einführung gilt der Grundsatz, schrittweise vorzugehen: «Small is beautiful!»
+Zur Einführung gehört der Hinweis, schrittweise vorzugehen: «Small is beautiful!»
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 4.4, S. 117–124.
 
@@ -582,7 +588,7 @@ Planung und Wirklichkeit fallen ausserdem auseinander. Unterricht bleibt ein off
 
 ### Planungsskizze (fünf Schritte) und Standardraster (sechs Schritte)
 
-Jede Einzelstunde und erst recht jede Unterrichtseinheit wird in zwei Durchgängen geplant. Im ersten Durchgang entsteht eine Planungsskizze, die erste Ideen in eine innere Ordnung bringt. Im zweiten Durchgang werden diese Ideen gefestigt oder überarbeitet und im schriftlichen Unterrichtsentwurf festgehalten.
+Die Autoren empfehlen, jede Einzelstunde und erst recht jede Unterrichtseinheit in zwei Durchgängen zu planen. Im ersten Durchgang entsteht eine Planungsskizze, die erste Ideen in eine innere Ordnung bringt. Im zweiten Durchgang werden diese Ideen gefestigt oder überarbeitet und im schriftlichen Unterrichtsentwurf festgehalten.
 
 **Planungsskizze**
 
@@ -590,7 +596,7 @@ Jede Einzelstunde und erst recht jede Unterrichtseinheit wird in zwei Durchgäng
 |---|---|
 | 1 | Vorläufige Festlegung des Themas |
 | 2 | Erste Überlegungen zur Lernausgangslage |
-| 3 | Vorläufige Festlegung der nächsten Zone der Entwicklung |
+| 3 | Vorläufige Bestimmung der nächsten Zone der Entwicklung |
 | 4 | Erste Formulierung der gemeinsam und/oder individuell zu bearbeitenden Aufgabe |
 | 5 | Drei oder vier mögliche Arbeitsschritte |
 
@@ -611,11 +617,11 @@ Das Standardraster greift die Vorschläge traditioneller Didaktikmodelle von Kla
 
 Wichtig ist die Unterscheidung von Analyse und Strukturierung. Die Analysen untersuchen Sachverhalte und liefern Erklärungen. Sie sind deshalb wertfrei. Die Strukturierungen sind normativ: Sie ergeben sich aus einem kreativen Planungsprozess und müssen deshalb begründet werden. Die Auswertung lässt sich logisch erst nach dem Unterricht durchführen. Schon bei der Planung kann man aber klären, woran sich Erfolg oder Misserfolg bemessen soll.
 
-Beide Instrumente werden nacheinander genutzt. Man beginnt mit der Planungsskizze, hält die Ideen fest und kehrt Tage später darauf zurück. Danach durchdenkt man im Standardraster die Vorentscheidungen im Detail. Das führt oft, aber nicht immer, zu einer präziseren Themenstellung und meist zu einer neu formulierten Aufgabe. Für die Prüfungslehrprobe folgt der schriftliche Entwurf den sechs Schritten: Bedingungsanalyse, Didaktische Analyse, Didaktische Strukturierung, geplanter Stundenverlauf, Vorüberlegungen zur Auswertung und Anhang.
+Beide Instrumente sollen nacheinander genutzt werden. Man beginnt mit der Planungsskizze, hält die Ideen fest und kehrt Tage später darauf zurück. Danach durchdenkt man im Standardraster die Vorentscheidungen im Detail. Das führt oft, aber nicht immer, zu einer präziseren Themenstellung und meist zu einer neu formulierten Aufgabe. Für die Prüfungslehrprobe folgt der schriftliche Entwurf den sechs Schritten: Bedingungsanalyse, Didaktische Analyse, Didaktische Strukturierung, geplanter Stundenverlauf, Vorüberlegungen zur Auswertung und Anhang.
 
 ### Von der Planung zum Verlauf: die Bausteine des Standardrasters
 
-**Themenstellung.** Als Thema gilt, was der Lerngruppe vorgegeben oder mit ihr vereinbart wurde. Es muss im Kerncurriculum verankert sein. Der Verweis darauf ersetzt aber nicht die didaktische Analyse, denn Kerncurricula enthalten keine didaktischen Begründungen für einzelne Stunden. Den eigentlichen Unterrichtsinhalt sehen Meyer und Junghans als Ergebnis des gemeinsamen Handelns, das sich erst schrittweise herstellt.
+**Themenstellung.** Als Thema gilt, was der Lerngruppe vorgegeben oder mit ihr vereinbart wurde. Es muss im Kerncurriculum (in der Schweiz: im Lehrplan 21) verankert sein. Der Verweis darauf ersetzt aber nicht die didaktische Analyse, denn Kerncurricula enthalten keine didaktischen Begründungen für einzelne Stunden. Den eigentlichen Unterrichtsinhalt versteht man als Ergebnis des gemeinsamen Handelns, das sich erst schrittweise herstellt.
 
 **Bedingungsanalyse.** Sie klärt, unter welchen Voraussetzungen der Unterricht gelingen kann: bei der Lernausgangslage der Schülerinnen und Schüler und bei der Lehrkompetenz. Die genaue Einschätzung des Leistungsstands der Lernenden ist der Faktor mit der höchsten Effektstärke in Hatties Metaanalysen. Der Durchschnitt einer Klasse reicht dafür nicht, weil der Leistungsstand je nach Fach und Lernbereich schwankt.
 
@@ -623,9 +629,9 @@ Beide Instrumente werden nacheinander genutzt. Man beginnt mit der Planungsskizz
 
 - Die *Sachanalyse* klärt die fachlichen Grundlagen und die Struktur des Inhalts, um das Lernpotenzial des Themas zu bestimmen.
 - Die *Zielanalyse* leitet aus diesem Potenzial konkrete, kompetenzbezogene Ziele ab und klärt, was die nächste Zone der Entwicklung sein kann.
-- Die *methodische Analyse* prüft, auf welchen Wegen sich der Lerngegenstand erschliessen lässt. Sie untersucht die Prozess-, Handlungs-, Sozial- und Raumstruktur. Dabei orientiert man sich an den Phasen Einstieg, Erarbeitung und Ergebnissicherung, dem methodischen Grundrhythmus.
+- Die *methodische Analyse* prüft, auf welchen Wegen sich der Lerngegenstand erschliessen lässt. Sie untersucht die Prozess-, Handlungs-, Sozial- und Raumstruktur (→ B3). Dabei orientiert man sich an den Phasen Einstieg, Erarbeitung und Ergebnissicherung, dem methodischen Grundrhythmus.
 
-Hier fällt auch die Wahl der Handlungsmuster, also der Einzelmethoden. Vier Leitfragen helfen bei der Auswahl: Stimmigkeit, Motivation, Kompetenz und Zeit. Am Ende sollen zwei oder drei Handlungsmuster in die engere Wahl kommen. Einen Überblick bietet die Didaktische Landkarte Nr. 2.
+Hier fällt auch die Wahl der Handlungsmuster, also der Einzelmethoden (→ B1). Vier Leitfragen helfen bei der Auswahl: Stimmigkeit, Motivation, Kompetenz und Zeit. Am Ende sollen zwei oder drei Handlungsmuster in die engere Wahl kommen. Einen Überblick bietet die Didaktische Landkarte Nr. 2 (→ B4).
 
 **Didaktische Strukturierung.** Eine methodische Leitfrage stellt einen Begründungszusammenhang zwischen Ziel-, Inhalts- und Methodenentscheidungen her. Auf dieser Grundlage wird die Aufgabenstellung ausformuliert. Weitere Teilschritte sind die Festlegung der Arbeitsschritte, die Auswahl der Handlungsmuster und die Bereitstellung von Medien und Lernkontrollen.
 
@@ -636,20 +642,20 @@ Hier fällt auch die Wahl der Handlungsmuster, also der Einzelmethoden. Vier Lei
 - **Differenzierung:** Aufgabenstellungen lassen sich zwei- oder dreifach ausdifferenzieren. Eine andere Möglichkeit ist die Gliederung in *Kür und Pflicht*: Pflicht- und Wahlanteile sichern das Basiswissen und differenzieren.
 - **Arbeitsaufträge:** Sie konkretisieren einzelne Schritte. Als Qualitätskriterium gilt Ziel-, Inhalts- und Methodentransparenz.
 - **Methodische Leitfrage:** Sie grenzt das Thema auf einen für diese Schülerinnen und Schüler wichtigen Teilaspekt ein. Sie verbindet den Objektbezug (die Sache) mit dem Subjektbezug (die Bedürfnisse und Interessen der Lernenden).
-- **Aufgabenkonstruktion:** Sie konkretisiert all dies in einem Kastenschema aus fünf Bausteinen. Dieses ist vor allem für Entwürfe zur Lehrprobe gedacht.
+- **Aufgabenkonstruktion:** Sie konkretisiert all dies in einem Kastenschema aus fünf Bausteinen. Dieses ist vor allem für Entwürfe zur Prüfungslehrprobe gedacht.
 
 **Verlaufsplanung.** Kern ist eine Abfolge von Arbeitsschritten, mit der die Aufgabe Schritt für Schritt bearbeitet wird. Logisch folgt sie auf die Aufgabenkonstruktion. In der Praxis wird sie oft zum ersten Schritt, weil sie der Handlungsorientierung dient. Das Planen verläuft fast immer spiralförmig und besteht aus mehrfachem Durchdenken der sechs Schritte.
 
 Zwei Grundschemata stehen zur Verfügung:
 
 - **Traditionelles Ablaufschema:** Es trägt in der Senkrechten die Zeit ein und in der Waagerechten Phase, Unterrichtsschritt, Sozial- und Arbeitsform sowie Medien/Materialien. Die Phasen sind Einstieg, Hinführung, Erarbeitung sowie Präsentation und Reflexion.
-- **Kompetenzorientiertes Schema:** Es nutzt die Unterscheidung von Sicht- und Tiefenstruktur, damit die Kompetenzentwicklung im Zentrum steht. Nur dieses zweite Raster eignet sich nach Meyer und Junghans, den Anspruch der Sicht- und Tiefenstrukturen einzulösen. Als Beispiel dient eine 45-Minuten-Stunde zum Thema *Schreibgeheimnisse* in einer vierten Klasse, in der mit der Methode des textnahen Lesens gearbeitet wird.
+- **Kompetenzorientiertes Schema:** Es nutzt die Unterscheidung von Sicht- und Tiefenstruktur (→ B3), damit die Kompetenzentwicklung im Zentrum steht. Nur dieses zweite Raster eignet sich aus Sicht der Autoren, den Anspruch der Sicht- und Tiefenstrukturen einzulösen.
 
 Für die Alltagspraxis gibt es drei alternative Verlaufsschemata:
 
-1. ***Mein eigenes Schema*:** ein sparsames Symbolraster. Ein eckiger Kasten steht für Lehrperson oder Referierende aktiv, ein Kreis oder Oval für Lernende aktiv. `AA` bedeutet Arbeitsauftrag, die Grösse zeigt den Zeitbedarf, eine Raute eine Pause, gestrichelte Felder markieren Zusatz- oder Pufferschritte. Das Schema lässt sich auch als *Informierender Unterrichtseinstieg* an die Tafel zeichnen und bleibt über die ganze Sitzung stehen.
+1. ***Mein eigenes Schema*:** ein sparsames Symbolraster. Ein eckiger Kasten steht für Lehrperson oder Referierende aktiv, ein Kreis oder Oval für Lernende aktiv. `AA` bedeutet Arbeitsauftrag, die Grösse zeigt den Zeitbedarf, eine Raute eine Pause, gestrichelte Felder markieren Zusatz- oder Pufferschritte. Das Schema lässt sich auch als *Informierender Unterrichtseinstieg* (→ T2-12) an die Tafel zeichnen und bleibt über die ganze Sitzung stehen.
 2. **Flexible Verlaufsplanung mit Kompetenzmatrix** nach Jeannette Heissler und Petra Hiebl (2016): Nicht für alle wird kleinschrittig sequenziert. Lernaufgaben werden stattdessen über eine fachspezifische zweidimensionale Kompetenzmatrix lokalisiert, allerdings ohne Kompetenzstufung.
-3. **Mindmap als Stundenverlauf:** Das Thema steht im Zentrumskreis. Auf *13 Uhr* folgt die Aufgabenstellung, ab *15 Uhr* folgen vier bis fünf Äste für die Unterrichtsschritte, samt Querästen für Arbeitsaufträge und Individualisierung. Dazu kommen Ergebnissicherung und Hausaufgaben.
+3. **Mindmap als Stundenverlauf (→ T3-01):** Das Thema steht im Zentrumskreis, die weiteren Elemente sind wie auf einem Zifferblatt angeordnet. Auf *13 Uhr* folgt die Aufgabenstellung, ab *15 Uhr* folgen vier bis fünf Äste für die Unterrichtsschritte, samt Querästen für Arbeitsaufträge und Individualisierung. Dazu kommen Ergebnissicherung und Hausaufgaben.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 5.3, S. 126–162.
 
@@ -665,9 +671,9 @@ Eine systematische Auswertung sammelt die Daten methodisch kontrolliert. Sie bew
 - Wer wertet aus: Praktikant*in, Schüler*innen, Kommilitonen, Ausbilder*innen oder alle zusammen?
 - Was ist der Gegenstand: der Vergleich von Planung und Verlauf, die beobachteten Prozesse oder nur die Ergebnisse?
 - Woran wird die Qualität der Stunde gemessen, also welche Qualitätskriterien passen?
-- Wie wird ausgewertet: durch Schülerfeedback, durch ein Auswertungsgespräch oder durch Nachdenken und einen Eintrag ins Lerntagebuch?
+- Wie wird ausgewertet: durch Schülerfeedback, durch ein Auswertungsgespräch oder durch Nachdenken und einen Eintrag ins Lerntagebuch (→ T7-09)?
 
-Wer ohne Gesprächspartner auswertet, findet im *Leitfaden Unterrichtsvorbereitung* (Meyer 2007, S. 215–236) Anregungen. Dort stehen auch drei Beobachtungsbögen auf Basis des Zehnerkatalogs. Beide hier vorgestellten Auswertungsformen gehören zur *reflection-upon-action* nach Donald Schön (1983). Gemeint ist das Nachdenken über das eigene Handeln im Nachhinein.
+Wer ohne Gesprächspartner auswertet, findet im *Leitfaden Unterrichtsvorbereitung* (Meyer 2007) Anregungen. Dort stehen auch drei Beobachtungsbögen auf Basis des Zehnerkatalogs. Beide hier vorgestellten Auswertungsformen gehören zur *reflection-upon-action* nach Donald Schön (1983). Gemeint ist das Nachdenken über das eigene Handeln im Nachhinein.
 
 ### Der reflektierende Dialog
 
@@ -693,9 +699,9 @@ Das Kreisgespräch braucht klare Rahmenbedingungen:
 
 Der Ablauf hat sieben Schritte und einen fakultativen achten.
 
-1. **Einrichtung.** Die unterrichtende Person, die Beobachtenden und die Moderation sitzen nach der Stunde im Stuhlkreis. Die Moderation legt einen inneren Kreis aus Karten mit Analysekategorien auf den Boden, zum Beispiel Sozialform, Handlungsmuster, Lernprinzipien, Medien, Atmosphäre oder Individualisierung. Die Kategorien lassen sich variieren. Darum herum legt sie einen äusseren Kreis mit den zehn Merkmalen guten Unterrichts aus dem Zehnerkatalog. Der äussere Ring spielt in den Schritten 1 und 2 noch keine Rolle.
+1. **Einrichtung.** Die unterrichtende Person, die Beobachtenden und die Moderation sitzen nach der Stunde im Stuhlkreis. Die Moderation legt einen inneren Kreis aus Karten mit Analysekategorien auf den Boden, zum Beispiel Sozialform, Handlungsmuster, Lernprinzipien, Medien, Atmosphäre oder Individualisierung. Die Kategorien lassen sich variieren. Darum herum legt sie einen äusseren Kreis mit den zehn Merkmalen guten Unterrichts aus dem Zehnerkatalog (→ B1). Der äussere Ring spielt in den Schritten 1 und 2 noch keine Rolle.
 2. **Stärkenanalyse.** Beobachtende, Moderation und unterrichtende Person notieren auf Blankokarten einer Farbe Beobachtungen, die sie mit einer Stärke der Stunde verbinden. Jede Karte trägt nur ein Stichwort. Die Teilnehmenden erläutern die Karten der Reihe nach und ordnen sie im inneren Kreis den Kategorien zu. Weil nur Stärken betrachtet werden, wird das Gespräch nicht vorschnell zur Fehlersuche.
-3. **Argumentationsketten.** Liegen alle Karten in der Kreismitte, überlegt die Gruppe gemeinsam, welche Merkmale guten Unterrichts in der Stunde gelungen umgesetzt wurden. Nur zwei oder drei werden genauer untersucht. Dabei entsteht eine Argumentationskette, die nachvollziehbar macht, warum und wie etwas gelungen ist. So kommt das Urteil nicht nur aus dem Bauch. Die Überlegungen sollen nicht nur verbal, sondern auch sichtbar entstehen. Darum liegen Kategorien und Gütemerkmale auf verschiedenfarbigen Karten, die sich hin- und herschieben lassen. Ein Beispiel aus Deutsch in einer 7. Klasse: Besonders deutlich war die Transparenz der Leistungserwartung (Merkmal 9 des Zehnerkatalogs). Die Beurteilungskriterien wurden offengelegt. Symbolkarten und ein Plakat mit den Merkmalen halfen den Schüler*innen, ihre Texte selbstständig und kriteriengeleitet zu schreiben und zu reflektieren.
+3. **Argumentationsketten.** Liegen alle Karten in der Kreismitte, überlegt die Gruppe gemeinsam, welche Merkmale guten Unterrichts in der Stunde gelungen umgesetzt wurden. Nur zwei oder drei werden genauer untersucht. Dabei entsteht eine Argumentationskette, die nachvollziehbar macht, warum und wie etwas gelungen ist. So kommt das Urteil nicht nur aus dem Bauch. Die Überlegungen sollen nicht nur verbal, sondern auch sichtbar entstehen. Darum liegen Kategorien und Gütemerkmale auf verschiedenfarbigen Karten, die sich hin- und herschieben lassen. Ein Beispiel aus Deutsch in einer 7. Klasse: Deutlich war die Transparenz der Leistungserwartung (ein Merkmal des Zehnerkatalogs, → B1). Die Beurteilungskriterien wurden offengelegt. Symbolkarten und ein Plakat mit den Merkmalen halfen den Schüler*innen, ihre Texte selbstständig und kriteriengeleitet zu schreiben und zu reflektieren.
 4. **Stellungnahme der unterrichtenden Person.** Die Lehrperson kommentiert das entstandene Bild. Sie stellt den Bezug zu ihren früheren persönlichen Entwicklungsaufgaben her. Sie benennt, woran sie Fortschritte erkennt oder noch nicht erkennt und ob sich ihr Handlungsrepertoire erweitert hat.
 5. **Analyse kritischer Unterrichtsereignisse.** Auf andersfarbige Karten werden nun die Beobachtungen geschrieben, die mit kritischen oder ungeklärten Fragen zusammenhängen, wieder eine pro Karte. Vorausgesetzt wird, dass die unterrichtende Person aus begründeten Annahmen gehandelt hat. Beobachten und Fragen werden klar von Tipps und Ratschlägen getrennt. Wieder entstehen Argumentationsketten, diesmal zwischen dem kritischen Ereignis, der Analysekategorie und dem Merkmal guten Unterrichts.
 6. **Zweite Stellungnahme der unterrichtenden Person.** Die Lehrperson überlegt mit den Beobachtenden, welche Merkmale in der Stunde noch nicht zum Tragen kamen. Sie setzt die Besprechungspunkte selbst fest und markiert die passenden Karten im äusseren Ring.
@@ -710,11 +716,11 @@ Drei Grundlagen sollen für das Kreisgespräch unbedingt beachtet werden.
 
 | Schritt | Beispiel |
 |---|---|
-| Beobachtung | Die Schüler*innen haben sich in der Hinführung sehr aktiv beteiligt. Die Placemat-Methode wurde selbstverständlich durchgeführt. |
-| Mögliche Ursache | Die Fishbowl in der Erarbeitung war für sie vermutlich eine Doppelung. |
+| Beobachtung | Die Schüler*innen haben sich in der Hinführung sehr aktiv beteiligt. Die Placemat-Methode (→ T3-03) wurde selbstverständlich durchgeführt. |
+| Mögliche Ursache | Die Fishbowl (→ T3-07) in der Erarbeitung war für sie vermutlich eine Doppelung. |
 | Handlungsalternative | Der dritte Schritt des Placemats hätte in der Hinführung wegfallen können. |
 
-**Sicht- und Tiefenstruktur.** Spätestens im dritten Schritt wird diese Unterscheidung wichtig. Auf der Sichtstruktur wird gefragt, welche Handlungen und Entscheidungen beobachtbar waren. Beispiele sind Raum- und Zeitregie, Sozialformwahl, Handlungsmusterwahl oder Inszenierungstechniken. Auf der Tiefenstruktur wird nach der Qualität des methodischen Gangs gefragt, nach der Aktivierung der Schüler*innen und nach der Nutzung des Anregungspotenzials des Themas. Vertiefend dazu → B3.
+**Sicht- und Tiefenstruktur.** Spätestens im dritten Schritt wird diese Unterscheidung wichtig. Auf der Sichtstruktur wird gefragt, welche Handlungen und Entscheidungen beobachtbar waren. Beispiele sind Raum- und Zeitregie, Sozialformwahl, Handlungsmusterwahl oder Inszenierungstechniken. Auf der Tiefenstruktur wird nach der Qualität des methodischen Gangs gefragt, nach der Aktivierung der Schüler*innen und nach der Nutzung des Anregungspotenzials des Themas. Vertiefend dazu → B3 und B7.
 
 **Gütekriterien des reflektierenden Dialogs.** Es gibt zehn Kriterien in drei Gruppen:
 
@@ -734,7 +740,7 @@ Digitale Medien sind an sich weder gut noch schlecht. Entscheidend ist, wie man 
 
 Die Kernthese lautet: «Lernen in der Gemeinschaft ist dem individualisierten Lernen grundsätzlich überlegen!» Digitale Medien sollen das gemeinsame Lernen also nicht ersetzen. Sie haben aber ein Potenzial für die Individualisierung, also für das Anpassen des Lernens an einzelne Personen. Aufgaben können an den Lernstand anknüpfen, und das Lerntempo lässt sich anpassen. Lernen kann synchron (zur selben Zeit) oder asynchron (zeitversetzt) stattfinden. Digitale Unterrichtsmedien gelten als Artefakte, also als von Menschen gemachte Werkzeuge: Lernprogramme, Lernplattformen und Informatiksysteme.
 
-Wie sich diese Möglichkeiten ausbalancieren lassen, zeigt der *didaktische Schieberegler* von Axel Krommer und Philippe Wampfler. Er ist eine digitale Neufassung der aus der Allgemeinen Didaktik bekannten Gegensatzpaare, die man Antinomien nennt. Antinomien sind Gegensätze, die sich nicht ein für alle Mal auflösen lassen. Der Regler ist eine Abbildung mit fünf Gegensatzpaaren:
+Wie sich diese Möglichkeiten ausbalancieren lassen, zeigt der *didaktische Schieberegler* von Axel Krommer und Philippe Wampfler. Er ist eine digitale Neufassung der aus der Allgemeinen Didaktik bekannten Gegensatzpaare, die man Antinomien nennt. Antinomien sind Gegensätze, die sich nicht ein für alle Mal auflösen lassen. Der Regler zeigt fünf Gegensatzpaare:
 
 - Vertrauen und Freiheit gegen Kontrolle und Struktur
 - einfache gegen neue Technik
@@ -744,7 +750,7 @@ Wie sich diese Möglichkeiten ausbalancieren lassen, zeigt der *didaktische Schi
 
 Jeder Regler lässt sich je nach Situation anders einstellen. Die Technikmetapher täuscht allerdings: Das Regeln gelingt nicht auf Knopfdruck, sondern ist harte Arbeit. Lehrpersonen müssen gut mit Komplexität umgehen können.
 
-Digitale Handlungsmuster und Arbeitstechniken bilden keine eigene vierte Säule neben dem Drei-Säulen-Modell aus direkter Instruktion, individualisierendem und kooperativem Unterricht (→ B1). Sie lassen sich in jeder der drei Säulen nutzen. Beispiele zeigt die Übersicht:
+Digitale Handlungsmuster und Arbeitstechniken bilden keine eigene vierte Säule neben dem Drei-Säulen-Modell aus direkter Instruktion, individualisierendem und kooperativem Unterricht (→ B2). Sie lassen sich in jeder der drei Säulen nutzen. Beispiele zeigt die Übersicht:
 
 | Säule | Digitale Beispiele |
 |---|---|
@@ -763,7 +769,7 @@ Ob das Potenzial tatsächlich genutzt wird, lässt sich mit dem SAMR-Modell von 
 
 Das erreichte Niveau hängt weniger vom Know-how ab, das sich schnell erweitern lässt, als von der Haltung der Lehrperson.
 
-Die Befunde zur Wirkung sind ernüchternd. Hattie gibt für digitale Medien in seinen Metaanalysen eine Effektstärke von d = 0,32 an (S. 179). Die Effektstärke ist ein Mass dafür, wie stark eine Massnahme den Lernerfolg verändert. Meyer und Junghans nennen den Wert enttäuschend niedrig, denn Hattie spricht erst ab 0,40 von einem lohnenden Umschlagpunkt. Die Wirkung steigt nach Hattie unter vier Bedingungen:
+Die Befunde zur Wirkung sind ernüchternd. Hattie gibt für digitale Medien in seinen Metaanalysen eine Effektstärke von d = 0,32 an (S. 179). Die Effektstärke ist ein Mass dafür, wie stark eine Massnahme den Lernerfolg verändert. Die Autoren nennen den Wert enttäuschend niedrig, denn Hattie spricht erst ab 0,40 von einem lohnenden Umschlagpunkt. Die Wirkung steigt nach Hattie unter vier Bedingungen:
 
 - Es herrscht insgesamt Methodenvielfalt.
 - Die Lehrkräfte wurden vorher geschult.
@@ -810,13 +816,13 @@ Zwölf Prüfsteine bilden den Abschluss. Das sind Prüffragen zur kritischen Bew
 **Für die Schülerinnen und Schüler (Prüfsteine 1 bis 4)**
 
 1. **Kognitive, emotionale und soziale Aktivierung:** Regen die Aufgaben zum Denken an? Bleibt die Motivation durch die Medien erhalten und flaut nicht nach der Einführung ab? Sehen die Aufgaben Tandem- und Kleingruppenarbeit vor? Werden Methodenkompetenzen und Teamfähigkeit gestärkt?
-2. **Förderung selbstregulierten Lernens:** Arbeiten die Lernenden zunehmend selbstreguliert und erschliessen sich eigene Lernwelten? Funktioniert die Selbstkontrolle? Werden die Ergebnisse vor der Klasse öffentlich vorgestellt, gelobt und bei Bedarf kritisiert? Unterstützt Metaunterricht (peer tutoring, Feedbackrunden, Bewusstmachen von Lernstrategien) das mediengestützte Lernen?
-3. **Stärkung der Medienmündigkeit:** Hilft der Unterricht, Abstand zur eigenen Mediennutzung und zu digitalen Medien allgemein zu gewinnen? Trägt er zur persönlichen Orientierung in der globalisierten Welt bei?
+2. **Förderung selbstregulierten Lernens:** Können die Lernenden zunehmend selbstreguliert arbeiten und eigene Lernwelten erschliessen? Funktioniert die Selbstkontrolle? Werden die Ergebnisse in der Klasse öffentlich gemacht, gelobt und bei Bedarf kritisiert? Unterstützt Metaunterricht (peer tutoring, Feedbackrunden, Bewusstmachen von Lernstrategien) das mediengestützte Lernen?
+3. **Stärkung der Medienmündigkeit:** Hilft der Unterricht, eine reflexive Distanz zur eigenen Mediennutzung aufzubauen, auch gegenüber digitalen Medien allgemein? Trägt er zur persönlichen Orientierung in der globalisierten Welt bei?
 4. **Einübung ethischer Spielregeln:** Werden die Regeln eingehalten, wird über Missbrauch wie Mobbing oder Mediensucht gesprochen und Prävention betrieben?
 
 **Für die einzelnen Lehrerinnen und Lehrer (Prüfsteine 5 bis 8)**
 
-5. **Sinnstiftendes Kommunizieren:** Wird im Unterricht darüber gesprochen, was digitale Medien nützen und was sie gefährden? Dieser Prüfstein gilt als der wichtigste der zwölf.
+5. **Sinnstiftendes Kommunizieren:** Wird im Unterricht über Sinn und Unsinn digitaler Medien gesprochen, über ihre Chancen und Gefahren? Meyer und Junghans halten diesen Prüfstein für den wichtigsten der zwölf.
 6. **Die Lehrperson als Vorbild – Lernen am Modell:** Macht die Lehrperson sichtbar, dass und wie sie selbst den Umgang mit sich wandelnden Medien lernt? Lebt sie einen selbstbewussten, kreativen Umgang vor? Hält sie ethische Regeln ein?
 7. **Umgang mit Heterogenität:** Werden Medien genutzt, um unterschiedliche Lernvoraussetzungen und Interessen besser zu berücksichtigen? Wird inklusives Unterrichten erleichtert, und profitieren auch die Leistungsschwächeren?
 8. **Zumutbarkeit der Arbeitsbelastung:** Bleibt der Aufwand im Rahmen, und entspricht er dem Ertrag im Unterrichtsalltag?

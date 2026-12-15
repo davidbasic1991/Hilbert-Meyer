@@ -14,7 +14,7 @@
 | **Metaunterricht** | «Unterricht über Unterricht»: gemeinsames Nachdenken und Auswerten von Lernstrategien, Methodenwahl und Arbeitsbedingungen zwischen Lehrperson und Lerngruppe. |
 | **Nächste Zone der Entwicklung** | Entwicklungslogisches Zielkonzept (Feuser nach Vygotskij). Gemeint sind anspruchsvolle, aber erreichbare Lernschritte, die über den aktuellen Lernstand hinausführen. Sie werden in der Zielanalyse bestimmt. |
 | **Operatoren** | In Lehrplänen vorgegebene Wörter für inhaltsbezogene Tätigkeiten, zum Beispiel benennen, beschreiben, analysieren. Sie beschreiben Kompetenzen auf der Ebene der Sichtstruktur. Sie sind weder Lehr-Lernziele noch Methoden. |
-| **Plenum (Plenumsunterricht)** | Sozialform, in der alle Lernenden gemeinsam arbeiten, oft mit der Lehrperson vorne. Für historische Daten (Hage et al.) wird dafür auch «Frontalunterricht» gesagt. |
+| **Plenum (Plenumsunterricht)** | Sozialform, in der alle Lernenden gemeinsam arbeiten, oft mit der Lehrperson vorne. In historischen Untersuchungen heisst das Plenum auch «Frontalunterricht». |
 | **Sachanalyse** | Teil der Didaktischen Analyse. Sie klärt die fachwissenschaftlichen Grundlagen und die Struktur des Inhalts (thematischer Gang), um das Lernpotenzial eines Themas zu bestimmen. |
 | **Sicht- / Tiefenstruktur** | *Sichtstruktur*: die unmittelbar beobachtbare und messbare Oberfläche des Unterrichts, etwa Sozialformen, Handlungsmuster, Redeanteile, Medien. *Tiefenstruktur*: die nicht direkt sichtbaren Lernprozesse dahinter, etwa kognitive Aktivierung, Vorwissen, Metakognition, rote Fäden. |
 | **Silentium** | Geregelter zeitlicher Rahmen an Ganztagsschulen für individuelles Üben und Vertiefen. Andere Namen sind Arbeits- und Übungsstunden (A&Ü-Stunden) oder Studienzeit. |
@@ -33,3 +33,7 @@
 | Referendar*innen | Lehrpersonen im Praktikum |
 | Schülermitverwaltung | Schülerorganisation / Schülerrat |
 | SCHILF (schulinterne Lehrerfortbildung) | schulinterne Weiterbildung |
+| Prüfungslehrprobe (Examenslehrprobe) | Prüfungslektion im Praktikum |
+| Kerncurriculum | Lehrplan (Lehrplan 21) |
+| Grundschule | Primarschule |
+| Fachleiter*in | Praxislehrperson / Dozent*in der Pädagogischen Hochschule |
