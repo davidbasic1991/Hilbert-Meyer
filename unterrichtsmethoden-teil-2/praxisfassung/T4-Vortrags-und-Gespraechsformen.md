@@ -22,7 +22,7 @@ Die meisten Gespräche finden im Plenum statt, also mit der ganzen Klasse. Gespr
 |---|---|---|
 | T4-01 | Lehrervortrag | Einstieg, Sicherung, Arbeitsauftrag · PL · 5 bis max. 10 Min. in der Sek. I · Vorbereitung mittel · Selbstständigkeit gering |
 | T4-02 | Zettelreferat | Einstieg, Erarbeitung · PL im Stuhlhalbkreis · 10–15 Min. · Vorbereitung mittel · Selbstständigkeit gering |
-| T4-03 | Schülerreferat | wie Lehrervortrag (→ T4-01) · EA-Vorbereitung → PL · ≈ Vorbereitung über Tage, Vortrag kurz · Vorbereitung mittel (zwei Vorbesprechungen) · Selbstständigkeit hoch |
+| T4-03 | Schülerreferat | Einstieg, Sicherung, Arbeitsauftrag (wie beim Lehrervortrag, → T4-01) · EA-Vorbereitung → PL · ≈ Vorbereitung über Tage, Vortrag kurz · Vorbereitung mittel (zwei Vorbesprechungen) · Selbstständigkeit hoch |
 | T4-04 | Geschichtenerzählen | Einstieg (auch Tages- und Wochenschluss) · PL · ≈ 10–15 Min. · Vorbereitung mittel · Selbstständigkeit gering |
 | T4-05 | Gelenktes Unterrichtsgespräch | Einstieg, Erarbeitung, Sicherung · PL · ≈ 10–20 Min. · Vorbereitung gering · Selbstständigkeit gering |
 | T4-06 | Fragend-entwickelndes Gespräch | Erarbeitung · PL · ≈ 10–20 Min. · Vorbereitung mittel · Selbstständigkeit gering |
@@ -113,7 +113,7 @@ Gebraucht werden 10, höchstens 20 Karteikarten, einfarbig oder farblich variier
 
 - **Visualisierung zur Beteiligung nutzen:** Sie soll der Klasse möglichst viel Mitwirken beim Verschieben, Ergänzen und Vertiefen erlauben.
 - **Zettel als Antrieb nutzen:** Ein hilfreicher Trick ist, dass Zettel in der Hand «wollen gelegt sein». Das treibt den Vortrag voran.
-- **Allgemeine Ratschläge zum Vortrag:** Sie stehen beim Lehrervortrag (→ T4-01) und liegen auch hier nahe. Die Ergebnissicherung vorher planen, z. B. mit Tafeltext oder Handout (Austeilblatt). Der Vortrag dauert im Klassenraum meist länger als das Üben zu Hause. Nach einmaligem Hören kann die Klasse nicht alles behalten.
+- **Allgemeine Ratschläge zum Vortrag:** Sie gelten für Vorträge allgemein und stehen beim Lehrervortrag (→ T4-01). Die Ergebnissicherung vorher planen, z. B. mit Tafeltext oder Handout (Austeilblatt). Der Vortrag dauert im Klassenraum meist länger als das Üben zu Hause. Nach einmaligem Hören kann die Klasse nicht alles behalten.
 
 ### Varianten und Kombinationen
 
@@ -127,7 +127,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.2.2, S. 294–
 
 ## T4-03 Schülerreferat
 
-Kurzprofil: wie Lehrervortrag (→ T4-01) · EA-Vorbereitung → PL · ≈ Vorbereitung über Tage, Vortrag kurz · Vorbereitung mittel (zwei Vorbesprechungen) · Selbstständigkeit hoch
+Kurzprofil: Einstieg, Sicherung, Arbeitsauftrag (wie beim Lehrervortrag, → T4-01) · EA-Vorbereitung → PL · ≈ Vorbereitung über Tage, Vortrag kurz · Vorbereitung mittel (zwei Vorbesprechungen) · Selbstständigkeit hoch
 
 ### Worum geht es?
 
@@ -162,7 +162,7 @@ Zum Vergleich dauert ein Lehrervortrag in der Sekundarstufe I 5 bis max. 10 Minu
 - **Rechtzeitig fertig werden:** Die Lehrperson liest das Referat vorher wenigstens durch.
 - **Belehren als Ziel halten:** Das Referat dient den Mitlernenden, nicht nur der Bewertung.
 - **Kriterien klären:** Benotungskriterien vorher mitteilen. Qualitätskriterien sind weitgehend dieselben wie beim Lehrervortrag (→ T4-01).
-- **Hilfe der Eltern offen regeln:** Sonst werden Schülerinnen und Schüler aus akademischem Elternhaus bevorzugt. Eine Erklärung über den Umfang der Hilfe verlangen.
+- **Hilfe der Eltern offen regeln:** Sonst werden Lernende aus akademischem Elternhaus bevorzugt. Eine Erklärung über den Umfang der Hilfe verlangen.
 - **Feedback nach dem Referat:** Es soll differenziert sein.
 
 ### Varianten und Kombinationen

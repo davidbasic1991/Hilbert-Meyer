@@ -31,7 +31,7 @@ Zur Wahl der Methode: Gruppenarbeit lohnt sich nur, wenn die Qualität der Lösu
 Kurzprofil: Erarbeitung · PL → GA → PL · ≈ 1 Lektion oder mehr · Vorbereitung mittel · Selbstständigkeit mittel
 
 ### Worum geht es?
-Die Klasse teilt sich für eine begrenzte Zeit in arbeitsfähige Kleingruppen, die gemeinsam an einer Aufgabe arbeiten. Die Lehrperson gibt die Aufgabe vor oder vereinbart sie mit der Klasse. Die Ergebnisse nützen später der ganzen Klasse. Diese erste von vier Grundformen, auch Gruppenarbeit genannt, vertieft die Plenumsarbeit (den Unterricht im ganzen Klassenverband). Meist stösst die Lehrperson sie an und kontrolliert sie.
+Die Klasse teilt sich für eine begrenzte Zeit in arbeitsfähige Kleingruppen, die gemeinsam an einer Aufgabe arbeiten. Die Lehrperson gibt die Aufgabe vor oder vereinbart sie mit der Klasse. Die Ergebnisse nützen später der ganzen Klasse. Diese erste von vier Grundformen, auch Gruppenarbeit genannt, vertieft die Plenumsarbeit. Meist stösst die Lehrperson sie an und kontrolliert sie.
 
 ### Wann passt es?
 Die Form wird besonders in Erarbeitungsphasen eingesetzt, nachdem der Einstieg die Inhalte vorgestellt hat. Sie entfaltet diese und schult Kompetenzen: Die Lernenden arbeiten intensiv an einem Thema, stimmen Interessen ab und gestalten den Prozess zunehmend selbstreguliert. Das fördert Teamfähigkeit und solidarisches Handeln. Nach Befunden von 1985 sind in der Sekundarstufe I nur sieben bis acht Prozent des Unterrichts Gruppenunterricht.
@@ -39,9 +39,9 @@ Die Form wird besonders in Erarbeitungsphasen eingesetzt, nachdem der Einstieg d
 ### So geht's
 1. **Thema vorstellen (PL).** Meist stellt die Lehrperson es vor (Vortrag, gelenktes Gespräch, Demonstration), selten die Klasse (Brainstorming, Referat).
 2. **Arbeitsauftrag festlegen (PL).** Meist bestimmt ihn die Lehrperson, seltener erarbeitet ihn die Klasse gemeinsam, noch seltener in Eigenregie. Er ist oft für alle Gruppen gleich, manchmal themendifferenziert oder auf verschiedenen Leistungsniveaus (→ T9-05).
-3. **Gruppen bilden.** → T9-04.
+3. **Gruppen bilden.** → T9-04. Schwächere nicht ausgrenzen oder blossstellen.
 4. **Gruppenarbeit.** Die Gruppen arbeiten nebeneinander, kennen das gewünschte Ergebnis und bereiten die Präsentation vor. Die Lehrperson tritt in den Hintergrund, beobachtet und greift nur ein, wenn der Lernprozess stockt oder die Zeit knapp wird. Nach fünf oder sechs Minuten geht sie durch alle Gruppen und prüft, ob die Arbeit planmässig läuft. Leitfragen: Wo steht die Gruppe, wo braucht sie Hilfe? Gibt es Spannungen oder Dominanz, wird jemand nicht akzeptiert? Wer organisiert, wer identifiziert sich nicht mit der Gruppe?
-5. **Ergebnisse zusammentragen (PL).** Die Gruppen berichten oft mündlich oder lesen vor, seltener präsentieren sie Poster. Manchmal gibt es Streitgespräch, Fishbowl (Innenkreis diskutiert, Aussenkreis hört zu) oder stummes Schreibgespräch.
+5. **Ergebnisse zusammentragen (PL).** Die Gruppen berichten oft mündlich oder lesen vor, seltener präsentieren sie Poster. Manchmal gibt es Streitgespräch, Fishbowl (→ T3-07) oder stummes Schreibgespräch.
 6. **Auswerten (PL).** Die Lehrperson prüft das Erarbeitete, moderiert die Auswertung, bespricht die Weiterarbeit.
 
 ### Material und Vorbereitung
@@ -52,8 +52,8 @@ Die Form wird besonders in Erarbeitungsphasen eingesetzt, nachdem der Einstieg d
 
 ### Darauf achten
 - **Gruppenarbeit begründen:** Sie lohnt sich nur, wenn zwei oder drei Perspektiven zusammenkommen müssen, sonst sind Einzel- oder Tandemarbeit besser. Entscheidend sind Ziele, Inhalte und Methoden, nicht die Attraktivität.
-- **Vorab im Plenum vorbereiten:** Klären, ob die Klasse teamfähig ist, und Gesprächsregeln, Recherche, Abstimmen, Protokollieren und Präsentieren vorab üben. Inhaltliche Voraussetzungen schafft ein Advance Organizer (Übersicht über die Hauptkategorien) oder kurze Einzelarbeit.
-- **Gruppen, Rollen und Auftrag klären:** → T9-04, T9-07, T9-05. Zu offene Aufträge überfordern Klassen, die noch nicht selbstreguliert arbeiten können.
+- **Vorab im Plenum vorbereiten:** Klären, ob die Klasse teamfähig ist, und Gesprächsregeln, Recherche, Abstimmen, Protokollieren und Präsentieren vorab üben. Inhaltliche Voraussetzungen schafft ein Advance Organizer oder kurze Einzelarbeit.
+- **Gruppen, Rollen und Auftrag klären:** → T9-04, T9-07, T9-05. Zu offene Aufträge überfordern Klassen, die noch nicht selbstreguliert arbeiten können. Bei neuer Gruppenarbeit und für Berufseinsteiger*innen eignen sich geschlossene, vorab ausformulierte Aufträge.
 - **Regie durch eine Person vermeiden:** Sonst löst sie die Aufgabe, und die anderen schreiben ab.
 - **Anfangs abwarten:** Zu Beginn nicht stören; erwünscht ist halblautes, arbeitsbezogenes Arbeiten.
 - **Fortschritt beobachten:** Ohne Beobachtung fehlt die Grundlage für die Auswertung. Geduldig zuhören, ermutigen, Hilfe zur Selbsthilfe geben, Lernumwege in Grenzen zulassen.
@@ -65,7 +65,7 @@ Die Form wird besonders in Erarbeitungsphasen eingesetzt, nachdem der Einstieg d
 Von vier Grundformen beschreibt diese Karte die erste. Die zweite ist Gruppenunterricht in digitalen Settings, z. B. als zweiter Schritt eines Think-Pair-Share (→ T5-03), die dritte Gruppenarbeit in Planarbeit, Freiarbeit und Projektunterricht, die vierte Grossgruppenunterricht, etwa World-Café mit sehr vielen Teilnehmenden (→ T4-17). Innerhalb der ersten Form lassen sich themengleiche (→ T9-02) und themendifferenzierte Arbeit (→ T9-03) sowie leistungshomogene und -heterogene Gruppen kombinieren.
 
 ### Beispiel
-Andernorts erhalten am Ende einer Gruppenarbeitsphase die Gruppen Lila, Rosa und Ocka weitere sieben Minuten. Panta und Rhei, die beiden übrigen Gruppen, üben, ihr Ergebnis als Dialog oder simuliertes Streitgespräch zu präsentieren.
+Andernorts erhalten am Ende einer Gruppenarbeitsphase die Gruppen Lila, Rosa und Ocka weitere sieben Minuten. Panta und Rhei üben, ihr Ergebnis als Dialog oder simuliertes Streitgespräch zu präsentieren.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2, S. 392–405.
 
@@ -246,7 +246,7 @@ Die Lehrperson formuliert den Auftrag klar und verständlich und teilt die Zeit 
 - Anschlussaufgaben für früh fertige Gruppen.
 
 ### Was die Forschung sagt
-Nach Hattie und Zierer (2020) erreicht Lehrklarheit (eine verständlich gestellte Aufgabe) eine Effektstärke von d = 0,79 (S. 80). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Für den Unterricht heisst das: Es lohnt sich, die Aufgabenstellung klar und verständlich zu formulieren.
+Nach Hattie und Zierer (2020) erreicht Lehrklarheit (eine verständlich gestellte Aufgabe) eine Effektstärke von d = 0,79 (S. 401). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Für den Unterricht heisst das: Es lohnt sich, die Aufgabenstellung klar und verständlich zu formulieren. (Zur Einordnung von Effektstärken → B2.)
 
 ### Beispiel
 Mathematik, 4. Klasse (Grundschule): Vier Gruppen vergleichen vier Tiere. Gruppe 1 erstellt Diagramme zu Geschwindigkeit, Grösse und Gewicht. Gruppe 2 berechnet Futtermengen und Kosten. Gruppe 3 ermittelt Pflegeaufwand und Pflegekosten. Gruppe 4 berechnet ein Wettrennen über 1 000 Meter. Die vier Aufträge sind nach Kompetenzstufen 1 bis 3 gestuft (→ T9-03).
@@ -364,7 +364,7 @@ Eine feste Schrittfolge gibt es nicht. Die Liste der Stärken zeigt, wofür sich
 ### Darauf achten
 Sieben Risiken können Gruppenunterricht scheitern lassen:
 - **Gruppeneinteilung sorgfältig vornehmen:** Eine nachlässige oder ungeschickte Einteilung gefährdet die Arbeit.
-- **Sachbezogenes Arbeiten sichern:** Schülerinnen und Schüler können Freiheiten missbrauchen, sodass nicht sachbezogen gearbeitet wird.
+- **Sachbezogenes Arbeiten sichern:** Lernende können Freiheiten missbrauchen, sodass nicht sachbezogen gearbeitet wird.
 - **Trittbrettfahren beachten:** Einzelne tun nichts und nutzen die Solidarität der anderen aus.
 - **Methodenkompetenzen prüfen:** Lernenden mit gutem Willen können wichtige Arbeitstechniken fehlen.
 - **Lernausgangslage berücksichtigen:** Wird die fachliche, methodische und soziale Ausgangslage übergangen, erreichen die Lernenden die nächste Zone der Entwicklung nicht. Gemeint ist die Stufe, die sie mit passender Hilfe als Nächstes schaffen.

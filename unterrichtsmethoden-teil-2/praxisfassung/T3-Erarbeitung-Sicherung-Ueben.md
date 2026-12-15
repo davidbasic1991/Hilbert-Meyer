@@ -4,7 +4,7 @@
 
 Die Erarbeitungsphase gelingt, wenn die Lernenden selbst tätig werden. Blosses Zuhören, Beobachten, Nachdenken oder Nachahmen genügt kaum. Man könnte Yehudi Menuhin 10 oder 20 Jahre beim Geigenspiel zusehen und trotzdem keine einfache Tonleiter spielen. Kompetenzen wachsen nur auf der Basis von Selbsttätigkeit. Es kommt dabei auf eine Balance zwischen angeleiteter und selbstständiger Arbeit an.
 
-In der Erarbeitung vertiefen sich die Schülerinnen und Schüler in eine vorgegebene oder gemeinsam vereinbarte Aufgabe. Sie erstellen ein Arbeitsergebnis und bauen dabei eine disziplinierte Sachbeziehung zum Gegenstand auf. Zugleich entwickeln sie Kompetenzen weiter.
+In der Erarbeitung vertiefen sich die Lernenden in eine vorgegebene oder gemeinsam vereinbarte Aufgabe. Sie erstellen ein Arbeitsergebnis und bauen dabei eine disziplinierte Sachbeziehung zum Gegenstand auf. Zugleich entwickeln sie Kompetenzen weiter.
 
 Vorgeschlagen sind drei Qualitätskriterien:
 
@@ -110,7 +110,7 @@ Die Lehrperson erteilt den Arbeitsauftrag und bereitet die Liste mit den Schlüs
 - Verwandte Methoden: → T3-01 Mindmapping und → T3-03 Placemat. Das → T3-06 Vier-Ecken-Gespräch nutzt das Conceptmapping-Muster, um Schlüsselbegriffe in Beziehung zu setzen.
 
 ### Was die Forschung sagt
-Nach Hattie und Zierer (2020) erreicht Conceptmapping eine Effektstärke von d = 0,61 (S. 170). Der Wert d misst, wie stark eine Massnahme den Lernerfolg steigert. Meyer/Junghans halten die Methode für gut erforscht und ihre hohe Lernwirksamkeit für nachgewiesen (S. 265).
+Nach Hattie und Zierer (2020) erreicht Conceptmapping eine Effektstärke von d = 0,61. Der Wert d misst, wie stark eine Massnahme den Lernerfolg steigert. Meyer/Junghans halten die Methode für gut erforscht und schreiben, ihre hohe Lernwirksamkeit sei nachgewiesen; in der Fussnote nennen sie dafür diesen Wert (S. 265). Für den Unterricht heisst das: Conceptmapping eignet sich, wenn die Lernenden komplexe Fachzusammenhänge durchdringen und verdichten sollen. (Zur Einordnung von Effektstärken → B2.)
 
 ### Beispiel
 In der Sekundarstufe II soll die Klasse einen komplexen Sachtext zum Klimawandel durchdringen, um danach darüber ins Gespräch zu kommen. Nach dem Schema Think-Pair-Share visualisieren die Lernenden zuerst ihre eigenen Vorstellungen. Eine Beispiel-Conceptmap beginnt mit der Verbrennung von Kohle, Öl und Erdgas und der Freisetzung von CO2. Von dort führen Pfeile zu den Kästen Ozean (Versauerung, Auflösung von Kalkschalen, Absterben von Korallenriffen) und Atmosphäre (Treibhauseffekt, Zunahme von Stürmen und Starkregenereignissen). Der Treibhauseffekt führt zum hervorgehobenen Kasten Erwärmung. Von dort geht es weiter zur Gletscherschmelze (Meeresspiegelanstieg, Überflutung von Küstenregionen) und zum Auftauen von Permafrostböden (Freisetzung von Methan).
@@ -218,7 +218,7 @@ Jede Kleingruppe gestaltet ein Poster zu einem Teilaspekt des Rahmenthemas. Die 
 4. **Auswertungsrunde eröffnen.** Die Lehrperson beginnt mit einer lobenden Vorbemerkung.
 5. **Rundgang.** Die ganze Klasse geht gemeinsam von Poster zu Poster.
 6. **Kommentieren.** Wer ein Poster gestaltet hat, stellt sich daneben und kommentiert es, wenn die Klasse bei ihm angekommen ist.
-7. **Kritische Freunde.** Die Schülerinnen und Schüler loben und üben konstruktive Kritik. Dabei gehen sie in drei Schritten vor (→ T3-15):
+7. **Kritische Freunde.** Die Lernenden loben und üben konstruktive Kritik. Dabei gehen sie in drei Schritten vor (→ T3-15):
    - Sie nennen konkret, was an den Ergebnissen der anderen besonders positiv auffällt und was für die eigene Arbeit anregend ist.
    - Sie beantworten die Frage, was noch nicht ausreichend geklärt ist.
    - Erst zuletzt sagen sie, was sich an den Ergebnissen der anderen und an den eigenen verbessern lässt.
@@ -269,7 +269,7 @@ Die Lehrperson hängt zentrale Kategorien (Schlüsselbegriffe zum Thema) im Raum
 
 1. **Vorbereitung vor der Stunde.** Die Lehrperson hält die zentralen Kategorien auf grossen Karteikarten oder Flipchart-Bögen fest.
 2. **Karten aufhängen.** Die Lehrperson befestigt sie an der Wand, an Stellwänden oder auf dem Flipchart.
-3. **Ecken zuteilen.** Die Schülerinnen und Schüler werden den Ecken zugeteilt.
+3. **Ecken zuteilen.** Die Lernenden werden den Ecken zugeteilt.
 4. **Begriffe in Beziehung setzen.** Jede Gruppe ordnet die Schlüsselbegriffe nach dem Muster des Conceptmapping einander zu (Grafik mit zentralen, einander zugeordneten Begriffen; → T3-02).
 5. **Beziehungen sichtbar machen.** Die Gruppe zeigt sie durch die Anordnung und durch Visualisierung, zum Beispiel mit Pfeilen, Linien oder Einkreisungen.
 6. **Präsentation (zusammen mit Schritt 7 10–15 Min.).** Die Gruppen stellen ihr Diskussionsergebnis vor.
@@ -312,7 +312,7 @@ Die Fishbowl ist ein geschickt inszeniertes Streitgespräch. Wenige Lernende dis
 
 1. **Sitzordnung aufbauen.** Die Klasse bildet einen grossen Stuhlkreis. In dessen Mitte steht ein kleinerer Kreis mit fünf Stühlen, der zum Plenum hin halb offen ist.
 2. **Thema nennen.** Die Lehrperson gibt das Thema der Diskussion bekannt.
-3. **Debatte im Innenkreis.** Fünf Schülerinnen und Schüler setzen sich in die Fishbowl und debattieren. Nur sie dürfen sprechen.
+3. **Debatte im Innenkreis.** Fünf Lernende setzen sich in die Fishbowl und debattieren. Nur sie dürfen sprechen.
 4. **Ablösen.** Aus dem Aussenkreis kann jederzeit jemand eine Person in der Fishbowl ablösen. Dazu tippt sie der Person auf die Schulter, nimmt deren freien Stuhl und bringt die eigene Sicht ein.
 5. **Weitere Perspektiven.** Wer mitdiskutieren will, geht zum Innenkreis, tippt jemandem auf die Schulter und versucht, eine neue Perspektive einzubringen. Im Innenkreis sitzen so stets höchstens fünf Personen.
 
@@ -333,7 +333,7 @@ Die Fishbowl ist ein geschickt inszeniertes Streitgespräch. Wenige Lernende dis
 
 - Als Einstiegsmethode, wenn die Klasse bereits differenziertes Vorwissen zum Thema hat.
 - Als Vertiefung nach der Erarbeitungsphase.
-- Das stille Gegenstück ist das → T3-08 Stumme Schreibgespräch, eine Alternative zum mündlichen Gespräch.
+- Das stille Gegenstück ist das → T3-08 Stummes Schreibgespräch, eine Alternative zum mündlichen Gespräch.
 
 Zum Weiterlesen: Brenner & Brenner (2014).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 280–281.

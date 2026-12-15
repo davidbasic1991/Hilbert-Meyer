@@ -14,7 +14,7 @@ Zur Wahl: Für kurze, wenig aufwendige Deutungen von Texten, Situationen und Bez
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
-| T6-01 | Standbildbauen | Erarbeitung · GA / PL · Aufbau ca. 15 Min., Auswertung 15–45 Min. · Vorbereitung gering · Selbstständigkeit mittel |
+| T6-01 | Standbildbauen | Erarbeitung (Inhalte erschliessen) · GA / PL · Aufbau ca. 15 Min., Auswertung 15–45 Min. · Vorbereitung gering · Selbstständigkeit mittel |
 | T6-02 | Statuentheater | Erarbeitung, mit Standbild kombinierbar · GA / PL · ≈ 15–30 Min. · Vorbereitung gering · Selbstständigkeit mittel |
 | T6-03 | Texttheater | Erarbeitung → Präsentation, Auswertung · PL → GA → PL · 60–90 Min. · Vorbereitung mittel · Selbstständigkeit hoch |
 | T6-04 | Rollenspiel | Einstieg, Erarbeitung, Auswertung · GA / PL · «zeitintensiv» · Vorbereitung mittel · Selbstständigkeit hoch |
@@ -25,7 +25,7 @@ Zur Wahl: Für kurze, wenig aufwendige Deutungen von Texten, Situationen und Bez
 
 ## T6-01 Standbildbauen
 
-Kurzprofil: Erarbeitung · GA / PL · Aufbau ca. 15 Min., Auswertung 15–45 Min. · Vorbereitung gering · Selbstständigkeit mittel
+Kurzprofil: Erarbeitung (Inhalte erschliessen) · GA / PL · Aufbau ca. 15 Min., Auswertung 15–45 Min. · Vorbereitung gering · Selbstständigkeit mittel
 
 ### Worum geht es?
 
@@ -173,7 +173,7 @@ Kurzprofil: Einstieg, Erarbeitung, Auswertung · GA / PL · «zeitintensiv» · 
 
 ### Worum geht es?
 
-Im Rollenspiel übernehmen Schülerinnen und Schüler mehr oder weniger genau vorgegebene Rollen und handeln in einer gedachten Situation. Beim gelenkten Rollenspiel ist das Handeln genau festgelegt: Die Rolle wird nach Anweisung gespielt (role taking). Beim offenen oder freien Rollenspiel gibt es kaum Vorgaben, die Rolle wird kreativ selbst ausgefüllt (role making). Rollenspiele sind Standbilder in Bewegung.
+Im Rollenspiel übernehmen Lernende mehr oder weniger genau vorgegebene Rollen und handeln in einer gedachten Situation. Beim gelenkten Rollenspiel ist das Handeln genau festgelegt: Die Rolle wird nach Anweisung gespielt (role taking). Beim offenen oder freien Rollenspiel gibt es kaum Vorgaben, die Rolle wird kreativ selbst ausgefüllt (role making). Rollenspiele sind Standbilder in Bewegung.
 
 ### Wann passt es?
 
@@ -191,7 +191,7 @@ Ein Kompetenzstufenmodell zeigt, wie weit eine Klasse ist. Es unterscheidet Hand
 
 ### So geht's
 
-1. **Thema und Spielidee besprechen.** Die Spielleitung (die Lehrperson) bespricht mit der Klasse Thema, Situation und Spielidee Tische und Stühle werden beiseitegerückt.
+1. **Thema und Spielidee besprechen.** Die Spielleitung (die Lehrperson) bespricht mit der Klasse Thema, Situation und Spielidee. Tische und Stühle werden beiseitegerückt.
 2. **Spielregeln einführen.** Die Rolle wird möglichst realistisch gespielt, nicht karikiert. Angesprochen werden die Mitspielenden, nicht die Lehrperson. Die Spielenden überlegen, ob sie einen Kompromiss suchen oder den Konflikt eskalieren lassen.
 3. **Rollen verteilen, Beobachtungsauftrag festlegen.** Bewertet wird nicht die schauspielerische Leistung. Der Auftrag wird vor dem Spiel wiederholt. Die Beobachtenden sehen die Spielfläche gut.
 4. **Einfühlen.** Die Spielenden erhalten Zeit für ein kurzes Einfühlungsgespräch, bei komplizierten Rollenkonflikten besonders. Bei Bedarf gibt es Rollenkarten, also Kärtchen mit Argumenten und Handlungsoptionen.

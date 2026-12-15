@@ -41,7 +41,7 @@ Beim Schülerfeedback gibt die Klasse regelmässig Rückmeldungen zur Qualität 
 
 ### Wann passt es?
 
-- Die Unterrichtsqualität soll systematisch besser werden. Das gilt auch, wenn die Klasse zufrieden ist und keinen Veränderungsbedarf sieht.
+- Die Unterrichtsqualität soll systematisch besser werden. Das gilt auch, wenn die Klasse zufrieden ist.
 - Gefragt werden kann nach allen Facetten des Unterrichts: Unterrichtsklima, Lehrerverhalten, Lehrerpersönlichkeit, eigener Arbeitseinsatz, Lernfortschritt, Lernschwierigkeiten und gewünschte Hilfen. Wichtiger sind Fragen zu Arbeit und Lernen; reine Stimmungsabfragen nutzen das Verfahren unter Wert.
 - Schülerurteile sind nach empirischen Befunden überraschend verlässlich.
 - Das Verfahren setzt reflexive Distanz (inneren Abstand zum eigenen Lernen) und Verantwortungsübernahme voraus und übt beides zugleich. Es gehört zu einer demokratischen Unterrichtskultur: Die Lernenden erfahren, dass ihre Argumente ernst genommen und sie an Entscheidungen beteiligt werden.
@@ -78,11 +78,11 @@ Das Einholen des Feedbacks und die Verhandlungen kosten Zeit, die zunächst der 
 
 ### Varianten und Kombinationen
 
-Es gibt mündliche, bildlich-metaphorische und rein schriftliche Verfahren (→ T7-02 bis T7-12). Sie haben eigene Spielregeln, folgen aber alle einer klaren Schrittfolge, die sich an die sechs Schritte anlehnt und eingehalten werden sollte. Schriftliche Verfahren sind auch digital möglich, dann gelten die Datenschutzregeln. Die Daten können in die schulinterne Evaluation einfliessen. Dort lässt sich Feedback auch als Praxisforschung (*collaborative action research*) betreiben: Lehrpersonen erforschen ihren eigenen Unterricht, Schülerforscherinnen und Schülerforscher können beteiligt sein.
+Es gibt mündliche, bildlich-metaphorische und rein schriftliche Verfahren (→ T7-02 bis T7-12). Sie haben eigene Spielregeln, folgen aber alle einer klaren Schrittfolge nach den sechs Schritten. Schriftliche Verfahren sind auch digital möglich, dann gelten die Datenschutzregeln. Die Daten können in die schulinterne Evaluation einfliessen. Dort lässt sich Feedback auch als Praxisforschung (*collaborative action research*) betreiben: Lehrpersonen erforschen ihren eigenen Unterricht, Schülerforscherinnen und Schülerforscher können beteiligt sein.
 
 ### Was die Forschung sagt
 
-Nach der Meta-Metaanalyse von John Hattie (Auswertung vieler Metaanalysen) erreicht regelmässiges Feedback eine durchschnittliche Effektstärke von d = 0,51 (S. 368). Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg steigert. Einschränkend gilt: Der Nutzen tritt nur ein, wenn die Lehrperson klug mit dem Feedback umgeht und die richtigen Konsequenzen zieht.
+Nach Hattie und Zierer (2020) erreicht regelmässiges Feedback in Hatties Meta-Metaanalyse (Auswertung vieler Metaanalysen) eine durchschnittliche Effektstärke von d = 0,51 (S. 368). Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg steigert. Einschränkend gilt: Der Nutzen tritt nur ein, wenn die Lehrperson klug mit dem Feedback umgeht und die richtigen Konsequenzen zieht. Für den Unterricht heisst das: Rückmeldungen auswerten und Konsequenzen ziehen, sonst bleibt der Nutzen aus. (Zur Einordnung von Effektstärken → B2.)
 
 Zum Weiterlesen: Hollenbach & Tillmann (2009).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.1, S. 365–368.
@@ -226,16 +226,16 @@ Karteikarte oder Zettel für jede Person.
 
 ### Darauf achten
 
-- **Doppelfrage nutzen:** Geschickter als eine einfache Gegenüberstellung von Gefallenem und Nichtgefallenem ist die Doppelfrage: Was soll im Unterricht beibehalten werden (Seite A)? Was sollte geändert werden (Seite B)?
+- **Doppelfrage nutzen:** Sie ist geschickter als die einfache Gegenüberstellung von Gefallenem und Nichtgefallenem (→ Beispiel).
 - **Namen nicht einfordern:** Bei sehr persönlichen Fragen oder Kritik an der Lehrperson sollte die Lehrperson den Namen nicht verlangen.
 
 ### Varianten und Kombinationen
 
-Die Reflexionsaufträge lassen sich je nach Zielstellung wählen.
+Die Reflexionsaufträge lassen sich je nach Zielstellung wählen. Als einfachere Variante fragt die Karte nach Gefallenem und Nichtgefallenem. Weitere kurze Rückmeldeformen: → T7-03 Ampelfeedback, → T7-07 Fünf-Finger-Feedback.
 
 ### Beispiel
 
-Die einfache Gegenüberstellung fragt auf Seite A, was in der Unterrichtseinheit am meisten Spass gemacht hat, und auf Seite B, was nicht gefallen hat. Die Doppelfrage zu Beibehalten und Ändern ist die geschicktere Alternative.
+Die Doppelfrage fragt auf Seite A, was im Unterricht beibehalten werden soll, und auf Seite B, was geändert werden sollte. Die einfache Gegenüberstellung fragt dagegen auf Seite A, was in der Unterrichtseinheit am meisten Spass gemacht hat, und auf Seite B, was nicht gefallen hat.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 369.
 
@@ -294,12 +294,12 @@ Kurzprofil: Reflexion (jüngere Lernende) · EA · ≈ 10 Min. · Vorbereitung g
 
 ### Worum geht es?
 
-Das Fünf-Finger-Feedback ist eine Form des Fragebogens, also einer schriftlichen Befragung mit festen Fragen. Es eignet sich für jüngere Schülerinnen und Schüler. Jedes Kind umreisst die eigene Hand auf einem Blatt und schreibt in jeden Finger die Antwort auf eine von fünf Fragen.
+Das Fünf-Finger-Feedback ist eine Form des Fragebogens, also einer schriftlichen Befragung mit festen Fragen. Es eignet sich für jüngere Lernende. Jedes Kind umreisst die eigene Hand auf einem Blatt und schreibt in jeden Finger die Antwort auf eine von fünf Fragen.
 
 ### Wann passt es?
 
 - **Ziel:** Die Kinder blicken auf Gelerntes, auf hilfreiche Personen oder Dinge, auf noch Unverstandenes, auf Störendes und auf die Freude beim Lernen.
-- **Zielgruppe:** Jüngere Schülerinnen und Schüler.
+- **Zielgruppe:** Jüngere Lernende.
 
 ### So geht's
 
@@ -341,12 +341,12 @@ Die Kopfstandmethode stellt eine Frage zunächst auf den Kopf: Gefragt wird iron
 
 - **Zeitpunkt:** Die Methode kann zu Beginn einer neuen Unterrichtseinheit eingesetzt werden.
 - **Ziel:** Über die ironische Umkehrung klärt die Gruppe gemeinsam, was getan werden muss, damit Unterrichtsprobleme gar nicht erst entstehen.
-- **Zielgruppe:** Gedacht ist sie eher für ältere Schülerinnen und Schüler sowie für Lehrerinnen und Lehrer auf einer schulinternen Lehrerfortbildung. Für die Grundschule taugt sie kaum.
+- **Zielgruppe:** Gedacht ist sie eher für ältere Lernende sowie für Lehrerinnen und Lehrer auf einer schulinternen Lehrerfortbildung. Für die Grundschule taugt sie kaum.
 
 ### So geht's
 
 1. **Ironische Frage stellen.** Die ironische Frage zu stellen, ist im Unterricht in der Regel Sache der Lehrperson, in der Fortbildung Sache der Fortbildungsleitung. Sie lautet: «Was müssen wir tun, damit unser Unterricht für die Tonne ist?»
-2. **Beantworten.** Alle Schülerinnen und Schüler beziehungsweise Teilnehmenden antworten mündlich oder schriftlich.
+2. **Beantworten.** Alle Lernenden beziehungsweise Teilnehmenden antworten mündlich oder schriftlich.
 3. **Zurück in den aufrechten Gang.** Die Frage wird umgekehrt: Was muss getan werden, damit das gar nicht erst passiert? Auch sie beantworten alle konstruktiv.
 
 ### Material und Vorbereitung
@@ -496,12 +496,12 @@ Kurzprofil: Reflexion (ältere Lernende) · EA → GA → PL · ≈ 30–45 Min.
 
 ### Worum geht es?
 
-Ältere Schülerinnen und Schüler beurteilen differenziert, wie sie die Unterrichtsqualität erleben. Sie wählen aus dem Zehnerkatalog, einer Liste von zehn Merkmalen guten Unterrichts, je zwei Stärken und zwei Schwächen ihres Unterrichts aus. Ihre Wahl begründen sie in der Gruppe. Der Ablauf folgt dem Muster Think-Pair-Share (Denken, Austauschen, Vorstellen): erst Einzelarbeit, dann Kleingruppe, dann Plenum. Kürzer heisst die Methode auch Stärken-Schwächen-Analyse.
+Ältere Lernende beurteilen differenziert, wie sie die Unterrichtsqualität erleben. Sie wählen aus dem Zehnerkatalog, einer Liste von zehn Merkmalen guten Unterrichts, je zwei Stärken und zwei Schwächen ihres Unterrichts aus. Ihre Wahl begründen sie in der Gruppe. Der Ablauf folgt dem Muster Think-Pair-Share (Denken, Austauschen, Vorstellen): erst Einzelarbeit, dann Kleingruppe, dann Plenum. Kürzer heisst die Methode auch Stärken-Schwächen-Analyse.
 
 ### Wann passt es?
 
 - **Ziel:** Ein differenziertes Urteil älterer Lernender zur eigenen Wahrnehmung der Unterrichtsqualität. Schülerfeedback dient allgemein der systematischen Verbesserung der Unterrichtsqualität.
-- **Zielgruppe:** Ältere Schülerinnen und Schüler.
+- **Zielgruppe:** Ältere Lernende.
 - **Sozialform:** Kartenwahl in Einzelarbeit, dann Vierergruppen, dann Plenum.
 
 ### So geht's
@@ -537,6 +537,6 @@ Die zehn Merkmale auf den Zettelchen lauten:
 
 Klare Strukturierung, Inhaltliche Klarheit, Sinnstiftendes Kommunizieren, Transparente Leistungserwartungen, Vorbereitete Umgebung, Lernförderliches Klima, Gemeinsames und individuelles Fördern, Intelligentes Üben, Methodentiefe, Echte Lernzeit.
 
-Ein Beispiel aus einem Abiturkurs: Die Schülerinnen und Schüler geben ihrer Lehrerin kurz vor dem Abitur Rückmeldungen. Sie einigen sich im Plenum auf zwei Stärke- und zwei Schwäche-Karten, formulieren und protokollieren ihre Urteile, während die Lehrerin nicht im Raum ist. Danach holen sie sie zurück und präsentieren die Ergebnisse. Die Stärke-Karten decken ein breites Spektrum ab. Eine Schwäche-Karte zu den Leistungserwartungen sorgt für Klärungsbedarf: Die Mehrheit wünscht sich mehr Tests und engere Hausaufgabenkontrolle. Die Lehrerin hält selbstverantwortliches Arbeiten und wenig Kontrolle in der Oberstufe für wichtig. Das Gespräch endet mit ihrem Kompromissangebot, alle zwei Wochen zwischen genau vorgegebenen und offenen Aufgaben zu wechseln. Abweichend vom oben beschriebenen Ablauf verhandelte hier das Plenum statt der Vierergruppen, und die Lehrerin verliess den Raum.
+Ein Beispiel aus einem Abiturkurs (Abitur: in der Schweiz Matura): Die Lernenden geben ihrer Lehrerin kurz vor dem Abitur Rückmeldungen. Sie einigen sich im Plenum auf zwei Stärke- und zwei Schwäche-Karten, formulieren und protokollieren ihre Urteile, während die Lehrerin nicht im Raum ist. Danach holen sie sie zurück und präsentieren die Ergebnisse. Die Stärke-Karten decken ein breites Spektrum ab. Eine Schwäche-Karte zu den Leistungserwartungen sorgt für Klärungsbedarf: Die Mehrheit wünscht sich mehr Tests und engere Hausaufgabenkontrolle. Die Lehrerin hält selbstverantwortliches Arbeiten und wenig Kontrolle in der Oberstufe für wichtig. Das Gespräch endet mit ihrem Kompromissangebot, alle zwei Wochen zwischen genau vorgegebenen und offenen Aufgaben zu wechseln. Abweichend vom oben beschriebenen Ablauf verhandelte hier das Plenum statt der Vierergruppen, und die Lehrerin verliess den Raum.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 372.

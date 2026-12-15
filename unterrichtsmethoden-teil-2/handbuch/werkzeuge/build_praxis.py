@@ -248,6 +248,54 @@ def liste_absetzen(text):
     return '\n'.join(aus)
 
 
+KARTE = re.compile(r'(?<![\w#/\[-])T(\d{1,2})-(\d{2})\b(?!-)')
+B_REF = re.compile(r'→ B(\d)\b')
+
+
+def anker_karten(text):
+    """Karten-Überschriften («## Tn-xx …») und B-Abschnitte («## Bn …») erhalten stabile Anker."""
+    ids = set()
+
+    def f(m):
+        ids.add(m.group(2).lower())
+        return f'{m.group(1)}{m.group(2)}{m.group(3)} {{#{m.group(2).lower()}}}'
+    text = re.sub(r'(?m)^(## )(T\d+-\d+|B\d)(\b.*?)\s*$', f, text)
+    return text, ids
+
+
+def seitenverweis(anker):
+    """Inline-Feld «· S. n» (PAGEREF) für docx; Zwischenwert «–»."""
+    return ('`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r>'
+            f'<w:r><w:instrText xml:space="preserve"> PAGEREF {anker} \\h </w:instrText></w:r>'
+            '<w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r>'
+            '<w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}')
+
+
+def verlinke(text, ids, seiten=False):
+    """«Tn-xx» und «→ Bn» werden interne Links; in Überschriften nicht. Mit seiten=True
+    steht hinter jedem Listeneintrag «→ Tn-xx …» die Seitenzahl."""
+    aus, roh = [], False
+    for z in text.split('\n'):
+        if z.startswith('```'):
+            roh = not roh
+        if roh or z.startswith(('#', '```', ':::')):
+            aus.append(z)
+            continue
+
+        def karte(m):
+            a = f'T{int(m.group(1))}-{m.group(2)}'
+            return f'[{m.group(0)}](#{a.lower()})' if a.lower() in ids else m.group(0)
+        z2 = KARTE.sub(karte, z)
+        z2 = B_REF.sub(lambda m: f'→ [B{m.group(1)}](#b{m.group(1)})' if f'b{m.group(1)}' in ids
+                       else m.group(0), z2)
+        if seiten:
+            m = re.match(r'- → \[(T\d+-\d+)\]', z2)
+            if m:
+                z2 += seitenverweis(m.group(1).lower())
+        aus.append(z2)
+    return '\n'.join(aus)
+
+
 def verschiebe_ueberschriften(text, delta):
     """Alle Markdown-Überschriften um delta Ebenen verschieben (1 bis 6)."""
     def f(m):
@@ -286,7 +334,7 @@ def teil_kapitel(datei):
             z = '**Kurzkarten**'
             in_kurz = True
         elif in_kurz and z.startswith('### '):
-            z = '#' + z
+            z = z[1:]  # «### Tn-xx» -> H2, gleiche Ebene wie die ausführlichen Karten
         aus.append(z)
     return '\n'.join(aus)
 
@@ -390,7 +438,9 @@ def setze_zusammen():
     teile['karten'] = '\n'.join(teil_kapitel(d) for d in kapitel_dateien())
     anhang = ['# Anhang', '']
     if os.path.exists(os.path.join(PRAXIS, 'Anhang-Register.md')):
-        anhang += [verschiebe_ueberschriften(lies('Anhang-Register.md'), 1), '']
+        reg = lies('Anhang-Register.md')
+        ebene = len(re.match(r'(?m)^(#+) ', reg).group(1))
+        anhang += [verschiebe_ueberschriften(reg, 2 - ebene), '']  # Register wird H2 unter «Anhang»
     gl = lies('_glossar-T0.md')
     if not re.search(r'EA\s*=\s*Einzelarbeit', gl):
         gl = LEGENDE + '\n\n' + gl
@@ -401,6 +451,14 @@ def setze_zusammen():
         teile[k] = formatiere_zeilen(teile[k])
     for k in teile:
         teile[k] = liste_absetzen(maskiere_gender(teile[k]))
+    ids = set()
+    for k in ('grundlagen', 'karten'):
+        teile[k], i = anker_karten(teile[k])
+        ids |= i
+    for k in teile:
+        if k not in ('toc',):
+            teile[k] = verlinke(teile[k], ids, seiten=(k == 'register'))
+    teile['_ids'] = ids
     return teile, abschnitt
 
 
@@ -586,6 +644,12 @@ def erzeuge_referenz(pfad):
     s.paragraph_format.left_indent = Cm(0.8)
     s.paragraph_format.first_line_indent = Cm(-0.8)
     abstand(s, 0, 3)
+    try:  # Zeichenvorlage «Hyperlink»: dunkelblau ohne Unterstreichung (viele Links in Tabellen)
+        hl = st['Hyperlink']
+        hl.font.color.rgb = RGBColor(0x1F, 0x4E, 0x9E)
+        hl.font.underline = False
+    except KeyError:
+        pass
     # Tabellenstil mit Rahmen und hervorgehobener Kopfzeile
     tab = st['Table']
     for alt in tab.element.findall(qn('w:tblPr')) + tab.element.findall(qn('w:tblStylePr')):
@@ -665,6 +729,9 @@ def nachbearbeite_docx(pfad):
     if not muster.search(doc):
         raise SystemExit('Platzhalter für das Inhaltsverzeichnis nicht gefunden.')
     doc = muster.sub(lambda m: ersatz, doc, count=1)
+    # Anker direkt hinter einer Tabelle gehen in LibreOffice verloren: kleinen Leerabsatz setzen
+    doc = re.sub(r'</w:tbl>(\s*<w:bookmarkStart)',
+                 r'</w:tbl><w:p><w:pPr><w:spacing w:before="0" w:after="0" w:line="40" w:lineRule="exact"/></w:pPr></w:p>\1', doc)
     # Teil A (Methodenlandkarte) im Querformat: Abschnittswechsel statt Marker
     m = list(re.finditer(r'<w:sectPr[ >].*?</w:sectPr>', doc, flags=re.S))[-1]
     hoch = m.group(0)
@@ -719,21 +786,57 @@ def erzeuge_pdf(docx, pdf, arbeit):
             p.Name, p.Value = n, v
             return p
         d = desktop.loadComponentFromURL(uno.systemPathToFileUrl(docx), '_blank', 0, (pv('Hidden', True),))
-        for _ in range(2):  # zweimal: Seitenzahlen verschieben sich durch das Verzeichnis
+        for _ in range(3):  # mehrfach: Seitenzahlen verschieben sich durch Verzeichnis und Seitenverweise
+            d.getTextFields().refresh()
             indizes = d.getDocumentIndexes()
             for i in range(indizes.getCount()):
                 indizes.getByIndex(i).update()
+        d.getTextFields().refresh()
+        seiten = {}
+        enum = d.getTextFields().createEnumeration()
+        while enum.hasMoreElements():
+            f = enum.nextElement()
+            if f.supportsService('com.sun.star.text.textfield.GetReference'):
+                seiten[f.SourceName.lower()] = f.getPresentation(False)
+                if os.environ.get('PRAXIS_DEBUG') and not f.getPresentation(False).isdigit():
+                    print('REF?', f.SourceName, repr(f.getPresentation(False)), f.ReferenceFieldPart, f.ReferenceFieldSource)
         d.storeToURL(uno.systemPathToFileUrl(pdf), (pv('FilterName', 'writer_pdf_Export'),))
         d.close(True)
         try:
             desktop.terminate()
         except Exception:
             pass
+        return seiten
     finally:
         try:
             lo.wait(timeout=30)
         except Exception:
             lo.kill()
+
+
+def trage_seiten_ein(pfad, seiten):
+    """Schreibt die von LibreOffice berechneten Seitenzahlen als Zwischenwerte in die
+    PAGEREF-Felder der docx (Word aktualisiert sie beim Öffnen ohnehin)."""
+    with zipfile.ZipFile(pfad) as z:
+        inhalte = {n: z.read(n) for n in z.namelist()}
+    doc = inhalte['word/document.xml'].decode('utf-8')
+    n = 0
+
+    def f(m):
+        nonlocal n
+        s = seiten.get(m.group(1).lower())
+        if not s or not s.isdigit():
+            return m.group(0)
+        n += 1
+        return m.group(0).replace('<w:t>–</w:t>', f'<w:t>{s}</w:t>')
+    doc = re.sub(r'PAGEREF ([\w-]+) \\h .*?<w:fldChar w:fldCharType="end" ?/>', f, doc, flags=re.S)
+    inhalte['word/document.xml'] = doc.encode('utf-8')
+    tmp = pfad + '.tmp'
+    with zipfile.ZipFile(tmp, 'w', zipfile.ZIP_DEFLATED) as z:
+        for name, data in inhalte.items():
+            z.writestr(name, data)
+    os.replace(tmp, pfad)
+    return n
 
 
 def pandoc_plain(md_text):
@@ -776,6 +879,7 @@ def main():
     ohne_voll, n_lit = baue_literatur()
     teile, abschnitt_kasten = setze_zusammen()
     md = '\n\n'.join(teile[k].rstrip('\n') for k in REIHENFOLGE) + '\n'
+    n_ids = len(teile['_ids'])
 
     arbeit = tempfile.mkdtemp(prefix='praxis-build-')
     try:
@@ -795,7 +899,8 @@ def main():
         pdf = None
         if args.pdf:
             pdf = AUSGABE + '.pdf'
-            erzeuge_pdf(docx, pdf, arbeit)
+            seiten_map = erzeuge_pdf(docx, pdf, arbeit)
+            n_ref = trage_seiten_ein(docx, seiten_map)
         plain = subprocess.run(['pandoc', docx, '-t', 'plain', '--wrap=none'],
                                capture_output=True, text=True, check=True).stdout
         w_gesamt = len(plain.split())
@@ -806,6 +911,8 @@ def main():
         print(f'Literatur: {n_lit} Einträge, davon ohne Vollangabe: {len(ohne_voll)}')
         for e in ohne_voll:
             print(f'   ohne Vollangabe: {e}')
+        n_links = len(re.findall(r'<w:hyperlink w:anchor', zipfile.ZipFile(docx).read('word/document.xml').decode('utf-8')))
+        print(f'Anker für Karten/B-Abschnitte: {n_ids}; interne Links in der docx: {n_links}')
         print(f'Wörter gesamt: {w_gesamt}; ohne Teil B: {w_gesamt - w_b} (Teil B: {w_b})')
         if pdf:
             n = seiten(pdf)
@@ -813,6 +920,10 @@ def main():
             sc = finde_seite(pdf, 'Teil C: Methodenkarten')
             print(f'PDF: {pdf}')
             print(f'Seiten gesamt: {n}')
+            import pypdf
+            r = pypdf.PdfReader(pdf)
+            n_pl = sum(1 for pg in r.pages for an in (pg.get('/Annots') or []) if an.get_object().get('/Subtype') == '/Link')
+            print(f'Klickbare Links im PDF: {n_pl}; Seitenzahlen im Situationsregister eingetragen: {n_ref}')
             if sb and sc:
                 print(f'Teil B: Seiten {sb}–{sc - 1} ({sc - sb} Seiten); Seiten ohne Teil B: {n - (sc - sb)}')
             else:

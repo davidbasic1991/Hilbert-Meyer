@@ -252,3 +252,41 @@ python3 unterrichtsmethoden-teil-2/handbuch/werkzeuge/messung.py unterrichtsmeth
 - Ersatz für die Zwischenfreigabe: Die T5-Probe wird vor AP3 von einem unabhängigen Prüfdurchgang gegen Vorlage 6.2, R1–R8 und T2–T11 geprüft. Befunde werden vor dem Umschreiben der übrigen Gruppen eingearbeitet.
 - E3: Die 1–2 Zusatzquellen werden vorgeschlagen und bibliografisch verifiziert. Sie sind im Schlussbericht zur Bestätigung durch David markiert.
 - AP10: Zuerst eine interne Prüfung nach dem Prüfauftrag in Abschnitt 10. Lesetest T15 und externe Prüfung folgen nach Davids Durchsicht.
+
+## 13. Stand der Arbeitspakete (15. Dezember 2026)
+
+| AP | Stand | Ergebnis |
+|---|---|---|
+| AP0 | erledigt | E1–E8 in Abschnitt 12 |
+| AP1 | erledigt | Übergangsfassung, T1 = 0 |
+| AP2 | erledigt | T5-Probe, Erstprüfung (50 Befunde) und Zweitprüfung (26 Befunde) eingearbeitet |
+| AP3 | erledigt | T1–T11 in `praxisfassung/`, je Gruppe geprüft (`pruefung/Pruefbericht-Praxis-Tn.md`) und korrigiert |
+| AP4 | erledigt | Kurzkarten in den Kapiteln; `Anhang-Register.md` |
+| AP5 | erledigt | `Grundlagen.md` (B0–B9, vollständig nach E7), zwei Prüfberichte eingearbeitet |
+| AP6 | erledigt | `Methodenlandkarte.md` (Teil A, 119 Zeilen) |
+| AP7 | erledigt, Quellen offen | So-what-Satz in allen 18 Forschungsabschnitten; Hinweiskasten in B2; Literatur im Anhang. **Kasten-Quellen von David zu bestätigen (E3).** |
+| AP8 | erledigt | `Situationsregister.md` (40 Situationen, Seitenzahlen im Build) |
+| AP9 | erledigt | `build_praxis.py`; `Methodenhandbuch-Praxisfassung.docx/.pdf/.md`, 241 Seiten |
+| AP10 | intern erledigt | `Pruefbericht-AP10-Gesamt.md`, `Pruefbericht-AP10-Stichprobe.md`, Befunde eingearbeitet. Lesetest T15 und externe Prüfung nach Davids Durchsicht. |
+| AP11 | offen | Freigabe durch David |
+
+### 13.1 Messwerte (Ist gegenüber Ziel)
+
+| Test | Ziel | Ist |
+|---|---|---|
+| T1 | 0 | 0 |
+| T2 | 0 | 0 (Seitenangaben nur in Forschung und Fundstelle) |
+| T3 | 0 | 0 |
+| T4 | ≤ 1 % | 0 % |
+| T5 | 1 Format, 1 Fundstelle | Karten: erfüllt; Teil B: Fundstellen mit mehreren Abschnitten (bewusst) |
+| T6 | 100 % | 100 % |
+| T7 | Ø ≤ 16, > 25 W. ≤ 10 % | Ø 14,8 Wörter (Gesamt); je Gruppe ok |
+| T8 | ≤ 1 % | 0,1 % |
+| T9 | 0 fehlend | Skriptmeldungen sind gesichtete Fehlmeldungen (Abschnitts-/Seitennummern); Stichprobe AP10: Zahlen vollständig |
+| T10 | 0 | Stichprobe AP10: 0 kritisch, 2 mittel (behoben) |
+| T11 | 0 ≥ 8 Wörter | 6 bewusst belassene Treffer (Datenlisten, Programmnamen, Beispielfrage) |
+| T12 | ≈ 200 S. ohne T0; Karte ≤ 2 S. | 216 S. ohne Teil B (241 gesamt); längste Karte ≈ 1,8 S. Text |
+| T13 | 100 % | 119/119; alle Verweise auflösbar und verlinkt |
+| T14 | ≥ 80 % | 77 % (vor den letzten Korrekturen gemessen) |
+| T15 | 3/3 | Simulation 3/3; Test mit Lehrpersonen offen |
+| T16 | erfüllt | erfüllt (in LibreOffice geprüft, Word nicht getestet) |

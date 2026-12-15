@@ -1,24 +1,24 @@
 # Situationsregister: Ich will …
 
-**Welche Methode passt zu meiner Situation?** Suchen Sie unten die Zeile, die Ihrer Lage am nächsten kommt. Jede Situation nennt zwei bis sechs Karten, vom schnellsten und einfachsten zum aufwendigsten Vorgehen. Die Klammer nennt die Sozialform und den Zeitbedarf. «≈» bedeutet: Der Wert ist eine Einschätzung aus dem Ablauf der Karte. Abkürzungen: PL = Plenum (ganze Klasse), GA = Gruppenarbeit, TA = Tandem (zu zweit), EA = Einzelarbeit. Wenn die Zeit knapp ist, hilft die Tabelle «Schnellwahl nach Zeit» am Schluss.
+**Welche Methode passt zu meiner Situation?** Suchen Sie unten die Zeile, die Ihrer Lage am nächsten kommt. Jede Situation nennt zwei bis sechs Karten, vom schnellsten und einfachsten zum aufwendigsten Vorgehen. Kurzkarten (knappe Beschreibung ohne ausführliche Schrittfolge) stehen am Ende der Liste und sind gekennzeichnet. Die Klammer nennt die Sozialform und den Zeitbedarf. «≈» bedeutet: Der Wert ist eine Einschätzung aus dem Ablauf der Karte. Abkürzungen: PL = Plenum (ganze Klasse), GA = Gruppenarbeit, TA = Tandem (zu zweit), EA = Einzelarbeit. Wenn die Zeit knapp ist, hilft die Tabelle «Schnellwahl nach Zeit» am Schluss.
 
 ## Einstieg
 
 ### Ich will ein neues Thema einführen und Ziel und Ablauf offenlegen
-- → T2-12 Informierender Unterrichtseinstieg (PL, ≈ wenige Min.)
 - → T4-01 Lehrervortrag (PL, 5–10 Min.)
-- → T2-15 Advance Organizer (PL, ≈ 10–15 Min.)
 - → T4-04 Geschichtenerzählen (PL, ≈ 10–15 Min.)
 - → T5-03 Think-Pair-Share (EA → TA → PL, ≈ 10–20 Min.)
 - → T4-05 Gelenktes Unterrichtsgespräch (PL, ≈ 10–20 Min.)
+- → T2-12 Informierender Unterrichtseinstieg (PL, ≈ wenige Min.; Kurzkarte)
+- → T2-15 Advance Organizer (PL, ≈ 10–15 Min.; Kurzkarte)
 
 ### Ich will Vorwissen erheben
 - → T1-04 Lehrerfrage und Gesprächsführung (PL, Wartezeit 10 Sek. bis 1 Min.)
-- → T2-16 Mündliches Abfragen (PL, ≈ wenige Min.)
-- → T2-17 Sprechsteinrunde (PL im Kreis, ≈ 5–15 Min.)
 - → T2-04 Brainstorming mit Karteikarten (EA → PL, ≈ 10–15 Min.)
 - → T2-03 Meinungslinie – analog und digital (PL, ≈ 10–15 Min.)
-- → T2-18 Themenbezogene Selbstdarstellung (EA → PL, ≈ 20–45 Min.)
+- → T2-16 Mündliches Abfragen (PL, ≈ wenige Min.; Kurzkarte)
+- → T2-17 Sprechsteinrunde (PL im Kreis, ≈ 5–15 Min.; Kurzkarte)
+- → T2-18 Themenbezogene Selbstdarstellung (EA → PL, ≈ 20–45 Min.; Kurzkarte)
 
 ### Ich will Meinungen und Standpunkte sichtbar machen
 - → T2-03 Meinungslinie – analog und digital (PL, ≈ 10–15 Min.)
@@ -30,24 +30,24 @@
 ### Ich will Neugier und Betroffenheit wecken
 - → T1-03 Inszenierungstechniken (alle Sozialformen, ≈ Sekunden bis Min.)
 - → T4-04 Geschichtenerzählen (PL, ≈ 10–15 Min.)
-- → T2-19 Fantasiereise (PL, ≈ 10–15 Min.)
-- → T2-18 Themenbezogene Selbstdarstellung (EA → PL, ≈ 20–45 Min.)
 - → T2-05 Methodisches Provozieren (PL → GA, ≈ 1 Lektion; riskant)
 - → T6-04 Rollenspiel (GA / PL, zeitintensiv)
+- → T2-19 Fantasiereise (PL, ≈ 10–15 Min.; Kurzkarte)
+- → T2-18 Themenbezogene Selbstdarstellung (EA → PL, ≈ 20–45 Min.; Kurzkarte)
 
 ### Ich will eine unruhige Klasse aktivieren
 - → T2-02 Stundeneröffnungsritual (PL, ≈ wenige Min.)
 - → T2-01 Schrotschuss-Einstieg (PL, rund 6–7 Min.)
 - → T2-09 Grosse Maschine (PL im Stehkreis, ≈ 5–10 Min.)
-- → T2-20 Stadtspaziergang (PL in Bewegung, ≈ 5–10 Min.)
 - → T4-04 Geschichtenerzählen (PL, ≈ 10–15 Min.)
+- → T2-20 Stadtspaziergang (PL in Bewegung, ≈ 5–10 Min.; Kurzkarte)
 
 ### Ich will eine neue Klasse kennenlernen
 - → T2-09 Grosse Maschine (PL im Stehkreis, ≈ 5–10 Min.)
 - → T2-08 Welcome Diversity (PL im Stehkreis, ca. 10 Min.)
 - → T5-07 Partnerinterview (EA → TA, ≈ 15–20 Min.; als Vorstellungs-Interview)
-- → T2-18 Themenbezogene Selbstdarstellung (EA → PL, ≈ 20–45 Min.)
 - → T5-04 Freiflug (EA → Kleingruppen → PL, 45–75 Min.)
+- → T2-18 Themenbezogene Selbstdarstellung (EA → PL, ≈ 20–45 Min.; Kurzkarte)
 
 ### Ich will Aufgaben oder Themen verteilen
 - → T2-06 Neunerfeld (EA im Klassenverband, ≈ 10–20 Min.; nach Zufall)
@@ -100,16 +100,20 @@
 - → T3-03 Placemat (GA zu viert mit EA → PL, ≈ 20–30 Min.)
 - → T9-02 Themengleicher Gruppenunterricht (GA, ≈ 1 Lektion)
 - → T9-01 Konventioneller Gruppenunterricht (PL → GA → PL, ≈ 1 Lektion oder mehr)
-- → T5-09 Gruppenpuzzle (EA → GA → PL, 50–65 Min.)
+- → T5-09 Gruppenpuzzle (EA → GA → PL, 50–65 Min.; jede Person wird Expert*in für einen Teil und lehrt ihn)
 - → T9-03 Thematisch differenzierender Gruppenunterricht (GA arbeitsteilig, ≈ 1–2 Lektionen)
 - → T5-10 Gruppenrallye (und Gruppenturnier) (GA + EA, ≈ 1–2 Lektionen)
+
+### Ich will, dass alle Expert*in für einen Teil werden
+- → T5-06 Partnerpuzzle (EA → TA, ≈ 20–30 Min.; zwei Hälften eines Themas)
+- → T5-09 Gruppenpuzzle (EA → GA → PL, 50–65 Min.; Experten- und Stammgruppen)
 
 ### Ich will Gruppen bilden und eine Gruppenarbeit gut starten
 - → T9-06 Postkartenpuzzle (PL → GA, ≈ wenige Min.)
 - → T9-04 Gruppenbildung (Beginn der Gruppenarbeit, nicht zu viel Arbeitszeit)
 - → T9-05 Arbeitsauftrag für die Gruppenarbeit (Beginn der Gruppenarbeit)
-- → T2-15 Advance Organizer (PL, ≈ 10–15 Min.; zur Vorentlastung vor dem Start)
 - → T9-07 Spielregeln und Rollenverteilung (GA, ≈ laufend)
+- → T2-15 Advance Organizer (PL, ≈ 10–15 Min.; zur Vorentlastung vor dem Start; Kurzkarte)
 
 ### Ich will ein Thema szenisch deuten lassen
 - → T6-02 Statuentheater (GA / PL, ≈ 15–30 Min.)
@@ -146,17 +150,17 @@
 ### Ich will Arbeitsergebnisse vor Publikum zeigen lassen
 - → T3-05 Galeriegang (PL, 15–25 Min.)
 - → T4-03 Schülerreferat (EA-Vorbereitung → PL, Vorbereitung über Tage, Vortrag kurz)
-- → T3-13 Ideenkiste für Arbeitsergebnisse (Kurzkarte; Anregungen für Lernprodukte)
 - → T11-13 Marktplatzarbeit (PL, Schulöffentlichkeit; Profilmarkt 1× jährlich)
+- → T3-13 Ideenkiste für Arbeitsergebnisse (Kurzkarte; Anregungen für Lernprodukte)
 
 ## Üben und Wiederholen
 
 ### Ich will kurz wiederholen (ab etwa 5 Minuten)
-- → T2-13 Übende Wiederholung (PL, möglichst kurz)
 - → T10-01 Tandemarbeit (TA, durchschnittlich 5–15 Min.)
 - → T4-05 Gelenktes Unterrichtsgespräch (PL, ≈ 10–20 Min.)
 - → T5-07 Partnerinterview (EA → TA, ≈ 15–20 Min.)
 - → T4-09 Sprechmühle (PL in Bewegung, 15–20 Min.)
+- → T2-13 Übende Wiederholung (PL, möglichst kurz; Kurzkarte)
 
 ### Ich will üben lassen
 - → T10-01 Tandemarbeit (TA, durchschnittlich 5–15 Min.)
@@ -216,15 +220,15 @@
 ### Ich will Rituale für den Stundenbeginn und den Unterrichtsalltag einführen
 - → T2-02 Stundeneröffnungsritual (PL, ≈ wenige Min.)
 - → T8-05 Unterrichtsrituale (PL, ≈ wenige Min., wiederkehrend)
-- → T2-11 Offener Unterrichtsbeginn (EA / TA / GA frei, 10 oder 15 Min.)
-- → T2-10 Morgenkreis / Stuhlkreis (PL im Kreis, ≈ 10–20 Min.)
 - → T8-03 Umgangsformen im Plenumsunterricht (laufend)
 - → T8-04 Klassenführung (laufend)
+- → T2-11 Offener Unterrichtsbeginn (EA / TA / GA frei, 10 oder 15 Min.; Kurzkarte)
+- → T2-10 Morgenkreis / Stuhlkreis (PL im Kreis, ≈ 10–20 Min.; Kurzkarte)
 
 ### Ich will Konflikte in der Klasse besprechen
-- → T2-10 Morgenkreis / Stuhlkreis (PL im Kreis, ≈ 10–20 Min.)
 - → T8-01 Plenumsunterricht (PL)
 - → T11-02 Einrichtungsarbeit (PL, 5–20 % des Gesamtunterrichts)
+- → T2-10 Morgenkreis / Stuhlkreis (PL im Kreis, ≈ 10–20 Min.; Kurzkarte)
 
 ### Ich will Unterrichtsstörungen analysieren und Massnahmen planen
 - → T1-08 Analyserahmen zum Umgang mit Unterrichtsstörungen (Lehrperson, ausserhalb des Unterrichts)
@@ -232,9 +236,9 @@
 - → T1-09 Reflexionsspirale (Lehrperson und Kollegium, ausserhalb des Unterrichts)
 
 ### Ich will die Beteiligung im Gespräch gerecht regeln
-- → T2-17 Sprechsteinrunde (PL im Kreis, ≈ 5–15 Min.)
 - → T4-09 Sprechmühle (PL in Bewegung, 15–20 Min.)
 - → T1-05 Sich melden, Zuhören, Drankommen (PL, laufend)
+- → T2-17 Sprechsteinrunde (PL im Kreis, ≈ 5–15 Min.; Kurzkarte)
 
 ### Ich will das Klassenklima und die Teamfähigkeit stärken
 - → T2-08 Welcome Diversity (PL im Stehkreis, ca. 10 Min.)

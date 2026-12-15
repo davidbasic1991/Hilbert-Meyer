@@ -26,7 +26,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1, S. 374–3
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
-| T8-01 | Plenumsunterricht | alle · PL · keine Minute mehr … als nötig · Selbstständigkeit gering |
+| T8-01 | Plenumsunterricht | alle · PL · nur so viel Plenum wie nötig · Selbstständigkeit gering |
 | T8-02 | Verlangsamung von Lernprozessen | alle Phasen («an vielen Stellen») · alle · ≈ Nischen im Unterricht · Vorbereitung gering · Selbstständigkeit mittel |
 | T8-03 | Umgangsformen im Plenumsunterricht | laufend |
 | T8-04 | Klassenführung | laufend |
@@ -39,7 +39,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1, S. 374–3
 
 ## T8-01 Plenumsunterricht
 
-Kurzprofil: alle · PL · keine Minute mehr … als nötig · Selbstständigkeit gering
+Kurzprofil: alle · PL · nur so viel Plenum wie nötig · Selbstständigkeit gering
 
 ### Worum geht es?
 
@@ -78,7 +78,7 @@ Tafel oder Whiteboard, Schulbuch, Bilder und Skizzen zur Veranschaulichung. Die 
 ### Darauf achten
 
 - **Tempo bremsen:** Bei hohem Tempo geht der Stoff weniger unter die Haut, und die Lernenden schalten leichter ab. Die Frage lautet, ob der Stoff bei den Lernenden ankommt, nicht, ob die Lehrperson mit ihrem Stoff durchkommt.
-- **Plenum nur so viel wie nötig:** Wenn schon Plenum, dann unbeschwert: mit methodischer Fantasie und selbst gesetzten Ansprüchen. Gut gemachtes Plenum zählt, wenn nicht als wichtigste, so doch als eine zentrale Voraussetzung für individualisierendes und kooperatives Lernen.
+- **Plenum nur so viel wie nötig:** Wenn schon Plenum, dann unbeschwert: mit methodischer Fantasie und selbst gesetzten Ansprüchen. Gut gemachtes Plenum ist eine, womöglich sogar die wichtigste Voraussetzung für individualisierendes und kooperatives Lernen.
 - **Rosinen zum Schwarzbrot geben:** Der Plenumsunterricht ist das Schwarzbrot, das Grundnahrungsmittel des Unterrichts. Regelmässig Abwechslung, die *Rosinen*, hinzufügen, etwa Gruppenpuzzle (eine Form der Gruppenarbeit, → T5-09), Projektwochen oder Exkursionen. Dabei hilft eine Schwarzbrotdidaktik, also eine Reflexion, die den eigenen Plenumsunterricht nahrhaft und bekömmlich macht.
 - **In unruhigen Klassen zurückkehren:** Spielregeln lassen sich im Plenum besser einführen, üben und kontrollieren als sonst. Bei Unruhe hin und wieder zurückkehren, um Ruhe herzustellen und Regeln sowie Arbeitstechniken nochmals zu besprechen.
 - **Ruhe ist nicht das Ziel:** Die Ruhe im Plenum hält nur, solange die Lehrperson Regie führt. Dass sich die Lernenden von der Sache leiten lassen, ist damit noch nicht erreicht.
@@ -137,23 +137,23 @@ Kurzprofil: laufend
 
 ### Worum geht es?
 
-Umgangsformen sind die vielen kleinen Alltagskontakte zwischen Lehrperson und Klasse. Dazu zählen Blickkontakt, Begrüssung und Verabschiedung sowie Lob und Tadel. Auch das Ruhezeichen mit dem Finger vor den Lippen gehört dazu, ebenso die Erinnerung an einen zappeligen Schüler, seinen Platz aufzuräumen. Sie schaffen den Rahmen, in dem Lernen gut ablaufen kann. Nach dem US-amerikanischen Schulforscher Philip Jackson hat eine Lehrperson pro Tag über 1000 solcher Sozialkontakte.
+Umgangsformen sind die vielen kleinen Alltagskontakte zwischen Lehrperson und Klasse. Dazu zählen Blickkontakt, Begrüssung und Verabschiedung sowie Lob und Tadel. Auch das Ruhezeichen mit dem Finger vor den Lippen gehört dazu, ebenso die Erinnerung an eine zappelige Person, ihren Platz aufzuräumen. Sie schaffen den Rahmen, in dem Lernen gut ablaufen kann. Nach dem US-amerikanischen Schulforscher Philip Jackson hat eine Lehrperson pro Tag über 1000 solcher Sozialkontakte.
 
 ### Wann passt es?
 
-- Alle Schüler*innen beim Namen zu nennen, nimmt sie ernst. Das ist nicht nur eine Höflichkeitsgeste, sondern zugleich ein Instrument zur Disziplinierung.
+- Alle Lernenden beim Namen zu nennen, nimmt sie ernst. Das ist nicht nur eine Höflichkeitsgeste, sondern zugleich ein Instrument zur Disziplinierung.
 - Sozialform ist das Plenum (die ganze Klasse). Beim Namenlernen kommt auch die Einzelarbeit ins Spiel.
 
 ### So geht's
 
-Umgangsformen haben keinen festen Ablauf. Sie beschreiben eine Haltung und Regeln für den Umgang miteinander. Die Lehrperson nennt die Schüler*innen beim Namen und zeigt ihre Gefühle bewusst. Sie lobt sachlich begründet, benennt Regelverstösse klar und sagt, was sie erwartet. Bei der Anrede (Duzen oder Siezen) hält sie sich an die Konventionen der Schule.
+Umgangsformen haben keinen festen Ablauf. Sie beschreiben eine Haltung und Regeln für den Umgang miteinander. Die Lehrperson nennt die Lernenden beim Namen und zeigt ihre Gefühle bewusst. Sie lobt sachlich begründet, benennt Regelverstösse klar und sagt, was sie erwartet. Bei der Anrede (Duzen oder Siezen) hält sie sich an die Konventionen der Schule.
 
 Vier Tipps helfen, die Namen einer neuen Klasse schnell zu lernen:
 
 1. Noch vor dem ersten Unterricht die Namen von der Klassenlehrperson geben lassen und wie Vokabeln auswendig lernen.
 2. In der ersten Stunde von Mitstudierenden oder Mitreferendar*innen (anderen angehenden Lehrpersonen) einen Klassenspiegel (eine Übersicht der Klasse mit den Namen) anfertigen lassen.
 3. Namensschilder aufstellen lassen.
-4. In Phasen der Einzelarbeit herumgehen und Schüler*innen, deren Namen noch unbekannt sind, leise nach dem Namen fragen.
+4. In Phasen der Einzelarbeit herumgehen und Lernende, deren Namen noch unbekannt sind, leise nach dem Namen fragen.
 
 ### Material und Vorbereitung
 
@@ -166,7 +166,7 @@ Für das Namenlernen braucht es Namensschilder und einen Klassenspiegel.
 - **Gefühle klar zeigen:** Begeisterung über Lernfortschritte ebenso klar zeigen wie Mängel. Regelverletzungen deutlich machen. Auch Ärger darf man zeigen.
 - **Nicht mit Enttäuschung beschämen:** Ein Ausruf der Enttäuschung beschämt und lässt keinen Weg nach vorn offen. Besser auf die Vereinbarung verweisen und die Erwartung nennen, etwa mit: «Wir haben vereinbart, dass … und ich erwarte, dass du dich daran hältst!»
 - **Lob hinterfragen:** Die Frage, ob Lob überhaupt nötig ist, lohnt sich. Nach Montessori (1991) muss man Kinder weder loben noch strafen, wenn sie in einer vorbereiteten Umgebung arbeiten, einem Lernarrangement mit passendem Material, das Eigenaktivität ermöglicht. Die Kinder konzentrieren sich dann von selbst.
-- **Du behutsam anbieten:** Das Du setzt ein langsam gewachsenes Vertrauensverhältnis voraus und darf nicht als Überrumpelung kommen. Die Konventionen der Schule beachten. Eine schnelle Einführung des Du beeindruckt die Schüler*innen ohnehin nicht besonders.
+- **Du behutsam anbieten:** Das Du setzt ein langsam gewachsenes Vertrauensverhältnis voraus und darf nicht als Überrumpelung kommen. Die Konventionen der Schule beachten. Eine schnelle Einführung des Du beeindruckt die Lernenden ohnehin nicht besonders.
 
 ### Varianten und Kombinationen
 
@@ -311,7 +311,7 @@ Die Tafel war über Jahrhunderte das wichtigste Medium der Schule. Tafelarbeit t
 ### Wann passt es?
 
 - **Verdeutlichen und ordnen:** Die Lehrperson kann etwas veranschaulichen, strukturieren, sortieren oder anordnen und so ihre Lehrkompetenz zeigen.
-- **Lernhilfe:** Sorgfältige Tafelarbeit unterstützt vor allem schwächere Schülerinnen und Schüler.
+- **Lernhilfe:** Sorgfältige Tafelarbeit unterstützt vor allem schwächere Lernende.
 - **Schrittweise entfalten:** Text oder Bild entstehen vor den Augen der Klasse. Das gilt als der entscheidende Vorteil gegenüber Arbeitsblättern, Folien, Landkarten oder Schulbüchern.
 - **Beiträge aufnehmen:** Ein Tafelbild lässt sich leicht verändern und korrigieren. Darum lassen sich Beiträge der Lernenden besonders gut konstruktiv einbauen.
 
@@ -338,7 +338,7 @@ Die Tafel hat mehrere Einsatzstellen. Zu Beginn der Stunde kann sie den geplante
 - **Genau zeichnen:** Zeichnungen, Skizzen und Tabellen sehr genau ausführen. Sonst wandern Fehler in die Hefte.
 - **Lesbar schreiben:** Eine unleserliche, verschmierte Handschrift ist für Grundschulkinder in aller Regel unzumutbar. Abhilfe schafft die an der Schule genutzte Ausgangsschrift (Schreibschrift-Vorlage) oder eine der Normalschrift (gewöhnliche Schulschrift) angenäherte Tafelschrift. Die letzte Rettung ist die Druckschrift.
 - **Beim Sprechen nicht schreiben:** Das Anschreiben unterbrechen und die Klasse anschauen.
-- **Schülerinnen und Schüler an der Tafel mit Bedacht holen:** Die Mitlernenden sehen dann, wie etwas gemacht wird. Nur wenige fühlen sich dort aber sicher. Die Vorführung vorhandener Kenntnisse kann in eine «quälende Demonstration von Unsicherheit, gepaart mit Unkenntnis» kippen.
+- **Lernende an der Tafel mit Bedacht holen:** Die Mitlernenden sehen dann, wie etwas gemacht wird. Nur wenige fühlen sich dort aber sicher. Die Vorführung vorhandener Kenntnisse kann in eine «quälende Demonstration von Unsicherheit, gepaart mit Unkenntnis» kippen.
 - **Zeit zum Abschreiben geben:** Abschreiben benachteiligt langsame, schlechte oder besonders sorgfältige Schreibende. Deshalb warten, bis alle fertig sind. Abfotografieren ist eine Alternative. Es verhindert auch, dass schon während der Erarbeitung abgeschrieben wird.
 - **Genauigkeit am richtigen Ort:** Bei Tafel und Whiteboard Pedanterie zeigen, im Umgang mit den Lernenden dagegen nicht.
 - **Zeichnen üben:** Zeichnen lässt sich üben. Hemmungen sind unterschiedlich gross, aber auch daran lässt sich arbeiten.

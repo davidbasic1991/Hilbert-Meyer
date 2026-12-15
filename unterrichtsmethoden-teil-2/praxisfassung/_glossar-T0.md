@@ -1,6 +1,6 @@
 | Begriff | Erklärung |
 |---|---|
-| **Adaptivität** | Anpassung des Unterrichts an die Lernvoraussetzungen der Schülerinnen und Schüler. Meyer und Junghans bevorzugen den Begriff *Stimmigkeit*: Unterricht soll nicht bloss einseitig angepasst werden, sondern in die nächste Zone der Entwicklung führen. |
+| **Adaptivität** | Anpassung des Unterrichts an die Lernvoraussetzungen der Lernenden. Im Handbuch heisst der Begriff meist *Stimmigkeit*: Unterricht soll nicht bloss einseitig angepasst werden, sondern in die nächste Zone der Entwicklung führen. |
 | **Anforderungsbereiche (AFB I–III)** | Dreistufige Gliederung kognitiver Ansprüche in Lehrplänen und Aufgabenstellungen: I Reproduzieren, II Zusammenhänge herstellen, III Verallgemeinern und Reflektieren. Nach Ansicht von Meyer und Junghans vernebelt das Wort den Stufungsanspruch etwas. |
 | **Arbeitsbündnis** | Didaktisch-sozialer Vertrag über Rechte, Regeln, Pflichten und Leistungen zwischen Lehrperson und Lerngruppe. Er macht beide Seiten zu einer Verantwortungsgemeinschaft. |
 | **Didaktische Analyse** | Klärung der Struktur, der Exemplarität sowie der Gegenwarts- und Zukunftsbedeutung eines Unterrichtsinhalts (nach Klafki). Im Standardraster gliedert sie sich in Sach-, Ziel- und methodische Analyse. |
@@ -9,7 +9,7 @@
 | **Effektstärke d nach Hattie** | Statistisches Mass dafür, wie stark eine unterrichtliche Massnahme den Lernerfolg im Vergleich zu Kontrollgruppen verändert. Ab d = 0,40 liegt ein lohnender Umschlagpunkt, ab d = 0,60 ein starker Effekt. |
 | **Handlungsmuster** | Einzelmethoden mit festen oder locker geformten Ablaufschemata, die einzelne Unterrichtsschritte ausgestalten, zum Beispiel Lehrervortrag, Gruppenpuzzle oder Fishbowl. Auf der Methodenlandkarte sind sie in Familien geordnet. |
 | **Innere / äussere Differenzierung** | *Innere Differenzierung* fördert unterschiedliche Lernstände innerhalb derselben Klasse, zum Beispiel über Aufgabenformate oder Gruppenbildung. *Äussere Differenzierung* teilt nach Leistung oder Interesse in getrennte Kurse auf, zum Beispiel Wahlpflichtkurse oder Modulsystem. |
-| **Lernausgangslage** | Fachliche, methodische, soziale und motivationale Voraussetzungen der einzelnen Schülerinnen und Schüler sowie der Klasse. Sie ist Bestandteil der Bedingungsanalyse. |
+| **Lernausgangslage** | Fachliche, methodische, soziale und motivationale Voraussetzungen der einzelnen Lernenden sowie der Klasse. Sie ist Bestandteil der Bedingungsanalyse. |
 | **Makro- / Meso- / Mikromethodik** | Die drei Ebenen des Strukturmodells. *Makromethodik*: die fünf methodischen Grundformen. *Mesomethodik*: Verlaufsformen, Handlungsmuster, Sozialformen, Raumstruktur. *Mikromethodik*: Handlungssituationen, Operatoren, Inszenierungstechniken, Körpersprache. |
 | **Metaunterricht** | «Unterricht über Unterricht»: gemeinsames Nachdenken und Auswerten von Lernstrategien, Methodenwahl und Arbeitsbedingungen zwischen Lehrperson und Lerngruppe. |
 | **Nächste Zone der Entwicklung** | Entwicklungslogisches Zielkonzept (Feuser nach Vygotskij). Gemeint sind anspruchsvolle, aber erreichbare Lernschritte, die über den aktuellen Lernstand hinausführen. Sie werden in der Zielanalyse bestimmt. |
@@ -37,3 +37,12 @@
 | Kerncurriculum | Lehrplan (Lehrplan 21) |
 | Grundschule | Primarschule |
 | Fachleiter*in | Praxislehrperson / Dozent*in der Pädagogischen Hochschule |
+| Klassenarbeit, Klausur | Prüfung, Test |
+| Zensur, Zensurengebung | Note, Notengebung |
+| Jahrgangsstufe | Klasse, Schuljahr |
+| Oberstufe (Gymnasium) | Sekundarstufe II, Gymnasium |
+| Bundesland, Bundesländer | Kanton, Kantone |
+| Stunde (Unterrichtsstunde) | Lektion |
+
+
+**Schreibweise im Handbuch:** Als Sammelbezeichnung steht «Lernende»; «Schülerinnen und Schüler» oder «Schüler*innen» stehen nur bei Rollenbezug und in Zitaten. «Lektion» meint die Unterrichtsstunde.

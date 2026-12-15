@@ -249,7 +249,7 @@ Kurzprofil: Einstieg (riskant) · PL → GA · ≈ 1 Lektion mit Gruppenarbeit �
 
 ### Worum geht es?
 
-Die Lehrperson eröffnet die Stunde mit einer bewusst zugespitzten Behauptung, die die Klasse herausfordert. Das Ziel ist Verfremdung: Eine vertraute Sache wird so gezeigt, dass sie fremd wirkt und anders betrachtet wird. Verfremdet werden dabei weder der Inhalt noch die Art der Aneignung, sondern die Schülerinnen und Schüler selbst mit ihren eigenen Erfahrungen.
+Die Lehrperson eröffnet die Stunde mit einer bewusst zugespitzten Behauptung, die die Klasse herausfordert. Das Ziel ist Verfremdung: Eine vertraute Sache wird so gezeigt, dass sie fremd wirkt und anders betrachtet wird. Verfremdet werden dabei weder der Inhalt noch die Art der Aneignung, sondern die Lernenden selbst mit ihren eigenen Erfahrungen.
 
 ### Wann passt es?
 
@@ -259,7 +259,7 @@ Die Lehrperson eröffnet die Stunde mit einer bewusst zugespitzten Behauptung, d
 
 ### So geht's
 
-1. **Provokation (Plenum).** Die Lehrperson behauptet etwas Zugespitztes über einzelne Schülerinnen und Schüler.
+1. **Provokation (Plenum).** Die Lehrperson behauptet etwas Zugespitztes über einzelne Lernende.
 2. **Debatte.** Die Klasse reagiert mit Unruhe und Widerspruch. Die Lehrperson lässt die Debatte weiterlaufen.
 3. **Erster Beleg.** Die Lehrperson legt ein Foto vor, zuerst eine Ausschnittvergrösserung, auf der nur die namentlich Genannten zu sehen sind.
 4. **Zweiter Beleg.** Die Debatte geht weiter, bis die Lehrperson eine zweite Kopie zeigt, auf der alle Beteiligten zu erkennen sind.
@@ -301,7 +301,7 @@ Ein grosser Bogen Packpapier mit neun freien Flächen liegt auf dem Boden oder a
 ### Wann passt es?
 
 - Das Neunerfeld weist Arbeitsaufgaben nach Zufall zu; bei freier Wahl dient die Themenbörse (→ T2-07).
-- Einigen Schülerinnen und Schülern fällt es offensichtlich leichter, den Ansagen eines Zufallsgenerators (eines Verfahrens, das per Zufall auswählt) zu folgen als denen einer Lehrperson.
+- Einigen Lernende fällt es offensichtlich leichter, den Ansagen eines Zufallsgenerators (eines Verfahrens, das per Zufall auswählt) zu folgen als denen einer Lehrperson.
 - Genannt sind Mathematik, Musik, Deutsch und Sachunterricht. Jede Lernende und jeder Lernende zieht ihre oder seine Aufgabe einzeln.
 
 ### So geht's
@@ -354,7 +354,7 @@ Kurzprofil: Einstieg (Einführung von Planarbeit) · EA oder GA nach Wahl · ≈
 
 ### Worum geht es?
 
-Die Lehrperson möchte bestimmte Themen vergeben, etwa als Schülerreferate (Vorträge einzelner Lernender), als Erkundungsaufträge (Aufträge, bei denen die Lernenden selbst etwas erkunden) oder als freiwillige Hausaufgaben. Sie bündelt diese Arbeitsalternativen und stellt sie gemeinsam zur Auswahl. Die Schülerinnen und Schüler suchen sich daraus ihre Aufgabe aus.
+Die Lehrperson möchte bestimmte Themen vergeben, etwa als Schülerreferate (Vorträge einzelner Lernender), als Erkundungsaufträge (Aufträge, bei denen die Lernenden selbst etwas erkunden) oder als freiwillige Hausaufgaben. Sie bündelt diese Arbeitsalternativen und stellt sie gemeinsam zur Auswahl. Die Lernenden suchen sich daraus ihre Aufgabe aus.
 
 ### Wann passt es?
 
@@ -442,7 +442,7 @@ Die Gruppe formt aus den eigenen Körpern eine Maschine. Die Spielleitung (auch 
 
 ### Wann passt es?
 
-- Alle Schülerinnen und Schüler sind handelnd eingebunden.
+- Alle Lernenden sind handelnd eingebunden.
 - Die Methode entlastet kognitiv, denn sie verlangt weniger Nachdenken.
 - Sie symbolisiert, dass alle einzelnen Teile im Gesamtsystem wichtig sind.
 - Aufwärmmethoden dienen dem Begrüssen und dem gegenseitigen Kennenlernen, gelegentlich auch der thematischen Einführung.
@@ -499,7 +499,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 250.
 
 ### T2-12 Informierender Unterrichtseinstieg
 
-Zu Beginn einer Stunde, Doppelstunde oder Unterrichtseinheit nennt die Lehrperson ohne Umschweife Ziel, Inhalte, Aufgabenstellung und Arbeitsschritte, aber ohne «Motivationsschnickschnack». So wissen die Lernenden, wohin die Reise geht, und das schafft Transparenz über die gesetzliche Informationspflicht hinaus. Diese Pflicht der Lehrperson steht in den meisten Schulgesetzen (Deutschland, Österreich, Schweiz) und wird oft gebrochen. Einen Zeitpunkt schreibt das Gesetz nicht vor, Absichten zeitweise zurückzuhalten kann sinnvoll sein, in aller Regel wird aber zu Beginn einer Einheit informiert. Möglich ist ein Tafelanschrieb zu Aufgabe, Arbeitsschritten und angestrebten Ergebnissen, mit mündlich ergänztem Ziel, oder bei individualisierendem Unterricht eine selbst erstellte Lernlandkarte.
+Zu Beginn einer Stunde, Doppelstunde oder Unterrichtseinheit nennt die Lehrperson ohne Umschweife Ziel, Inhalte, Aufgabenstellung und Arbeitsschritte, aber ohne «Motivationsschnickschnack». So wissen die Lernenden, wohin die Reise geht, und das schafft Transparenz über die gesetzliche Informationspflicht hinaus. Diese Pflicht der Lehrperson steht in den meisten Schulgesetzen deutschsprachiger Länder und wird oft gebrochen. Einen Zeitpunkt schreibt das Gesetz nicht vor, Absichten zeitweise zurückzuhalten kann sinnvoll sein, in aller Regel wird aber zu Beginn einer Einheit informiert. Möglich ist ein Tafelanschrieb zu Aufgabe, Arbeitsschritten und angestrebten Ergebnissen, mit mündlich ergänztem Ziel, oder bei individualisierendem Unterricht eine selbst erstellte Lernlandkarte.
 
 Zum Weiterlesen: Grell und Grell (1980); Meyer et al. (2018).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 251.

@@ -233,7 +233,7 @@ Nach der Frage wartet die Lehrperson zehn Sekunden, manchmal eine ganze Minute (
 - **Nicht umformulieren:** Berufseinsteigende formulieren unverstandene Fragen gern neu, manchmal zweimal. Besser die erste Frage wiederholen, Zeit geben.
 - **Keine Suggestivfragen:** Sie verpacken eine Zustimmungsaufforderung in eine Frage.
 - **Nase-Pul-Fragen meiden:** Gemeint sind diffuse Fragen, auf die eine ganz konkrete Antwort erwartet wird; man bohrt nach, bis sie fällt.
-- **Nicht blossstellen:** Einen träumenden oder störenden Schüler aufzurufen, um ihn blosszustellen, ist eine Killerfrage, ebenso ironische Scheinfragen.
+- **Nicht blossstellen:** Eine träumende oder störende Person aufzurufen, um sie blosszustellen, ist eine Killerfrage, ebenso ironische Scheinfragen.
 
 ### Varianten und Kombinationen
 
@@ -247,11 +247,11 @@ Nach der Frage wartet die Lehrperson zehn Sekunden, manchmal eine ganze Minute (
   - Schrotschuss- oder Ballonfrage: absichtlich unscharf, zielt nur ungefähr in die gewünschte Richtung
 - **Fragetechnik weiterentwickeln:** Abwarten (→ T1-26), Fragerechte (→ T1-27), Sprechsteinrunde (→ T1-28), Redekette (→ T1-29), Zuhören (→ T1-30), Schweigen (→ T1-31, T1-32).
 - **Gezielte Vorwegnahmen:** Lehrplaninhalte vorwegzunehmen kann ausloten, was die Lernenden als Nächstes lernen können.
-- **Andere Gesprächsformen:** Die Lehrerfragen lassen sich mit Interview (→ T4-10), Streitgespräch, Sprechmühle (→ T4-09), Fishbowl (→ T3-07) und Gesprächskarussell verringern. Grundsätzlich muss die Direkte Instruktion (→ T11-03) reduziert und das individualisierende und kooperative Lernen gestärkt werden.
+- **Andere Gesprächsformen:** Die Lehrerfragen lassen sich mit Interview (→ T4-10), Streitgespräch, Sprechmühle (→ T4-09), Fishbowl (→ T3-07) und Gesprächskarussell verringern.
 
 ### Was die Forschung sagt
 
-Nach dem US-Forscher Ned A. Flanders bestreitet die Lehrperson bei Direkter Instruktion (Unterrichtsform mit führender Lehrperson) rund zwei Drittel der Sprechanteile, die Lernenden ein Drittel (S. 204). Meyer/Junghans betonen: Das sogenannte «Gesetz der zwei Drittel» ist kein Gesetz, sondern eine Tatsachenfeststellung (S. 205). Neuere deutschsprachige Untersuchungen bestätigen: Die Lehrperson stellt die meisten Fragen, oft anspruchsarm und wenig offen (S. 205). Für den Unterricht heisst das: Wer vom Normalfall mit zwei Dritteln Lehrerredeanteil abweichen will, stellt weniger und offenere Fragen.
+Nach dem US-Forscher Ned A. Flanders bestreitet die Lehrperson bei Direkter Instruktion (Unterrichtsform mit führender Lehrperson) rund zwei Drittel der Sprechanteile, die Lernenden ein Drittel (S. 204–205). Meyer/Junghans betonen: Das sogenannte «Gesetz der zwei Drittel» ist kein Gesetz, sondern eine Tatsachenfeststellung (S. 205). Neuere deutschsprachige Untersuchungen bestätigen: Die Lehrperson stellt die meisten Fragen, oft anspruchsarm und wenig offen (S. 205). Für den Unterricht heisst das: Wer vom Normalfall mit zwei Dritteln Lehrerredeanteil abweichen will, stellt weniger und offenere Fragen, reduziert grundsätzlich die Direkte Instruktion (→ T11-03) und stärkt individualisierendes und kooperatives Lernen.
 
 ### Beispiel
 
@@ -435,7 +435,7 @@ Der Analyserahmen ist eine Denkhilfe, mit der Lehrpersonen eine Störung zuerst 
 
 Der Rahmen dient dem Nachdenken der Lehrperson allein oder zu zweit mit einer Kollegin oder einem Kollegen, nicht einer Unterrichtsphase. Ad hoc nötige Entscheidungen müssen und können intuitiv fallen. Bei wiederkehrenden Störungen empfiehlt sich die Analyse mit Kolleg*in, im Abstand zum Geschehen (reflexive Distanz). Der Rahmen fördert:
 
-- das Unterscheiden von Ursachen: Sie können bei den Schüler*innen, bei der Lehrperson, in der Institution (Schule mit ihren Regeln) oder in allen dreien liegen;
+- das Unterscheiden von Ursachen: Sie können bei den Lernenden, bei der Lehrperson, in der Institution (Schule mit ihren Regeln) oder in allen dreien liegen;
 - das Deuten von Botschaften hinter einer Störung, statt sie als persönlichen Angriff zu verstehen;
 - das frühe Erkennen leiser Krisen, etwa bei Zuspätkommen oder dauerhaftem Schweigen;
 - das Bilden begründeter Hypothesen (Vermutungen) über Ursachen; Basiswissen in pädagogischer Psychologie (Lehre vom Lernen und Verhalten) und Sozialisationsforschung (wie Menschen im Umfeld Verhalten lernen) genügt.
@@ -454,7 +454,7 @@ Bausteine ohne festen Ablauf:
 
 ### Material und Vorbereitung
 
-Die Beseitigung von Störungen bedeutet viel Mehrarbeit: aufwendigere Vorbereitung, mehr schüleraktivierende Methoden, mehr innere Differenzierung und mehr Einzelgespräche mit Schüler*innen und Eltern.
+Die Beseitigung von Störungen bedeutet viel Mehrarbeit: aufwendigere Vorbereitung, mehr schüleraktivierende Methoden, mehr innere Differenzierung und mehr Einzelgespräche mit Lernenden und Eltern.
 
 ### Darauf achten
 
@@ -476,7 +476,7 @@ Die Beseitigung von Störungen bedeutet viel Mehrarbeit: aufwendigere Vorbereitu
 
 - **Sicht- und Tiefenstruktur:** Eine Schülerin stört bei der Arbeit. Für die Tiefenstruktur wird gefragt: Langweilt sie sich, ist sie undiszipliniert oder sucht sie Anerkennung? Gleiches Störverhalten kann bei einem Kind Unterforderung, bei einem anderen Überforderung bedeuten.
 - **Verschlüsselte Botschaft:** Ein störender Schüler will vielleicht Zuwendung, weil er zu Hause gelernt hat, dass sie so zu bekommen ist. Oder er rächt sich für eine als ungerecht erlebte Behandlung oder testet in der Pubertät seine Grenzen aus.
-- **Normabweichungen:** Das Klingeln zur Pause ist objektiv eine Störung, gilt aber nicht so. Geringfügig sind etwa ein Schüler, der drauflos plappert, eine Schülerin ohne Schreibgerät oder eine Lehrperson, die die Stunde nie pünktlich beendet. Schwerwiegend sind etwa eine betrunkene Lehrperson oder Mobbing.
+- **Normabweichungen:** Das Klingeln zur Pause ist objektiv eine Störung, gilt aber nicht so. Geringfügig sind etwa ein Kind, das drauflos plappert, eine Schülerin ohne Schreibgerät oder eine Lehrperson, die die Stunde nie pünktlich beendet. Schwerwiegend sind etwa eine betrunkene Lehrperson oder Mobbing.
 - **Rat einholen:** Hilbert Meyer kämpfte als Junglehrer über ein Jahr mit Störungen. Seine frühere Klassenlehrerin besuchte den Unterricht. Nach 45 Minuten sagte sie sinngemäss, nicht die Klasse sei das Problem, er trage mit Ungeduld und Hektik die Unruhe hinein. Er liess sich mehr Zeit, gab klarere Arbeitsaufträge, und nach einigen Wochen half das.
 - Beispiel Schummeln: → T1-01.
 
@@ -500,16 +500,16 @@ Die Spirale dient dazu, Störungen nüchtern zu erfassen, Ursachen zu klären un
 Eine feste Reihenfolge gibt es nicht. Die ersten vier Schritte sind die Stationen der Spirale; sie lassen sich mehrmals durchlaufen. Schritt 5 (Handeln) setzt die geplante Massnahme um.
 
 1. **Vorfälle erfassen.** Form, Umfang und Intensität nüchtern festhalten. «Die Klasse ist zu unruhig» reicht nicht. Genauer fragen: Worin besteht die Unruhe? Wann beginnt und endet sie? Lösen sie alle oder wenige aus? Gibt es Unterschiede zwischen Jungen und Mädchen oder zwischen Leistungsstarken und Leistungsschwachen? Laute und leise Störungen unterscheiden. Leise sind etwa gehäuftes Zuspätkommen, nicht erledigte Hausaufgaben, demonstrative Langeweile, offene Nebentätigkeiten oder dauerhaftes Schweigen.
-2. **Ursachen herausfinden.** Was hat die Lehrperson selbst verursacht, etwa durch didaktisches Ungeschick? Was liegt bei den Schüler*innen? Was folgt aus den Regeln und Pflichten der Schule? Unterschieden wird zwischen hausgemacht (von der Lehrperson oder von einzelnen Lernenden bzw. einer Gruppe ausgehend) und importiert (etwa durch andere Lehrpersonen, die Peergroup, also Gleichaltrige, oder die Eltern). Ein bis zwei gut begründete Hypothesen (Vermutungen) reichen.
+2. **Ursachen herausfinden.** Was hat die Lehrperson selbst verursacht, etwa durch didaktisches Ungeschick? Was liegt bei den Lernenden? Was folgt aus den Regeln und Pflichten der Schule? Unterschieden wird zwischen hausgemacht (von der Lehrperson oder von einzelnen Lernenden bzw. einer Gruppe ausgehend) und importiert (etwa durch andere Lehrpersonen, die Peergroup, also Gleichaltrige, oder die Eltern). Ein bis zwei gut begründete Hypothesen (Vermutungen) reichen.
 3. **Handlungsspielräume ausloten.** Klären, auf welcher Ebene man ansetzen kann: Klassenführung, Beziehungspflege (→ T1-41) oder Fordern und Fördern. → T1-10
 4. **Massnahmen planen.** Zwischen Vorsorge (Vorbeugung), Handeln in der Situation und Nachsorge (Nacharbeit nach dem Vorfall) unterscheiden.
 5. **Handeln.** Die Massnahme kann intuitiv (spontan aus dem Moment), regelgeleitet (nach festen Regeln) oder wohl überlegt erfolgen.
 
-Bei wiederkehrenden Störungen holt die Lehrperson eine Kolleg*in oder die Seminarleitung in den Unterricht. Sie gibt einen gezielten Beobachtungsauftrag, bespricht danach alles und vereinbart erste Schritte. Die beobachtende Person nennt die Ursachen, die sie für ausschlaggebend hält, und sagt, was sie an Stelle der Lehrperson tun würde. In Pausen sucht die Lehrperson das Gespräch mit störenden Schüler*innen.
+Bei wiederkehrenden Störungen holt die Lehrperson eine Kolleg*in oder die Seminarleitung in den Unterricht. Sie gibt einen gezielten Beobachtungsauftrag, bespricht danach alles und vereinbart erste Schritte. Die beobachtende Person nennt die Ursachen, die sie für ausschlaggebend hält, und sagt, was sie an Stelle der Lehrperson tun würde. In Pausen sucht die Lehrperson das Gespräch mit störenden Lernende.
 
 ### Material und Vorbereitung
 
-Die Beseitigung von Störungen bedeutet viel Mehrarbeit: aufwendigere Vorbereitung, mehr schüleraktivierende Methoden, mehr innere Differenzierung (Aufgaben, die auf unterschiedliche Lerngruppen abgestimmt sind) und mehr Einzelgespräche mit Schüler*innen und Eltern. Bei wiederkehrenden Störungen wird zu zweit mit einer Kolleg*in oder der Seminarleitung gearbeitet.
+Die Beseitigung von Störungen bedeutet viel Mehrarbeit: aufwendigere Vorbereitung, mehr schüleraktivierende Methoden, mehr innere Differenzierung (Aufgaben, die auf unterschiedliche Lerngruppen abgestimmt sind) und mehr Einzelgespräche mit Lernenden und Eltern. Bei wiederkehrenden Störungen wird zu zweit mit einer Kolleg*in oder der Seminarleitung gearbeitet.
 
 ### Darauf achten
 
@@ -519,7 +519,7 @@ Die Beseitigung von Störungen bedeutet viel Mehrarbeit: aufwendigere Vorbereitu
 - **Guten Unterricht als Mittel nutzen:** Nach Jacob Kounin hilft nichts nachhaltiger gegen Störungen.
 - **Gegen das Verhalten, nicht die Person:** Auch dem Störenfried mit Respekt begegnen.
 - **Ebenen getrennt analysieren,** auch wenn sie sich im Unterricht fast immer überlappen.
-- **Nicht entschuldigen statt handeln:** Berufsanfänger*innen suchen oft Erklärungen, etwa in der prekären (belastenden) sozialen Lage der Schüler*innen oder in institutionellen Zwängen. Das mag im Einzelfall stimmen, hilft aber nicht, wenn sofort reagiert werden muss.
+- **Nicht entschuldigen statt handeln:** Berufsanfänger*innen suchen oft Erklärungen, etwa in der prekären (belastenden) sozialen Lage der Lernenden oder in institutionellen Zwängen. Das mag im Einzelfall stimmen, hilft aber nicht, wenn sofort reagiert werden muss.
 - **Pauschale Urteile meiden:** Eine allgemeine Aussage über die Klasse führt nicht weiter.
 - **Hypothesen präzisieren:** Pauschale Hinweise auf Verwandte oder die soziale Lage genügen nicht. Besser fragen, was genau im Elternhaus normgerechtes Verhalten in der Schule verhindert.
 - **Nicht alle Ursachen suchen:** Nicht alle lassen sich ermitteln, und sie überlappen sich fast immer.
@@ -560,11 +560,11 @@ Bausteine ohne feste Reihenfolge:
 
 1. **Vorarbeit.** Die Ursachen nicht vollständig ermitteln, sondern ein bis zwei gut begründete Hypothesen (Vermutungen) bilden.
 2. **Handlungsebene klären** (nach Gert Lohmann, 2013):
-   - **Klassenführung:** Den Unterrichtsablauf klarer strukturieren. Sind Aufgabenstellung und Arbeitsaufträge verständlich? Lassen sich Medien und Materialien sortierter anbieten und Phasenübergänge besser organisieren? Braucht es mehr innere Differenzierung (Aufgaben für unterschiedliche Lernstände)? Hilft es, störende Schüler*innen an der Planung zu beteiligen?
-   - **Beziehungspflege (→ T1-41):** Die Massnahme richtet sich gegen das Verhalten, nicht gegen die Person. Die Atmosphäre bereinigen durch ein freundliches Wort, ein Einzelgespräch oder die Erinnerung an die Spielregeln. Alle behandeln, auch den Störenfried, respektvoll und gerade deshalb die Klassenregeln einfordern. In den Pausen das Gespräch mit störenden Schüler*innen suchen.
+   - **Klassenführung:** Den Unterrichtsablauf klarer strukturieren. Sind Aufgabenstellung und Arbeitsaufträge verständlich? Lassen sich Medien und Materialien sortierter anbieten und Phasenübergänge besser organisieren? Braucht es mehr innere Differenzierung (Aufgaben für unterschiedliche Lernstände)? Hilft es, störende Lernende an der Planung zu beteiligen?
+   - **Beziehungspflege (→ T1-41):** Die Massnahme richtet sich gegen das Verhalten, nicht gegen die Person. Die Atmosphäre bereinigen durch ein freundliches Wort, ein Einzelgespräch oder die Erinnerung an die Spielregeln. Alle behandeln, auch den Störenfried, respektvoll und gerade deshalb die Klassenregeln einfordern. In den Pausen das Gespräch mit störenden Lernende suchen.
    - **Fordern und Fördern:** Unter- und Überforderung sind oft Störungsursachen. Prüfen, ob die Lernausgangslage (Wissensstand und Voraussetzungen) genau genug ermittelt ist und die Methoden zur Klasse passen. Mehr handlungsorientierte Methoden können helfen.
 3. **Zeitpunkt klären:** vorher, in der Störungssituation oder danach?
-   - **Prävention (→ T1-40):** Störungsanlässe durch veränderte Planung verringern: fünf Minuten vor Stundenbeginn im Klassenraum sein und Kleinigkeiten regeln, mehr innere Differenzierung, ein Lernvertrag (→ T1-37; Vereinbarung mit einzelnen Schüler*innen).
+   - **Prävention (→ T1-40):** Störungsanlässe durch veränderte Planung verringern: fünf Minuten vor Stundenbeginn im Klassenraum sein und Kleinigkeiten regeln, mehr innere Differenzierung, ein Lernvertrag (→ T1-37; Vereinbarung mit einzelnen Lernenden).
    - **Handeln in der Situation (→ T1-42):** Bewusstes Ignorieren ist keine Dauerlösung, Humor hilft nur kurzfristig, Ironie ist vorsichtig zu handhaben. Angekündigte Massnahmen verhängen. Hinausschicken auf den Flur ist hoch riskant. Der Trainingsraum (Ort für eine Auszeit) ist eine Option, offen bleibt, was danach geschieht. Ein schnelles Rezept gibt es nicht; helfen können die Reflexionsspirale (→ T1-09) und der Austausch mit Kolleg*innen.
    - **Nachsorge:** Sie soll den Umfang der Störungen nachhaltig verringern. Sitzordnung prüfen, das zu Beginn geschlossene Arbeitsbündnis (Vereinbarung über die Zusammenarbeit) präzisieren (→ T1-39) oder eine Klassenstunde mit Metaunterricht halten (→ T1-38), in der über helfende und störende Arbeitsbedingungen gesprochen wird.
 4. **Massnahmen den Feldern zuordnen** und in der Tabelle ankreuzen.
@@ -600,7 +600,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 199.
 
 ### T1-12 Vormachen und Nachmachen
 
-Die Lehrperson führt vor, wie etwas geht, und die Lernenden machen es nach (auch «Vormacherrolle»). Als natürlichste Inszenierungstechnik überhaupt gilt sie und passt, wenn Schülerinnen und Schüler etwas Neues lernen sollen. Viele Lehrpersonen reden und problematisieren lieber, als selbst etwas zu tun; das liegt an fehlender Ausbildung in solchen Kompetenzen und an der Fülle an Medien, mit denen man sich der Vormacherrolle entziehen kann. Selbst aktiv werden lässt sich z. B. mit einer Geschichte, einem Gedicht, einem Lied, einer Pantomime, einem Zaubertrick oder einem Experiment. Im Schreiblehrgang schreibt die Lehrperson an der Tafel vor, im Fremdsprachenunterricht spricht sie ein Wort oder einen Satz vor, den die Klasse nachspricht; dafür gibt es inzwischen auch medialen Ersatz.
+Die Lehrperson führt vor, wie etwas geht, und die Lernenden machen es nach (auch «Vormacherrolle»). Als natürlichste Inszenierungstechnik überhaupt gilt sie und passt, wenn Lernende etwas Neues lernen sollen. Viele Lehrpersonen reden und problematisieren lieber, als selbst etwas zu tun; das liegt an fehlender Ausbildung in solchen Kompetenzen und an der Fülle an Medien, mit denen man sich der Vormacherrolle entziehen kann. Selbst aktiv werden lässt sich z. B. mit einer Geschichte, einem Gedicht, einem Lied, einer Pantomime, einem Zaubertrick oder einem Experiment. Im Schreiblehrgang schreibt die Lehrperson an der Tafel vor, im Fremdsprachenunterricht spricht sie ein Wort oder einen Satz vor, den die Klasse nachspricht; dafür gibt es inzwischen auch medialen Ersatz.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 199–200.
 
@@ -612,7 +612,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 200.
 
 ### T1-14 Beobachten
 
-Die Lernenden schauen einen Gegenstand genau an, statt ihn nur flüchtig zu betrachten. Genaues Beobachten ist eine Kunst, die vorgemacht und im Unterricht immer wieder geübt werden muss. Es wirkt gegen oberflächliches Hinschauen und vorschnelles Verallgemeinern. Als grösser gilt heute die Gefahr, dass Schülerinnen und Schüler zu kurz hinschauen und vorschnell Schlüsse ziehen, grösser als die, sich zu sehr in einen Gegenstand zu vertiefen. Verstärkend wirkt laut dieser Sicht die exzessive (übermässige) Internetnutzung.
+Die Lernenden schauen einen Gegenstand genau an, statt ihn nur flüchtig zu betrachten. Genaues Beobachten ist eine Kunst, die vorgemacht und im Unterricht immer wieder geübt werden muss. Es wirkt gegen oberflächliches Hinschauen und vorschnelles Verallgemeinern. Als grösser gilt heute die Gefahr, dass Lernende zu kurz hinschauen und vorschnell Schlüsse ziehen, grösser als die, sich zu sehr in einen Gegenstand zu vertiefen. Verstärkend wirkt laut dieser Sicht die exzessive (übermässige) Internetnutzung.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 200.
 
@@ -688,9 +688,9 @@ Nach einer Frage wartet die Lehrperson bewusst etwa zehn Sekunden, manchmal soga
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
 
-### T1-27 Den Schülerinnen und Schülern Fragerechte einräumen
+### T1-27 Den Lernenden Fragerechte einräumen
 
-Die Lehrperson gibt den Lernenden Raum, selbst Fragen zu stellen, statt nur auf Lehrerfragen zu antworten. Je mehr Schülerinnen und Schüler von sich aus fragen, desto besser. Viele Fragen aus der Klasse gelten als Zeichen für Motivation und ein passendes Anspruchsniveau (Schwierigkeitsgrad, der zu den Lernenden passt). → T1-04
+Die Lehrperson gibt den Lernenden Raum, selbst Fragen zu stellen, statt nur auf Lehrerfragen zu antworten. Je mehr Lernende von sich aus fragen, desto besser. Viele Fragen aus der Klasse gelten als Zeichen für Motivation und ein passendes Anspruchsniveau (Schwierigkeitsgrad, der zu den Lernenden passt). → T1-04
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
 
@@ -702,23 +702,23 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207 (Aus
 
 ### T1-29 Beteiligungsrituale: Redekette
 
-Bei der Redekette wird das Rederecht von Person zu Person weitergegeben, im Unterrichtsgespräch nach einer gestellten Frage. Die Lehrperson nimmt die erste Schülerin oder den ersten Schüler dran. Diese Person äussert sich und gibt das Wort an eine Person ihrer Wahl ab. Auch hier gilt: einführen und üben, was schon in Grundschulklassen geht. Es kann passieren, dass immer dieselben Personen drankommen, etwa die Freundin oder der Freund. Dann hilft es, dies mit den Schülerinnen und Schülern zu besprechen. Verwandt: → T1-28.
+Bei der Redekette wird das Rederecht von Person zu Person weitergegeben, im Unterrichtsgespräch nach einer gestellten Frage. Die Lehrperson nimmt die erste Schülerin oder den ersten Schüler dran. Diese Person äussert sich und gibt das Wort an eine Person ihrer Wahl ab. Auch hier gilt: einführen und üben, was schon in Grundschulklassen geht. Es kann passieren, dass immer dieselben Personen drankommen, etwa die Freundin oder der Freund. Dann hilft es, dies mit den Lernenden zu besprechen. Verwandt: → T1-28.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
 
 ### T1-30 Aktiv zuhören
 
-Beim aktiven Zuhören hält sich die Lehrperson mit eigenen Beiträgen zurück. Sie greift Äusserungen der Lernenden in Fragen und Kommentaren auf und gibt sie der Klasse zurück, oft wörtlich, aber mit neuer Betonung («Spiegeln»). So können die Schülerinnen und Schüler konkreter formulieren, was sie sagen wollen. Die Lehrperson vertritt dabei keine Gegenposition, sondern hilft beim genaueren Formulieren. Die Technik passt ins Unterrichtsgespräch, immer wenn Lernende etwas äussern.
+Beim aktiven Zuhören hält sich die Lehrperson mit eigenen Beiträgen zurück. Sie greift Äusserungen der Lernenden in Fragen und Kommentaren auf und gibt sie der Klasse zurück, oft wörtlich, aber mit neuer Betonung («Spiegeln»). So können die Lernenden konkreter formulieren, was sie sagen wollen. Die Lehrperson vertritt dabei keine Gegenposition, sondern hilft beim genaueren Formulieren. Die Technik passt ins Unterrichtsgespräch, immer wenn Lernende etwas äussern.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
 
 ### T1-31 Schweigen der Lehrperson
 
-Hier schweigt die Lehrperson bewusst, um Betroffenheit (tiefe Anteilnahme, Ergriffenheit) auszudrücken. Das ist etwas anderes als das Warten auf eine Antwort, und genau dieser Unterschied ist entscheidend. Passend ist es bei einem emotional aufwühlenden Thema oder wenn ein Schüler von schwer lösbaren Problemen erzählt. Zum Abwarten: → T1-26.
+Hier schweigt die Lehrperson bewusst, um Betroffenheit (tiefe Anteilnahme, Ergriffenheit) auszudrücken. Das ist etwas anderes als das Warten auf eine Antwort, und genau dieser Unterschied ist entscheidend. Passend ist es bei einem emotional aufwühlenden Thema oder wenn jemand von schwer lösbaren Problemen erzählt. Zum Abwarten: → T1-26.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 208.
 
-### T1-32 Schweigen der Schülerinnen und Schüler
+### T1-32 Schweigen der Lernenden
 
 Auch das Schweigen der Lernenden kann als kommunikatives Handeln gelten, also als Verhalten, das anderen eine Botschaft sendet. Die Klasse schweigt dann gemeinsam. Das kommt bei Themen vor, die sie emotional bewegen, etwa bei einem aufwühlenden Thema oder einem schwer lösbaren Problem. Verwandt: → T1-31.
 

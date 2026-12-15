@@ -25,7 +25,7 @@ Welche Form passt, hängt vom Zweck der Phase ab. Tandemarbeit eignet sich, wenn
 Kurzprofil: Erarbeitung, Vertiefung, Übung · TA · durchschnittlich 5–15 Min. · Vorbereitung gering · Selbstständigkeit mittel
 
 ### Worum geht es?
-Bei der Tandemarbeit arbeiten zwei Lernende für eine eher kurze Zeit gemeinsam. Sie bearbeiten eine im Plenum (ganze Klasse) vorbereitete Aufgabe oder erwerben Wissen und Können für die anschliessende Plenumsphase. So vertiefen sie Inhalte oder erzielen Zwischenergebnisse. Früher hiess die Form «Partnerarbeit». Sie kam nach dem Zweiten Weltkrieg aus den USA, als demokratische Alternative zu Drill und blindem Gehorsam der HJ-Zeit (Hitlerjugend). Der weniger belastete Begriff «Tandemarbeit» wird hier bevorzugt.
+Bei der Tandemarbeit arbeiten zwei Lernende für eine eher kurze Zeit gemeinsam. Sie bearbeiten eine im Plenum (ganze Klasse) vorbereitete Aufgabe oder erwerben Wissen und Können für die anschliessende Gruppen- oder Plenumsphase und schärfen dabei die eigene Position. So vertiefen sie Inhalte oder erzielen Zwischenergebnisse. Früher hiess die Form «Partnerarbeit». Sie kam nach dem Zweiten Weltkrieg aus den USA, als demokratische Alternative zu Drill und blindem Gehorsam der HJ-Zeit (Hitlerjugend). Der weniger belastete Begriff «Tandemarbeit» wird hier bevorzugt.
 
 ### Wann passt es?
 - **Vertiefen und Erweitern:** Der Inhalt der Einstiegsphase (Thema wird vorgestellt) wird vertieft. In der Ergebnissicherung (das Gelernte wird gefestigt) lässt sich Neues vertiefen, üben und wiederholen.
@@ -34,10 +34,10 @@ Bei der Tandemarbeit arbeiten zwei Lernende für eine eher kurze Zeit gemeinsam.
 - **Denken auf Probe:** Zu zweit lassen sich Ideen ohne Angst vor Spott oder Zensur ausprobieren, auch in einer anderen Sprache wie Spanisch, Türkisch oder Plattdeutsch.
 - **Sensibilität und Empathie:** Die Lernenden achten auf den eigenen Lernprozess und fühlen sich in andere ein.
 
-Der Dialog macht den Kern aus: Es entsteht mehr als die Summe zweier Einzelbeiträge. Ruf und Gallin (2014) sprechen von einem Weg, der vom Ich über das Du zum Wir führt. Tandemarbeit passt auch vor einer Gruppen- oder Plenumsphase (Fachwissen erwerben, eigene Position schärfen).
+Der Dialog macht den Kern aus: Es entsteht mehr als die Summe zweier Einzelbeiträge. Ruf und Gallin (2014) sprechen von einem Weg, der vom Ich über das Du zum Wir führt.
 
 ### So geht's
-1. **Vorab klären.** Die Lehrperson prüft, ob das Thema für Tandemarbeit taugt, und legt den Zweck der Phase fest.
+1. **Vorab klären.** Die Lehrperson prüft die Eignung des Themas und legt den Zweck der Phase fest.
 2. **Auftrag formulieren.** Angeleitete Tandemarbeit erhält einen detailliert ausformulierten Auftrag. Bei selbstständiger Tandemarbeit ist die Aufgabe offen, sodass die Lernenden ihren Lernweg selbst planen und kontrollieren.
 3. **Tandems bilden.** Die Lehrperson legt die Kriterien fest und sagt die Zeit an.
 4. **Zu zweit bearbeiten (durchschnittlich 5–15 Min.).** Die beiden bearbeiten die Aufgabe zu zweit, bei angeleiteter Tandemarbeit mündlich, schriftlich, bildlich oder rechnerisch. Die Lehrperson gibt ein paar Minuten vor Ende ein Signal mit der Klangschale.
@@ -45,7 +45,7 @@ Der Dialog macht den Kern aus: Es entsteht mehr als die Summe zweier Einzelbeitr
 
 ### Material und Vorbereitung
 - **Zeit:** Im Ganztagsschulbetrieb sind manchmal bis zu 30 oder 45 Minuten üblich.
-- **Material:** Typisch: Arbeitsblätter, Texte, Tabellen, Karten oder eine selbst erstellte Mindmap bzw. Concept-Map. Der Aufwand ist bei angeleiteter Tandemarbeit meist gering, bei neu hergestelltem Material (etwa Partnerpuzzle) höher.
+- **Material:** Typisch sind die Materialien der Tätigkeiten (siehe Varianten). Der Aufwand ist bei angeleiteter Tandemarbeit meist gering, bei neu hergestelltem Material (etwa Partnerpuzzle) höher.
 - **Raum und Gruppengrösse:** Zwei Lernende sitzen dicht nebeneinander.
 
 ### Darauf achten
@@ -64,7 +64,7 @@ Der Dialog macht den Kern aus: Es entsteht mehr als die Summe zweier Einzelbeitr
 - **Kooperative Lernform:** z. B. Partnerpuzzle, Lerntempoduett oder dritter Schritt von Think-Pair-Share (allein nachdenken, zu zweit besprechen, der Klasse mitteilen; → T10-06, T5-06, T5-08, T5-03).
 
 ### Was die Forschung sagt
-Nach Hage et al. (1985) kommt Tandemarbeit mit knapp drei Prozent selten vor (S. 408). Meyer/Junghans halten sie für viel seltener eingesetzt, als es die Wertschätzung in der Fachliteratur erwarten lässt. Wegen kooperativer Handlungsmuster (Tätigkeitsformen) dürften die Anteile heute höher sein; aktuelle Zahlen fehlen.
+Nach Hage et al. (1985) kommt Tandemarbeit mit knapp drei Prozent selten vor (S. 408). Meyer/Junghans halten sie für viel seltener eingesetzt, als es die Wertschätzung in der Fachliteratur erwarten lässt. Wegen kooperativer Handlungsmuster (Tätigkeitsformen) dürften die Anteile heute höher sein; aktuelle Zahlen fehlen. Für den Unterricht heisst das: Tandemarbeit kommt selten vor und wird bewusst eingeplant.
 
 ### Beispiel
 Zum Üben dienen gegenseitiges Abfragen von Vokabeln oder Geschichtszahlen, gestellte Rechenaufgaben, ein gemeinsames Experiment.
@@ -77,15 +77,15 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3, S. 406–4
 Kurzprofil: vor GA / PL, Vertiefung, Sicherung · EA · vorab vereinbart · Vorbereitung gering bis mittel · Selbstständigkeit mittel
 
 ### Worum geht es?
-Bei der Einzelarbeit bearbeitet jede Schülerin und jeder Schüler allein eine Aufgabe, die die Lehrperson vorgibt oder die gemeinsam vereinbart wurde. Sie kann den gemeinsamen Lerngegenstand betreffen oder einen, den sonst niemand in der Klasse bearbeitet. Gemeint ist die herkömmliche Form im Plenumsunterricht (ganze Klasse) und Präsenzunterricht (vor Ort). Auch genannt: Einzelunterricht, Einzellernen, Allein- oder Stillarbeit (bei manchen bis heute, weil die Atmosphäre oft entspannt ist).
+Bei der Einzelarbeit bearbeitet jede Schülerin und jeder Schüler allein eine Aufgabe, die die Lehrperson vorgibt oder die gemeinsam vereinbart wurde. Sie kann den gemeinsamen Lerngegenstand betreffen oder einen, den sonst niemand in der Klasse bearbeitet. Gemeint ist die herkömmliche Form im Plenumsunterricht (ganze Klasse) und Präsenzunterricht (vor Ort). Auch genannt: Einzelunterricht, Einzellernen, Allein- oder Stillarbeit (bei manchen bis heute, wegen der oft entspannten Atmosphäre).
 
 ### Wann passt es?
 - **Erschliessen und vertiefen:** Die Lernenden erarbeiten ein Thema selbst und entfalten Aspekte.
 - **Gruppen- oder Plenumsphase vorbereiten:** z. B. durch erste Orientierung oder Aktivieren von Erfahrungswissen.
-- **Sichern:** wiederholen, üben, anwenden, z. B. im Lerntagebuch (persönliches Lernheft).
+- **Sichern:** wiederholen, üben, anwenden, z. B. im Lerntagebuch (→ T7-09).
 - **Kompetenzen:** Je nach Aufgabe entwickeln sich Sach- und Methodenkompetenzen und Selbstwirksamkeit (durch eigenes Tun etwas bewirken). Wichtiges Nebenziel: Konzentrationsfähigkeit.
 - **Selbstregulation (wie selbstständig jemand sein Lernen steuert):** Die Lernenden berichten regelmässig über ihren Fortschritt und denken über ihre Lernwege nach.
-- **Grenze:** Sozialkompetenz (die Fähigkeit, gut mit anderen umzugehen) entwickelt die Einzelarbeit nicht.
+- **Grenze:** Sozialkompetenz entwickelt die Einzelarbeit nicht.
 
 ### So geht's
 1. **Auftrag und Zeit klären.** Vorab entscheiden, ob der Auftrag geschlossen, halb offen oder offen ist. Er nennt Ziele bzw. Kompetenzen, Inhalt, Methoden und die vorgesehene Zeit. Pflicht (verbindlich) und Kür (freiwillig) lassen sich oft trennen.
@@ -94,9 +94,8 @@ Bei der Einzelarbeit bearbeitet jede Schülerin und jeder Schüler allein eine A
 4. **Dokumentieren.** Die Lernenden halten die geprüfte Arbeit im Portfolio (Mappe mit gesammelten Arbeiten) fest; die Lehrperson zeigt, wie.
 
 ### Material und Vorbereitung
-- **Material:** Bücher, digitale Medien, Schreibmaterial, Lexika, Lehrbücher und Internetmaterial. Lernsoftware oder selbst hergestelltes Material kommt vor allem im Fern- und Hybridunterricht vor (→ T10-03).
+- **Material:** Bücher, digitale Medien, Schreibmaterial, Lexika und Internetmaterial. Lernsoftware oder selbst hergestelltes Material kommt vor allem im Fern- und Hybridunterricht vor (→ T10-03).
 - **Raum:** Meist der Klassenraum; U-förmige Sitzordnung oder Gruppentische bleiben in der Regel. Möglich sind auch Flur, Gruppenarbeitsraum, Bibliothek, Lernwerkstatt oder Hausarbeit.
-- **Gruppengrösse:** Alle arbeiten allein.
 
 ### Darauf achten
 - **Umgebung und Hilfe regeln:** Ruhe, Platz und Zugang zu Medien sichern, Spielregeln zum Hilfeholen festlegen (z. B. Steckkarten, → T10-14), Expertinnen und Experten benennen. Ein etabliertes Helfersystem kann helfen (→ T10-13).
@@ -110,14 +109,14 @@ Bei der Einzelarbeit bearbeitet jede Schülerin und jeder Schüler allein eine A
 
 ### Varianten und Kombinationen
 - **Angeleitet:** Genau definiertes Wissen wird angeeignet, möglichst nach einer Lernstandsanalyse (Feststellung, was jemand schon kann), mit präzisen Vorgaben der Lehrperson.
-- **Selbstständig:** Das im Plenum Vorgestellte wird eigenständig vertieft und kritisch durchdacht, oder die Lernenden arbeiten sich in ein neues Thema ein. Tempo, Reihenfolge und Schwierigkeitsgrad bestimmen sie zunehmend selbst. Ungestörtes Vertiefen schätzen besonders viele ältere Schülerinnen und Schüler.
+- **Selbstständig:** Das im Plenum Vorgestellte wird eigenständig vertieft und kritisch durchdacht, oder die Lernenden arbeiten sich in ein neues Thema ein. Tempo, Reihenfolge und Schwierigkeitsgrad bestimmen sie zunehmend selbst. Ungestörtes Vertiefen schätzen besonders viele ältere Lernende.
 - **Einzelarbeit für sich:** Lerntheke («Käse-Igel», z. B. ein Forschertisch mit Forschungsfragen) und Facharbeit führen nicht zu gemeinsamer Arbeit zurück (→ T10-04, T10-05). Die Facharbeit kann auch im Tandem entstehen.
 - **Erster Schritt von Think-Pair-Share:** erst allein nachdenken, dann zu zweit besprechen, dann der Klasse mitteilen (→ T10-11, T5-03).
 - **Offener Unterricht, Planarbeit, Freiarbeit:** Einzelarbeit hat Vorrang, andere Sozialformen dienen nur (→ T10-10, T11-05, T11-06).
 - **Ganztagsbetrieb, Fernunterricht, Projektarbeit:** → T10-12, T10-03; Teilaufträge der Projektarbeit lassen sich einzeln erledigen (→ T11-10).
 
 ### Was die Forschung sagt
-Meyer/Junghans berichten, die Einzelarbeit sei insgesamt die zweitstärkste der fünf Sozialformen, mit gut 10 Prozent (S. 410).
+Meyer/Junghans berichten, die Einzelarbeit sei insgesamt die zweitstärkste der fünf Sozialformen, mit gut 10 Prozent (S. 410). Für den Unterricht heisst das: Die Zahl nennt nur die Häufigkeit, nicht die Wirkung.
 
 Zum Weiterlesen: Brenner und Brenner (2014); Pallasch und Hameyer (2008).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4, S. 410–414.
@@ -230,7 +229,7 @@ Die Schritte 1 bis 3 ergeben sich aus dem Beispiel des Forschertischs. Die Schri
 
 ### Beispiel
 
-Forschertisch (Sachunterricht der Grundschule, Naturwissenschaft und Technik): Auf einem Tisch liegen viele verschiedene Forschungsfragen. Die Schülerinnen und Schüler wählen nach Interesse und Leistungsvermögen aus. Sie bearbeiten die Fragen allein oder zu zweit.
+Forschertisch (Sachunterricht der Grundschule, Naturwissenschaft und Technik): Auf einem Tisch liegen viele verschiedene Forschungsfragen. Die Lernenden wählen nach Interesse und Leistungsvermögen aus. Sie bearbeiten die Fragen allein oder zu zweit.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4, S. 410–414.
 
@@ -240,7 +239,7 @@ Kurzprofil: über längeren Zeitraum · EA (manchmal TA) · ≈ Wochen · Vorber
 
 ### Worum geht es?
 
-Eine Facharbeit ist eine schriftliche Arbeit, die Schülerinnen und Schüler über einen längeren Zeitraum erstellen. An vielen Schulen der Sekundarstufe (weiterführende Schulen nach der Primarstufe) gehört sie inzwischen zum Standard. Sie entsteht in Einzelarbeit, manchmal im Tandem, also zu zweit an einer gemeinsamen Sache. Sie zählt zur selbstständigen Einzelarbeit, bei der die Lernenden ihr Vorgehen weitgehend selbst steuern.
+Eine Facharbeit ist eine schriftliche Arbeit, die Lernende über einen längeren Zeitraum erstellen. An vielen Schulen der Sekundarstufe (weiterführende Schulen nach der Primarstufe) gehört sie inzwischen zum Standard. Sie entsteht in Einzelarbeit, manchmal im Tandem, also zu zweit an einer gemeinsamen Sache. Sie zählt zur selbstständigen Einzelarbeit, bei der die Lernenden ihr Vorgehen weitgehend selbst steuern.
 
 ### Wann passt es?
 
@@ -292,13 +291,13 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3.1, S. 406.
 
 ### T10-07 Tandemarbeit beim gemeinsamen Präsentieren
 
-Bei dieser Form arbeiten zwei Schülerinnen und Schüler während des Plenumsunterrichts (Unterricht mit der ganzen Klasse) zusammen, wenn Arbeitsergebnisse gemeinsam präsentiert werden.
+Bei dieser Form arbeiten zwei Lernende während des Plenumsunterrichts (Unterricht mit der ganzen Klasse) zusammen, wenn Arbeitsergebnisse gemeinsam präsentiert werden.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3.1, S. 406.
 
 ### T10-08 Tandemarbeit in digitalen Settings
 
-Hier lösen zwei Schülerinnen und Schüler die gestellten Aufgaben zusammen, mit einem Smartphone.
+Hier lösen zwei Lernende die gestellten Aufgaben zusammen, mit einem Smartphone.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3.1, S. 406.
 

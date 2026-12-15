@@ -70,7 +70,7 @@ Dieses Register führt Methoden und Begriffe auf, die im Handbuch nur kurz erwä
 | Lernortenetz, Lernpfad | Stationenlernen, das auf Flure und Schulgelände ausgeweitet ist. | T6 | T6-05 |
 | Lernspiele | Spiele, mit denen in der Schule gespielt wird, um zu lernen (Quiz- und Rätselspiele); sie dienen dem Üben und Wiederholen. | T6 |  |
 | Lernstrategien | Hilfstechniken wie Unterstreichen, Exzerpieren, Mindmap oder Eselsbrücken, die den Lernenden mitzugeben sind, um sich in den Gegenstand zu vertiefen. | T5, T10 | T3-11, T3-12, T5-06, T5-08, T5-09 |
-| Lernzirkel, Parcours | Parcours: Stationen, die in vorgeschriebener Reihenfolge durchlaufen werden. Das Buch nennt den Lernzirkel daneben, definiert ihn aber nicht. | T6 | T6-05 |
+| Lernzirkel, Parcours | Parcours: Stationen, die in vorgeschriebener Reihenfolge durchlaufen werden. Der Lernzirkel wird daneben genannt, aber nicht näher bestimmt. | T6 | T6-05 |
 | Marktplatzarbeit | Als Form genannt, um Arbeitsergebnisse zu präsentieren. | T3 | T11-13 |
 | Metareflexion | Gemeinsame Rückschau auf die Erfahrungen der Zusammenarbeit nach dem Freiflug; sie macht aus der Erfahrung ein Wissen über gute Teamarbeit. | T5 | T5-04 |
 | Metaunterricht | Nachdenken über Lernwege und Lernfortschritt; hilft, die wechselnden Lehrerrollen bewusst zu machen, und kann sich als Reflexionsschleife an Feedbackergebnisse anschliessen. | T7, T8, T10 | T11-43, T1-38, T8-04, T8-05 |

@@ -65,7 +65,7 @@ Nötig sind Papier und Kopiermaschine oder Drucker, digital geht es ebenfalls. D
 ### Varianten und Kombinationen
 
 - Digital oder auf Papier. Digitale Ablage im Portfolio ist möglich.
-- Schülerinnen und Schüler stellen Blätter selbst her, in thematisch begrenzten Lernfeldern für Übungszwecke oder für neue Inhalte, auch digital.
+- Lernende stellen Blätter selbst her, in thematisch begrenzten Lernfeldern für Übungszwecke oder für neue Inhalte, auch digital.
 
 ### Beispiel
 
@@ -124,7 +124,7 @@ Gebraucht werden vorbereitete Lernmaterialien. Die Gruppengrösse liegt bei zwei
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61. Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Für reziprokes Lernen liegt der Wert mit d = 0,74 höher (S. 323). Nach Huber (2004) unterstützt Erklären den eigenen Lern- und Behaltensprozess, und Krause (2007) hat positive Effekte von Feedback auf kooperatives Lernen untersucht (S. 323). Für den Unterricht heisst das: Lehraufgaben für alle Mitglieder einplanen, denn reziprokes Lernen, bei dem jede Person lehrt, schneidet besser ab als kooperatives Lernen insgesamt.
+Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61. Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Für reziprokes Lernen liegt der Wert mit d = 0,74 höher (S. 323). Nach Huber (2004) unterstützt Erklären den eigenen Lern- und Behaltensprozess, und Krause (2007) hat positive Effekte von Feedback auf kooperatives Lernen untersucht (S. 323). Für den Unterricht heisst das: Lehraufgaben für alle Mitglieder einplanen, denn reziprokes Lernen, bei dem jede Person lehrt, schneidet besser ab als kooperatives Lernen insgesamt. (Zur Einordnung von Effektstärken → B2.)
 
 Zum Weiterlesen: Johnson & Johnson (2008); Hattie & Zierer (2020); Huber (2004); Krause (2007).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5, S. 322–323.
@@ -175,7 +175,7 @@ Bei einem neuen Sachgebiet stellt die Lehrperson im ersten Schritt passende Mate
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61, reziprokes Lernen d = 0,74 (S. 323). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Feedback wirkt sich positiv auf kooperatives Lernen aus (→ T5-02). Für den Unterricht heisst das: In der Austauschphase soll jede Person erklären, nicht nur eine, denn dort ist reziprokes Lernen gefragt.
+Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61, reziprokes Lernen d = 0,74 (S. 323). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Feedback wirkt sich positiv auf kooperatives Lernen aus (→ T5-02). Für den Unterricht heisst das: In der Austauschphase soll jede Person erklären, nicht nur eine, denn dort ist reziprokes Lernen gefragt. (Zur Einordnung von Effektstärken → B2.)
 
 Zum Weiterlesen: Becker & Ewering (2021).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.1, S. 324.
@@ -449,8 +449,8 @@ Ein Lehrtext wird in immer neuen Kleingruppen bearbeitet (englisch: jigsaw, Puzz
 Eröffnung: Die Lehrperson erläutert Ziel und Spielregeln, ordnet das Thema ein und aktiviert das Vorwissen.
 
 1. **Einzelarbeit in der Stammgruppe (10–15 Min.).** Die Klasse bildet Vierergruppen (auch Dreier- oder Fünfergruppen). Jede Person erhält eines der Expertenblätter A bis D. Sie markiert, notiert Stichworte, zieht Definitionen heraus und hält offene Fragen fest, die sie in die Expertengruppe mitnimmt.
-2. **Expertengruppe (10–20 Min., bei komplexen Inhalten eine ganze Stunde).** Alle mit demselben Blatt treffen sich an den Expertentischen A bis D und arbeiten befristet zusammen. Sie vertiefen das Teilthema, diskutieren und machen sich Notizen für ihre Stammgruppe. Fragen an die Lehrperson, Internet und Lexika sind erlaubt. Zusatzauftrag zu Beginn: Sie überlegen, wie sich der Inhalt verständlich weitergeben lässt. Möglich sind Definitionen, Mindmap (Gedankenlandkarte), Conceptmapping (Begriffe in einer Netzkarte verbinden) oder Eselsbrücken (Merkhilfen).
-3. **Lehren und Lernen in der Stammgruppe (ca. 30 Min.).** Die Expert*innen geben der Reihe nach ihr Wissen weiter, etwa 7 Min. je Blatt. Eine Klangschale (kleine Metallschale, die beim Anschlagen klingt) gibt jeweils das Signal zum Wechsel.
+2. **Expertengruppe (10–20 Min., bei komplexen Inhalten eine ganze Stunde).** Alle mit demselben Blatt treffen sich an den Expertentischen A bis D und arbeiten befristet zusammen. Sie vertiefen das Teilthema, diskutieren und machen sich Notizen für ihre Stammgruppe. Fragen an die Lehrperson, Internet und Lexika sind erlaubt. Zusatzauftrag: Sie überlegen, wie sich der Inhalt verständlich weitergeben lässt. Möglich sind Definitionen, Mindmap (→ T3-01), Conceptmap (→ T3-02) oder Eselsbrücken (Merkhilfen).
+3. **Lehren und Lernen in der Stammgruppe (ca. 30 Min.).** Die Expert*innen geben der Reihe nach ihr Wissen weiter, etwa 7 Min. je Blatt. Eine Klangschale (kleine Metallschale, die beim Anschlagen klingt) gibt das Signal zum Wechsel.
 4. **Auswertung im Plenum.** Erfahrungsaustausch über die Gruppenarbeit. Alternativ: Test oder Arbeitsprodukt (→ Varianten).
 
 Ohne Eröffnung und Auswertung dauern die Phasen 50 bis 65 Minuten, mit einer Stunde Expertenarbeit 1 Std. 40 bis 45 Minuten.
@@ -466,7 +466,7 @@ Ohne Eröffnung und Auswertung dauern die Phasen 50 bis 65 Minuten, mit einer St
 - **Sinnerfassendes Lesen:** Die Lernenden müssen einen Text von einer bis anderthalb Seiten verstehen und wiedergeben können. Zur Einführung dürfen die Texte kürzer sein, auch Tandems (Zweiergruppen) sind möglich.
 - **Test:** Höchstens 10 Min. dauern lassen; das begrenzt auch den Auswertungsaufwand. Die Gruppen leistungsheterogen (stärkere und schwächere gemischt) zusammensetzen, damit jedes Team gewinnen kann.
 - **Gruppensieger:** Beim Test konkurrieren Teams, nicht Einzelne: Die Stammgruppen im Kollektiv bewerten. Die Testauswertung dürfen auch Lernende übernehmen.
-- **Rückgabe:** Die Gruppenleistung würdigen und Anregungen zu den didaktischen Kompetenzen geben. Dazu beobachtet die Lehrperson in der Übung, in welcher Stammgruppe die besten Vermittlungsideen entstehen.
+- **Rückgabe:** Die Gruppenleistung würdigen und Anregungen zu den didaktischen Kompetenzen geben. Dazu beobachtet die Lehrperson während der Gruppenarbeit, in welcher Stammgruppe die besten Vermittlungsideen entstehen.
 
 ### Varianten und Kombinationen
 
@@ -477,7 +477,7 @@ Ohne Eröffnung und Auswertung dauern die Phasen 50 bis 65 Minuten, mit einer St
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreicht das Gruppenpuzzle in Hatties Meta-Metaanalyse (Auswertung mehrerer Auswertungen von Studien) eine Effektstärke von d = 1,20 (S. 332). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Unter knapp 200 Variablen gibt es nur drei höhere Werte. Für den Unterricht heisst das: Das Gruppenpuzzle gehört in dieser Auswertung zu den wirksamsten Massnahmen.
+Nach Hattie und Zierer (2020) erreicht das Gruppenpuzzle in Hatties Meta-Metaanalyse (Auswertung vieler Metaanalysen) eine Effektstärke von d = 1,20 (S. 332). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Unter knapp 200 Variablen gibt es nur drei höhere Werte. Für den Unterricht heisst das: Der Aufwand lohnt sich, wenn die Expert*innen ihren Teil wirklich verstehen. (Zur Einordnung von Effektstärken → B2.)
 
 ### Beispiel
 

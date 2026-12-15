@@ -47,7 +47,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 1.2, S. 28; Absc
 
 ### Methoden als Verfahren und Formen
 
-Mit Unterrichtsmethoden vermitteln Lehrende und Lernende gemeinsam ein Stück Weltwirklichkeit und eignen es sich an, und zwar unter den Bedingungen von Schule. Methoden sind dafür Verfahren und Formen. Diese Arbeitsdefinition liegt dem ganzen Handbuch zugrunde. Das Ziel ist, dass Schülerinnen und Schüler Wissen und Können entwickeln. Sie stärken ihre Persönlichkeit und Urteilsfähigkeit. Zudem übernehmen sie soziale Verantwortung für sich und die Lerngruppe.
+Mit Unterrichtsmethoden vermitteln Lehrende und Lernende gemeinsam ein Stück Weltwirklichkeit und eignen es sich an, und zwar unter den Bedingungen von Schule. Methoden sind dafür Verfahren und Formen. Diese Arbeitsdefinition liegt dem ganzen Handbuch zugrunde. Das Ziel ist, dass Lernende Wissen und Können entwickeln. Sie stärken ihre Persönlichkeit und Urteilsfähigkeit. Zudem übernehmen sie soziale Verantwortung für sich und die Lerngruppe.
 
 Die Definition hat zwei Hälften:
 
@@ -74,7 +74,7 @@ Zwei weitere Eigenschaften von Methoden gehören dazu:
 
 ### Leitmotiv: Zwangsjacke und Befreiungsangebot
 
-Unterrichtsmethoden sind Zwangsjacke und Befreiungsangebot zugleich. Sie enthalten das heimliche Versprechen, Schülerinnen und Schüler von der Vormundschaft der Lehrenden zu befreien. Methodisches Handeln der Lernenden geschieht aber nicht immer freiwillig. Deshalb müssen Führung und Selbsttätigkeit ausbalanciert werden, damit die Ablösung auf Dauer gelingt. Selbsttätigkeit verlangt weniger als Selbstständigkeit. Auch wer stupiden Anweisungen folgt, ist tätig. Ohne Selbsttätigkeit wird jedoch niemand selbstständig.
+Unterrichtsmethoden sind Zwangsjacke und Befreiungsangebot zugleich. Sie enthalten das heimliche Versprechen, Lernende von der Vormundschaft der Lehrenden zu befreien. Methodisches Handeln der Lernenden geschieht aber nicht immer freiwillig. Deshalb müssen Führung und Selbsttätigkeit ausbalanciert werden, damit die Ablösung auf Dauer gelingt. Selbsttätigkeit verlangt weniger als Selbstständigkeit. Auch wer stupiden Anweisungen folgt, ist tätig. Ohne Selbsttätigkeit wird jedoch niemand selbstständig.
 
 ### Methode, Handlungsmuster, Lehr-Lernarrangement
 
@@ -94,7 +94,7 @@ Gegen pauschale Methodenvielfalt sprechen drei systematische Gründe:
 
 1. Jede Methodenentscheidung steht in Wechselwirkung mit Ziel- und Inhaltsentscheidungen.
 2. Die Forderung ist zu pauschal. Gemeint sind nicht möglichst viele Methoden nach dem Giesskannenprinzip. Gemeint sind Methoden, die Lernende kognitiv, emotional und sozial aktivieren, fachlich kompetent machen und zum selbstgesteuerten Arbeiten befähigen.
-3. Zu viel Vielfalt senkt den Lernerfolg. Nach der MARKUS-Studie von Andreas Helmke lernen Schülerinnen und Schüler mit breitem Repertoire zunächst etwas besser, doch die Kurve kippt bald wieder.
+3. Zu viel Vielfalt senkt den Lernerfolg. Nach der MARKUS-Studie von Andreas Helmke lernen Lernende mit breitem Repertoire zunächst etwas besser, doch die Kurve kippt bald wieder.
 
 Das Fazit lautet: «Methodenvielfalt ist wichtig, aber ‹Methodentiefe› ist wichtiger!» Der Gegenbegriff zu Vielfalt ist nicht Monotonie, sondern Flachheit. Methodentiefe (ein bewusst ungewöhnlicher Begriff) bedeutet, dass jede Methode auf verschiedenen Niveaus umgesetzt werden kann. Gefordert ist ein fester Grundstock sicher beherrschter Methoden. Sicher beherrscht heisst dreierlei: Die Lernenden kennen die Namen der Methoden. Sie durchschauen, wofür sich die Methoden eignen. Und sie haben nach mehrfacher Nutzung Routinen im Umgang mit ihnen entwickelt.
 
@@ -115,7 +115,7 @@ Methodentiefe heisst jetzt, was früher Methodenvielfalt hiess. Im Uhrzeigersinn
 
 Vor isoliertem Methodentraining ist zu warnen, etwa vor Trainingstagen zu Beginn der 5. Klasse. Die Lernenden werden dabei zu wenig für das Zusammenspiel von Zielen, Methoden und Inhalten sensibilisiert. Eine Show, in der die Lehrperson als grosser Zampano Methode um Methode vorführt, bringt wenig und kann sogar schaden.
 
-Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 1.1.1, S. 15–35.
+Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 1.1 und 1.4, S. 15–35.
 
 ## B2 Das Ordnungsgerüst: Mikro-, Meso- und Makromethodik, Drei-Säulen-Modell, Mischwald
 
@@ -143,7 +143,7 @@ Die **Makroebene** erfasst fünf methodische Grundformen. Sie führen die vielen
 
 Grafisch ordnet sich das Modell in drei übereinanderliegende Bänder, durch Pfeile verbunden: oben die Mikro-, in der Mitte die Meso-, unten die Makroebene. Die Mesoebene erscheint mit vier Kästchen. Bei den Handlungsmustern steht die Angabe, es gebe gut 400 davon. Die Makroebene zeigt fünf nummerierte Felder.
 
-Das Modell verwirrt auf den ersten Blick eher, als dass es klärt. Nach längerer Beschäftigung soll es helfen, Ordnung und Vollständigkeit in die Vielfalt bekannter und unbekannter Methoden zu bringen. Es schafft zudem Distanz zu den eigenen Vorlieben und Abneigungen. So wird die persönliche Methodentheorie breiter und tiefer. Das erhöht die Planungskompetenz und kommt den Schülerinnen und Schülern zugute.
+Das Modell verwirrt auf den ersten Blick eher, als dass es klärt. Nach längerer Beschäftigung soll es helfen, Ordnung und Vollständigkeit in die Vielfalt bekannter und unbekannter Methoden zu bringen. Es schafft zudem Distanz zu den eigenen Vorlieben und Abneigungen. So wird die persönliche Methodentheorie breiter und tiefer. Das erhöht die Planungskompetenz und kommt den Lernenden zugute.
 
 ### Die fünf methodischen Grundformen und das Drei-Säulen-Modell
 
@@ -206,7 +206,7 @@ Der Individualisierende Unterricht schneidet damit am schwächsten ab. Daraus fo
 
 **Nutzung als Landkarte.** Das Modell lässt eine Lehrperson fragen, ob eine Grundform in ihrem Unterricht oder im Angebot der ganzen Schule zu kurz kommt. Einzelne Lehrpersonen dürfen Schwerpunkte setzen. Im Schulangebot sollten aber alle Grundformen vorkommen. Berufseinsteigende sollen ihre Vorlieben so einordnen, dass sie zum Gesamtkonzept der Schule passen.
 
-Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 1.2, S. 28–32; Abschnitt 11, S. 417–441.
+Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 1.2 und 1.3, S. 28–32; Abschnitt 11, S. 417–441.
 
 ## B3 Denkwerkzeuge für die Methodenwahl: Sechseck, Sicht- und Tiefenstruktur, Prinzipien, Standards, ethische Massstäbe
 
@@ -250,7 +250,7 @@ Die Unterscheidung stammt aus der Linguistik und wurde vor etwa dreissig Jahren 
 2. War die Lehrperson glaubwürdig?
 3. War der methodische Gang plausibel?
 4. Ist das Lernpotenzial genutzt worden?
-5. Verfügten die Schülerinnen und Schüler über die vorausgesetzten Kompetenzen, oder gab es Defizite?
+5. Verfügten die Lernenden über die vorausgesetzten Kompetenzen, oder gab es Defizite?
 
 **Beispiel China.** Der Unterricht ist dort sehr lehrerzentriert. Trotzdem belegten chinesische Zehntklässler in Shanghai bei den PISA-Rankings Spitzenplätze. Die Ursachen sehen Fachleute mehrheitlich in der Tiefenstruktur: hoher Lerneifer, Respekt vor der Lehrperson und klare Strukturierung. Das Fazit: Ein statistischer Zusammenhang zwischen zwei Oberflächenphänomenen darf nicht mit dem viel aufwendigeren Nachweis von Ursachen verwechselt werden.
 
@@ -262,11 +262,11 @@ Die Unterrichtsprinzipien stammen nicht aus einem bestimmten Unterrichtskonzept.
 
 **Verschiedenheit nutzen.** Schule soll für Kinder und Jugendliche eine Gemeinschaft sein, in der Verschiedene gleichberechtigt angenommen sind. Die Aufgabe ist, Verschiedenheit didaktisch und methodisch klug zu nutzen.
 
-**Sinnstiftend kommunizieren.** Die Stärke der Schule liegt darin, Inhalten Sinn und Bedeutung zu verleihen. Erst dann sind die Inhalte wirklich angeeignet. Sinnvorstellungen von Schülerinnen und Schülern und Bildungsvorstellungen von Lehrenden können auseinanderliegen. Solche Differenzen sollen kritisch-konstruktiv und respektvoll bearbeitet werden.
+**Sinnstiftend kommunizieren.** Die Stärke der Schule liegt darin, Inhalten Sinn und Bedeutung zu verleihen. Erst dann sind die Inhalte wirklich angeeignet. Sinnvorstellungen von Lernenden und Bildungsvorstellungen von Lehrenden können auseinanderliegen. Solche Differenzen sollen kritisch-konstruktiv und respektvoll bearbeitet werden.
 
 **Visualisieren.** Lerninhalte sollen sichtbar gemacht werden. Visualisierungen fördern das Verstehen und helfen beim Speichern im Arbeits- und Langzeitgedächtnis. Sie schaffen eine gemeinsame Grundlage, denn alle haben denselben Zugriff auf den Inhalt. Für leistungsschwächere Lernende sind sie ein wichtiges Lerngerüst. Es hilft beim Folgen des Gesprächs und erleichtert den Wiedereinstieg nach Abschweifungen.
 
-**Reflexivität stärken.** Nach Einschätzung der Autoren steigt der Lernerfolg erheblich, wenn Schülerinnen und Schüler immer wieder angehalten werden, über ihr eigenes Lernen nachzudenken. Dafür eignen sich Handlungsmuster wie Feedback, Lerntagebuch, Reflexionsgespräch und Metaunterricht.
+**Reflexivität stärken.** Nach Einschätzung der Autoren steigt der Lernerfolg erheblich, wenn Lernende immer wieder angehalten werden, über ihr eigenes Lernen nachzudenken. Dafür eignen sich Handlungsmuster wie Feedback, Lerntagebuch, Reflexionsgespräch und Metaunterricht.
 
 Solche Prinzipien sind abstrakte Maximen mit hohem Aufforderungscharakter. Der Unterricht des nächsten Morgens lässt sich aus ihnen nicht zwingend herleiten. Sie müssen mit Fantasie und Fachverstand auf das eigene Zielkonzept und die Rahmenbedingungen zugeschnitten werden.
 
@@ -299,9 +299,9 @@ Stimmigkeit (→ Sechseck, oben) reicht als Qualitätsmassstab nicht aus. Ein be
 4. **Ermutigung zum solidarischen Handeln**, denn nur so lernen Menschen, für sich selbst und für andere einzustehen.
 5. **Rechenschaftspflicht:** Die Lernenden legen ihr eigenes Lernen und dessen Ergebnisse gegenüber Lehrperson und Mitlernenden offen. Die Lehrenden erläutern Motive und Absichten ihres Handelns.
 
-Die drei übrigen Massstäbe sind hier nicht aufgeführt. Wer sich an diesen Massstäben orientiert, ist kein Handlanger des Systems. Er oder sie ist Fachperson für Lehren und Lernen, mit eigenen Standards und einem ethischen Kodex, den sie begründen kann.
+Die drei übrigen Massstäbe sind hier nicht aufgeführt. Nach Einschätzung der Autoren ist, wer sich an diesen Massstäben orientiert, kein Handlanger des Systems, sondern Fachperson für Lehren und Lernen, mit eigenen Standards und einem ethischen Kodex, den sie begründen kann.
 
-Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 3.2, S. 76–96.
+Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 3.2, 3.3 und 3.7, S. 76–82 und 90–96.
 
 ## B4 Die beiden Didaktischen Landkarten
 
@@ -315,7 +315,7 @@ Die erste Karte stellt dar, wie angehende Lehrpersonen ihre didaktisch-methodisc
 
 **Bahnen und Perspektiven.** Der *Perspektivenwechsel* auf der Karte vergleicht Berufseinsteigende mit Amphibien. Sie haben das Wasser verlassen, sind aber an Land noch nicht heimisch.
 
-- **Vorteil:** Sie sind noch nicht betriebsblind. Sie können sich in die Schülerinnen und Schüler hineinversetzen. Hattie (2014) hält das für die wichtigste Kompetenz einer Lehrperson.
+- **Vorteil:** Sie sind noch nicht betriebsblind. Sie können sich in die Lernenden hineinversetzen. Hattie (2014) hält das für die wichtigste Kompetenz einer Lehrperson.
 - **Nachteil:** Jede Stunde ist eine Mutprobe. Im Kollegium hat man noch wenig zu sagen.
 
 Die Bahnen 3 und 4 ordnen allgemein- und fachdidaktische Positionen nach ihren wissenschaftstheoretischen Grundlagen:
@@ -381,7 +381,7 @@ Am unteren Rand liegt die Mikromethodik in acht Familienkästen. Von links nach 
 - **Rechts** führen die Muster von der Direkten Instruktion zu einem vornehmlich kognitiv orientierten Unterricht. Er ist auf Leistungsförderung und -messung ausgelegt und kann stark individualisiert sein. Voraussetzung dafür sind starke Plenumsmuster in der Mitte.
 - **Links** führen die Muster eher zu kooperativem Unterricht, der handlungs- und produktorientiert ist. Dort entstehen häufiger veröffentlichungsfähige Arbeitsergebnisse.
 
-**Eigenlernen.** Rechts aussen steht in einem gestrichelten Halbkreis das Eigenlernen der Schülerinnen und Schüler. Der Fachbegriff dafür ist informelles Lernen (*informal education*). Gemeint ist alles, was Menschen vor, ausserhalb und nach der Schule lernen. Wie gross dieser Anteil bei Schülern ist, lässt sich schwer abschätzen. Er hängt stark von der sozialen Situation des Elternhauses ab.
+**Eigenlernen.** Rechts aussen steht in einem gestrichelten Halbkreis das Eigenlernen der Lernenden. Der Fachbegriff dafür ist informelles Lernen (*informal education*). Gemeint ist alles, was Menschen vor, ausserhalb und nach der Schule lernen. Wie gross dieser Anteil bei Schülern ist, lässt sich schwer abschätzen. Er hängt stark von der sozialen Situation des Elternhauses ab.
 
 **Der Bereich «vor Ort».** Links aussen liegen in einem ebenfalls gestrichelten Halbkreis Handlungsmuster und Grundformen, bei denen die scharfe Grenze zwischen Schule und gesellschaftlicher Wirklichkeit verschwimmt. Lehrende und Lernende sind direkt am Ort des Geschehens und wirken unmittelbar auf gesellschaftliche Entwicklungen ein. Dort stehen unter *Öffnung des Unterrichts* und *Einmischen in gesellschaftliche Prozesse*:
 
@@ -448,7 +448,7 @@ Kompetenzstufenmodelle beschreiben, auf welchem Niveau jemand eine Fähigkeit nu
 
 **Methoden und Kompetenzorientierung.** Per Definition sind alle Methoden kompetenzbezogen. Wer sich etwas aneignet, nutzt dafür immer schon vorhandene Kompetenz. Darum lässt sich jede Methode im kompetenzorientierten Unterricht (KoU) einsetzen. Das Neue am KoU liegt nach Auffassung von Meyer und Junghans nicht in einzelnen bevorzugten Methoden. Es liegt in der Gestaltung der Aufgabenstellungen. Das erworbene Wissen und Können soll schon im Unterricht sozial verantwortlich genutzt und nicht in eine ferne Zukunft verschoben werden.
 
-**Kompetenzstufenmodelle als Kern.** Das eigentliche Alleinstellungsmerkmal des KoU ist die Arbeit mit Kompetenzstufenmodellen. Ein solches Modell soll den Lernstand der Schülerinnen und Schüler erfassen. So lässt er sich bei Planung und Durchführung des Unterrichts berücksichtigen.
+**Kompetenzstufenmodelle als Kern.** Das eigentliche Alleinstellungsmerkmal des KoU ist die Arbeit mit Kompetenzstufenmodellen. Ein solches Modell soll den Lernstand der Lernenden erfassen. So lässt er sich bei Planung und Durchführung des Unterrichts berücksichtigen.
 
 ### Fünf Beispiele für Kompetenzstufenmodelle
 
@@ -512,7 +512,7 @@ Als Stolpersteine gelten mehrere Punkte:
 - **Entfaltungsniveau unterscheiden:** Das Anspruchsniveau einer Aufgabe (Stufe) ist vom Entfaltungsniveau zu trennen, also davon, wie komplex die Sache ist. Ein exakt angeleiteter Chemieversuch zu einem komplexen Thema liegt auf Stufe 2. Eine eigene Hypothese zum Flüssigkeitsthermometer liegt auf Stufe 3.
 - **Eine Warnung:** Teilnehmenden an Lehrerfortbildungen fällt es erfahrungsgemäss leichter, die dritte Stufe zu beschreiben als die erste. Gerade die untersten Stufen sind aber wichtig, um Lernbarrieren früh zu erkennen.
 
-Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 4.3.3, S. 98–117.
+Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 4.1 bis 4.3, S. 98–117.
 
 ## B6 Metaunterricht, zehn Bausteine und zehn Lerngerüste
 
@@ -528,7 +528,7 @@ Drei metakognitive Strategien tragen das eigene Lernen von der Planung bis zur K
 
 John Hattie errechnet für das Bewusstmachen solcher Strategien eine Effektstärke von d = 0,69 (S. 118). Eine Effektstärke misst, wie stark eine Massnahme den Lernerfolg im Schnitt verändert. Ein Wert von 0,69 gilt als hoch. Wer Strategien bewusst nutzt, stärkt ausserdem Selbstbewusstsein und Selbstwirksamkeitsüberzeugung, also das Vertrauen, eine Aufgabe selbst zu schaffen.
 
-**Metaunterricht** ist Unterricht, in dem Lehrperson und Schüler*innen gemeinsam über das Lernen nachdenken. Sie betrachten das Lernen zusammen und werten den Einsatz von Lernstrategien aus. Dafür gibt es drei Formen von Impulsen:
+**Metaunterricht** ist Unterricht, in dem Lehrperson und Lernende gemeinsam über das Lernen nachdenken. Sie betrachten das Lernen zusammen und werten den Einsatz von Lernstrategien aus. Dafür gibt es drei Formen von Impulsen:
 
 - **Ad-hoc-Situationen:** Ist ein gutes Ergebnis entstanden oder stockt das Lernen, fragt die Lehrperson spontan nach den Gelingensbedingungen. Beispiele sind *Was hat dir geholfen, das herauszubekommen?* und *Wo genau hat es gehakt?*
 - **Reflexionsschleifen:** Lehrperson und Klasse machen von Zeit zu Zeit *Unterricht über Unterricht*, etwa nach einer Rückmeldung. Die Klasse prüft dabei Zielklarheit, persönliche Bedeutsamkeit und fachlichen Kompetenzzuwachs.
@@ -537,10 +537,10 @@ John Hattie errechnet für das Bewusstmachen solcher Strategien eine Effektstär
 Drei Beispiele zeigen Metaunterricht in der Praxis:
 
 1. **Wartburg-Grundschule Münster (2012):** Nach der 60-minütigen Wochenplanarbeit, die dort *Leisezeit* heisst, fragt die Lehrerin jeden Tag: *Was hat euch heute beim Lernen geholfen?* Die Kinder denken über nützliche Lernstrategien, gelöste Aufgaben und gegenseitige Hilfe nach.
-2. **Deutsche Schule Washington (2013):** In Klasse 7 gliedern die Schüler*innen den Versailler Vertrag mit eigenen Überschriften zu den sieben Absätzen des Geschichtsbuchs. Am Ende fragt der Lehrer, warum. Die Antworten lauten etwa *Dann kann man sich das besser merken* und *Dann wissen wir, was wichtig ist*.
+2. **Deutsche Schule Washington (2013):** In Klasse 7 gliedern die Lernenden den Versailler Vertrag mit eigenen Überschriften zu den sieben Absätzen des Geschichtsbuchs. Am Ende fragt der Lehrer, warum. Die Antworten lauten etwa *Dann kann man sich das besser merken* und *Dann wissen wir, was wichtig ist*.
 3. **Stärken-Schwächen-Analyse (Christina Sczesny, kurz vor dem Abitur; → T7-12):** Die Klasse einigt sich im Plenum auf je zwei Stärke- und Schwächekarten zu den zehn Merkmalen des Zehnerkatalogs (→ B1). Das ist eine Liste von zehn Merkmalen guten Unterrichts. Die Lehrerin ist währenddessen nicht im Raum. Strittig wird das Merkmal *Transparente Leistungserwartungen*. Die Lehrerin bietet einen Kompromiss an: Künftig wechseln sich alle zwei Wochen genau vorgegebene und offene Aufgaben ab.
 
-Metaunterricht hängt mit dem **Arbeitsbündnis** zusammen. Das ist ein didaktisch-sozialer Vertrag über Rechte, Regeln, Pflichten und Leistungen zwischen Lehrperson und Klasse. Metaunterricht ist einer von vier Faktoren, die ein Arbeitsbündnis gelingen lassen. Die Lehrperson erläutert, warum sie eine bestimmte Methode für Thema und Ziel für richtig hält. Die Schüler*innen lernen, ihre Wünsche methodisch-didaktisch zu begründen. Metaunterricht ist damit der Ort, an dem die Methodenwahl als Teil des Vertrags nachvollziehbar wird und gemeinsam besprochen werden kann.
+Metaunterricht hängt mit dem **Arbeitsbündnis** zusammen. Das ist ein didaktisch-sozialer Vertrag über Rechte, Regeln, Pflichten und Leistungen zwischen Lehrperson und Klasse. Metaunterricht ist einer von vier Faktoren, die ein Arbeitsbündnis gelingen lassen. Die Lehrperson erläutert, warum sie eine bestimmte Methode für Thema und Ziel für richtig hält. Die Lernenden lernen, ihre Wünsche methodisch-didaktisch zu begründen. Metaunterricht ist damit der Ort, an dem die Methodenwahl als Teil des Vertrags nachvollziehbar wird und gemeinsam besprochen werden kann.
 
 ### Die zehn Bausteine kompetenzorientierten Unterrichts
 
@@ -549,8 +549,8 @@ Die zehn Bausteine folgen aus der Arbeitsdefinition für Kompetenzorientierten U
 1. **Lernstände beobachten und diagnostizieren:** Die Lehrperson analysiert die basalen (grundlegenden) Stufen der Anforderungsbereiche genau, um leistungsschwächeren Lernenden zu helfen. Zugleich schaut sie auf die höheren Kompetenzstufen, damit stärkeren Lernenden Freiräume für selbstreguliertes Arbeiten offenstehen. Dazu nutzt sie vorhandene Kompetenzstufenmodelle und entwickelt hier und da eigene.
 2. **Kognitiv aktivierende Aufgabenkultur:** Aufgaben sollen so gestellt sein, dass alle auf ihrer eigenen Kompetenzstufe arbeiten können. Trotzdem sollen sie zum Denken, emotional und sozial anregen.
 3. **Differenzierungskonzept:** Die Lehrperson bringt individuelles Fördern, kooperatives Lernen und gemeinsamen Unterricht in ein Gleichgewicht. Sie wechselt zwischen themengleichen und differenzierenden Formen sowie zwischen leistungshomogenen und -heterogenen Gruppen.
-4. **Verantwortung lernen:** Die Schüler*innen sollen nicht nur Wissen und Können erwerben. Sie sollen auch Verantwortung für sich, für die Lerngemeinschaft und darüber hinaus übernehmen.
-5. **Vorwissen und Fächerbezüge:** Die Schüler*innen bringen ihr Vorwissen ein und lernen, Bezüge zu anderen Fächern herzustellen.
+4. **Verantwortung lernen:** Die Lernenden sollen nicht nur Wissen und Können erwerben. Sie sollen auch Verantwortung für sich, für die Lerngemeinschaft und darüber hinaus übernehmen.
+5. **Vorwissen und Fächerbezüge:** Die Lernenden bringen ihr Vorwissen ein und lernen, Bezüge zu anderen Fächern herzustellen.
 6. **Systematischer Wissensaufbau:** Der Unterricht folgt dem Lehrplan und baut Wissen planvoll auf.
 7. **Vertiefendes Üben und Anwendung:** Neues Wissen wird in Übungen vertieft und in realitätsnahen Situationen angewendet.
 8. **Gesprächskultur:** Eine Gesprächskultur fördert die metakognitiven Kompetenzen.
@@ -562,19 +562,19 @@ Die zehn Bausteine folgen aus der Arbeitsdefinition für Kompetenzorientierten U
 Lerngerüste stützen das Lernen im Kompetenzorientierten Unterricht. Die englischsprachige Unterrichtsforschung nennt den Aufbau solcher Gerüste *scaffolding* (wörtlich: Gerüstbau). Der Begriff stammt aus der konstruktivistischen Unterrichtsforschung, ist heute aber breiter gebräuchlich. In den letzten 30 Jahren sind viele Lerngerüste entstanden, einige davon in anderen Unterrichtskonzepten, die aber gut zum KoU passen. Ihre Funktion: Die Selbstregulation, das selbstständige Steuern des eigenen Lernens, soll wachsen. Dafür sollen Medien und Materialien wie Glossare, Tippkarten oder Erklärvideos bereitliegen. Sie unterstützen den Lernprozess und entlasten die Lehrperson.
 
 1. **Themenpläne (→ T11-05):** Wochen- oder Monatspläne, vor allem in der Grundschule. In den Sekundarstufen heisst dies eher Themenplanarbeit oder Planarbeit.
-2. **Lernlandkarten:** Die Schüler*innen zeichnen zu Beginn einer grösseren Einheit selbst Karten, auf denen sie Strukturen, Probleme und Perspektiven sichtbar machen. Daraus leiten sie eigene Lernaufgaben ab, die sie mit der Lehrperson besprechen.
-3. **Förderpläne:** Individuelle Lernpläne, die Lehrperson und einzelne Schüler*innen vereinbaren und mit den Fachkolleg*innen abstimmen.
+2. **Lernlandkarten:** Die Lernenden zeichnen zu Beginn einer grösseren Einheit selbst Karten, auf denen sie Strukturen, Probleme und Perspektiven sichtbar machen. Daraus leiten sie eigene Lernaufgaben ab, die sie mit der Lehrperson besprechen.
+3. **Förderpläne:** Individuelle Lernpläne, die Lehrperson und einzelne Lernende vereinbaren und mit den Fachkolleg*innen abstimmen.
 4. **Bilanzgespräche:** Sie finden meist kurz vor der Zeugnisverteilung statt und können Eltern einbeziehen. Sie halten den Lernfortschritt fest und bereiten Zielvereinbarungen vor.
 5. **Kompetenzraster und Selbstbeurteilungsbogen:** Ich-Aussagen der Form *Ich kann …* fassen die wichtigsten Fach-, Methoden- und Sozialkompetenzen einer Einheit zusammen. Die Methode darf nicht zur stumpfen Routine werden.
-6. **Lerntagebücher (→ T7-09):** Die Schüler*innen reflektieren ihren Fortschritt schriftlich. Die Lehrperson sammelt die Tagebücher freiwillig ein und wertet die Kommentare aus. Zwei Tage später bespricht sie die Folgen für die weitere Arbeit.
-7. **Feedbackkultur:** Fühlen Schüler*innen ihre Lernprobleme ernst genommen, verbessert sich das Unterrichtsklima, und der Lernerfolg steigt.
+6. **Lerntagebücher (→ T7-09):** Die Lernenden reflektieren ihren Fortschritt schriftlich. Die Lehrperson sammelt die Tagebücher freiwillig ein und wertet die Kommentare aus. Zwei Tage später bespricht sie die Folgen für die weitere Arbeit.
+7. **Feedbackkultur:** Fühlen Lernende ihre Lernprobleme ernst genommen, verbessert sich das Unterrichtsklima, und der Lernerfolg steigt.
 8. **Rückmeldungen während der Lernarbeit:** Die formative Leistungsdiagnostik ist eine laufende Überprüfung, die das weitere Lernen steuert. Sie gibt Rückmeldungen im Prozess und verbindet sie mit individuellem und gemeinsamem Fördern. Hattie errechnet dafür d = 0,90 (S. 123).
-9. **Transparente Leistungserwartungen:** Die Erwartungen sollen nicht nur verstanden, sondern besser gemeinsam mit den Schüler*innen vereinbart werden. Hoher Leistungsdruck und exzessives Kontrollieren verhindern nach Deci und Ryan vertieftes Verstehen.
+9. **Transparente Leistungserwartungen:** Die Erwartungen sollen nicht nur verstanden, sondern besser gemeinsam mit den Lernenden vereinbart werden. Hoher Leistungsdruck und exzessives Kontrollieren verhindern nach Deci und Ryan vertieftes Verstehen.
 10. **Portfolio-Arbeit:** Die Lernenden legen eine Mappe mit eigenen und gemeinsamen Arbeitsergebnissen an, etwa Praktikumsberichte, Fotos, Videos oder schriftliche Rückmeldungen.
 
 Zur Einführung gehört der Hinweis, schrittweise vorzugehen: «Small is beautiful!»
 
-Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 4.4, S. 117–124.
+Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 2.5 und 4.4 bis 4.6, S. 58–60 und 117–124.
 
 ## B7 Planen mit Planungsskizze und Standardraster
 
@@ -584,7 +584,7 @@ Gut 200 Jahre lang war die 45-Minuten-Stunde an deutschen Schulen selbstverstän
 
 Der Unterricht ist inzwischen flexibler getaktet. Viele Schulen beginnen offen, arbeiten mit Doppelstunden und rhythmisieren den Tages- und Wochenablauf. Digitale und hybride Formate verlangen zusätzlich, synchrone (gleichzeitige) und asynchrone (zeitversetzte) Arbeitsphasen zu verschränken. Die Planung muss deshalb ebenfalls flexibler werden. Das Standardraster ist so offen formuliert, dass es für eine Einzelstunde, eine Doppelstunde oder eine ganze Unterrichtseinheit taugt. Ob der Unterricht in Präsenz, auf Distanz oder hybrid stattfindet, spielt für diese Planungslogik keine Rolle.
 
-Planung und Wirklichkeit fallen ausserdem auseinander. Unterricht bleibt ein offener, dialogischer Prozess, in dem Schülerinnen und Schüler Subjekte und nicht bloss Objekte sind. Wer eine Stunde auf die Minute genau abschliesst, beweist damit noch nicht, dass er professionell unterrichtet. Er kann Schülerbeiträge unterdrückt und das Potenzial eines Themas verschenkt haben. Gefragt ist eine Planung, die Spielräume lässt. Die Spannung zwischen Führung durch die Lehrperson und Selbsttätigkeit der Lernenden lässt sich nicht auflösen. Offene Planung und flexibles Handeln im Unterricht gleichen sie aus. An die Stelle der Stundenplanung im Minutentakt tritt ein Orientierungsrahmen, der fragt, welche Lernschritte eine Lerngruppe als Nächstes gehen kann.
+Planung und Wirklichkeit fallen ausserdem auseinander. Unterricht bleibt ein offener, dialogischer Prozess, in dem Lernenden Subjekte und nicht bloss Objekte sind. Wer eine Stunde auf die Minute genau abschliesst, beweist damit noch nicht, dass er professionell unterrichtet. Er kann Schülerbeiträge unterdrückt und das Potenzial eines Themas verschenkt haben. Gefragt ist eine Planung, die Spielräume lässt. Die Spannung zwischen Führung durch die Lehrperson und Selbsttätigkeit der Lernenden lässt sich nicht auflösen. Offene Planung und flexibles Handeln im Unterricht gleichen sie aus. An die Stelle der Stundenplanung im Minutentakt tritt ein Orientierungsrahmen, der fragt, welche Lernschritte eine Lerngruppe als Nächstes gehen kann.
 
 ### Planungsskizze (fünf Schritte) und Standardraster (sechs Schritte)
 
@@ -607,7 +607,7 @@ Die Schritte sind eng miteinander verzahnt, und jeder hat eine eigene Funktion. 
 | Nr. | Schritt | Unterpunkte |
 |---|---|---|
 | 1 | Ausformulierung der Themenstellung | |
-| 2 | Bedingungsanalyse | Lernausgangslage(n) der Schüler*innen; Lehrkompetenzen |
+| 2 | Bedingungsanalyse | Lernausgangslage(n) der Lernenden; Lehrkompetenzen |
 | 3 | Didaktische Analyse | Sachanalyse: didaktisches Potenzial des Themas; Zielanalyse: nächste Zone der Entwicklung; Methodische Analyse: Handlungsspielräume |
 | 4 | Didaktische Strukturierung | Aufgabenstellung; Methodische Leitfrage; Aufgabenkonstruktion |
 | 5 | Verlaufsplanung | Einstieg; Erarbeitung; Ergebnissicherung |
@@ -623,7 +623,7 @@ Beide Instrumente sollen nacheinander genutzt werden. Man beginnt mit der Planun
 
 **Themenstellung.** Als Thema gilt, was der Lerngruppe vorgegeben oder mit ihr vereinbart wurde. Es muss im Kerncurriculum (in der Schweiz: im Lehrplan 21) verankert sein. Der Verweis darauf ersetzt aber nicht die didaktische Analyse, denn Kerncurricula enthalten keine didaktischen Begründungen für einzelne Stunden. Den eigentlichen Unterrichtsinhalt versteht man als Ergebnis des gemeinsamen Handelns, das sich erst schrittweise herstellt.
 
-**Bedingungsanalyse.** Sie klärt, unter welchen Voraussetzungen der Unterricht gelingen kann: bei der Lernausgangslage der Schülerinnen und Schüler und bei der Lehrkompetenz. Die genaue Einschätzung des Leistungsstands der Lernenden ist der Faktor mit der höchsten Effektstärke in Hatties Metaanalysen. Der Durchschnitt einer Klasse reicht dafür nicht, weil der Leistungsstand je nach Fach und Lernbereich schwankt.
+**Bedingungsanalyse.** Sie klärt, unter welchen Voraussetzungen der Unterricht gelingen kann: bei der Lernausgangslage der Lernenden und bei der Lehrkompetenz. Die genaue Einschätzung des Leistungsstands der Lernenden ist der Faktor mit der höchsten Effektstärke in Hatties Metaanalysen. Der Durchschnitt einer Klasse reicht dafür nicht, weil der Leistungsstand je nach Fach und Lernbereich schwankt.
 
 **Didaktische Analyse.** Sie besteht aus drei Teilen:
 
@@ -636,12 +636,12 @@ Hier fällt auch die Wahl der Handlungsmuster, also der Einzelmethoden (→ B1).
 **Didaktische Strukturierung.** Eine methodische Leitfrage stellt einen Begründungszusammenhang zwischen Ziel-, Inhalts- und Methodenentscheidungen her. Auf dieser Grundlage wird die Aufgabenstellung ausformuliert. Weitere Teilschritte sind die Festlegung der Arbeitsschritte, die Auswahl der Handlungsmuster und die Bereitstellung von Medien und Lernkontrollen.
 
 - **Aufgabenstellung:** Sie ist ein «kleines didaktisches Kunstwerk». Man kann sie nicht aus Theorien ableiten, sondern muss sie selbst erfinden. Drei Aufgabenformate stehen zur Wahl:
-  - *Geschlossene Aufgaben* legen verbindlich und konkret fest, was die Schülerinnen und Schüler wann und wie tun sollen.
+  - *Geschlossene Aufgaben* legen verbindlich und konkret fest, was die Lernenden wann und wie tun sollen.
   - *Halb offene Aufgaben* geben Ziel und Leistungserwartungen vor. Sie erlauben aber eigene Schwerpunktsetzungen sowie selbst gewählte Methoden und Medien.
   - *Offene Aufgaben* lassen inhaltlich und methodisch Raum, damit selbstreguliert gearbeitet werden kann. Die Offenheit muss eindeutig formuliert sein, diffuse Aufträge genügen nicht.
 - **Differenzierung:** Aufgabenstellungen lassen sich zwei- oder dreifach ausdifferenzieren. Eine andere Möglichkeit ist die Gliederung in *Kür und Pflicht*: Pflicht- und Wahlanteile sichern das Basiswissen und differenzieren.
 - **Arbeitsaufträge:** Sie konkretisieren einzelne Schritte. Als Qualitätskriterium gilt Ziel-, Inhalts- und Methodentransparenz.
-- **Methodische Leitfrage:** Sie grenzt das Thema auf einen für diese Schülerinnen und Schüler wichtigen Teilaspekt ein. Sie verbindet den Objektbezug (die Sache) mit dem Subjektbezug (die Bedürfnisse und Interessen der Lernenden).
+- **Methodische Leitfrage:** Sie grenzt das Thema auf einen für diese Lernenden wichtigen Teilaspekt ein. Sie verbindet den Objektbezug (die Sache) mit dem Subjektbezug (die Bedürfnisse und Interessen der Lernenden).
 - **Aufgabenkonstruktion:** Sie konkretisiert all dies in einem Kastenschema aus fünf Bausteinen. Dieses ist vor allem für Entwürfe zur Prüfungslehrprobe gedacht.
 
 **Verlaufsplanung.** Kern ist eine Abfolge von Arbeitsschritten, mit der die Aufgabe Schritt für Schritt bearbeitet wird. Logisch folgt sie auf die Aufgabenkonstruktion. In der Praxis wird sie oft zum ersten Schritt, weil sie der Handlungsorientierung dient. Das Planen verläuft fast immer spiralförmig und besteht aus mehrfachem Durchdenken der sechs Schritte.
@@ -657,7 +657,7 @@ Für die Alltagspraxis gibt es drei alternative Verlaufsschemata:
 2. **Flexible Verlaufsplanung mit Kompetenzmatrix** nach Jeannette Heissler und Petra Hiebl (2016): Nicht für alle wird kleinschrittig sequenziert. Lernaufgaben werden stattdessen über eine fachspezifische zweidimensionale Kompetenzmatrix lokalisiert, allerdings ohne Kompetenzstufung.
 3. **Mindmap als Stundenverlauf (→ T3-01):** Das Thema steht im Zentrumskreis, die weiteren Elemente sind wie auf einem Zifferblatt angeordnet. Auf *13 Uhr* folgt die Aufgabenstellung, ab *15 Uhr* folgen vier bis fünf Äste für die Unterrichtsschritte, samt Querästen für Arbeitsaufträge und Individualisierung. Dazu kommen Ergebnissicherung und Hausaufgaben.
 
-Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 5.3, S. 126–162.
+Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 5.1 bis 5.8, S. 126–162.
 
 ## B8 Unterricht auswerten: Reflektierender Dialog und Strukturiertes Kreisgespräch
 
@@ -668,7 +668,7 @@ Erfahrene Lehrkräfte denken ständig über ihren Unterricht nach. Das geschieht
 Eine systematische Auswertung sammelt die Daten methodisch kontrolliert. Sie bewertet Voraussetzungen, Ablauf und Ergebnisse des Unterrichts anhand von Kriterien. Dafür sollten vorher fünf Fragen geklärt sein:
 
 - Wozu wird ausgewertet, mit welcher Zielstellung?
-- Wer wertet aus: Praktikant*in, Schüler*innen, Kommilitonen, Ausbilder*innen oder alle zusammen?
+- Wer wertet aus: Praktikant*in, Lernende, Kommilitonen, Ausbilder*innen oder alle zusammen?
 - Was ist der Gegenstand: der Vergleich von Planung und Verlauf, die beobachteten Prozesse oder nur die Ergebnisse?
 - Woran wird die Qualität der Stunde gemessen, also welche Qualitätskriterien passen?
 - Wie wird ausgewertet: durch Schülerfeedback, durch ein Auswertungsgespräch oder durch Nachdenken und einen Eintrag ins Lerntagebuch (→ T7-09)?
@@ -701,7 +701,7 @@ Der Ablauf hat sieben Schritte und einen fakultativen achten.
 
 1. **Einrichtung.** Die unterrichtende Person, die Beobachtenden und die Moderation sitzen nach der Stunde im Stuhlkreis. Die Moderation legt einen inneren Kreis aus Karten mit Analysekategorien auf den Boden, zum Beispiel Sozialform, Handlungsmuster, Lernprinzipien, Medien, Atmosphäre oder Individualisierung. Die Kategorien lassen sich variieren. Darum herum legt sie einen äusseren Kreis mit den zehn Merkmalen guten Unterrichts aus dem Zehnerkatalog (→ B1). Der äussere Ring spielt in den Schritten 1 und 2 noch keine Rolle.
 2. **Stärkenanalyse.** Beobachtende, Moderation und unterrichtende Person notieren auf Blankokarten einer Farbe Beobachtungen, die sie mit einer Stärke der Stunde verbinden. Jede Karte trägt nur ein Stichwort. Die Teilnehmenden erläutern die Karten der Reihe nach und ordnen sie im inneren Kreis den Kategorien zu. Weil nur Stärken betrachtet werden, wird das Gespräch nicht vorschnell zur Fehlersuche.
-3. **Argumentationsketten.** Liegen alle Karten in der Kreismitte, überlegt die Gruppe gemeinsam, welche Merkmale guten Unterrichts in der Stunde gelungen umgesetzt wurden. Nur zwei oder drei werden genauer untersucht. Dabei entsteht eine Argumentationskette, die nachvollziehbar macht, warum und wie etwas gelungen ist. So kommt das Urteil nicht nur aus dem Bauch. Die Überlegungen sollen nicht nur verbal, sondern auch sichtbar entstehen. Darum liegen Kategorien und Gütemerkmale auf verschiedenfarbigen Karten, die sich hin- und herschieben lassen. Ein Beispiel aus Deutsch in einer 7. Klasse: Deutlich war die Transparenz der Leistungserwartung (ein Merkmal des Zehnerkatalogs, → B1). Die Beurteilungskriterien wurden offengelegt. Symbolkarten und ein Plakat mit den Merkmalen halfen den Schüler*innen, ihre Texte selbstständig und kriteriengeleitet zu schreiben und zu reflektieren.
+3. **Argumentationsketten.** Liegen alle Karten in der Kreismitte, überlegt die Gruppe gemeinsam, welche Merkmale guten Unterrichts in der Stunde gelungen umgesetzt wurden. Nur zwei oder drei werden genauer untersucht. Dabei entsteht eine Argumentationskette, die nachvollziehbar macht, warum und wie etwas gelungen ist. So kommt das Urteil nicht nur aus dem Bauch. Die Überlegungen sollen nicht nur verbal, sondern auch sichtbar entstehen. Darum liegen Kategorien und Gütemerkmale auf verschiedenfarbigen Karten, die sich hin- und herschieben lassen. Ein Beispiel aus Deutsch in einer 7. Klasse: Deutlich war die Transparenz der Leistungserwartung (ein Merkmal des Zehnerkatalogs, → B1). Die Beurteilungskriterien wurden offengelegt. Symbolkarten und ein Plakat mit den Merkmalen halfen den Lernenden, ihre Texte selbstständig und kriteriengeleitet zu schreiben und zu reflektieren.
 4. **Stellungnahme der unterrichtenden Person.** Die Lehrperson kommentiert das entstandene Bild. Sie stellt den Bezug zu ihren früheren persönlichen Entwicklungsaufgaben her. Sie benennt, woran sie Fortschritte erkennt oder noch nicht erkennt und ob sich ihr Handlungsrepertoire erweitert hat.
 5. **Analyse kritischer Unterrichtsereignisse.** Auf andersfarbige Karten werden nun die Beobachtungen geschrieben, die mit kritischen oder ungeklärten Fragen zusammenhängen, wieder eine pro Karte. Vorausgesetzt wird, dass die unterrichtende Person aus begründeten Annahmen gehandelt hat. Beobachten und Fragen werden klar von Tipps und Ratschlägen getrennt. Wieder entstehen Argumentationsketten, diesmal zwischen dem kritischen Ereignis, der Analysekategorie und dem Merkmal guten Unterrichts.
 6. **Zweite Stellungnahme der unterrichtenden Person.** Die Lehrperson überlegt mit den Beobachtenden, welche Merkmale in der Stunde noch nicht zum Tragen kamen. Sie setzt die Besprechungspunkte selbst fest und markiert die passenden Karten im äusseren Ring.
@@ -716,11 +716,11 @@ Drei Grundlagen sollen für das Kreisgespräch unbedingt beachtet werden.
 
 | Schritt | Beispiel |
 |---|---|
-| Beobachtung | Die Schüler*innen haben sich in der Hinführung sehr aktiv beteiligt. Die Placemat-Methode (→ T3-03) wurde selbstverständlich durchgeführt. |
+| Beobachtung | Die Lernenden haben sich in der Hinführung sehr aktiv beteiligt. Die Placemat-Methode (→ T3-03) wurde selbstverständlich durchgeführt. |
 | Mögliche Ursache | Die Fishbowl (→ T3-07) in der Erarbeitung war für sie vermutlich eine Doppelung. |
 | Handlungsalternative | Der dritte Schritt des Placemats hätte in der Hinführung wegfallen können. |
 
-**Sicht- und Tiefenstruktur.** Spätestens im dritten Schritt wird diese Unterscheidung wichtig. Auf der Sichtstruktur wird gefragt, welche Handlungen und Entscheidungen beobachtbar waren. Beispiele sind Raum- und Zeitregie, Sozialformwahl, Handlungsmusterwahl oder Inszenierungstechniken. Auf der Tiefenstruktur wird nach der Qualität des methodischen Gangs gefragt, nach der Aktivierung der Schüler*innen und nach der Nutzung des Anregungspotenzials des Themas. Vertiefend dazu → B3 und B7.
+**Sicht- und Tiefenstruktur.** Spätestens im dritten Schritt wird diese Unterscheidung wichtig. Auf der Sichtstruktur wird gefragt, welche Handlungen und Entscheidungen beobachtbar waren. Beispiele sind Raum- und Zeitregie, Sozialformwahl, Handlungsmusterwahl oder Inszenierungstechniken. Auf der Tiefenstruktur wird nach der Qualität des methodischen Gangs gefragt, nach der Aktivierung der Lernenden und nach der Nutzung des Anregungspotenzials des Themas. Vertiefend dazu → B3 und B7.
 
 **Gütekriterien des reflektierenden Dialogs.** Es gibt zehn Kriterien in drei Gruppen:
 
@@ -764,7 +764,7 @@ Ob das Potenzial tatsächlich genutzt wird, lässt sich mit dem SAMR-Modell von 
 
 - **S (Substitution, Ersatz):** Die Technik macht nach, was früher mit Papier, Kreide oder Schulbuch geschah.
 - **A (Augmentation, Intensivierung):** Die Technik erledigt dasselbe effektiver.
-- **M (Modification, Veränderung der Arbeitsformen):** Schülerinnen und Schüler stellen eigene Fragen. Lernwege werden individuell. Feedback und Dokumentation laufen digital.
+- **M (Modification, Veränderung der Arbeitsformen):** Lernende stellen eigene Fragen. Lernwege werden individuell. Feedback und Dokumentation laufen digital.
 - **R (Redefinition, Erneuerung der Lernkultur):** Die Technik ermöglicht neue, schülerzentrierte Lernarrangements, die ohne sie kaum realisierbar wären. Die Fragen der Lernenden leiten den Prozess.
 
 Das erreichte Niveau hängt weniger vom Know-how ab, das sich schnell erweitern lässt, als von der Haltung der Lehrperson.
@@ -813,7 +813,7 @@ An Fern- und Hybridunterricht bestehen fünf didaktische Ansprüche:
 
 Zwölf Prüfsteine bilden den Abschluss. Das sind Prüffragen zur kritischen Bewertung des Erfolgs und zur Analyse von Defiziten bei der Arbeit mit digitalen Medien. Die Verantwortung liegt besonders bei der Schulleitung. Sie soll die digitale Professionalisierung des Kollegiums anstossen, steuern und kontrollieren. Alle zwölf Prüfsteine wurden in den vorangehenden Abschnitten schon angesprochen. Sie gliedern sich in drei Blöcke.
 
-**Für die Schülerinnen und Schüler (Prüfsteine 1 bis 4)**
+**Für die Lernenden (Prüfsteine 1 bis 4)**
 
 1. **Kognitive, emotionale und soziale Aktivierung:** Regen die Aufgaben zum Denken an? Bleibt die Motivation durch die Medien erhalten und flaut nicht nach der Einführung ab? Sehen die Aufgaben Tandem- und Kleingruppenarbeit vor? Werden Methodenkompetenzen und Teamfähigkeit gestärkt?
 2. **Förderung selbstregulierten Lernens:** Können die Lernenden zunehmend selbstreguliert arbeiten und eigene Lernwelten erschliessen? Funktioniert die Selbstkontrolle? Werden die Ergebnisse in der Klasse öffentlich gemacht, gelobt und bei Bedarf kritisiert? Unterstützt Metaunterricht (peer tutoring, Feedbackrunden, Bewusstmachen von Lernstrategien) das mediengestützte Lernen?
@@ -836,4 +836,4 @@ Zwölf Prüfsteine bilden den Abschluss. Das sind Prüffragen zur kritischen Bew
 
 Die zwölf Prüfsteine dienen der kritischen Bewertung des Erfolgs und der Analyse von Defiziten der schulischen Entwicklungsarbeit mit digitalen Medien. Das Nachdenken über digitale Medien ist ebenso wichtig wie die Arbeit mit ihnen. Wo Teile der Unterrichtsarbeit digitalisiert werden, gehört das in eine kooperative Unterrichtsentwicklung. Ein vergleichbarer Katalog mit sechs Leitlinien findet sich bei Holmes et al. (2018).
 
-Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 6.6, S. 171–187.
+Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 6.1 bis 6.6, S. 171–187.

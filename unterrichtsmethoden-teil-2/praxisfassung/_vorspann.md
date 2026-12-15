@@ -26,7 +26,7 @@ Dieses Handbuch beantwortet eine Frage: Welche Methode passt zu meiner Situation
 
 ### So ist eine Karte aufgebaut
 
-Jede Karte trägt eine Nummer der Form Tn-xx (T5-09 ist die neunte Karte im Kapitel T5, das Gruppenpuzzle). Das Kurzprofil darunter nennt Phase, Sozialform, Zeitbedarf, Vorbereitung und Selbstständigkeit. Es folgen acht Abschnitte: Worum geht es? · Wann passt es? · So geht's · Material und Vorbereitung · Darauf achten · Varianten und Kombinationen · Was die Forschung sagt · Beispiel. Nicht jede Karte hat alle Abschnitte. Kurzkarten fassen das Wichtigste in wenigen Sätzen zusammen. Am Ende steht die Fundstelle im Grundlagenwerk.
+Jede Karte trägt eine Nummer der Form Tn-xx (T5-09 ist die neunte Karte im Kapitel T5, das Gruppenpuzzle). Das Kurzprofil darunter nennt Phase, Sozialform, Zeitbedarf, Vorbereitung und Selbstständigkeit. Bei Rahmen- und Werkzeugkarten fehlen Angaben, die dort nicht sinnvoll sind. Es folgen acht Abschnitte: Worum geht es? · Wann passt es? · So geht's · Material und Vorbereitung · Darauf achten · Varianten und Kombinationen · Was die Forschung sagt · Beispiel. Nicht jede Karte hat alle Abschnitte. Kurzkarten fassen das Wichtigste in wenigen Sätzen zusammen. Am Ende steht die Fundstelle im Grundlagenwerk.
 
 ### Abkürzungen
 

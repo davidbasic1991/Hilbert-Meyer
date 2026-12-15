@@ -1,4 +1,4 @@
-# T11 Makromethodik (Meyer/Junghans, Unterrichtsmethoden II, Lektionen 11 und 12)
+# T11 Makromethodik
 
 ## Einführung
 
@@ -162,7 +162,7 @@ Kombination: Die Einrichtungsarbeit bereitet den Individualisierenden Unterricht
 
 ### Was die Forschung sagt
 
-Zur Lernwirksamkeit von Demokratieerziehung gibt es nur wenige empirische Studien. Eine Ausnahme ist Ekholm (2012). In Hatties Metaanalysen (zusammenfassende Auswertungen vieler Studien) taucht sie nicht auf, weil er nichts gefunden hat (S. 423). Effektstärken zu dieser Methode liegen nicht vor.
+Zur Lernwirksamkeit von Demokratieerziehung gibt es nur wenige empirische Studien. Eine Ausnahme ist Ekholm (2012). In Hatties Metaanalysen (zusammenfassende Auswertungen vieler Studien) taucht sie nicht auf, weil er nichts gefunden hat (S. 423). Effektstärken zu dieser Methode liegen nicht vor. Für den Unterricht heisst das: Die Wirkung der Demokratieerziehung ist empirisch kaum abgesichert, und Effektstärken können sie nicht begründen.
 
 ### Beispiel
 
@@ -224,7 +224,7 @@ Gebraucht werden Texte, Tafel und Medien. Im Vorlesungs-Mix dauert der Vortrag 4
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreicht die Direkte Instruktion eine Effektstärke von d = 0,45 (S. 441). Dabei misst d, wie stark eine Massnahme den Lernerfolg im Schnitt steigert. Meyer/Junghans stufen den Wert als «leidlich gut» ein. Für den Unterricht heisst das: Der Wert spricht weder gegen noch für die Direkte Instruktion. Sie bleibt eine von fünf Grundformen, die in ausgewogener Mischung angeboten werden sollen.
+Nach Hattie und Zierer (2020) erreicht die Direkte Instruktion eine Effektstärke von d = 0,45 (S. 441). Dabei misst d, wie stark eine Massnahme den Lernerfolg im Schnitt steigert. Meyer/Junghans stufen den Wert als «leidlich gut» ein. Für den Unterricht heisst das: Der Wert spricht weder gegen noch für die Direkte Instruktion. Sie bleibt eine von fünf Grundformen, die in ausgewogener Mischung angeboten werden sollen. (Zur Einordnung von Effektstärken → B2.)
 
 ### Beispiel
 
@@ -239,7 +239,7 @@ Kurzprofil: Erarbeitung, Übung · EA, TA · ≈ feste Zeitbänder · Vorbereitu
 
 ### Worum geht es?
 
-Individualisierender Unterricht ist die dritte Säule des Drei-Säulen-Modells. Die Lernenden arbeiten überwiegend allein, selten zu zweit, an einem eigenen Lernpensum. Nach und nach bestimmen sie selbst Reihenfolge, Partner, Methoden und Tempo. Der Begriff ist enger als «individuelles Fördern», das in allen fünf Grundformen stattfinden soll. Man unterscheidet eine radikale und eine moderate Form, die Innere Differenzierung leistet. Beschrieben ist die radikale Form; ob alle Aussagen auch für die moderate Form gelten, ist offen. Die radikale Form ist in wichtigen Punkten ein Gegenmodell zur Direkten Instruktion und der zentrale Bezugspunkt für das Unterrichtsangebot der ganzen Schule.
+Individualisierender Unterricht ist die dritte Säule des Drei-Säulen-Modells. Die Lernenden arbeiten überwiegend allein, selten zu zweit, an einem eigenen Lernpensum. Nach und nach bestimmen sie selbst Reihenfolge, Partner, Methoden und Tempo. Der Begriff ist enger als «individuelles Fördern», das in allen fünf Grundformen stattfinden soll. Man unterscheidet eine radikale und eine moderate Form, die Innere Differenzierung leistet. Beschrieben ist die radikale Form; ob die Aussagen auch für die moderate gelten, ist offen. Die radikale Form ist in wichtigen Punkten ein Gegenmodell zur Direkten Instruktion und der zentrale Bezugspunkt für das Unterrichtsangebot der ganzen Schule.
 
 ### Wann passt es?
 
@@ -253,8 +253,8 @@ Einen festen Ablauf gibt es nicht. Die Bausteine haben keine verbindliche Reihen
 
 1. **Individuelles Curriculum.** Alle erhalten ein zugeschnittenes Curriculum aus Pflichtpensum, ergänzt durch freiwillige oder Wahlpflichtaufgaben.
 2. **Individuelle Lernplanung.** Die Lernenden planen mit Hilfe der Lehrpersonen, etwa mit Lernlandkarten.
-3. **Arbeit am Pensum.** Sie arbeiten in einer vorbereiteten Lernumgebung, bestimmen ihr Tempo selbst und regulieren sich zunehmend selbst.
-4. **Rechenschaft.** In regelmässigen Abständen berichten sie der Lehrperson über ihren Lernfortschritt.
+3. **Arbeit am Pensum.** Sie arbeiten in einer vorbereiteten Lernumgebung, bestimmen ihr Tempo und regulieren sich zunehmend selbst.
+4. **Rechenschaft.** Sie berichten regelmässig der Lehrperson über ihren Lernfortschritt.
 5. **Metaunterricht.** Reflexionsschleifen und Metaunterricht helfen, über den eigenen Lernweg nachzudenken.
 
 Die Lehrperson wird zur Lernprozessberaterin, also zum Coach. Sie hilft bei der Planung und hält sich während der Arbeit zurück. Sie beobachtet und berät einzelne Lernende. Sie achtet auf die vorgesehenen Lernkontrollen und hilft beim konstruktiven Umgang mit Fehlern. Für jede Person ermittelt sie die «nächste Zone der Entwicklung» und unterstützt auf dem Weg dorthin. Die Lernenden sind, frei nach Maria Montessori, Baumeister*innen ihrer selbst.
@@ -286,7 +286,7 @@ Je nach Arbeitsform gilt:
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreicht der Individualisierende Unterricht eine Effektstärke von d = 0,23 (S. 441). Dabei misst d, wie stark eine Massnahme den Lernerfolg im Schnitt steigert. Zum Vergleich: Direkte Instruktion erreicht d = 0,45, Kooperatives Lernen d = 0,47. Meyer/Junghans bewerten den Wert von 0,23 als «überraschend schlecht». Sie verneinen, dass man auf den Ausbau verzichten sollte: Was bildungstheoretisch sinnvoll ist, wird durch mangelhafte Umsetzung nicht ungültig. Für den Unterricht heisst das: Der tiefe Wert ist eher ein Warnhinweis, dass die Form sehr anspruchsvoll ist.
+Nach Hattie und Zierer (2020) erreicht der Individualisierende Unterricht eine Effektstärke von d = 0,23 (S. 441). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Zum Vergleich: Direkte Instruktion erreicht d = 0,45, Kooperatives Lernen d = 0,47. Meyer/Junghans bewerten den Wert von 0,23 als «überraschend schlecht». Sie verneinen, dass man auf den Ausbau verzichten sollte: Was bildungstheoretisch sinnvoll ist, wird durch mangelhafte Umsetzung nicht ungültig. Für den Unterricht heisst das: Der tiefe Wert ist eher ein Warnhinweis, dass die Form sehr anspruchsvoll ist. (Zur Einordnung von Effektstärken → B2.)
 
 ### Beispiel
 
@@ -359,7 +359,7 @@ Bei der Freiarbeit bestimmen die Lernenden selbst, welches Thema sie bearbeiten,
 
 Dem Individualisierenden Unterricht, zu dem die Freiarbeit gehört, wird ein hohes Lernpotenzial zugeschrieben. Die Lernenden entscheiden zunehmend selbst über Reihenfolge, Partnerinnen und Partner sowie Methoden. Sie bauen ein eigenes Bildungsprofil auf und erleben Autonomie, Kompetenz und Selbstwirksamkeit (das Gefühl, selbst etwas zu bewirken). Gefördert werden zudem Methodenkompetenz, selbstreguliertes Lernen (Lernen mit eigener Planung und Kontrolle) und Selbstwertgefühl. Diese Angaben gelten für den Individualisierenden Unterricht insgesamt.
 
-Nicht alle Lernenden profitieren gleich. Robuste und leistungsmotivierte Schülerinnen und Schüler gewinnen besonders. Leistungsschwächere und unmotivierte kommen mit einer stärker vorstrukturierten Aufgabe eher zum Ziel.
+Nicht alle Lernenden profitieren gleich. Robuste und leistungsmotivierte Lernende gewinnen besonders. Leistungsschwächere und unmotivierte kommen mit einer stärker vorstrukturierten Aufgabe eher zum Ziel.
 
 ### So geht's
 
@@ -403,7 +403,7 @@ Kurzprofil: Erarbeitung, Übung · TA · Patenschaft z. B. ein Schuljahr · Vorb
 
 ### Worum geht es?
 
-Beim Helfersystem erklären Schülerinnen und Schüler einander den Lernstoff, und zwar «auf Augenhöhe». Es heisst auch «Schüler*innen helfen Schüler*innen» oder Helfersysteme, englisch peer tutoring. Ein professionell aufgebautes und gepflegtes Helfersystem gehört zur vorbereiteten Lernumgebung im Klassenraum. Eine Variante ist die Patenschaft: Eine meist ältere Schülerin oder ein älterer Schüler begleitet und betreut über längere Zeit, z. B. ein ganzes Schuljahr, eine jüngere Person.
+Beim Helfersystem erklären Lernende einander den Lernstoff, und zwar «auf Augenhöhe». Es heisst auch «Schüler*innen helfen Schüler*innen» oder Helfersysteme, englisch peer tutoring. Ein professionell aufgebautes und gepflegtes Helfersystem gehört zur vorbereiteten Lernumgebung im Klassenraum. Eine Variante ist die Patenschaft: Eine meist ältere Schülerin oder ein älterer Schüler begleitet und betreut über längere Zeit, z. B. ein ganzes Schuljahr, eine jüngere Person.
 
 ### Wann passt es?
 
@@ -425,10 +425,10 @@ Ein fester Ablauf ist nicht vorgegeben. Folgende Bausteine gehören dazu:
 
 ### Darauf achten
 
-- **Helfende schulen:** Schülerinnen und Schüler verstehen unter Helfen oft etwas anderes als Lehrpersonen. Sie erwarten, dass die helfende Person die Lösung vorsagt. Das ist nicht gemeint. Eine Schulung der Helfenden beugt dem vor.
+- **Helfende schulen:** Lernende verstehen unter Helfen oft etwas anderes als Lehrpersonen. Sie erwarten, dass die helfende Person die Lösung vorsagt. Das ist nicht gemeint. Eine Schulung der Helfenden beugt dem vor.
 - **Ergänzen, nicht ersetzen:** Das Helfersystem wirkt am meisten als Ergänzung zur Lehrerarbeit. Die Entlastung darf nicht dazu führen, dass es die Lehrperson ersetzt.
 - **Professionell aufbauen und pflegen:** Das System braucht laufende Pflege.
-- **Nicht nur die Besten einsetzen:** Alle Schülerinnen und Schüler sollen Gelegenheit zum Helfen bekommen.
+- **Nicht nur die Besten einsetzen:** Alle Lernenden sollen Gelegenheit zum Helfen bekommen.
 - **Bei Patenschaften langfristig begleiten:** Die Begleitung läuft über längere Zeit.
 
 ### Varianten und Kombinationen
@@ -439,7 +439,7 @@ Ein fester Ablauf ist nicht vorgegeben. Folgende Bausteine gehören dazu:
 
 ### Was die Forschung sagt
 
-Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg steigert. Nach Hattie (2013) erreicht peer tutoring (Lernen durch Helfen unter Gleichaltrigen) eine relativ hohe Effektstärke von d = 0,55 (S. 429). Für den Unterricht heisst das: Das Helfen unter Lernenden zeigt eine relativ hohe Wirkung und ist eine sinnvolle Ergänzung zur Lehrerarbeit.
+Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg steigert. Nach Hattie (2013) erreicht peer tutoring (Lernen durch Helfen unter Gleichaltrigen) eine relativ hohe Effektstärke von d = 0,55 (S. 429). Für den Unterricht heisst das: Das Helfen unter Lernenden zeigt eine relativ hohe Wirkung und ist eine sinnvolle Ergänzung zur Lehrerarbeit. (Zur Einordnung von Effektstärken → B2.)
 
 ### Beispiel
 
@@ -552,7 +552,7 @@ Die Werkstattarbeit wird uneinheitlich zugeordnet, teils dem Kooperativen, teils
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreicht kooperatives Lernen eine Effektstärke von d = 0,47 (S. 441). Dabei misst d, wie stark eine Methode den Lernerfolg im Schnitt steigert. Meyer/Junghans berichten, dass sie Direkte Instruktion und Kooperativen Unterricht als «leidlich gut» einstufen. In derselben Tabelle stehen «Kooperatives statt individualisiertem Lernen» mit d = 0,62 und «Lernen in Kleingruppen» mit d = 0,49 (nur bei Hattie 2013), beide nicht erläutert (S. 441). Für den Unterricht heisst das: Der Wert ist mittelmässig (leidlich gut). Ob er genau den Kooperativen Unterricht im weiteren Sinn trifft, ist unsicher.
+Nach Hattie und Zierer (2020) erreicht kooperatives Lernen eine Effektstärke von d = 0,47 (S. 441). Dabei misst d, wie stark eine Methode den Lernerfolg im Schnitt steigert. Meyer/Junghans berichten, dass sie Direkte Instruktion und Kooperativen Unterricht als «leidlich gut» einstufen. In derselben Tabelle stehen «Kooperatives statt individualisiertem Lernen» mit d = 0,62 und «Lernen in Kleingruppen» mit d = 0,49 (nur bei Hattie 2013), beide nicht erläutert (S. 441). Für den Unterricht heisst das: Der Wert ist mittelmässig (leidlich gut). Ob er genau den Kooperativen Unterricht im weiteren Sinn trifft, ist unsicher. (Zur Einordnung von Effektstärken → B2.)
 
 ### Beispiel
 
@@ -750,7 +750,7 @@ Kurzprofil: Präsentation am Ende von Arbeitsprozessen · PL, Schulöffentlichke
 
 ### Worum geht es?
 
-Bei der Marktplatzarbeit zeigen Schülerinnen und Schüler oder ganze Klassen als Standbesitzende (die Präsentierenden) ihre Arbeitsergebnisse aus den drei Säulen des Unterrichts. Das Publikum ist die Öffentlichkeit der Schule oder ausserhalb der Schule. Die übrigen Lernenden sind Marktbesuchende: Sie hören zu, schauen an, applaudieren und diskutieren. Das Konzept umfasst Präsentationen in gestufter Öffentlichkeit, den Profilmarkt und die Talentshow.
+Bei der Marktplatzarbeit zeigen Lernende oder ganze Klassen als Standbesitzende (die Präsentierenden) ihre Arbeitsergebnisse aus den drei Säulen des Unterrichts. Das Publikum ist die Öffentlichkeit der Schule oder ausserhalb der Schule. Die übrigen Lernenden sind Marktbesuchende: Sie hören zu, schauen an, applaudieren und diskutieren. Das Konzept umfasst Präsentationen in gestufter Öffentlichkeit, den Profilmarkt und die Talentshow.
 
 Auch genannt: Marktplatz als Symbol für die schulinterne Öffentlichkeit. Im Schulmodell (→ T11-15) findet alle vier Wochen ein Wochenmarkt auf dem Marktplatz statt.
 
@@ -841,7 +841,6 @@ Bei offenen Aufgabenstellungen zuerst den Aufgabenkern bestimmen, dann klären, 
 ### Darauf achten
 
 - **Nicht nur abwechseln:** Ohne gemeinsamen Inhalt bleibt der Mehrwert aus. Einen gemeinsamen Kern suchen.
-- **Schwerpunkte ausgleichen:** Im Schulangebot sollten alle Grundformen auftauchen.
 - **Keine Monokultur:** Im Forst bringen Monokulturen kurzfristig mehr Gewinn, sind aber anfälliger, etwa gegen Stürme. Ebenso macht, wer nur eine Form ausbaut, das Angebot anfälliger. Jede Grundform kann gut oder schlecht verwirklicht werden.
 - **Individualisierenden Unterricht nicht aufgeben:** Er ist anspruchsvoll, und die flächendeckende Einführung braucht noch erhebliche Entwicklungsarbeit. Diese Arbeit einplanen.
 - **Ausgewogenheit vor Ort entscheiden:** Sie lässt sich nicht am grünen Tisch festlegen, sondern folgt dem Bildungsauftrag von Schule, Klassen und Kursen. Reformschulen wie die Laborschule Bielefeld sollen zeigen, dass bei gleich grossen Anteilen der drei Säulen und kluger Verschränkung hohe Lernerfolge möglich sind. Belege dazu werden nicht genannt.
@@ -854,7 +853,7 @@ Bei offenen Aufgabenstellungen zuerst den Aufgabenkern bestimmen, dann klären, 
 
 ### Was die Forschung sagt
 
-Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg im Schnitt steigert. Nach Hattie und Zierer (2020) erreicht kooperatives statt individualisiertem Lernen d = 0,62, kooperatives Lernen d = 0,47 und Direkte Instruktion d = 0,45. Individualisierender Unterricht kommt auf d = 0,23 (S. 441). Lernen in Kleingruppen erreicht d = 0,49, dieser Wert steht nur bei Hattie (2013) (S. 441). Meyer/Junghans werten die Direkte Instruktion und das kooperative Lernen als «leidlich gut», den individualisierenden Unterricht als «überraschend schlecht» (S. 441). Für den Unterricht heisst das: Der tiefe Wert spricht nicht dafür, den individualisierenden Unterricht aufzugeben, denn mangelhafte Umsetzung nimmt einer sinnvollen Form nicht ihre Gültigkeit. Offen bleibt, in welchem Verhältnis beide Formen angeboten werden sollen.
+Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg im Schnitt steigert. Nach Hattie und Zierer (2020) erreicht kooperatives statt individualisiertem Lernen d = 0,62, kooperatives Lernen d = 0,47 und Direkte Instruktion d = 0,45. Individualisierender Unterricht kommt auf d = 0,23 (S. 441). Lernen in Kleingruppen erreicht d = 0,49, dieser Wert steht nur bei Hattie (2013) (S. 441). Meyer/Junghans werten die Direkte Instruktion und das kooperative Lernen als «leidlich gut», den individualisierenden Unterricht als «überraschend schlecht» (S. 441). Für den Unterricht heisst das: Der tiefe Wert spricht nicht dafür, den individualisierenden Unterricht aufzugeben, denn mangelhafte Umsetzung nimmt einer sinnvollen Form nicht ihre Gültigkeit. Offen bleibt, in welchem Verhältnis beide Formen angeboten werden sollen. (Zur Einordnung von Effektstärken → B2.)
 
 ### Beispiel
 
@@ -937,7 +936,7 @@ Praktika passen in der Sekundarstufe I und II. Aus den fünf Kriterien ergibt si
 
 ### So geht's
 
-Einen festen Ablauf gibt es nicht. Fünf Kriterien eines anspruchsvollen, empirisch gestützten Konzepts zur Gestaltung von Praktika in der Lehrerbildung (Arnold et al. 2011) sollen auch für Praktika von Schülerinnen und Schülern gelten. Sie lassen sich als Bausteine lesen, nicht als zeitliche Abfolge:
+Einen festen Ablauf gibt es nicht. Fünf Kriterien eines anspruchsvollen, empirisch gestützten Konzepts zur Gestaltung von Praktika in der Lehrerbildung (Arnold et al. 2011) sollen auch für Praktika von Lernenden gelten. Sie lassen sich als Bausteine lesen, nicht als zeitliche Abfolge:
 
 1. **Rollen klären.** Praktikumseinrichtungen und Lehrpersonen sprechen die Rollen klar ab.
 2. **Lernbedarf feststellen.** Der individuelle Lernbedarf der Praktikantin oder des Praktikanten wird diagnostiziert.
@@ -1026,7 +1025,7 @@ Eingeplant werden ein bis zwei Wochen, im Beispiel der Radtour die Herbstferien.
 
 ### Varianten und Kombinationen
 
-Aufwendiger ist das Projekt *High Seas High School* der Hermann-Lietz-Schule Spiekeroog. Schülerinnen und Schüler aus ganz Europa segeln mehrere Wochen auf einem Grosssegler (einem grossen Segelschiff) quer über den Atlantik. Sie eignen sich nautische Grundfertigkeiten an und erhalten an Bord Unterricht nach gymnasialem Lehrplan.
+Aufwendiger ist das Projekt *High Seas High School* der Hermann-Lietz-Schule Spiekeroog. Lernende aus ganz Europa segeln mehrere Wochen auf einem Grosssegler (einem grossen Segelschiff) quer über den Atlantik. Sie eignen sich nautische Grundfertigkeiten an und erhalten an Bord Unterricht nach gymnasialem Lehrplan.
 
 ### Beispiel
 
@@ -1041,7 +1040,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 436.
 
 ### T11-19 Runder Tisch
 
-Der Runde Tisch ist ein Konzept des Schweizer Psychologen Fritz Oser (1937–2019). Konflikte sollen in ethischen Diskursen gelöst werden. Ein realistischer Diskurs ist ein Gespräch, in dem alle Sichtweisen einbezogen werden. Dafür unterbricht die Lehrperson die Sacharbeit und klärt den Vorfall mit der Klasse; wird etwa ein Schüler für eine falsche Antwort ausgelacht, bleibt es nicht beim eigenen Urteil. Gemeinsam wird besprochen, wie der Vorfall aus verschiedenen Perspektiven zu beurteilen ist und welche Regeln künftig gelten; der Runde Tisch dient als Lerngerüst der Einrichtungsarbeit (→ T11-02).
+Der Runde Tisch ist ein Konzept des Schweizer Psychologen Fritz Oser (1937–2019). Konflikte sollen in ethischen Diskursen gelöst werden. Ein realistischer Diskurs ist ein Gespräch, in dem alle Sichtweisen einbezogen werden. Dafür unterbricht die Lehrperson die Sacharbeit und klärt den Vorfall mit der Klasse; wird etwa jemand für eine falsche Antwort ausgelacht, bleibt es nicht beim eigenen Urteil. Gemeinsam wird besprochen, wie der Vorfall aus verschiedenen Perspektiven zu beurteilen ist und welche Regeln künftig gelten; der Runde Tisch dient als Lerngerüst der Einrichtungsarbeit (→ T11-02).
 
 Zum Weiterlesen: Oser (1998).
 
