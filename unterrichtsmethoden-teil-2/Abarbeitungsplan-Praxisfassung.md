@@ -57,7 +57,6 @@ Die Fragen vom 14. Dezember 2026 und die Antworten darauf. Sie bestätigen den B
 | B11 | Listenlastigkeit (3 454 Listenpunkte gegenüber 1 959 Absätzen), kaum Überleitungen | alle Karten | mittel | AP3 | T6 |
 | B12 | Umfang (367 Seiten); T0-Theorie teils «nice to know» (12 Prüfsteine zur Digitalisierung, Kompetenzstufenmodelle, Planungsraster) | T0, gesamt | mittel | AP5 | T12 |
 | B13 | Nähe zum Buchtext in den Karten nicht gemessen (in Teil 5 der Landkarte waren elf zu nahe Stellen gefunden und behoben worden) | alle Karten | mittel | AP3 | T11 |
-| B14 | Urheberrecht: Das Handbuch gibt ein veröffentlichtes Buch sehr detailliert wieder. Bei Weitergabe oder Veröffentlichung ist zu klären, was zulässig ist (keine Rechtsberatung). | gesamt | hoch | AP0 (Entscheid E1) | – |
 | B15 | Der Word-Build hat keinen Filter für Lesende; Arbeitsdateien gehen 1:1 ins Dokument | `handbuch/werkzeuge/build_handbuch.js` | hoch | AP1 | T1 |
 | B16 | Längere Satzlänge: Ø 19,1 Wörter, 14 % über 25 Wörter, Belegklammern zerreissen Sätze | alle Karten | mittel | AP3 | T7 |
 
@@ -71,7 +70,7 @@ Erledigt bzw. nur zur Information:
 
 | ID | Frage | Optionen | Empfehlung |
 |---|---|---|---|
-| E1 | **Verwendung und Weitergabe** | (a) nur eigener Gebrauch · (b) Kollegium / Schule · (c) breitere Weitergabe oder Veröffentlichung | Vor (b) oder (c) urheberrechtlich klären (B14). Davon hängt ab, wie detailliert die Praxisfassung den Buchinhalt wiedergeben darf. |
+| E1 | **Verwendung** | (a) eigener Gebrauch · (b) Kollegium / Schule · (c) breitere Verwendung | Bestimmt Detailgrad, Ton und Umfang der Praxisfassung. |
 | E2 | **Zwei Fassungen** | Arbeitsfassung bleibt als Beleggrundlage unverändert, die Praxisfassung entsteht neu in eigenem Ordner · oder Umbau in den bestehenden Dateien | Zwei Fassungen. Ordner `unterrichtsmethoden-teil-2/praxisfassung/`. |
 | E3 | **Kritische Einordnung (Leitfaden Punkt 4)** | (a) keine zusätzliche Literatur, Punkt 4 bleibt bewusst begrenzt · (b) knapper Hinweiskasten zu Grenzen der Effektstärken mit 1–2 zusätzlichen Quellen · (c) systematische Einordnung mit weiterer Literatur | (b). Bleibt im Rahmen und behebt B8 sichtbar. |
 | E4 | **Belegform in der Praxisfassung** | eine Fundstelle pro Karte am Ende · Kurzbelege «(S. x)» nur bei Zahlen und Studien · bisherige Belegdichte | Eine Fundstelle pro Karte. Zusätzlich «(S. x)» nur bei Effektstärken und Studienergebnissen. Die Kennzeichnung «(aus dem Textzusammenhang)» entfällt; die Rückverfolgung läuft über die Arbeitsfassung. |
