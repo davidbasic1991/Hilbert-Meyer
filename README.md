@@ -2,6 +2,8 @@
 
 Aus drei Büchern von Hilbert Meyer und einem Dokument zur Unterrichtsvorbereitung entsteht in vier Etappen ein Gesamthandbuch mit Praxisleitfaden für Lehrpersonen.
 
+> **Nächste Schritte:** siehe `UEBERGABE.md` (Praxisfassungen von Methodenhandbuch und Gesamthandbuch).
+
 ## Etappen
 
 1. **Einzel-Extraktion**: pro Quelle eine geprüfte Notiz (N1 bis N4)
@@ -28,7 +30,7 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 | 1: Prüfbericht | deckt N1 bis N4 ab (Detailberichte n1a bis n4e); N3 wurde nach der Prüfung korrigiert |
 | 2: Synthese | überarbeitete Fassung in `etappe-2/Synthese.md` (Entwurf von Gemini, gegen N1 bis N4 geprüft und korrigiert; die erste Fassung bleibt in der Git-Historie), wartet auf Freigabe |
 | 3: Praxis-Transfer | Unterrichtsleitfaden geprüft und überarbeitet (Etappe 3 zur Freigabe) |
-| 4: Gesamthandbuch | Gesamthandbuch (Word-Fassung und Markdown mit Quellen nach Meyer, gestaltete PDF-Fassung) zur Freigabe |
+| 4: Gesamthandbuch | Gesamthandbuch (Word-Fassung und Markdown mit Quellen nach Meyer, gestaltete PDF-Fassung) inhaltlich fertig; Einschätzung nach dem Acht-Punkte-Leitfaden ≈ 53 %, für Lesende so nicht einsetzbar; Überarbeitung zur Praxisfassung offen (`etappe-4/Abarbeitungsplan-Praxisfassung.md`) |
 
 ## Inhalt von `etappe-1/`
 
@@ -58,3 +60,14 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 - `word-build/`: Skripte, mit denen die Word-Fassung gebaut wurde
 - `Gesamthandbuch.pdf`: gestaltete PDF-Fassung
 - `pdf-build/`: Skripte, Stylesheet, Schriften und Grafiken, mit denen die PDF-Fassung gebaut wurde
+- `Einschaetzung-Leitfaden-Lesbarkeit.md`: Bewertung nach dem Acht-Punkte-Leitfaden mit Kennzahlen (≈ 53 %)
+- `Abarbeitungsplan-Praxisfassung.md`: Befunde, Entscheidungen, Arbeitspakete und Tests für die Praxisfassung
+- `werkzeuge/messung.py`: Messskript für die Kennzahlen und Tests
+
+## Zusatzmodul Methodenhandbuch: `unterrichtsmethoden-teil-2/`
+
+Methodeninventar zu Q3 (*Unterrichtsmethoden II*, Praxisband): `Methodeninventar-Q3.md` (Inhaltsverzeichnis, Ordnung der Methoden, Fundstellen, Threadvorschlag, Qualitätscheck), Detailtabellen in `inventar/`, Prüfprotokolle in `pruefung/`. Status: Entwurf zur Kontrolle der Seitenzahlen gegen das gedruckte Buch; keine Ausarbeitung der Methoden gestartet.
+
+- `M2-Methodenlandkarte.md` (Etappe M2): Übersichtstabelle aller 119 Methodenkarten, Ordnung nach Unterrichtsphasen und Zielen, Verwandtschaften und Meyers Grundgedanken zur Methodenwahl; zur Freigabe.
+- `handbuch/`: Gesamtbuch (Methodenlandkarte + Karten T0–T11) als Markdown und Word sowie die Landkarte als Word, **Arbeitsfassung mit internen Vermerken, nicht zur Weitergabe**; dazu Build- und Messwerkzeuge.
+- `Abarbeitungsplan-Praxisfassung.md`: Befunde, Entscheidungen, Arbeitspakete und Tests für die Überarbeitung zur Praxisfassung für Lehrpersonen. Bewertung nach dem Acht-Punkte-Leitfaden in `pruefung/Einschaetzung-Leitfaden-Lesbarkeit.md` (rund 50 %, so nicht einsetzbar).
