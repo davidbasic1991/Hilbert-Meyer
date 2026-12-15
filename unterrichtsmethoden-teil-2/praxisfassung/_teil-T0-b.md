@@ -42,7 +42,7 @@ Die internationale Forschung kennt oft nur zwei Grundformen: die Direkte Instruk
 
 **Drei Säulen und zwei Seiten.** Die Grundformen 2 bis 4 sind die Säulen. Weil diese drei parallel gesetzt sind, spricht man vom Drei-Säulen-Modell der Unterrichtsorganisation. Einrichtungs- und Marktplatzarbeit bilden die stützenden Seiten links und rechts. Die drei Säulen stehen nicht in Konkurrenz, sondern ergänzen sich in ihrer Lernwirksamkeit. Das war nicht immer so: In der Reformpädagogik wurde heftig gestritten, welche Säule man stärken und welche man abschaffen sollte. Die Erwartung ist heute, dass kluge Verknüpfung den Lernerfolg verbessert.
 
-**Unterscheidungskriterien.** Die Grundformen unterscheiden sich in der bevorzugten Sozialform, im Niveau der Selbstregulation (der Fähigkeit, das eigene Lernen selbst zu steuern) und in den Rollen von Lehrenden und Lernenden. An anderer Stelle werden die Kriterien etwas anders benannt: didaktische Funktion, soziale Architektur und Niveau der Selbstregulation. Digitale Formate bilden keine eigene Säule, weil sie in jeder Grundform vorkommen.
+**Unterscheidungskriterien.** Die Grundformen unterscheiden sich in der bevorzugten Sozialform, im Niveau der Selbstregulation (der Fähigkeit, das eigene Lernen selbst zu steuern) und in den Rollen von Lehrenden und Lernenden. Anderswo lauten sie etwas anders. Dort heissen sie didaktische Funktion, soziale Architektur und Niveau der Selbstregulation. Digitale Formate gelten nicht als eigene Säule. Sie kommen in jeder Grundform vor.
 
 **Typische Arbeitsformen.** Das Schaubild der Grundformen ordnet zu:
 - Einrichtungsarbeit: Klassenstunden und Planungssitzungen.
@@ -112,7 +112,7 @@ Ein Beispiel ist das Planspiel einer Studentin in einem Oberstufen-Geografiekurs
 
 **Stimmigkeit.** Das Gütekriterium heisst Stimmigkeit. Andere sprechen von Passung oder Adaptivität. Gemeint ist, dass sich die Entscheidungen in den sechs Dimensionen ergänzen und sich nicht gegenseitig neutralisieren oder beschädigen. Erfahrene Lehrkräfte urteilen oft intuitiv darüber. Das Sechseck erlaubt es, solche Bauchurteile zu begründen. Stimmigkeit bedeutet nicht, sich einseitig dem Lernstand anzupassen. Sie bedeutet, mit fordernden Zielen in die nächste Zone der Entwicklung zu führen.
 
-**Warum kein Siebeneck?** Medien wurden als siebte Ecke erwogen. Sie bilden aber keine eigene Dimension. Sie kommen nicht in jeder Sekunde des Unterrichts zum Einsatz. Vor allem gehen sie in der Inhalts-, Ziel- und Handlungsdimension auf. Sie sind tiefgekühlte Ziel-Inhalt-Methoden-Angebote, die erst im methodischen Handeln aufgetaut werden. Auch Leistungsbeurteilung, Beratung, Gesundheitssorge und ästhetische Gestaltung fallen nur hin und wieder an. Sie sind zusätzliche Aspekte, keine Grunddimensionen. Die Raumstruktur zählt dagegen zu den sechs Ecken. Die Raumgestaltung ist direkt in die Darstellung der Sozialformen und der virtuellen Lernräume integriert.
+**Warum kein Siebeneck?** Medien wurden als siebte Ecke erwogen. Sie bilden aber keine eigene Dimension. Sie werden nicht ständig, sondern nur zeitweise eingesetzt. Vor allem gehen sie in der Inhalts-, Ziel- und Handlungsdimension auf. Sie sind tiefgekühlte Ziel-Inhalt-Methoden-Angebote, die erst im methodischen Handeln aufgetaut werden. Auch Leistungsbeurteilung, Beratung, Gesundheitssorge und ästhetische Gestaltung fallen nur hin und wieder an. Sie sind zusätzliche Aspekte, keine Grunddimensionen. Die Raumstruktur zählt dagegen zu den sechs Ecken. Die Raumgestaltung ist direkt in die Darstellung der Sozialformen und der virtuellen Lernräume integriert.
 
 ### Sicht- und Tiefenstruktur
 
@@ -141,43 +141,43 @@ Sicht- und Tiefenstruktur sind weitgehend unabhängig voneinander variierbar. Da
 
 Die Unterrichtsprinzipien stammen nicht aus einem bestimmten Unterrichtskonzept. Verschiedene Autorinnen und Autoren haben sie entwickelt. Sie gelten auch für die Methodenkarten dieses Handbuchs.
 
-**Verschiedenheit nutzen.** Kinder und Jugendliche sollen Schule als Gemeinschaft der Unterschiedlichen erleben, in der alle gleichermassen akzeptiert werden. Die Aufgabe ist, Verschiedenheit didaktisch und methodisch klug zu nutzen.
+**Verschiedenheit nutzen.** Schule soll für Kinder und Jugendliche eine Gemeinschaft sein, in der Verschiedene gleichberechtigt angenommen sind. Die Aufgabe ist, Verschiedenheit didaktisch und methodisch klug zu nutzen.
 
-**Sinnstiftend kommunizieren.** Die Stärke der Schule ist, Inhalten Sinn und Bedeutung zu geben. Erst dann sind sie wirklich angeeignet. Sinnvorstellungen von Schülerinnen und Schülern und Bildungsvorstellungen von Lehrenden können auseinanderliegen. Solche Differenzen sollen kritisch-konstruktiv und respektvoll bearbeitet werden.
+**Sinnstiftend kommunizieren.** Schule kann Inhalten Sinn und Bedeutung verleihen. Erst dann sind die Inhalte wirklich angeeignet. Sinnvorstellungen von Schülerinnen und Schülern und Bildungsvorstellungen von Lehrenden können auseinanderliegen. Solche Differenzen sollen kritisch-konstruktiv und respektvoll bearbeitet werden.
 
 **Visualisieren.** Lerninhalte sollen sichtbar gemacht werden. Visualisierungen fördern das Verstehen und helfen beim Speichern im Arbeits- und Langzeitgedächtnis. Sie schaffen eine gemeinsame Grundlage, denn alle haben denselben Zugriff auf den Inhalt. Für leistungsschwächere Lernende sind sie ein wichtiges Lerngerüst. Es hilft beim Folgen des Gesprächs und erleichtert den Wiedereinstieg nach Abschweifungen.
 
 **Reflexivität stärken.** Der Lernerfolg steigt erheblich, wenn Schülerinnen und Schüler immer wieder angehalten werden, über ihr eigenes Lernen nachzudenken. Dafür eignen sich Handlungsmuster wie Feedback, Lerntagebuch, Reflexionsgespräch und Metaunterricht.
 
-Solche Prinzipien sind abstrakte Maximen mit hohem Aufforderungscharakter. Man kann aus ihnen nicht logisch ableiten, wie der Unterricht am nächsten Morgen aussehen soll. Sie müssen mit Fantasie und Fachverstand auf das eigene Zielkonzept und die Rahmenbedingungen zugeschnitten werden.
+Solche Prinzipien sind abstrakte Maximen mit hohem Aufforderungscharakter. Der Unterricht des nächsten Morgens lässt sich aus ihnen nicht zwingend herleiten. Sie müssen mit Fantasie und Fachverstand auf das eigene Zielkonzept und die Rahmenbedingungen zugeschnitten werden.
 
 ### Sechs Didaktische Standards
 
-Die sechs Didaktischen Standards haben nichts mit den Bildungsstandards der Kultusministerkonferenz zu tun. Sie messen keine Schülerleistungen. Gemeint sind *opportunity-to-learn-standards*, also Standards für qualifizierte Lerngelegenheiten. Sie sollen es allen, auch den Leistungsschwächeren, ermöglichen, bildende Erfahrungen zu machen. Es sind normative Setzungen, also Festlegungen, wie Unterricht sein soll. Sie lassen sich nicht aus Befunden ableiten. Befunde können aber zeigen, dass ihre Umsetzung möglich ist. Die sechs Standards lauten:
+Die sechs Didaktischen Standards haben nichts mit den Bildungsstandards der Kultusministerkonferenz zu tun. Sie messen keine Schülerleistungen. Gemeint sind *opportunity-to-learn-standards*, also Standards für qualifizierte Lerngelegenheiten. Auch Leistungsschwächere sollen dadurch bildende Erfahrungen machen können. Es sind normative Setzungen, also Festlegungen, wie Unterricht sein soll. Sie lassen sich nicht aus Befunden ableiten. Befunde können aber zeigen, dass ihre Umsetzung möglich ist. Die sechs Standards lauten:
 
-1. Schulische Bildung entfaltet sich in einer Dialektik von Führung und Selbsttätigkeit. Man lässt die Lernenden nicht von Beginn an alles selbst machen.
-2. Übergeordnetes Ziel des Unterrichts ist die Beförderung von Mündigkeit. Sie ist nur erreichbar, wenn die Lernenden lernen, selbstgesteuert zu arbeiten.
+1. Bildung in der Schule entsteht im Wechselspiel von Führung und Selbsttätigkeit (Dialektik). Die Lernenden machen nicht von Beginn an alles selbst.
+2. Oberstes Ziel des Unterrichts ist es, Mündigkeit zu fördern. Dazu müssen die Lernenden selbstgesteuert arbeiten lernen.
 3. Lernen ist immer ein Lernen mit Kopf, Herz und Hand.
 4. Unterricht hat dialogischen Charakter.
-5. Unterricht ist inhaltsbezogen. Im Zentrum steht ein vorgegebenes oder selbst gesetztes Thema.
-6. Lernen kann jeder nur für sich, aber der individuelle Lernprozess wird durch gemeinschaftliches Arbeiten gestärkt.
+5. Unterricht ist inhaltsbezogen. Ein vorgegebenes oder selbst gewähltes Thema steht im Mittelpunkt.
+6. Lernen muss jede*r für sich allein. Gemeinsames Arbeiten stärkt jedoch den individuellen Lernprozess.
 
 Die Standards 1 bis 3 werden hier kurz erläutert. Die Standards 4 bis 6 werden an dieser Stelle nicht weiter ausgeführt.
 
-**Standard 1: Führung und Selbsttätigkeit.** Die Formel stammt von Lothar Klingberg. Lehrpersonen bringen Lernende dazu, etwas zu tun, was diese allein nicht oder anders getan hätten. Sie hoffen, dass die Lernenden dadurch selbstständiger werden. Aus diesem Widerspruch folgt, dass Lehren und Lernen von verschiedener Art sind. Lehren ist seiner Struktur nach systematisch und konservativ: Es bewahrt und gibt den Wissensbestand der Gesellschaft weiter. Lernen ist dagegen anarchisch und revolutionär: Es folgt eigenen, oft spontanen Regeln. Darum ist Unterricht ein widersprüchlicher und schöpferischer Prozess, der nur offen geplant werden kann. Der Widerspruch lässt sich nicht auflösen. Er wird im Unterricht immer wieder neu bearbeitet. Die führende Rolle der Lehrperson gilt vor allem für das Anstossen von Lernprozessen und das Sichern der Ergebnisse. In Erarbeitungsphasen wird sie schrittweise zurückgenommen. Die Kurzformel lautet: «Wer lehrt, lenkt!»
+**Standard 1: Führung und Selbsttätigkeit.** Die Formel stammt von Lothar Klingberg. Lehrpersonen bringen Lernende dazu, etwas zu tun, was diese allein nicht oder anders getan hätten. Sie hoffen, dass die Lernenden dadurch selbstständiger werden. Aus diesem Widerspruch folgt, dass Lehren und Lernen von verschiedener Art sind. Lehren ist seiner Struktur nach systematisch und konservativ: Es bewahrt und gibt den Wissensbestand der Gesellschaft weiter. Lernen ist dagegen anarchisch und revolutionär: Es folgt eigenen, oft spontanen Regeln. Darum ist Unterricht ein widersprüchlicher, schöpferischer Prozess. Er lässt sich nur offen planen. Der Widerspruch lässt sich nicht auflösen. Er wird im Unterricht immer wieder neu bearbeitet. Die führende Rolle der Lehrperson gilt vor allem für das Anstossen von Lernprozessen und das Sichern der Ergebnisse. In Erarbeitungsphasen wird sie schrittweise zurückgenommen. Die Kurzformel lautet: «Wer lehrt, lenkt!»
 
 **Standard 2: Mündigkeit.** Das Ziel stammt aus der Aufklärung des 18. Jahrhunderts. Es gilt grundsätzlich. Ein Unterricht, der auf Indoktrination abzielt, würde seine eigenen Ziele verfehlen, denn es wäre ein Widerspruch, Mündigkeit vorzuschreiben. Das Mündigkeitsprinzip hängt mit dem Demokratiegebot zusammen. Der Unterricht muss Gelegenheiten bieten, Mündigkeit zu erproben.
 
-**Standard 3: Kopf, Herz und Hand.** Gemeint sind die kognitive (denkende), die emotionale (fühlende) und die motorische (handelnde) Dimension des Lernens. Schule ist vor allem in virtuellen Handlungen stark, also im handlungsentlasteten Vermitteln von Wissen. Unterricht wird immer ein Stück weit kopflastig sein. Die Lernenden sollen aber immer wieder mit allen Sinnen arbeiten können. Deshalb gehören Theaterarbeit, Musik, Tanz, Sport und Textilarbeit in jede allgemeinbildende Schule. Auch in den Hauptfächern soll immer wieder für eine bessere Balance gesorgt werden.
+**Standard 3: Kopf, Herz und Hand.** Gemeint sind die kognitive (denkende), die emotionale (fühlende) und die motorische (handelnde) Dimension des Lernens. Schule ist vor allem in virtuellen Handlungen stark, also im handlungsentlasteten Vermitteln von Wissen. Unterricht wird immer ein Stück weit kopflastig sein. Die Lernenden sollen aber immer wieder mit allen Sinnen arbeiten können. Deshalb haben Theaterarbeit, Musik, Tanz, Sport und Textilarbeit an jeder allgemeinbildenden Schule ihren Platz. Auch in den Hauptfächern soll immer wieder für eine bessere Balance gesorgt werden.
 
 ### Ethische Grundlagen methodischen Handelns
 
 Stimmigkeit (→ Sechseck, oben) reicht als Qualitätsmassstab nicht aus. Ein bewusst überspitztes Beispiel zeigt das: Man könnte einen in sich völlig stimmigen Grundkurs für das Dealen mit Rauschgift entwerfen, der Führung und Selbsttätigkeit sowie Kopf- und Handarbeit ideal verbindet. Das widerspräche aber allem, was man von Unterricht erwartet. Insgesamt gibt es acht ethische Massstäbe. Fünf davon lauten:
 
-1. **Anerkennung und Respekt** als Grundlage der Beziehung zwischen Lehrenden und Lernenden, dazu Aufmerksamkeit und Fürsorge für die besonderen Bedürfnisse, Interessen, Stärken und Schwächen jedes Einzelnen.
+1. **Anerkennung und Respekt** als Grundlage der Beziehung zwischen Lehrenden und Lernenden, dazu Aufmerksamkeit und Fürsorge gegenüber den Bedürfnissen, Interessen, Stärken und Schwächen der oder des Einzelnen.
 2. **Zugangs- und Teilhabegerechtigkeit:** das Recht, eine Schule eigener Wahl zu besuchen, und die Möglichkeit, das Unterrichtsangebot tatsächlich zu nutzen, trotz unterschiedlicher Herkunft, familiärer Bedingungen, Förderbedarf, Sprachkompetenz oder Migrationshintergrund.
-3. **Freigabe der Lernenden:** die Verpflichtung, sie zum selbstverantwortlichen Denken, Fühlen und Handeln zu ermutigen.
-4. **Ermutigung zum solidarischen Handeln**, weil man nur so lernt, Verantwortung für sich und für andere zu übernehmen.
+3. **Freigabe der Lernenden:** die Pflicht, sie zu eigenverantwortlichem Denken, Fühlen und Handeln zu ermutigen.
+4. **Ermutigung zum solidarischen Handeln**, denn nur so lernen Menschen, für sich selbst und für andere einzustehen.
 5. **Rechenschaftspflicht:** Die Lernenden legen ihr eigenes Lernen und dessen Ergebnisse gegenüber Lehrperson und Mitlernenden offen. Die Lehrenden erläutern Motive und Absichten ihres Handelns.
 
 Die drei übrigen Massstäbe sind hier nicht aufgeführt. Wer sich an diesen Massstäben orientiert, ist kein Handlanger des Systems. Er oder sie ist Fachperson für Lehren und Lernen, mit eigenen Standards und einem ethischen Kodex, den sie begründen kann.

@@ -143,7 +143,7 @@ Die Beseitigung von Störungen bedeutet viel Mehrarbeit: aufwendigere Vorbereitu
 
 - **Genau erfassen:** Form, Umfang, Intensität, Beginn, Ende und Auslöser (alle oder wenige?) festhalten. Die Klasse ist zu unruhig reicht nicht.
 - **Eigene Anteile prüfen:** Was ist selbst verursacht, etwa durch didaktisches Ungeschick?
-- **Bei Regelverstössen eingreifen,** vor allem wenn eine Massnahme angekündigt war. Gründe für eine Ausnahme der betroffenen Person und der ganzen Klasse erklären.
+- **Bei Regelverstössen eingreifen,** vor allem nach Ankündigung. Gründe für eine Ausnahme der betroffenen Person und der Klasse erklären.
 - **Guten Unterricht als Mittel nutzen:** Der Unterrichtsforscher Kounin sieht darin das wirksamste Mittel gegen Störungen.
 - **Nicht vorschnell zuschreiben:** Eine Störung nicht einer einzelnen Person anlasten und nicht als Attacke lesen. Besser fragen, welche Funktion das Verhalten hat.
 - **Nicht entschuldigen und nichts tun:** Prekäre soziale Lage oder institutionelle Zwänge mögen im Einzelfall stimmen, helfen aber in der Situation wenig. Nichtstun führt regelmässig zu Eskalation.

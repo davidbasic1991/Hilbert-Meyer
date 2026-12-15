@@ -4,59 +4,54 @@ Kurzprofil: Leitbild der ganzen Schule
 
 ### Worum geht es?
 
-Die T.E.A.M.-Schule ist kein Unterrichtsverfahren, sondern ein Traumschulmodell und damit ein Leitbild für die Schulentwicklung. Der Name steht für teilautonome, entwicklungsorientierte, alternative Marktplatzschule. Carola Junghans und Hilbert Meyer haben sie 1997 erträumt. Sie sprechen auch vom Tagtraum, von der erträumten Schule oder vom T.E.A.M.-Schultagtraum. Es ist ein Traum, aber keine Utopie: Alles darin gibt es irgendwo schon. Ungewöhnlich ist nur die Ballung der Reformideen.
+Die T.E.A.M.-Schule ist kein Unterrichtsverfahren, sondern ein Traumschulmodell und damit ein Leitbild für die Schulentwicklung. Der Name steht für teilautonome, entwicklungsorientierte, alternative Marktplatzschule. Carola Junghans und Hilbert Meyer haben sie 1997 erträumt. Sie sprechen auch vom Tagtraum oder von der erträumten Schule. Es ist ein Traum, aber keine Utopie: Alles darin gibt es irgendwo schon. Neu ist nur die Ballung der Reformideen.
 
 ### Wann passt es?
 
-Das Modell zeigt, wie eine Schule aussehen müsste, in der das Unterrichten Freude macht und sich das Methodenkonzept leicht umsetzen lässt. Teilautonom heisst: Die Schule hat eigene Entscheidungsspielräume, ist aber nicht völlig selbstständig. Das wäre weder sinnvoll noch politisch-juristisch machbar. Das Modell soll folgende Haltungen und Fähigkeiten fördern:
+Das Modell zeigt, wie eine Schule aussehen müsste, in der das Unterrichten Freude macht und sich das Methodenkonzept leicht umsetzen lässt. Teilautonom heisst: eigene Entscheidungsspielräume, aber keine völlige Selbstständigkeit. Es soll folgende Haltungen und Fähigkeiten fördern:
 
-- Eigenständiges Lernen mit einem Arbeitsbündnis zu den Lehrpersonen, eigenen Entwicklungsaufgaben und regelmässigen Reflexionsrunden.
-- Verantwortung aller, auch der Schülerinnen und Schüler, für die Weiterentwicklung ihrer Schule.
+- Eigenständiges Lernen mit Arbeitsbündnis, eigenen Entwicklungsaufgaben und regelmässigen Reflexionsrunden.
+- Verantwortung aller, auch der Lernenden, für die Weiterentwicklung der Schule.
 - Entwicklung dessen, «was in ihnen steckt», für alle Lernenden, mit einem zieldifferenzierten Angebot bis zu allen Abschlüssen der Sekundarstufe I.
 - Inklusiver Unterricht, der an der individuellen Lernausgangslage ansetzt.
 
-Im Zentrum stehen Stammgruppen aus je 15 Schülerinnen und Schülern und einer Lehrperson. Aus ihnen heraus werden Plenumsunterricht sowie individualisierendes und kooperatives Lernen organisiert. Das Bildungsangebot folgt dem Drei-Säulen-Modell (→ T11-01).
+Im Zentrum stehen Stammgruppen aus je 15 Lernenden und einer Lehrperson. Aus ihnen heraus werden Plenumsunterricht sowie individualisierendes und kooperatives Lernen organisiert. Das Bildungsangebot folgt dem Drei-Säulen-Modell (→ T11-01).
 
 ### So geht's
 
 Das Modell hat keinen Ablauf. Es besteht aus zehn Bausteinen:
 
-1. **Organisationsstruktur.** Die Schule ist klein, inklusiv (sie nimmt alle Kinder ihres Einzugsbezirks auf) und ganztägig. Sie führt die Jahrgänge 1 bis 10 mit 500 Lernenden. Tage, Wochen und Jahre sind rhythmisiert, mit ruhigen Arbeitsphasen, Pausen und Bewegung. Werkstätten unterstützen Lehrgänge, Themenplanarbeit und Projekte, dazu kommt ein Digitallabor.
+1. **Organisationsstruktur.** Die Schule ist klein, inklusiv (sie nimmt alle Kinder ihres Einzugsbezirks auf) und ganztägig. Sie führt die Jahrgänge 1 bis 10 mit 500 Lernenden. Tage, Wochen und Jahre sind rhythmisiert, mit ruhigen Phasen, Pausen und Bewegung. Werkstätten unterstützen Lehrgänge, Themenplanarbeit und Projekte. Ein Digitallabor ist dazugekommen.
 2. **Bildungsangebot.** Der Unterricht ist inklusiv und folgt der Didaktik der Vielfalt. Das wirkliche Leben von heute und morgen wird in die Schule geholt und pädagogisch gestaltet.
-3. **Kooperationsstrukturen.** Lehrpersonen, Schulleitung, Kinder und Jugendliche sowie Eltern bilden eine Verantwortungsgemeinschaft. Schulleitung und Steuergruppe sind stark, ohne die Konferenzen zu beschneiden. Die starke Schülervertretung kann Beschlüsse der Gesamtkonferenz für 14 Tage anhalten.
-4. **Marktplatz.** Vorbilder sind die griechische Agora und das römische Forum. Alle Lernenden, Lehrpersonen und einige Gäste haben dort Platz. Alle vier Wochen findet der Wochenmarkt statt, dazu kommen der Mitmach-Zirkus und die jährlichen Diskussionen über das Schulprogramm.
-5. **Stammgruppen.** Sie sind das wichtigste Merkmal der Schule. Die Gruppen sind jahrgangsgemischt. Jede hat eine Sprecherin oder einen Sprecher und einen selbst gewählten Namen.
-6. **Personal.** Die Lehrpersonen setzen klare Ziele und lassen die Lernenden lange selbstständig arbeiten. Täglich da sind Schulsozialarbeit, pädagogische Mitarbeitende und Integrationshelfende. Fachpersonal, etwa aus der Schulpsychologie, kommt gelegentlich dazu.
+3. **Kooperationsstrukturen.** Lehrpersonen, Schulleitung, Lernende und Eltern bilden eine Verantwortungsgemeinschaft. Schulleitung und Steuergruppe sind stark, ohne die Konferenzen zu beschneiden. Die starke Schülervertretung kann Beschlüsse der Gesamtkonferenz für 14 Tage anhalten.
+4. **Marktplatz.** Vorbilder sind die griechische Agora und das römische Forum. Alle Lernenden, Lehrpersonen und einige Gäste haben dort Platz. Es gibt eine Theaterbühne. Alle vier Wochen findet der Wochenmarkt statt, dazu kommen der Mitmach-Zirkus und jährliche Diskussionen über das Schulprogramm.
+5. **Stammgruppen.** Sie sind das wichtigste Merkmal der Schule und jahrgangsgemischt. Jede hat eine Sprecherin oder einen Sprecher und einen selbst gewählten Namen.
+6. **Personal.** Die Lehrpersonen mit 35 Wochenstunden pädagogischer Arbeitszeit setzen klare Ziele und lassen die Lernenden lange selbstständig arbeiten. Täglich da sind Schulsozialarbeit, pädagogische Mitarbeitende und Integrationshelfende, gelegentlich auch Fachpersonal wie die Schulpsychologie.
 7. **Lernende.** Es sind ganz gewöhnliche Kinder und Jugendliche mit unterschiedlichen Begabungen. Sie haben gelernt, sich beim eigenständigen Lernen helfen zu lassen.
-8. **Lernräume.** Jede Stammgruppe hat einen eigenen Raum. Dazu kommen Werkstätten wie Fahrradwerkstatt und Ökostation, Lehr-Lern-Labore mit Universität und Studienseminar, Schülerbüro, Ankommensraum, Ruhe- und Meditationsraum sowie ein Lesegelände auf dem Dachboden.
-9. **Digitalisierung.** Die Schule ist auf gutem Weg, aber nicht an der Spitze. Am Ende der 4. Jahrgangsstufe steht der Digital-Führerschein, ein Jahr später der Hauswirtschafts-Führerschein. Präsentationen und Produkte erscheinen auf der Homepage.
+8. **Lernräume.** Jede Stammgruppe hat einen eigenen Raum. Dazu kommen Werkstätten wie Fahrradwerkstatt und Ökostation, Lehr-Lern-Labore, Schülerbüro, Ankommensraum, Ruhe- und Meditationsraum sowie ein Lesegelände auf dem Dachboden. Die Homepage zeigt Präsentationen und Produkte.
+9. **Digitalisierung.** Die Schule ist auf gutem Weg, aber nicht an der Spitze. Am Ende der 4. Jahrgangsstufe steht der Digital-Führerschein, ein Jahr später der Hauswirtschafts-Führerschein.
 10. **Rat der jungen Wilden und alten Weisen.** Der Beirat aus allen Generationen hat acht Mitglieder und gilt als kritischer Freund der Schule. Er äussert sich zu allen Schulfragen, hat aber kein Weisungsrecht.
 
-Die Lehrpersonen lassen die Lernenden über lange Strecken an der langen Leine arbeiten. Sie sind zur Stelle, wenn jemand überfordert ist und aufgeben will. Sie bieten stammgruppenübergreifende Lehrgänge für Basiswissen und individuelle Profilbildung an.
-
-### Material und Vorbereitung
-
-Zum Modell gehören ein Marktplatz für alle mit Theaterbühne, Werkstätten, ein Digitallabor und eine Homepage für Präsentationen. Die Lehrpersonen haben 35 Wochenstunden pädagogische Arbeitszeit. Der Mitmach-Zirkus findet jedes Halbjahr statt.
+Die Lehrpersonen lassen die Lernenden lange an der langen Leine arbeiten, sind aber zur Stelle, wenn jemand aufgeben will. Sie bieten stammgruppenübergreifende Lehrgänge für Basiswissen und individuelle Profilbildung an.
 
 ### Darauf achten
 
-- **Modell anpassen:** Der Traum lässt sich nicht eins zu eins auf konkrete Schulen übertragen. Die eigene Situation wird mit einer Zukunftswerkstatt geklärt (→ T6-08).
+- **Modell anpassen:** Der Traum taugt nicht als Kopiervorlage für eine bestehende Schule. Die eigene Situation wird mit einer Zukunftswerkstatt geklärt (→ T6-08).
 - **Keine völlige Autonomie anstreben:** Sie wäre weder sinnvoll noch politisch-juristisch machbar.
-- **Begleitung sichern:** Die zugemutete Selbstständigkeit kann überfordern. Dann müssen Lehrpersonen zur Stelle sein.
-- **Hilfe früh erfahren lassen:** Die Lernenden sollen schon von der ersten Klasse an erleben, dass sich Hilfe beim eigenständigen Lernen lohnt.
-- **Zusammenspiel beachten:** Nicht die einzelne Person bestimmt, was passiert, sondern die Akteurskonstellation. Alle übernehmen Verantwortung für die Weiterentwicklung.
-- **Leitung und Gremien stärken:** Nötig sind eine Schulleitung, die bei Bedarf klar Position bezieht, eine Steuergruppe für die Entwicklungsarbeit und eine Schülervertretung, die ernst genommen wird.
+- **Begleitung sichern:** Selbstständigkeit kann überfordern. Dann müssen Lehrpersonen zur Stelle sein.
+- **Hilfe früh erfahren lassen:** Schon von der ersten Klasse an erleben die Lernenden, dass sich Hilfe lohnt.
+- **Zusammenspiel beachten:** Nicht die einzelne Person bestimmt, was passiert, sondern die Akteurskonstellation.
+- **Leitung und Gremien stärken:** Nötig sind eine Schulleitung, die klar Position bezieht, eine Steuergruppe für die Entwicklungsarbeit und eine ernst genommene Schülervertretung.
 - **Zeit füreinander einplanen:** Sie hilft auch gegen Unterrichtsstörungen.
 
 ### Varianten und Kombinationen
 
-- Zukunftswerkstatt (→ T6-08): An der eigenen Schule durchführen, mit Kritik-, Utopie- und Umsetzungsphase, zugeschnitten auf die lokale Situation.
-- Lehrgänge, Themenplanarbeit, Projektarbeit, Freiarbeit und Werkstätten greifen im Modell ineinander.
-- Lehr-Lern-Labore verbinden die Schule mit Universität und Studienseminar.
+- Zukunftswerkstatt (→ T6-08) an der eigenen Schule, mit Kritik-, Utopie- und Umsetzungsphase, zugeschnitten auf die lokale Situation.
+- Lehrgänge, Themenplanarbeit, Projektarbeit, Freiarbeit und Werkstätten greifen ineinander.
 
 ### Beispiel
 
-Am Wochenmarkt alle vier Wochen zeigen die Lernenden, was sie in Planarbeit, Freiarbeit und Projekten erarbeitet haben. In der Ökostation stellen sie auf kommerzieller Basis Apfelsaft her und vertreiben ihn erfolgreich. Der Mitmach-Zirkus ist ein Standardprojekt und jedes Halbjahr mehr als doppelt ausgebucht.
+Am Wochenmarkt alle vier Wochen zeigen die Lernenden, was sie in Planarbeit, Freiarbeit und Projekten erarbeitet haben. In der Ökostation stellen sie auf kommerzieller Basis Apfelsaft her und vertreiben ihn erfolgreich. Der Mitmach-Zirkus, ein Standardprojekt, ist jedes Halbjahr mehr als doppelt ausgebucht.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.2, S. 447–451.
 
@@ -178,156 +173,156 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 436.
 
 ### T11-19 Runder Tisch (Fritz Oser)
 
-Der Runde Tisch ist ein Konzept des Schweizer Psychologen Fritz Oser (1937–2019). Konflikte sollen durch ethische Diskurse gelöst werden, also durch Gespräche, in denen alle Sichtweisen einbezogen werden. Die Lehrperson unterbricht dafür die Sacharbeit und klärt den Vorfall mit der Klasse. Wird zum Beispiel ein Schüler wegen einer fehlerhaften Antwort ausgelacht, bleibt es nicht beim eigenen Urteil. Gemeinsam wird geklärt, wie der Vorfall aus verschiedenen Perspektiven zu beurteilen ist und welche Regeln künftig gelten (Oser 1998). Der Runde Tisch dient als Lerngerüst der Einrichtungsarbeit (→ T11-02).
+Der Runde Tisch ist ein Konzept des Schweizer Psychologen Fritz Oser (1937–2019). Konflikte werden in ethischen Diskursen gelöst, also in Gesprächen, die alle Sichtweisen einbeziehen. Dafür unterbricht die Lehrperson die Sacharbeit und klärt den Vorfall mit der Klasse. Wird etwa ein Schüler für eine falsche Antwort ausgelacht, bleibt es nicht beim eigenen Urteil. Gemeinsam wird besprochen, wie der Vorfall aus verschiedenen Perspektiven zu beurteilen ist und welche Regeln künftig gelten (Oser 1998); der Runde Tisch dient als Lerngerüst der Einrichtungsarbeit (→ T11-02).
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.1, S. 423.
 
 ### T11-20 Klassenstunden, Klassenrat und Klassenämter
 
-Klassenstunden sind regelmässige Sitzungen für Klassenangelegenheiten. Mit Klassenämtern, etwa der gewählten Klassensprecherin, übernehmen Lernende Verantwortung für sich und andere. Beispiele sind die Wahl der Klassensprecherin, Verantwortliche für den Blumenschmuck und die Organisation der Frühstückspause. Das Ganze gehört zur Einrichtungsarbeit im nicht differenzierten Lernverband (→ T11-02), die 5 bis 20 Prozent des Gesamtunterrichts ausmacht. Ernsthaft betrieben, sichern solche Massnahmen auf einfacher Ebene eine demokratische Unterrichtskultur (vgl. Brügelmann et al. 2021).
+Klassenstunden sind regelmässige Sitzungen für Klassenangelegenheiten, Klassenämter wie die Wahl der Klassensprecherin lassen Lernende Verantwortung übernehmen. Weitere Beispiele sind Verantwortliche für den Blumenschmuck oder die Frühstückspause. Das gehört zur Einrichtungsarbeit (→ T11-02), die 5 bis 20 Prozent des Gesamtunterrichts ausmacht. Wer sie ernsthaft betreibt, stärkt im Kleinen die Demokratie im Unterricht (Brügelmann et al. 2021).
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.1, S. 423.
 
 ### T11-21 Sozialtrainingsprogramme, Morgenkreis, Stopp-Regeln, Einzelgespräche
 
-Diese Instrumente sind seit Langem bekannt und stärken die Erziehungsfunktion des Unterrichts. Sie reichen vom Morgenkreis über Stopp-Regeln bis zu Einzelgesprächen mit Schülerinnen, Schülern und Eltern. Sie gehören zur Einrichtungsarbeit (→ T11-02, → T2-10). Als Sozialtrainingsprogramme sind beispielhaft *Fit for life*, Anti-Mobbing-Training, Präventionsprogramme für die Internet-Nutzung und die Trainingsraum-Methode genannt.
+Diese altbekannten Instrumente stärken die Erziehungsfunktion des Unterrichts und gehören zur Einrichtungsarbeit (→ T11-02, → T2-10). Dazu zählen der Morgenkreis, Stopp-Regeln und Einzelgespräche mit Schülerinnen, Schülern und Eltern. Als Sozialtrainingsprogramme sind beispielhaft *Fit for life*, Anti-Mobbing-Training, Präventionsprogramme zur Internet-Nutzung und die Trainingsraum-Methode genannt.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.1, S. 423.
 
 ### T11-22 Demokratieerziehung (in der Einrichtungsarbeit)
 
-Demokratieerziehung baut demokratische Handlungskompetenz auf. Sie ist eine wichtige schulische Aufgabe und findet vor allem, aber nicht nur, in der Einrichtungsarbeit statt (→ T11-02). Die Lernenden bauen demokratisches Orientierungs- und Deutungswissen auf, entwickeln Urteilsfähigkeit und erfahren, wie sie die Schule mitgestalten können. Oft fehlt ein vom ganzen Kollegium getragenes Erziehungskonzept, und Disziplinprobleme dürfen nicht tabuisiert werden. Zur Lernwirksamkeit gibt es nur wenige empirische Studien, eine Ausnahme ist Ekholm (2012). In Hatties Metaanalysen kommt Demokratieerziehung nicht vor, weil er schlicht nichts gefunden hat.
+Demokratieerziehung baut demokratische Handlungskompetenz auf, eine wichtige schulische Aufgabe. Sie findet vor allem, aber nicht nur, in der Einrichtungsarbeit statt (→ T11-02). Lernende bauen demokratisches Orientierungs- und Deutungswissen auf, entwickeln Urteilsfähigkeit und erfahren, wie sie die Schule mitgestalten können. Oft fehlt ein vom ganzen Kollegium getragenes Erziehungskonzept, und Disziplinprobleme dürfen nicht tabuisiert werden. Zur Lernwirksamkeit gibt es kaum empirische Studien, eine Ausnahme ist Ekholm (2012). In Hatties Metaanalysen kommt das Thema nicht vor, weil er schlicht nichts gefunden hat.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.1, S. 422–423.
 
 ### T11-23 Lehrgang
 
-Ein Lehrgang vermittelt einen klar definierten Wissens- oder Kompetenzbereich Schritt für Schritt. Beispiele sind der Schreib-Leselehrgang in der Grundschule und der Schweisserlehrgang in der Berufsausbildung. Lehrgänge gehören zur Direkten Instruktion, einem systematisch aufgebauten, lehreraktiven Unterricht (→ T11-03). Sie können Teil des Fachunterrichts sein oder fächerübergreifend angeboten werden. Typisch ist ein deutliches Kompetenzgefälle zwischen Lehrperson und Lernenden.
+Ein Lehrgang vermittelt einen klar abgegrenzten Wissens- oder Kompetenzbereich Schritt für Schritt, etwa als Schreib-Leselehrgang in der Grundschule oder als Schweisserlehrgang in der Berufsausbildung. Er gehört zur Direkten Instruktion, einem systematisch aufgebauten, lehreraktiven Unterricht (→ T11-03). Lehrgänge können Teil des Fachunterrichts sein oder fächerübergreifend angeboten werden. Typisch ist ein deutliches Kompetenzgefälle zwischen Lehrperson und Lernenden.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.2, S. 425.
 
 ### T11-24 Wahlkurse, Wahlpflichtkurse und AGs (Modulsystem, äussere Differenzierung)
 
-In diesen Kursen werden Lernende nach Leistung oder Interesse auf verschiedene Angebote verteilt. Das ist eine äussere Differenzierung, also eine Trennung in Kurse statt innerhalb der Klasse. Die Kurse bestehen zu grossen Teilen aus Direkter Instruktion im Plenum (→ T11-03), auch wenn «AG» etwas anderes nahelegt. Im Modulsystem sind sie curricular geordnet, nach Leistungserwartungen oder Schülerinteressen differenziert, und die Wahlmöglichkeiten sind ausgewiesen.
+Diese Kurse verteilen die Lernenden nach Leistung oder Interesse auf verschiedene Angebote. Das ist eine äussere Differenzierung, also eine Trennung in Kurse statt innerhalb der Klasse. Auch wenn «AG» anderes nahelegt, besteht ein Grossteil dieser Kurse aus Direkter Instruktion im Plenum (→ T11-03). Im Modulsystem sind die Kurse curricular geordnet, und die Wahlmöglichkeiten werden offen ausgewiesen. Differenziert wird nach Leistung oder Interesse.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.2, S. 425.
 
 ### T11-25 Vorlesung mit nachfolgendem individualisierendem und kooperativem Lernen (Roth & Koop; Think-Pair-Share)
 
-Dies ist eine Erprobung an einigen Gymnasien (Roth & Koop 2014). Mehrere Jahrgänge werden zusammengefasst und ein Wochentag wird ausgegliedert. Eine Lehrperson hält eine 45-minütige Vorlesung. Danach arbeiten die Lernenden nach dem Think-Pair-Share-Schema zuerst einzeln, dann in Kleingruppen (→ T5-03). In der letzten Stunde werden die Ergebnisse im Plenum präsentiert.
+Erprobt wurde dieses Modell an einigen Gymnasien (Roth & Koop 2014). Mehrere Jahrgänge werden zusammengefasst, ein Wochentag wird ausgegliedert, und eine Lehrperson hält eine 45-minütige Vorlesung. Danach arbeiten die Lernenden nach dem Schema Think-Pair-Share erst allein, dann in Kleingruppen (→ T5-03). In der letzten Stunde stellen sie die Ergebnisse im Plenum vor.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.2, S. 425.
 
 ### T11-26 Wochenplan-Schienen (EVA-Zeiten)
 
-Wochenplan-Schienen sind feste Stundenplan-Zeiten für Planarbeit (→ T11-05). Darin bearbeiten die Lernenden ein vereinbartes Lernpensum im eigenen Tempo, etwa jeden Tag eine Wochenplanstunde oder alle zwei Tage eine Doppelstunde. An einigen Schulen heissen sie EVA-Zeiten (eigenverantwortliches Arbeiten). Nötig sind umfangreiche Arbeitsanleitungen und Materialsammlungen, am besten im Lehrerteam erstellt. Die Lehrperson hält sich zurück, berät als Lernprozessberaterin (Coach) und nutzt die Zeit für individuelle Unterstützung. Wird nur eine Serie Arbeitsblätter ausgefüllt und zu Hause Druck gemacht, ist das eine Fehlform. Die Ansprüche an die Lehrperson sind sehr hoch.
+Wochenplan-Schienen sind feste Stundenplan-Zeiten für Planarbeit (→ T11-05), in denen die Lernenden ein vereinbartes Pensum im eigenen Tempo bearbeiten, etwa in einer täglichen Wochenplanstunde oder einer Doppelstunde alle zwei Tage. Manche Schulen sprechen von EVA-Zeiten (eigenverantwortliches Arbeiten). Nötig sind umfangreiche Arbeitsanleitungen und Materialsammlungen, am besten im Lehrerteam erstellt. Die Lehrperson hält sich als Lernprozessberaterin (Coach) zurück und unterstützt einzelne Lernende. Es gilt als Fehlform, nur Arbeitsblätter ausfüllen zu lassen und zu Hause Druck zu machen.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 428–429.
 
 ### T11-27 Silentium, Studienzeit, Arbeits- und Übungsstunden
 
-Dies ist ein geregelter Rahmen, in dem Lernende individuell üben und vertiefen. Er wird an immer mehr Ganztagsschulen eingeführt. Es handelt sich um Einzelarbeit im individualisierenden Unterricht (→ T11-04). Die Spielregeln müssen genau definiert und eine fachkompetente Betreuung muss sichergestellt werden.
+Dies ist ein geregelter Rahmen für individuelles Üben und Vertiefen, den immer mehr Ganztagsschulen einführen. Es handelt sich um Einzelarbeit im individualisierenden Unterricht (→ T11-04). Die Spielregeln müssen genau definiert sein, und eine fachkompetente Betreuung muss gesichert werden.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 428.
 
 ### T11-28 Patenschaften
 
-Eine Patenschaft ist eine Variante des Helfersystems (→ T11-07). Eine meist ältere Schülerin oder ein älterer Schüler begleitet und betreut über längere Zeit, etwa ein ganzes Schuljahr, eine jüngere Schülerin oder einen jüngeren Schüler. Beim Helfersystem erklären Lernende einander auf Augenhöhe. Es wirkt am meisten als Ergänzung, nicht als Ersatz der Lehrerarbeit. Die Helfenden müssen geschult werden, weil Lernende unter Helfen oft das Vorsagen der Lösung verstehen. Ein Beispiel: Zwölfjährige lasen ein Schulhalbjahr lang Kindergartenkindern vor, die denselben Schulhof teilten.
+Eine Patenschaft ist eine Variante des Helfersystems (→ T11-07). Eine meist ältere Schülerin oder ein älterer Schüler betreut über längere Zeit, etwa ein ganzes Schuljahr, eine jüngere Person. Helfersysteme ergänzen die Lehrerarbeit, ersetzen sie aber nicht. Die Helfenden müssen geschult werden, weil Lernende unter Helfen oft das Vorsagen der Lösung verstehen. Beispiel: Zwölfjährige lasen ein Schulhalbjahr lang Kindergartenkindern vor.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 429–430.
 
 ### T11-29 Sozialformen im Drei-Säulen-Modell (Plenumsunterricht, Einzelarbeit, Tandemarbeit, Gruppenunterricht)
 
-Das Drei-Säulen-Modell ordnet den Säulen Sozialformen zu (→ T11-01). Die Direkte Instruktion besteht zu grossen Teilen aus Plenumsunterricht, in den kurze Einzel- oder Tandemphasen eingeschoben werden können. Der individualisierende Unterricht meint Einzel- und hin und wieder Tandemarbeit, der kooperative Unterricht Teamarbeit und Kleingruppen. Der Plenumsanteil liegt durchschnittlich bei 75 Prozent. Ihn auf 50 Prozent zu senken, käme in vielen Schulen «einer kleinen Palastrevolte gleich». Direkte Instruktion ist nicht einfach mit herkömmlichem Fachunterricht gleichzusetzen, denn auch in den anderen Säulen findet fachliches Lernen statt. Grundformen kommen nirgends in reiner Gestalt vor.
+Das Drei-Säulen-Modell ordnet den Säulen Sozialformen zu (→ T11-01). Die Direkte Instruktion arbeitet überwiegend im Plenum, mit kurzen Einzel- oder Tandemphasen dazwischen. Der individualisierende Unterricht setzt auf Einzel- und hin und wieder auf Tandemarbeit, der kooperative Unterricht auf Teamarbeit und Kleingruppen. Den Plenumsanteil von durchschnittlich 75 auf 50 Prozent zu senken, käme in vielen Schulen «einer kleinen Palastrevolte gleich». Grundformen kommen nirgends in reiner Gestalt vor.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2, S. 421–431.
 
 ### T11-30 Schülerfirma und Lernbüro
 
-Schülerfirma und Lernbüro sind Varianten der Werkstattarbeit (→ T11-12), also des Lernens durch Herstellen nach handwerklichen Regeln. Gearbeitet wird allein oder in Zusammenarbeit mit anderen. Die Varianten gehen auf Wirtschaftsschulen vor 130 Jahren zurück. Ein sehr beliebtes Beispiel ist die Honig-Firma, die selbst hergestellten Honig gewinnbringend verkauft.
+Schülerfirma und Lernbüro sind Varianten der Werkstattarbeit (→ T11-12), also des Lernens durch Herstellen nach handwerklichen Regeln. Gearbeitet wird allein oder mit anderen. Die Varianten gehen auf Wirtschaftsschulen vor 130 Jahren zurück. Als Beispiel gilt die heute sehr beliebte Honig-Firma: Sie verkauft selbst hergestellten Honig gewinnbringend.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 436.
 
 ### T11-31 Tagesprojekte
 
-Tagesprojekte sind Projekte, die dem Namen nach an einem einzigen Tag bearbeitet werden. Sie gehören zu den Formen der Projektarbeit (→ T11-10), die im Schulalltag mehr oder weniger fest verankert sind. Typisch ist die Projektidee, ein zündender Funke für etwas, das dringend angepackt werden sollte. Der Arbeitsprozess wird über ein vereinbartes Projektprodukt organisiert, regelmässige Reflexionsphasen begleiten ihn, und am Ende steht eine Präsentation. Das Produkt soll einen Gebrauchs- und Tauschwert haben und auch Dritte ausserhalb der Schule ansprechen. Diese Merkmale gelten auch für die folgenden Projektformen.
+Tagesprojekte sind Projekte, die dem Namen nach an einem einzigen Tag stattfinden. Sie zählen zu den Formen der Projektarbeit (→ T11-10), die im Schulalltag mehr oder weniger fest verankert sind. Am Anfang steht eine Projektidee, ein zündender Funke für etwas, das dringend angepackt werden sollte. Ein vereinbartes Projektprodukt organisiert den Arbeitsprozess, regelmässige Reflexionsphasen begleiten ihn, am Ende steht eine Präsentation. Das Produkt soll Gebrauchs- und Tauschwert haben und auch Dritte ausserhalb der Schule ansprechen; diese Merkmale gelten für alle folgenden Projektformen.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
 
 ### T11-32 Mehrtages- oder Wochenprojekte (Projektwochen)
 
-Mehrtages- oder Wochenprojekte sind Projekte über mehrere Tage oder eine Woche und werden mit Projektwochen gleichgesetzt. Für Projekttage oder -wochen wird der Unterricht nach Stundenplan ausgesetzt. Die allgemeinen Merkmale der Projektarbeit stehen bei → T11-31.
+Mehrtages- oder Wochenprojekte dauern mehrere Tage oder eine Woche und sind mit Projektwochen gemeint (→ T11-10). Während Projekttagen oder -wochen fällt der Unterricht nach Stundenplan aus. Die Merkmale der Projektarbeit stehen bei → T11-31.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
 
 ### T11-33 Projektorientierter Fachunterricht
 
-Projektorientierter Fachunterricht gehört zu den im Schulalltag verankerten Formen der Projektarbeit (→ T11-10). Es gibt fliessende Übergänge zu Arbeitsgemeinschaften. Die allgemeinen Merkmale der Projektarbeit stehen bei → T11-31.
+Projektorientierter Fachunterricht ist eine im Schulalltag verankerte Form der Projektarbeit (→ T11-10). Zu Arbeitsgemeinschaften gibt es fliessende Übergänge. Die Merkmale der Projektarbeit stehen bei → T11-31.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
 
 ### T11-34 Fächerübergreifende Projektarbeit
 
-Fächerübergreifende Projektarbeit verbindet mehrere Fächer. Die Themenstellung fordert zum vernetzten Denken und zum interdisziplinären Arbeiten heraus. Sie gehört zu den im Schulalltag verankerten Formen der Projektarbeit (→ T11-10). Die allgemeinen Merkmale der Projektarbeit stehen bei → T11-31.
+Fächerübergreifende Projektarbeit verbindet mehrere Fächer (→ T11-10). Die Themenstellung fordert zum vernetzten Denken und zum interdisziplinären Arbeiten heraus. Die Merkmale der Projektarbeit stehen bei → T11-31.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
 
 ### T11-35 Projektarbeit als festes «Fach» im Stundenplan
 
-Hier wird Projektarbeit als eigenes Fach im Stundenplan geführt. Jede Woche steht dafür derselbe Zeitumfang zur Verfügung. Es ist eine der im Schulalltag verankerten Formen der Projektarbeit (→ T11-10). Die allgemeinen Merkmale der Projektarbeit stehen bei → T11-31.
+Hier führt der Stundenplan die Projektarbeit als eigenes Fach (→ T11-10). Dafür ist jede Woche derselbe Zeitumfang vorgesehen. Die Merkmale der Projektarbeit stehen bei → T11-31.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
 
 ### T11-36 Grossprojekte
 
-Zu den Grossprojekten zählen Ausstellungen, Musikaufführungen und Theaterprojekte. Sie gehören zu den im Schulalltag verankerten Formen der Projektarbeit (→ T11-10). Die allgemeinen Merkmale der Projektarbeit stehen bei → T11-31.
+Zu den Grossprojekten zählen Ausstellungen, Musikaufführungen und Theaterprojekte. Sie sind eine im Schulalltag verankerte Form der Projektarbeit (→ T11-10). Die Merkmale der Projektarbeit stehen bei → T11-31.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
 
 ### T11-37 Präsentationen nach dem Konzept der gestuften Öffentlichkeit
 
-Die Arbeitsergebnisse werden vor verschiedenen Publikumskreisen gezeigt: zwischen zwei oder mehreren Klassen, am Präsentationstag der Schule (mit anderen Klassen, Eltern, Expertinnen und Experten sowie Kommunalvertreterinnen und -vertretern), in der Gemeinde, bei Bürgerinitiativen und im Internet. Die Präsentationen sind Teil der Marktplatzarbeit (→ T11-13). Präsentiert wird einzeln, in Kleingruppen oder als ganze Klasse, real oder virtuell. Lob und Anerkennung ermutigen zum Weiterarbeiten, das Hinterfragen durch Dritte fördert Selbstkritik. Die Lernmotivation kann schon im Vorfeld steigen. Die Teilöffentlichkeit lässt sich begrenzen, etwa auf eine Jahrgangsstufe oder eine Veranstaltung mit oder ohne Eltern.
+Die Ergebnisse werden vor wechselnden Publikumskreisen gezeigt, nämlich zwischen Klassen, am Präsentationstag der Schule (mit Klassen, Eltern, Fachleuten und Gemeindevertretungen), in der Gemeinde, bei Bürgerinitiativen und im Internet. Das gehört zur Marktplatzarbeit (→ T11-13). Präsentiert wird einzeln, in Kleingruppen oder als ganze Klasse, real oder virtuell. Lob ermutigt zum Weiterarbeiten, Rückfragen Dritter fördern die Selbstkritik, und die Motivation kann schon im Vorfeld steigen. Die Teilöffentlichkeit lässt sich begrenzen, etwa auf eine Jahrgangsstufe oder auf eine Veranstaltung mit oder ohne Eltern.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.5, S. 437–438.
 
 ### T11-38 Profilmarkt
 
-Beim Profilmarkt stellen einzelne Schülerinnen und Schüler oder Kleingruppen einmal im Jahr ihre Produkte aus. Er gehört zur Marktplatzarbeit (→ T11-13). Als Produkte genannt werden Portfolios, Praktikumsberichte, gemeinsam verfasste Bücher, Scrapbooks (gestaltete Erinnerungsalben) auf Englisch von Austauschfahrten, Klassenfahrtenbücher, Kunst- und Technikwerkstücke und Videos von Theater- und Tanzaufführungen.
+Beim Profilmarkt stellen einzelne Lernende oder Kleingruppen einmal im Jahr ihre Produkte aus. Er gehört zur Marktplatzarbeit (→ T11-13). Genannt werden Portfolios, Praktikumsberichte, gemeinsam verfasste Bücher, Scrapbooks (gestaltete Erinnerungsalben) von Austauschfahrten, Klassenfahrtenbücher, Kunst- und Technikwerkstücke sowie Videos von Theater- und Tanzaufführungen.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.5, S. 438.
 
 ### T11-39 Talentshow
 
-Bei der Talentshow zeigen die Schülerinnen und Schüler der Schulöffentlichkeit ihre individuellen Stärken, Hobbys und Talente. Sie findet ein- oder zweimal im Jahr statt und gehört zur Marktplatzarbeit (→ T11-13). Die Klassenlehrperson oder die Fachlehrperson coacht die Lernenden. Die Vorbereitung läuft innerhalb und ausserhalb des Unterrichts und braucht genügend Zeit.
+Bei der Talentshow zeigen Lernende der Schulöffentlichkeit ihre Stärken, Hobbys und Talente. Sie findet ein- oder zweimal im Jahr statt und gehört zur Marktplatzarbeit (→ T11-13). Die Klassenlehrperson oder die Fachlehrperson coacht die Lernenden. Die Vorbereitung läuft innerhalb und ausserhalb des Unterrichts und braucht genügend Zeit.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.5, S. 438.
 
 ### T11-40 Wochenmarkt (T.E.A.M.-Schule)
 
-Im Modell der T.E.A.M.-Schule (→ T11-15) findet alle vier Wochen auf dem Forum, dem Marktplatz, ein «Wochenmarkt» statt. Dort präsentieren die Schülerinnen und Schüler, was sie in Planarbeit, Freiarbeit und Projekten erarbeitet haben. Auf demselben Forum tritt der Mitmach-Zirkus auf, ein Standardprojekt, das jedes Halbjahr mehr als doppelt ausgebucht ist. Der Wochenmarkt ist Teil eines Leitbild-Modells, keine beschriebene Praxis.
+Im Modell der T.E.A.M.-Schule (→ T11-15) gibt es alle vier Wochen einen Wochenmarkt auf dem Forum, dem Marktplatz. Die Lernenden zeigen dort, was sie in Planarbeit, Freiarbeit und Projekten erarbeitet haben. Am selben Ort tritt der Mitmach-Zirkus auf, ein Standardprojekt mit mehr als doppelt so vielen Anmeldungen wie Plätzen in jedem Halbjahr. Der Wochenmarkt ist Teil eines Leitbild-Modells, keine beschriebene Praxis.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.2, S. 449.
 
 ### T11-41 Kritische Freunde (Rolle des Publikums und der Lehrpersonen)
 
-Das Publikum der Marktplatzarbeit (→ T11-13) hört zu, schaut an, applaudiert und diskutiert. So übt es die Rolle der Kritischen Freunde. Es fragt das Gelernte kritisch nach und fördert die Bereitschaft zur Selbstkritik. Die Lehrpersonen sind im Hintergrund die Organisatoren und selbst Kritische Freunde. Sie sorgen dafür, dass die «Stars», also die präsentierenden Lernenden, nicht übermütig werden und alle ihre Stärken zeigen können. Die Lernenden sind kritische Beobachter und Stars zugleich, am besten als Team von Stars.
+Das Publikum der Marktplatzarbeit (→ T11-13) hört zu, schaut an, applaudiert und diskutiert. So übt es die Rolle der Kritischen Freunde, fragt das Gelernte kritisch nach und fördert die Bereitschaft zur Selbstkritik. Die Lehrpersonen organisieren im Hintergrund und sind selbst Kritische Freunde. Sie achten darauf, dass die Stars, also die Präsentierenden, nicht übermütig werden und alle ihre Stärken zeigen können. Die Lernenden sind kritische Beobachter und Stars zugleich, am besten als Team von Stars.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.5, S. 437–438.
 
 ### T11-42 Zukunftswerkstatt
 
-Die Zukunftswerkstatt besteht aus einer Kritik-, einer Utopie- und einer Umsetzungsphase (→ T6-08). Was diese Phasen im Einzelnen leisten, ist hier nicht ausgeführt. Empfohlen wird sie auf Schulebene: Die eigene Schule organisiert eine Zukunftswerkstatt und schneidet die drei Phasen auf die lokale Situation zu. So lässt sich das Modell der T.E.A.M.-Schule (→ T11-15) anpassen, weil es sich nicht eins zu eins übertragen lässt.
+Die Zukunftswerkstatt besteht aus einer Kritik-, einer Utopie- und einer Umsetzungsphase (→ T6-08). Empfohlen wird sie auf Schulebene: Die eigene Schule organisiert eine Zukunftswerkstatt und schneidet die drei Phasen auf die lokale Situation zu. So lässt sich das Modell der T.E.A.M.-Schule (→ T11-15) anpassen, weil es sich nicht eins zu eins übertragen lässt.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.2, S. 451.
 
 ### T11-43 Metaunterricht
 
-Beim Metaunterricht sorgt die Lehrperson dafür, dass die Schülerinnen und Schüler hin und wieder innehalten und über ihren Arbeitsfortschritt und ihren Kompetenzerwerb nachdenken. Der Zeitpunkt liegt während der Arbeit. Metaunterricht ist ein Baustein des kooperativen Unterrichts im weiteren Sinn (→ T11-09) und zählt zu den Lerngerüsten.
+Beim Metaunterricht sorgt die Lehrperson dafür, dass die Lernenden hin und wieder innehalten und über ihren Arbeitsfortschritt und ihren Kompetenzerwerb nachdenken. Das geschieht während der Arbeit. Metaunterricht ist ein Baustein des kooperativen Unterrichts im weiteren Sinn (→ T11-09) und zählt zu den Lerngerüsten.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 431.
 
-### T11-44 «Nächste Zone der Entwicklung» auf Systemebene und Bestandsaufnahme
+### T11-44 Nächste Zone der Entwicklung auf Systemebene und Bestandsaufnahme
 
-Die Denkfiguren *Bestandsaufnahme* (Analyse des aktuellen Zustands entsprechend der Lernausgangslage) und *nächste Zone der Entwicklung* werden auf die Systemebene der ganzen Schule übertragen. Das gilt für jede Schule, auch für eine noch so kleine. Unterschieden wird zwischen Pflicht (z. B. Heterogenität, Individualisierung, Inklusion, Digitalisierung) und Kür, also selbst gesetzten Aufgaben (z. B. Aufbau einer Wochenplan-Schiene, Ausbau der Projektarbeit, Helfersystem). Da an jeder Schule mehrere Entwicklungsaufgaben zugleich laufen, wird es schnell kompliziert. Deshalb sind Anzahl und Umfang neuer Entwicklungsprojekte zu begrenzen, und alte Projekte, «die nicht leben und sterben können», sind gesichtswahrend zu beerdigen.
+Die Denkfiguren *Bestandsaufnahme* (Analyse des aktuellen Zustands entsprechend der Lernausgangslage) und *nächste Zone der Entwicklung* werden auf die Systemebene der ganzen Schule übertragen, an jeder Schule, auch an einer kleinen. Unterschieden wird zwischen Pflicht, etwa Heterogenität, Individualisierung, Inklusion und Digitalisierung, und Kür, also selbst gesetzten Aufgaben wie dem Aufbau einer Wochenplan-Schiene, dem Ausbau der Projektarbeit oder einem Helfersystem. Weil an jeder Schule mehrere Entwicklungsaufgaben zugleich laufen, wird es schnell kompliziert. Darum sollten neue Projekte nach Zahl und Umfang begrenzt und alte, nicht lebensfähige Projekte gesichtswahrend beendet werden.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.1, S. 445–446.
