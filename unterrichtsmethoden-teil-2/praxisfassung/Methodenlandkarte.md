@@ -18,7 +18,7 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 | T1-02 | Operatoren | R | Planung, alle Phasen | – | Aufträge und Kompetenzen präzise formulieren | – | – | – |
 | T1-03 | Inszenierungstechniken | R | alle, je nach Platzierung | alle | Inhalte zeigen, verfremden, verrätseln; Neugier wecken | ≈ Sekunden bis Min. | – | – |
 | T1-04 | Lehrerfrage und Gesprächsführung |  | Einstieg, Sicherung, Wissensprüfung | PL | Denken anstossen, Wissensstand prüfen | Wartezeit 10 Sek. bis 1 Min. | gering | gering |
-| T1-05 | Sich melden, Zuhören und Drankommen |  | Plenum; Rituale in Arbeitsphasen | PL / EA / GA | Beteiligung regeln, Klima und Leistungsbereitschaft stärken | ≈ laufend | mittel | mittel |
+| T1-05 | Sich melden, Zuhören, Drankommen |  | Plenum; Rituale in Arbeitsphasen | PL / EA / GA | Beteiligung regeln, Klima und Leistungsbereitschaft stärken | ≈ laufend | mittel | mittel |
 | T1-06 | Ausblendexperiment |  | Reflexion (Seminar, auch Klasse) | GA (mind. drei Personen) → PL | Wirkung der Körpersprache erfahren | 12 Min. Gespräch + 20 Min. Auswertung | gering | mittel |
 | T1-07 | Kommunikationshygiene: 10 Ratschläge für das Klassenzimmer | L | laufend | – | eigene Körpersprache und Kommunikation verbessern | – | – | – |
 | T1-08 | Analyserahmen zum Umgang mit Unterrichtsstörungen | L | ausserhalb des Unterrichts | Lehrperson, Kollegium | Störungen nüchtern analysieren, Massnahmen finden | – | – | – |
@@ -44,7 +44,7 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 | T2-13 | Übende Wiederholung |  | Einstieg | PL | Gewusstes und Gekonntes aktivieren | möglichst kurz | gering | gering |
 | T2-14 | Hausaufgabenkontrolle |  | Einstieg | PL | Hausaufgaben prüfen, anknüpfen | ≈ wenige Min. | gering | gering |
 | T2-15 | Advance Organizer |  | Einstieg in einen neuen Block | PL | Struktur vorgeben, mit Vorwissen vernetzen | ≈ 10–15 Min. | mittel | gering |
-| T2-16 | Mündliches Abfragen mit oder ohne Tafelanschrieb |  | Einstieg | PL | Vorkenntnisse erfragen | ≈ wenige Min. | gering | gering |
+| T2-16 | Mündliches Abfragen |  | Einstieg | PL | Vorkenntnisse erfragen | ≈ wenige Min. | gering | gering |
 | T2-17 | Sprechsteinrunde |  | Einstieg (auch Reflexion, vgl. T7-02) | PL im Stuhlkreis | alle äussern sich zu einer präzisen Frage | ≈ 5–15 Min. | gering | mittel |
 | T2-18 | Themenbezogene Selbstdarstellung |  | Einstieg | EA → PL (Galeriegang) | eigene Einstellungen ausdrücken, sich kennenlernen | ≈ 20–45 Min. | gering | mittel |
 | T2-19 | Fantasiereise |  | Einstieg | PL (inneres Erleben einzeln) | ins Thema eintauchen, Vorstellungen aufbauen | ≈ 10–15 Min. | mittel | gering |
@@ -54,8 +54,8 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 
 | Nr. | Methode | Art | Unterrichtsphase | Sozialform | Hauptziel | Zeitbedarf | Vorbereitung | Selbstständigkeit |
 |---|---|---|---|---|---|---|---|---|
-| T3-01 | Mindmapping (Mindmap) |  | Erarbeitung (auch Einstieg, Sicherung) | EA / TA → PL | Zusammenhänge ordnen und verdichten | ≈ 15–20 Min. | gering | mittel |
-| T3-02 | Conceptmapping (Beispiel Sek. II «Klimawandel») |  | Erarbeitung (auch Einstieg) | EA → TA → PL | komplexe Fachzusammenhänge durchdringen | 20 Min. bis zur Tandem-Vorstellung | mittel | mittel |
+| T3-01 | Mindmapping |  | Erarbeitung (auch Einstieg, Sicherung) | EA / TA → PL | Zusammenhänge ordnen und verdichten | ≈ 15–20 Min. | gering | mittel |
+| T3-02 | Conceptmapping |  | Erarbeitung (auch Einstieg) | EA → TA → PL | komplexe Fachzusammenhänge durchdringen | 20 Min. bis zur Tandem-Vorstellung | mittel | mittel |
 | T3-03 | Placemat |  | Erarbeitung, Sicherung | GA (vier) mit EA → PL | Ideen bündeln, gemeinsames Ergebnis | ≈ 20–30 Min. | gering | mittel |
 | T3-04 | Mündliche Zusammenfassung |  | Sicherung | PL | eigenen Arbeitsprozess verständlich präsentieren | ≈ 5–10 Min. pro Gruppe | gering | mittel |
 | T3-05 | Galeriegang |  | Sicherung | PL (Ergebnisse aus GA) | Ergebnisse präsentieren, würdigen, kritisieren | 15–25 Min. | mittel | mittel |
@@ -81,16 +81,16 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 
 | Nr. | Methode | Art | Unterrichtsphase | Sozialform | Hauptziel | Zeitbedarf | Vorbereitung | Selbstständigkeit |
 |---|---|---|---|---|---|---|---|---|
-| T5-01 | Arbeitsblätter (und Arbeitshefte) |  | Erarbeitung, Übung, Vertiefung | EA, TA | neuen Inhalt erarbeiten oder üben | ≈ 10–30 Min. | mittel bis hoch | mittel |
-| T5-02 | Kooperatives Lernen (Rahmen) | R | alle | Mix EA / TA / GA / PL | gemeinsam lernen, Lernen durch Lehren | – | – | – |
+| T5-01 | Arbeitsblätter |  | Erarbeitung, Übung, Vertiefung | EA, TA | neuen Inhalt erarbeiten oder üben | ≈ 10–30 Min. | mittel bis hoch | mittel |
+| T5-02 | Kooperatives Lernen | R | alle | Mix EA / TA / GA / PL | gemeinsam lernen, Lernen durch Lehren | – | – | – |
 | T5-03 | Think-Pair-Share |  | Einführung in ein Sachgebiet, vielseitig | EA → TA → PL | eigenes Denken, Erklären, Austausch | ≈ 10–20 Min. | gering | mittel |
 | T5-04 | Freiflug |  | neu zusammengesetzte Klassen | EA → Kleingruppen → PL | Teamfähigkeit prüfen und entwickeln | 45–75 Min. | mittel | hoch |
-| T5-05 | Learn-Present-Share (LPS-Methode) |  | Einstieg in ein Thema, Erarbeitung, Reflexion | EA / TA | Lernweg selbst wählen und reflektieren | ≈ 1–2 Lektionen | hoch | hoch |
+| T5-05 | Learn-Present-Share |  | Einstieg in ein Thema, Erarbeitung, Reflexion | EA / TA | Lernweg selbst wählen und reflektieren | ≈ 1–2 Lektionen | hoch | hoch |
 | T5-06 | Partnerpuzzle |  | Erarbeitung | EA → TA (→ PL) | Lernen durch Lehren | ≈ 20–30 Min. | mittel | mittel |
 | T5-07 | Partnerinterview |  | Vertiefung nach Plenum | EA → TA | Inhalt wiederholen und vertiefen | ≈ 15–20 Min. | gering | mittel |
 | T5-08 | Lerntempoduett |  | Erarbeitung, Übung | EA → TA | im eigenen Tempo arbeiten, Differenzierung | mind. 25 Min., bis 1 Lektion | mittel | hoch |
 | T5-09 | Gruppenpuzzle |  | Erarbeitung, Sicherung durch Test oder Produkt | EA → GA (Experten- und Stammgruppen) → PL; Test in EA | Lernen durch Lehren | 50–65 Min. ohne Eröffnung und Auswertung (Summe der Phasen auf der Karte) | hoch | hoch |
-| T5-10 | Gruppenrallye (und Gruppenturnier) |  | Erarbeitung, Übung mit Quiz | GA (Teams) + EA (Test) | sich im Team unterstützen, Wissen sichern | ≈ 1–2 Lektionen | hoch | mittel |
+| T5-10 | Gruppenrallye |  | Erarbeitung, Übung mit Quiz | GA (Teams) + EA (Test) | sich im Team unterstützen, Wissen sichern | ≈ 1–2 Lektionen | hoch | mittel |
 
 ### T6 – Spielformen und Komplexmethoden (Lektion 9.6–9.7)
 
@@ -109,7 +109,7 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 
 | Nr. | Methode | Art | Unterrichtsphase | Sozialform | Hauptziel | Zeitbedarf | Vorbereitung | Selbstständigkeit |
 |---|---|---|---|---|---|---|---|---|
-| T7-01 | Schülerfeedback (Grundverfahren mit sechs Schritten) |  | Reflexion, regelmässig | PL / EA | Unterrichtsqualität systematisch verbessern | kostet anfangs Lernzeit, rentiert sich später | mittel | mittel |
+| T7-01 | Schülerfeedback (Grundverfahren) |  | Reflexion, regelmässig | PL / EA | Unterrichtsqualität systematisch verbessern | kostet anfangs Lernzeit, rentiert sich später | mittel | mittel |
 | T7-02 | Sprechsteinrunde (Blitzlicht) |  | Reflexion (Tag, Einheit), auch Einstieg | PL | Rückmeldung von allen | ≈ 5–10 Min. | gering | mittel |
 | T7-03 | Ampelfeedback |  | Reflexion | PL | sehr schneller Überblick | ≈ wenige Min. | gering | gering |
 | T7-04 | Feedbackscheibe |  | Reflexion | EA → PL | Qualitätsdimensionen einschätzen | ≈ 5–10 Min. | mittel | mittel |
@@ -134,7 +134,7 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 | T8-06 | Tafelarbeit |  | Einstieg, Erarbeitung, Sicherung | PL | verdeutlichen, strukturieren, Ergebnisse sichern | ≈ laufend | mittel | gering |
 | T8-07 | Textarbeit |  | Erarbeitung, Sicherung | EA / TA / PL | Texte erschliessen | ≈ 15–45 Min. | mittel | mittel |
 | T8-08 | Heft- und Mappenführung |  | Sicherung, laufend | im PL besprochen, in EA geübt | Ergebnisse für später verfügbar halten | Extrazeiten zum Ordnen | gering | mittel |
-| T8-09 | Lerngerüste für den Plenumsunterricht (u. a. Tuschelrunde) |  | in längeren Plenumsphasen; Rückmeldung auch während EA / GA | TA im PL; EA / GA | Verstehen sichern, Reflexivität stärken | Tuschelrunde 3–4 Min. | gering | mittel |
+| T8-09 | Lerngerüste für den Plenumsunterricht |  | in längeren Plenumsphasen; Rückmeldung auch während EA / GA | TA im PL; EA / GA | Verstehen sichern, Reflexivität stärken | Tuschelrunde 3–4 Min. | gering | mittel |
 | T8-10 | Sechs Vorschläge zur Belebung des Plenums | L | laufend | – | lernförderliches Plenum | – | – | – |
 
 ### T9 – Gruppenunterricht und hybrider Mix (Lektion 10.2, 10.5)
@@ -148,7 +148,7 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 | T9-05 | Arbeitsauftrag für die Gruppenarbeit | L | Beginn der Gruppenarbeit | – | Ziele in der Gruppe ankommen lassen | – | – | – |
 | T9-06 | Postkartenpuzzle |  | Beginn der Gruppenarbeit | PL → GA | Gruppen bilden | ≈ wenige Min. | gering | gering |
 | T9-07 | Spielregeln und Rollenverteilung |  | Erarbeitung in Gruppen | GA | Teamfähigkeit, Verantwortung, Solidarität | ≈ laufend | gering | hoch |
-| T9-08 | Stärken und Stolpersteine des Gruppenunterrichts (SOFT-Analyse) | R | Planung | – | Gruppenunterricht bewusst einsetzen | – | – | – |
+| T9-08 | SOFT-Analyse Gruppenunterricht | R | Planung | – | Gruppenunterricht bewusst einsetzen | – | – | – |
 | T9-09 | Hybrider Sozialformen-Mix |  | Erarbeitung | Mix: digitales PL + GA / TA + EA | transparenter Arbeitsprozess, eigenes Tempo | ≈ 1 Lektion oder mehr, synchron oder asynchron | hoch | hoch |
 
 ### T10 – Tandem- und Einzelarbeit (Lektion 10.3–10.4)
@@ -195,15 +195,15 @@ Alle Phasenschemata lassen sich auf den methodischen Grundrhythmus **Einstieg �
 | Wofür? | Methoden |
 |---|---|
 | Ankommen, Rahmen schaffen | T2-02 Stundeneröffnungsritual · T2-10 Morgenkreis / Stuhlkreis · T2-11 Offener Unterrichtsbeginn · T8-05 Unterrichtsrituale |
-| Transparenz und Struktur | T2-12 Informierender Einstieg · T2-15 Advance Organizer · T4-01 Lehrervortrag ↔ · T4-02 Zettelreferat ↔ · T4-03 Schülerreferat ↔ · T8-06 Tafelarbeit ↔ · T11-03 Direkte Instruktion (G) ↔ |
-| An Vorwissen anknüpfen | T2-13 Übende Wiederholung ↔ · T2-14 Hausaufgabenkontrolle · T2-16 Mündliches Abfragen · T1-04 Lehrerfrage ↔ |
+| Transparenz und Struktur | T2-12 Informierender Unterrichtseinstieg · T2-15 Advance Organizer · T4-01 Lehrervortrag ↔ · T4-02 Zettelreferat ↔ · T4-03 Schülerreferat ↔ · T8-06 Tafelarbeit ↔ · T11-03 Direkte Instruktion (G) ↔ |
+| An Vorwissen anknüpfen | T2-13 Übende Wiederholung ↔ · T2-14 Hausaufgabenkontrolle · T2-16 Mündliches Abfragen · T1-04 Lehrerfrage und Gesprächsführung und Gesprächsführung ↔ |
 | Vorverständnis klären | T2-03 Meinungslinie · T2-04 Brainstorming mit Karteikarten · T2-17 Sprechsteinrunde ↔ · T3-01 Mindmapping ↔ · T3-02 Conceptmapping (bei Vorkenntnissen) ↔ · T3-07 Fishbowl (bei differenziertem Vorwissen) ↔ · T3-08 Stummes Schreibgespräch ↔ · T5-03 Think-Pair-Share ↔ |
 | Betroffenheit und Erfahrung | T2-05 Methodisches Provozieren · T2-18 Themenbezogene Selbstdarstellung · T2-19 Fantasiereise · T4-04 Geschichtenerzählen · T6-04 Rollenspiel ↔ |
 | Aufgaben verteilen | T2-06 Neunerfeld · T2-07 Themenbörse · T5-05 Learn-Present-Share ↔ |
 | Aufwärmen, Kennenlernen | T2-01 Schrotschuss-Einstieg · T2-08 Welcome Diversity · T2-09 Grosse Maschine · T2-20 Stadtspaziergang · T5-07 Partnerinterview (Vorstellungs-Interview) ↔ |
-| Einstieg in eine Einheit | T7-08 Kopfstandmethode ↔ · T11-11 Erkundungen ↔ · T4-07 Schülerdiskussion ↔ · T4-05 Gelenktes Gespräch ↔ · T4-09 Sprechmühle ↔ · T6-05 Stationenlernen (offener Einstieg) ↔ |
+| Einstieg in eine Einheit | T7-08 Kopfstandmethode ↔ · T11-11 Erkundungen ↔ · T4-07 Schülerdiskussion ↔ · T4-05 Gelenktes Unterrichtsgespräch ↔ · T4-09 Sprechmühle ↔ · T6-05 Stationenlernen (offener Einstieg) ↔ |
 
-*Siehe auch (Kurzkarten und Verweise):* T1-21 Verfremden, T1-22 Verrätseln, T1-24 Zum Staunen bringen, T1-25 Der ausgestopfte Igel (T1) · T4-10 Interview, T4-11 Erklärvideo und Podcast, T4-13 Planungsgespräch (T4) · Bildbetrachtung, Lernlandkarten, Thematische Landkarte (Register T2) · Planungssitzung (T11).
+*Siehe auch (Kurzkarten und Verweise):* T1-21 Verfremden, T1-22 Verrätseln, T1-24 Zum Staunen bringen, T1-25 Technikbündel: Der ausgestopfte Igel (T1) · T4-10 Interview, T4-11 Erklärvideo und Podcast, T4-13 Planungsgespräch (T4) · Bildbetrachtung, Lernlandkarten, Thematische Landkarte (Register T2) · Planungssitzung (T11).
 
 ### Erarbeitung
 
@@ -211,25 +211,25 @@ Alle Phasenschemata lassen sich auf den methodischen Grundrhythmus **Einstieg �
 |---|---|
 | Vermitteln und gemeinsam erschliessen | T4-05 Gelenktes Unterrichtsgespräch ↔ · T4-06 Fragend-entwickelndes Gespräch · T4-02 Zettelreferat ↔ · T8-06 Tafelarbeit ↔ · T11-03 Direkte Instruktion (G) ↔ |
 | Zusammenhänge ordnen | T3-01 Mindmapping ↔ · T3-02 Conceptmapping ↔ · T3-03 Placemat ↔ |
-| Allein oder zu zweit erarbeiten | T5-01 Arbeitsblätter ↔ · T8-07 Textarbeit ↔ · T10-01 Tandemarbeit ↔ · T10-02 Einzelarbeit ↔ · T10-03 Einzelarbeit im Fernunterricht ↔ · T5-08 Lerntempoduett · T10-04 Lerntheke |
-| Kooperativ erarbeiten | T5-03 Think-Pair-Share ↔ · T5-06 Partnerpuzzle · T5-09 Gruppenpuzzle ↔ · T5-10 Gruppenrallye ↔ · T11-07 Helfersystem ↔ · T9-01 Konventioneller Gruppenunterricht · T9-02 Themengleicher Gruppenunterricht · T9-03 Thematisch differenzierender Gruppenunterricht · T9-09 Hybrider Mix |
+| Allein oder zu zweit erarbeiten | T5-01 Arbeitsblätter ↔ · T8-07 Textarbeit ↔ · T10-01 Tandemarbeit ↔ · T10-02 Einzelarbeit ↔ · T10-03 Zwangsweise Einzelarbeit im Fern- und Hybridunterricht ↔ · T5-08 Lerntempoduett · T10-04 Lerntheke |
+| Kooperativ erarbeiten | T5-03 Think-Pair-Share ↔ · T5-06 Partnerpuzzle · T5-09 Gruppenpuzzle ↔ · T5-10 Gruppenrallye ↔ · T11-07 Helfersystem ↔ · T9-01 Konventioneller Gruppenunterricht · T9-02 Themengleicher Gruppenunterricht · T9-03 Thematisch differenzierender Gruppenunterricht · T9-09 Hybrider Sozialformen-Mix |
 | Szenisch deuten | T6-01 Standbildbauen · T6-02 Statuentheater · T6-03 Texttheater ↔ · T6-04 Rollenspiel ↔ |
 | Offen und über längere Zeit | T11-05 Planarbeit ↔ · T11-10 Projektarbeit · T11-11 Erkundungen ↔ · T11-12 Werkstattarbeit · T5-05 Learn-Present-Share ↔ |
 | Verstehen im Plenum absichern | T8-09 Lerngerüste (Tuschelrunde) ↔ |
 
-*Siehe auch:* T3-09 Handlungsmuster der Erarbeitung, T3-10 Internetrecherche, T3-11 Arbeitstechniken, T3-12 Lernstrategien (T3) · WebQuest, Experimentieren, Schreibkonferenz (Register T3) · T10-06 bis T10-09 Tandemarbeit Formen 2–5 · Etherpad, WELL (Register T5).
+*Siehe auch:* T3-09 Überblick über die Handlungsmuster der Erarbeitung, T3-10 Internetrecherche, T3-11 Arbeitstechniken, T3-12 Lernstrategien (T3) · WebQuest, Experimentieren, Schreibkonferenz (Register T3) · T10-06 bis T10-09 Tandemarbeit Formen 2–5 · Etherpad, WELL (Register T5).
 
 ### Übung
 
 | Wofür? | Methoden |
 |---|---|
-| Üben allein oder zu zweit | T5-01 Arbeitsblätter (Übungsblätter, nach Lernstandsanalyse) ↔ · T10-01 Tandemarbeit ↔ · T10-02 Einzelarbeit ↔ · T10-03 Einzelarbeit im Fernunterricht ↔ |
+| Üben allein oder zu zweit | T5-01 Arbeitsblätter (Übungsblätter, nach Lernstandsanalyse) ↔ · T10-01 Tandemarbeit ↔ · T10-02 Einzelarbeit ↔ · T10-03 Zwangsweise Einzelarbeit im Fern- und Hybridunterricht ↔ |
 | Üben an Stationen und im Plan | T6-05 Stationenlernen ↔ · T11-05 Planarbeit ↔ · T11-04 Individualisierender Unterricht (G) |
 | Üben mit anderen | T5-10 Gruppenrallye ↔ · T11-07 Helfersystem ↔ · T5-07 Partnerinterview (Wiederholung) ↔ |
 | Wiederholen und verlangsamen | T2-13 Übende Wiederholung ↔ · T8-02 Verlangsamung (übendes Wiederholen) |
 | Anwenden | T6-06 Planspiel (handlungsbezogene Auswertung eines erarbeiteten Stoffs) |
 
-*Siehe auch:* T3-24 Üben: Ziele, T3-25 Üben: Techniken, T3-26 Üben: Ratschläge (T3) · T4-12 Katechisieren (T4) · Wochenplan-Schienen, Silentium / Arbeits- und Übungsstunden (Kurzkarten T11) · T10-12 Einzelarbeit in Arbeits- und Übungsstunden.
+*Siehe auch:* T3-24 Üben: Ziele, T3-25 Üben: Techniken, T3-26 Üben: Ratschläge (T3) · T4-12 Katechisieren (T4) · T11-26 Wochenplan-Schienen, T11-27 Silentium, Studienzeit, Arbeits- und Übungsstunden (Kurzkarten T11) · T10-12 Einzelarbeit in Arbeits- und Übungsstunden.
 
 ### Ergebnissicherung
 
@@ -237,18 +237,18 @@ Alle Phasenschemata lassen sich auf den methodischen Grundrhythmus **Einstieg �
 |---|---|
 | Präsentieren | T3-04 Mündliche Zusammenfassung · T3-05 Galeriegang · T4-03 Schülerreferat ↔ · T6-04 Rollenspiel (Auswertung) ↔ · T6-03 Texttheater (Präsentation) ↔ · T11-13 Marktplatzarbeit (G) |
 | Vertiefen und diskutieren | T3-06 Vier-Ecken-Gespräch · T3-07 Fishbowl ↔ · T3-08 Stummes Schreibgespräch ↔ · T4-07 Schülerdiskussion ↔ · T4-08 Pro-und-Kontra-Debatte |
-| Gemeinsam bündeln | T3-03 Placemat ↔ · T3-01 Mindmapping ↔ · T4-05 Gelenktes Gespräch ↔ · T4-01 Lehrervortrag ↔ · T4-09 Sprechmühle ↔ · T1-04 Lehrerfrage ↔ · T11-03 Direkte Instruktion (G) ↔ · T5-10 Gruppenrallye (Quiz) ↔ |
+| Gemeinsam bündeln | T3-03 Placemat ↔ · T3-01 Mindmapping ↔ · T4-05 Gelenktes Unterrichtsgespräch ↔ · T4-01 Lehrervortrag ↔ · T4-09 Sprechmühle ↔ · T1-04 Lehrerfrage und Gesprächsführung und Gesprächsführung ↔ · T11-03 Direkte Instruktion (G) ↔ · T5-10 Gruppenrallye (Quiz) ↔ |
 | Festhalten | T8-06 Tafelarbeit (Tafelbild) ↔ · T8-08 Heft- und Mappenführung · T8-07 Textarbeit (gemeinsames Gespräch) ↔ · T10-02 Einzelarbeit ↔ · T5-09 Gruppenpuzzle (Test oder Arbeitsprodukt) ↔ |
 | Abschluss einer Einheit | T6-07 Szenariotechnik · T11-11 Erkundungen ↔ |
 
-*Siehe auch:* T3-13 Ideenkiste für Arbeitsergebnisse, T3-14 Funktionen und Qualitätskriterien der Ergebnissicherung, T3-15 Kritische Freunde, T3-16 Ergebnissicherung durch Tafelarbeit, T3-17 Ergebnissicherung durch Hausaufgaben (T3) · Stundenabschlussritual (Register T2) · Präsentation von Arbeitsergebnissen (Register T8) · Profilmarkt, Talentshow, Präsentationen nach dem Konzept der gestuften Öffentlichkeit (Kurzkarten T11).
+*Siehe auch:* T3-13 Ideenkiste für Arbeitsergebnisse, T3-14 Funktionen und Qualitätskriterien der Ergebnissicherung, T3-15 Kritische Freunde (auch T11-41), T3-16 Ergebnissicherung durch Tafelarbeit, T3-17 Ergebnissicherung durch Hausaufgaben (T3) · Stundenabschlussritual (Register T2) · Präsentation von Arbeitsergebnissen (Register T8) · T11-38 Profilmarkt, T11-39 Talentshow, T11-37 Präsentationen nach dem Konzept der gestuften Öffentlichkeit (Kurzkarten T11).
 
 ### Reflexion
 
 | Wofür? | Methoden |
 |---|---|
 | Rahmen für jedes Feedback | T7-01 Schülerfeedback (Grundverfahren) |
-| Schnell, für alle | T7-03 Ampelfeedback · T7-02 Sprechsteinrunde / Blitzlicht · T2-17 Sprechsteinrunde ↔ · T8-09 Tuschelrunde ↔ · T4-09 Sprechmühle (Austausch über das Gelernte) ↔ |
+| Schnell, für alle | T7-03 Ampelfeedback · T7-02 Sprechsteinrunde (Blitzlicht) · T2-17 Sprechsteinrunde ↔ · T8-09 Lerngerüste für den Plenumsunterricht (Tuschelrunde) ↔ · T4-09 Sprechmühle (Austausch über das Gelernte) ↔ |
 | Schriftlich und einzeln | T7-05 Karteikartenabfrage · T7-07 Fünf-Finger-Feedback · T7-06 Fragebögen · T7-04 Feedbackscheibe · T3-08 Stummes Schreibgespräch ↔ |
 | Gründlich analysieren | T7-11 SOFT-Analyse · T7-12 Stärken-Schwächen-Analyse (Zehnerkatalog) · T7-08 Kopfstandmethode ↔ |
 | Teamarbeit reflektieren | T7-10 Werkzeugfeedback |
@@ -262,7 +262,7 @@ Alle Phasenschemata lassen sich auf den methodischen Grundrhythmus **Einstieg �
 Diese Karten gehören in keine einzelne Phase. Sie prägen den ganzen Unterricht:
 
 - **Mikromethodik:** T1-01 Handlungssituation, T1-02 Operatoren, T1-03 Inszenierungstechniken, T1-04 Lehrerfrage, T1-05 Drankommen.
-- **Handwerk der Lehrperson:** T1-07 Kommunikationshygiene, T1-08 bis T1-10 Umgang mit Störungen, T8-03 Umgangsformen, T8-04 Klassenführung, T8-10 Belebung des Plenums, T9-04 Gruppenbildung, T9-05 Arbeitsauftrag, T9-06 Postkartenpuzzle, T9-07 Spielregeln und Rollen.
+- **Handwerk der Lehrperson:** T1-07 Kommunikationshygiene, T1-08 bis T1-10 Umgang mit Störungen, T8-03 Umgangsformen, T8-04 Klassenführung, T8-10 Sechs Vorschläge zur Belebung des Plenums, T9-04 Gruppenbildung, T9-05 Arbeitsauftrag, T9-06 Postkartenpuzzle, T9-07 Spielregeln und Rollenverteilung.
 - **Sozialformen und Grundformen:** T5-02 Kooperatives Lernen, T8-01 Plenumsunterricht, T11-01 Drei-Säulen-Modell, T11-02 Einrichtungsarbeit, T11-03 Direkte Instruktion, T11-04 Individualisierender Unterricht, T11-09 Kooperativer Unterricht, T11-13 Marktplatzarbeit (Grundformen), T11-14 Unterrichtsentwicklung, T11-15 T.E.A.M.-Schule.
 - **Teambildung und feste Zeiten:** T5-04 Freiflug (neu zusammengesetzte Klassen), T11-08 Lesezeit (feste Zeit im Tagesablauf).
 - **Grössere Vorhaben ohne feste Phase:** T6-08 Zukunftswerkstatt, T10-05 Facharbeit, T11-06 Freiarbeit, T11-16 Praktika, T11-17 Exkursionen, T11-18 Herausforderungen.
@@ -275,14 +275,14 @@ Die sechs Zielgruppen sind eine Lesehilfe für die Praxis. Methoden erfüllen dr
 
 | Ziel | Vor allem | Auch | Siehe auch (Kurzkarten, Verweise) |
 |---|---|---|---|
-| **Wissensaufbau** – Wissen kompakt aufnehmen und strukturieren | **T4-01 Lehrervortrag** · **T11-03 Direkte Instruktion** · **T2-15 Advance Organizer** · T4-02 Zettelreferat · T5-01 Arbeitsblätter · T8-07 Textarbeit | T4-05 Gelenktes Gespräch · T8-06 Tafelarbeit · T2-12 Informierender Einstieg · T4-03 Schülerreferat · T4-04 Geschichtenerzählen · T11-08 Lesezeit | T4-10 Interview, T4-11 Erklärvideo und Podcast · Lehrgang, Vorlesung (Kurzkarten T11) |
+| **Wissensaufbau** – Wissen kompakt aufnehmen und strukturieren | **T4-01 Lehrervortrag** · **T11-03 Direkte Instruktion** · **T2-15 Advance Organizer** · T4-02 Zettelreferat · T5-01 Arbeitsblätter · T8-07 Textarbeit | T4-05 Gelenktes Unterrichtsgespräch · T8-06 Tafelarbeit · T2-12 Informierender Unterrichtseinstieg · T4-03 Schülerreferat · T4-04 Geschichtenerzählen · T11-08 Lesezeit | T4-10 Interview, T4-11 Erklärvideo und Podcast · T11-23 Lehrgang, T11-25 Vorlesungs-Mix (Kurzkarten T11) |
 | **Verstehen** – Zusammenhänge durchdringen, deuten, erklären | **T3-02 Conceptmapping** · **T4-06 Fragend-entwickelndes Gespräch** · **T5-03 Think-Pair-Share** · **T5-06 Partnerpuzzle** · T3-01 Mindmapping · T6-01 Standbildbauen | T6-02 Statuentheater · T6-03 Texttheater · T9-03 Thematisch differenzierender Gruppenunterricht · T8-09 Lerngerüste · T1-03 Inszenierungstechniken · T3-07 Fishbowl · T2-03 Meinungslinie | T1-13 Visualisieren, T1-17 Zerlegen und Zusammensetzen, T1-19 Abstrahieren und Konkretisieren, T1-20 Kontrastieren und Vergleichen · T3-12 Lernstrategien |
-| **Anwenden** – Gelerntes üben, übertragen, handelnd nutzen | **T6-06 Planspiel** · **T6-05 Stationenlernen** · T10-04 Lerntheke · T5-10 Gruppenrallye · T2-13 Übende Wiederholung | T4-08 Pro-und-Kontra-Debatte · T6-07 Szenariotechnik · T11-10 Projektarbeit · T11-12 Werkstattarbeit · T11-16 Praktika · T11-18 Herausforderungen | T3-24 bis T3-26 Üben · Schülerfirma und Lernbüro (Kurzkarte T11) |
-| **Zusammenarbeit** – im Team lernen, Verantwortung teilen | **T5-09 Gruppenpuzzle** · **T5-04 Freiflug** · **T9-07 Spielregeln und Rollen** · **T11-10 Projektarbeit** · T3-03 Placemat · T5-03 Think-Pair-Share · T9-01 bis T9-03 Gruppenunterricht | T5-06 Partnerpuzzle · T5-10 Gruppenrallye · T11-07 Helfersystem · T6-03 Texttheater · T4-08 Debatte · T9-09 Hybrider Mix · T7-10 Werkzeugfeedback | T4-17 World Café (T4) · Gruppenturnier, WELL (Register T5) · Tandemarbeit im Helfersystem (T10) |
-| **Selbstständigkeit** – das eigene Lernen planen und steuern | **T11-05 Planarbeit** · **T11-06 Freiarbeit** · **T10-05 Facharbeit** · **T5-05 Learn-Present-Share** · T11-04 Individualisierender Unterricht (G) · T5-08 Lerntempoduett · T6-05 Stationenlernen | T10-04 Lerntheke · T2-07 Themenbörse · T2-11 Offener Beginn · T7-09 Lerntagebuch · T8-08 Heft- und Mappenführung · T11-16 Praktika · T11-18 Herausforderungen | T10-06 bis T10-12 Formen der Tandem- und Einzelarbeit · Wochenplan-Schienen (T11) · Lernlandkarten (T2) |
-| **Kreativität** – gestalten, darstellen, Neues entwerfen | **T6-03 Texttheater** · **T6-01 Standbildbauen** · **T6-04 Rollenspiel** · **T6-08 Zukunftswerkstatt** · T6-07 Szenariotechnik · T2-18 Themenbezogene Selbstdarstellung | T2-19 Fantasiereise · T2-09 Grosse Maschine · T3-01 Mindmapping · T7-08 Kopfstandmethode · T11-12 Werkstattarbeit · T11-13 Marktplatzarbeit | T1-18 Montieren, T1-21 Verfremden · T3-13 Ideenkiste für Arbeitsergebnisse · Talentshow, Grossprojekte (Kurzkarten T11) |
+| **Anwenden** – Gelerntes üben, übertragen, handelnd nutzen | **T6-06 Planspiel** · **T6-05 Stationenlernen** · T10-04 Lerntheke · T5-10 Gruppenrallye · T2-13 Übende Wiederholung | T4-08 Pro-und-Kontra-Debatte · T6-07 Szenariotechnik · T11-10 Projektarbeit · T11-12 Werkstattarbeit · T11-16 Praktika · T11-18 Herausforderungen | T3-24 bis T3-26 Üben · T11-30 Schülerfirma und Lernbüro (Kurzkarte T11) |
+| **Zusammenarbeit** – im Team lernen, Verantwortung teilen | **T5-09 Gruppenpuzzle** · **T5-04 Freiflug** · **T9-07 Spielregeln und Rollen** · **T11-10 Projektarbeit** · T3-03 Placemat · T5-03 Think-Pair-Share · T9-01 bis T9-03 Gruppenunterricht | T5-06 Partnerpuzzle · T5-10 Gruppenrallye · T11-07 Helfersystem · T6-03 Texttheater · T4-08 Pro-und-Kontra-Debatte · T9-09 Hybrider Sozialformen-Mix · T7-10 Werkzeugfeedback | T4-17 World Café (T4) · Gruppenturnier, WELL (Register T5) · T10-09 Tandemarbeit im Helfersystem (T10) |
+| **Selbstständigkeit** – das eigene Lernen planen und steuern | **T11-05 Planarbeit** · **T11-06 Freiarbeit** · **T10-05 Facharbeit** · **T5-05 Learn-Present-Share** · T11-04 Individualisierender Unterricht (G) · T5-08 Lerntempoduett · T6-05 Stationenlernen | T10-04 Lerntheke · T2-07 Themenbörse · T2-11 Offener Unterrichtsbeginn · T7-09 Lerntagebuch · T8-08 Heft- und Mappenführung · T11-16 Praktika · T11-18 Herausforderungen | T10-06 bis T10-12 Formen der Tandem- und Einzelarbeit · T11-26 Wochenplan-Schienen (T11) · Lernlandkarten (T2) |
+| **Kreativität** – gestalten, darstellen, Neues entwerfen | **T6-03 Texttheater** · **T6-01 Standbildbauen** · **T6-04 Rollenspiel** · **T6-08 Zukunftswerkstatt** · T6-07 Szenariotechnik · T2-18 Themenbezogene Selbstdarstellung | T2-19 Fantasiereise · T2-09 Grosse Maschine · T3-01 Mindmapping · T7-08 Kopfstandmethode · T11-12 Werkstattarbeit · T11-13 Marktplatzarbeit | T1-18 Montieren, T1-21 Verfremden · T3-13 Ideenkiste für Arbeitsergebnisse · T11-39 Talentshow, T11-36 Grossprojekte (Kurzkarten T11) |
 
-**Zusätzlich: Gemeinschaft und Klima.** Mehrere Karten zielen vor allem auf das soziale Miteinander, auch wenn einzelne zusätzlich in einer der sechs Gruppen stehen: T2-08 Welcome Diversity, T2-10 Morgenkreis, T2-11 Offener Beginn, T8-05 Unterrichtsrituale, T11-02 Einrichtungsarbeit, T11-17 Exkursionen und Klassenfahrten, T1-05 Drankommen. *Siehe auch:* Klassenrat und Klassenämter, Runder Tisch (Kurzkarten T11).
+**Zusätzlich: Gemeinschaft und Klima.** Mehrere Karten zielen vor allem auf das soziale Miteinander, auch wenn einzelne zusätzlich in einer der sechs Gruppen stehen: T2-08 Welcome Diversity, T2-10 Morgenkreis, T2-11 Offener Unterrichtsbeginn, T8-05 Unterrichtsrituale, T11-02 Einrichtungsarbeit, T11-17 Exkursionen und Klassenfahrten, T1-05 Drankommen. *Siehe auch:* T11-20 Klassenstunden, Klassenrat und Klassenämter, T11-19 Runder Tisch (Kurzkarten T11).
 
 ---
 
@@ -294,10 +294,10 @@ Grundlage sind die Abschnitte «Varianten und Kombinationen» der Karten und die
 
 | Familie | Methoden | Worin sie sich unterscheiden |
 |---|---|---|
-| Runde, in der alle sprechen | T2-17 Sprechsteinrunde = T7-02 Blitzlicht · T1-29 Redekette (Kurzkarte) | Die Sprechsteinrunde dient je nach Frage als Einstieg oder als Feedback. |
+| Runde, in der alle sprechen | T2-17 Sprechsteinrunde = T7-02 Blitzlicht · T1-29 Beteiligungsrituale: Redekette (Kurzkarte) | Die Sprechsteinrunde dient je nach Frage als Einstieg oder als Feedback. |
 | Begriffe visuell ordnen | T3-01 Mindmapping · T3-02 Conceptmapping · T2-15 Advance Organizer | Mindmap: frei vom Zentrum aus. Conceptmap: Beziehungen zwischen vorgegebenen Begriffen darstellen. Advance Organizer: Struktur von der Lehrperson vorgegeben. |
 | Vortragen | T4-01 Lehrervortrag · T4-02 Zettelreferat · T4-03 Schülerreferat · T4-11 Erklärvideo (Kurzkarte) | Das Schülerreferat hat dieselbe Funktion wie der Lehrervortrag. Das Zettelreferat ist eine Alternative mit sichtbarer Struktur. |
-| Gespräch mit hoher Lehrerlenkung | T4-05 Gelenktes Gespräch · T4-06 Fragend-entwickelndes Gespräch · T4-12 Katechisieren (Kurzkarte) | gleiche Gruppe «hohe Lehrerlenkung» |
+| Gespräch mit hoher Lehrerlenkung | T4-05 Gelenktes Unterrichtsgespräch · T4-06 Fragend-entwickelndes Gespräch · T4-12 Katechisieren (Kurzkarte) | gleiche Gruppe «hohe Lehrerlenkung» |
 | Geregelte Diskussion | T4-07 Schülerdiskussion · T4-08 Pro-und-Kontra-Debatte · T3-07 Fishbowl · T3-08 Stummes Schreibgespräch | Debatte, Fishbowl und Schreibgespräch sind stärker formalisierte Varianten der Diskussion. |
 | Austausch in wechselnden Paaren | T4-09 Sprechmühle · Kugellager (Alternative) | Sprechmühle: Bewegung im Raum. Kugellager: Innen- und Aussenkreis. |
 | Positionen räumlich zeigen | T2-03 Meinungslinie (auch Meinungsdreieck, -viereck) · T3-06 Vier-Ecken-Gespräch | *(eigene Ergänzung)* Beide nutzen den Raum. Die Meinungslinie zeigt Standpunkte, das Vier-Ecken-Gespräch vertieft Ergebnisse. |
@@ -307,11 +307,11 @@ Grundlage sind die Abschnitte «Varianten und Kombinationen» der Karten und die
 | Material zur Auswahl *(eigene Gruppierung)* | T6-05 Stationenlernen · T10-04 Lerntheke · T11-12 Werkstattarbeit | Stationenlernen und Werkstattarbeit sind nicht ganz gleichzusetzen. |
 | Selbstständig über Tage | T11-05 Planarbeit · T11-06 Freiarbeit | Planarbeit: vereinbartes Pensum. Freiarbeit: Die Lernenden bestimmen selbst. |
 | Lernen ausserhalb der Schule *(eigene Gruppierung)* | T11-11 Erkundungen · T11-17 Exkursionen · T11-16 Praktika | unterschiedliche Dauer und Grundform (kooperativ oder individualisierend) |
-| Kurze Rückmeldung *(eigene Gruppierung)* | T7-03 Ampel · T7-05 Karteikarten · T7-07 Fünf Finger · T7-06 Fragebögen | Das Fünf-Finger-Feedback ist eine Variante des Fragebogens. |
+| Kurze Rückmeldung *(eigene Gruppierung)* | T7-03 Ampelfeedback · T7-05 Karteikarten · T7-07 Fünf-Finger-Feedback · T7-06 Fragebögen | Das Fünf-Finger-Feedback ist eine Variante des Fragebogens. |
 | Stärken-Schwächen-Analyse *(eigene Gruppierung)* | T7-11 SOFT-Analyse · T7-12 Stärken-Schwächen-Analyse mit dem Zehnerkatalog · T9-08 SOFT-Analyse Gruppenunterricht | gleiche Denkfigur, einmal als Feedback, einmal als Planungsrahmen |
 | Wiederholen und Kontrollieren | T2-13 Übende Wiederholung · T2-14 Hausaufgabenkontrolle | gleicher Block «Wiederholungen und Hausaufgabenkontrolle». Das Mündliche Abfragen (T2-16) gehört dagegen zum Block «Klärung des Vorverständnisses». |
 | Aufwärmen | T2-08 Welcome Diversity · T2-09 Grosse Maschine · T2-20 Stadtspaziergang · T2-01 Schrotschuss *(eigene Ergänzung)* | Die ersten drei stehen im Block der Aufwärmmethoden. Der Schrotschuss-Einstieg hat eine ähnliche Funktion. |
-| Rituale zum Ankommen | T2-02 Stundeneröffnungsritual · T2-10 Morgenkreis · T8-05 Unterrichtsrituale · T2-11 Offener Beginn | Der offene Beginn ist das Gegenstück zum gemeinsamen Start. |
+| Rituale zum Ankommen | T2-02 Stundeneröffnungsritual · T2-10 Morgenkreis · T8-05 Unterrichtsrituale · T2-11 Offener Unterrichtsbeginn | Der offene Beginn ist das Gegenstück zum gemeinsamen Start. |
 | Aufgaben zuweisen | T2-06 Neunerfeld (Zufall) · T2-07 Themenbörse (Wahl) | gleicher Block «Zufallsgenerator und Themenbörse» |
 | Gruppen bilden | T9-04 Gruppenbildung · T9-06 Postkartenpuzzle | Das Postkartenpuzzle ist eine konkrete Methode zur Gruppenbildung. |
 
@@ -319,7 +319,7 @@ Grundlage sind die Abschnitte «Varianten und Kombinationen» der Karten und die
 
 | Kombination | Wie es zusammenpasst | Siehe |
 |---|---|---|
-| Think-Pair-Share als Grundmuster | Conceptmapping und Placemat bauen darauf auf. Das gilt auch für den Zehnerkatalog und die Vorlesung mit anschliessendem Lernen. | Kurzkarte Vorlesungs-Mix (T11) |
+| Think-Pair-Share als Grundmuster | Conceptmapping und Placemat bauen darauf auf. Das gilt auch für den Zehnerkatalog und die Vorlesung mit anschliessendem Lernen. | T11-25 Vorlesungs-Mix |
 | Themenbezogene Selbstdarstellung → Galeriegang | Die bildnerischen Bögen werden aufgehängt und betrachtet. | |
 | Galeriegang oder Präsentation → Vier-Ecken-Gespräch | Das Vier-Ecken-Gespräch ist der zweite Schritt nach dem Präsentieren. | |
 | Gruppenunterricht → Galeriegang, Mündliche Zusammenfassung | Gruppenergebnisse brauchen eine Präsentationsform. Die Formen sollen wechseln (Karte T9-01). | Karten T3-04, T3-05, T9-01 |
@@ -335,19 +335,19 @@ Grundlage sind die Abschnitte «Varianten und Kombinationen» der Karten und die
 | Projektarbeit → Marktplatzarbeit | Ergebnisse aus allen Säulen werden öffentlich gezeigt. | Karte T11-13 |
 | Plenum («Schwarzbrot») + Gruppenpuzzle, Projektwochen, Exkursionen («Rosinen») | Das Plenum wird regelmässig durch besondere Formen ergänzt. | Register T8 |
 | Klangschale + Sprechmühle oder Galeriegang | als Taktgeber und Signal | |
-| Gruppenunterricht + Spielregeln und Rollen | Rollen wie Zeitwächter und Präsentierende sollen verhindern, dass eine Person die Regie übernimmt und die anderen nur abschreiben. | Karte T9-07 |
+| Gruppenunterricht + Spielregeln und Rollenverteilung | Rollen wie Zeitwächter und Präsentierende sollen verhindern, dass eine Person die Regie übernimmt und die anderen nur abschreiben. | Karte T9-07 |
 | Offener Unterricht + Reflexionsrunden und Feedback | Je offener der Unterricht, desto wichtiger die Rückmeldungen. | |
 
 ### 4.3 Methoden, die aufeinander aufbauen
 
 Die folgenden Linien zeigen, wie man eine Klasse schrittweise an anspruchsvollere Formen heranführen kann. Die Reihenfolge ist eine *eigene Ordnung*. Sie folgt dem Gedanken, dass die Lernenden in wachsendem Umfang selbstgesteuert arbeiten sollen und dass Führung und Selbsttätigkeit auszubalancieren sind.
 
-1. **Kooperation:** T5-03 Think-Pair-Share → T5-07 Partnerinterview / T5-06 Partnerpuzzle → T3-03 Placemat → T5-09 Gruppenpuzzle / T5-10 Gruppenrallye → T9-01 bis T9-03 Gruppenunterricht (mit T9-07 Rollen) → T11-10 Projektarbeit → T11-18 Herausforderungen.
+1. **Kooperation:** T5-03 Think-Pair-Share → T5-07 Partnerinterview / T5-06 Partnerpuzzle → T3-03 Placemat → T5-09 Gruppenpuzzle / T5-10 Gruppenrallye → T9-01 bis T9-03 Gruppenunterricht (mit T9-07 Spielregeln und Rollenverteilung) → T11-10 Projektarbeit → T11-18 Herausforderungen.
 2. **Selbststeuerung:** T10-02 angeleitete, dann selbstständige Einzelarbeit (Stufen der Selbstregulation, Karte T10-02) → T5-08 Lerntempoduett → T6-05 Stationenlernen / T10-04 Lerntheke → T11-05 Planarbeit → T10-05 Facharbeit / T11-16 Praktika → T11-06 Freiarbeit (die radikalste Form der Individualisierung).
 3. **Präsentieren:** T3-04 Mündliche Zusammenfassung → T3-05 Galeriegang → T4-03 Schülerreferat (auch Dialogreferat) → T11-13 Marktplatzarbeit mit gestufter Öffentlichkeit.
-4. **Gespräch und Diskussion:** T4-05 Gelenktes Gespräch → stärker formalisierte Formen wie T3-07 Fishbowl, T4-08 Pro-und-Kontra-Debatte, Hearing und Talkshow (Kurzkarten T4) → T4-07 Schülerdiskussion als freieste Gesprächsform. Die Linie folgt der Gliederung der Gesprächsformen nach inhaltlicher Öffnung und Selbstregulation: Die festen Regeln der formalisierten Formen geben Halt, bevor die Klasse frei diskutiert.
-5. **Szenisches Spiel:** T6-01 Standbild → T6-02 Statuentheater → T6-03 Texttheater → T6-04 Rollenspiel (Kompetenzstufen 0 bis 3) → T6-06 Planspiel.
-6. **Feedback:** T7-03 Ampel / T7-02 Blitzlicht → T7-05 Karteikarten / T7-07 Fünf Finger → T7-04 Feedbackscheibe / T7-06 Fragebogen → T7-11 SOFT-Analyse / T7-12 Zehnerkatalog → T7-09 Lerntagebuch. Das Grundverfahren T7-01 rahmt alle Stufen.
+4. **Gespräch und Diskussion:** T4-05 Gelenktes Unterrichtsgespräch → stärker formalisierte Formen wie T3-07 Fishbowl, T4-08 Pro-und-Kontra-Debatte, T4-15 Hearing und T4-16 Talkshow (Kurzkarten T4) → T4-07 Schülerdiskussion als freieste Gesprächsform. Die Linie folgt der Gliederung der Gesprächsformen nach inhaltlicher Öffnung und Selbstregulation: Die festen Regeln der formalisierten Formen geben Halt, bevor die Klasse frei diskutiert.
+5. **Szenisches Spiel:** T6-01 Standbildbauen → T6-02 Statuentheater → T6-03 Texttheater → T6-04 Rollenspiel (Kompetenzstufen 0 bis 3) → T6-06 Planspiel.
+6. **Feedback:** T7-03 Ampelfeedback / T7-02 Blitzlicht → T7-05 Karteikarten / T7-07 Fünf-Finger-Feedback → T7-04 Feedbackscheibe / T7-06 Fragebogen → T7-11 SOFT-Analyse / T7-12 Zehnerkatalog → T7-09 Lerntagebuch. Das Grundverfahren T7-01 rahmt alle Stufen.
 7. **Visualisieren:** T2-15 Advance Organizer (vorgegeben) → T3-02 Conceptmapping (Begriffe vorgegeben) → T3-01 Mindmapping (frei) → T3-03 Placemat (gemeinsam).
 
 ---

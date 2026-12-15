@@ -4,7 +4,7 @@
 
 Dieses Kapitel behandelt den Plenumsunterricht, also den Unterricht, bei dem die ganze Klasse oder der ganze Kurs gemeinsam unterrichtet wird. Früher sprach man von Frontalunterricht. Keine Sozialform ist an sich gut oder schlecht. Wichtig ist eine ausgewogene Mischung der Sozialformen, auch im digitalen Unterricht: Dort können Plenum, Gruppe, Tandem und Einzelarbeit in virtuellen Lernräumen gleichzeitig (synchron) oder zeitversetzt (asynchron) stattfinden.
 
-Gut gemachter Plenumsunterricht ist eine, wenn nicht die wichtigste Voraussetzung für individualisierendes und kooperatives Lernen. Die Maxime lautet: keine Minute mehr Plenum als nötig, aber wenn schon, dann mit methodischer Fantasie.
+Gut gemachter Plenumsunterricht zählt zu den wichtigsten Voraussetzungen für individualisierendes und kooperatives Lernen, wenn er nicht sogar die wichtigste ist. Die Maxime lautet: keine Minute mehr Plenum als nötig, aber wenn schon, dann mit methodischer Fantasie.
 
 Das Kapitel enthält zehn Karten:
 
@@ -78,7 +78,7 @@ Tafel oder Whiteboard, Schulbuch, Bilder und Skizzen zur Veranschaulichung. Die 
 ### Darauf achten
 
 - **Tempo bremsen:** Bei hohem Tempo geht der Stoff weniger unter die Haut, und die Lernenden schalten leichter ab. Die Frage lautet, ob der Stoff bei den Lernenden ankommt, nicht, ob die Lehrperson mit ihrem Stoff durchkommt.
-- **Plenum nur so viel wie nötig:** Wenn schon Plenum, dann ohne schlechtes Gewissen, mit methodischer Fantasie und selbst gesetzten Ansprüchen. Gut gemachtes Plenum ist eine, wenn nicht die wichtigste Voraussetzung für individualisierendes und kooperatives Lernen.
+- **Plenum nur so viel wie nötig:** Wenn schon Plenum, dann unbeschwert: mit methodischer Fantasie und selbst gesetzten Ansprüchen. Gut gemachtes Plenum zählt, wenn nicht als wichtigste, so doch als eine zentrale Voraussetzung für individualisierendes und kooperatives Lernen.
 - **Rosinen zum Schwarzbrot geben:** Der Plenumsunterricht ist das Schwarzbrot, das Grundnahrungsmittel des Unterrichts. Regelmässig Abwechslung, die *Rosinen*, hinzufügen, etwa Gruppenpuzzle (eine Form der Gruppenarbeit, → T5-09), Projektwochen oder Exkursionen. Dabei hilft eine Schwarzbrotdidaktik, also eine Reflexion, die den eigenen Plenumsunterricht nahrhaft und bekömmlich macht.
 - **In unruhigen Klassen zurückkehren:** Spielregeln lassen sich im Plenum besser einführen, üben und kontrollieren als sonst. Bei Unruhe hin und wieder zurückkehren, um Ruhe herzustellen und Regeln sowie Arbeitstechniken nochmals zu besprechen.
 - **Ruhe ist nicht das Ziel:** Die Ruhe im Plenum hält nur, solange die Lehrperson Regie führt. Dass sich die Lernenden von der Sache leiten lassen, ist damit noch nicht erreicht.
@@ -271,7 +271,7 @@ Rituale haben keinen festen Ablauf. Statt Macht unmittelbar auszuüben, lenkt di
 
 ### Darauf achten
 
-- **Rollen bewusst machen:** Rituale helfen den Lernenden, die unterschiedlichen Rollenerwartungen zu erkennen, neben Metaunterricht (dem Gespräch über den Unterricht) und wechselseitigem Feedback. Die Lehrperson muss ihre wechselnden Rollen trotzdem selbst bewusst machen und präzise einhalten.
+- **Rollen bewusst machen:** Rituale helfen den Lernenden, die unterschiedlichen Rollenerwartungen zu erkennen, neben Metaunterricht (→ T11-43; dem Gespräch über den Unterricht) und wechselseitigem Feedback. Die Lehrperson muss ihre wechselnden Rollen trotzdem selbst bewusst machen und präzise einhalten.
 - **Wirkung der Wiederholung nutzen:** Durch die Wiederholung gleicher zeremonieller Handlungen entsteht eine symbolische Bedeutung. Sie fördert Ruhe, Ordnung und Akzeptanz. Zudem lenkt sie direkte Machtausübung auf ein Verfahren oder einen Gegenstand um.
 
 ### Varianten und Kombinationen

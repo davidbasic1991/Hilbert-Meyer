@@ -160,7 +160,7 @@ Im Sportbeispiel vergehen rund 6–7 Minuten bis zur Ansage. Es braucht Trillerp
 - Begrüssung in selbstgewählten Sprachen, reihum gesprochen und im Chor beantwortet.
 - Historische Formen: Morgengebet mit Kirchenlied; in den USA bis heute das Singen der Nationalhymne; später das kräftig vorgetragene *Guten Morgen, liebe Kinder!*.
 - Heute üblich sind knappe Formeln: *So!*, *Seid ihr so weit?* oder *Können wir anfangen?!*.
-- Anwesenheitskontrolle: Sie gehört oft zur Eröffnung, ist aber eine lästige Aufgabe, die man so schnell wie möglich hinter sich bringen sollte.
+- Anwesenheitskontrolle: Sie gehört oft zur Eröffnung, gilt aber als lästige Aufgabe. Man sollte sie möglichst schnell hinter sich bringen.
 - Stundenabschluss: Empfohlen wird ein festes Abschlussritual, und sei es nur ein freundlicher Satz, der Vorfreude auf die nächste Stunde ausdrückt.
 - Ähnliche Wirkung haben fünf Minuten Kopfrechnen, Vokabel- oder Geschichtszahlenabfragen und ein gesungenes Lied (→ T2-01).
 

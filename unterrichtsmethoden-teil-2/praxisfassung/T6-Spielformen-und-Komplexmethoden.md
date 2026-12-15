@@ -119,7 +119,7 @@ Beim Texttheater wird ein Text zu einer kleinen Revue, einer unterhaltsamen Büh
 
 ### Wann passt es?
 
-Das Texttheater eignet sich, um einen Text szenisch zu interpretieren, also spielend zu deuten, und um gemeinsam eine Deutung zu entwickeln. Scheinbar selbstverständliche Aussagen lassen sich hinterfragen. Die Lernenden spielen mit Sprache: Wie wirkt ein Satz bei wechselnder Betonung, Tempo oder Tonfall? Es geht um vertieftes Verstehen, aber ebenso um Kreativität und ästhetische Bildung (Umgang mit Gestaltung und Wirkung von Sprache und Bühne).
+Das Texttheater eignet sich, um einen Text szenisch zu interpretieren, also spielend zu deuten, und um gemeinsam eine Deutung zu entwickeln. Scheinbar selbstverständliche Aussagen lassen sich hinterfragen. Die Lernenden spielen mit Sprache: Wie wirkt ein Satz bei wechselnder Betonung, Tempo oder Tonfall? Es geht um vertieftes Verstehen. Ebenso wichtig sind Kreativität und ästhetische Bildung (Umgang mit Gestaltung und Wirkung von Sprache und Bühne).
 
 ### So geht's
 
@@ -141,7 +141,7 @@ Gebraucht wird eine von der Lehrperson vorgegebene Textvorlage, etwa ein Zeitung
 
 ### Darauf achten
 
-- **Text sorgfältig wählen:** Die Textauswahl ist entscheidend. Der Text muss betroffen machen, eigene Interessen ausdrücken oder durch witzige oder freche Formulierungen zum Kommentieren und Parodieren einladen. Hilfreich sind zwei deutlich verschiedene Positionen. Auch langweilige Texte funktionieren, wenn sie die eigenen Interessen berühren, etwa das Protokoll der letzten Gesamtkonferenz.
+- **Text sorgfältig wählen:** Die Textauswahl ist entscheidend. Der Text muss betroffen machen, eigene Interessen ausdrücken oder mit witzigen bzw. frechen Formulierungen dazu einladen, ihn zu kommentieren und zu parodieren. Hilfreich sind zwei deutlich verschiedene Positionen. Auch langweilige Texte funktionieren, wenn sie die eigenen Interessen berühren, etwa das Protokoll der letzten Gesamtkonferenz.
 - **Wiederholung als Mittel verstehen:** Hilfreich ist, die Wiederholung als Gestaltungsmittel zu verstehen, etwa im Chor.
 - **Ideen sofort spielen:** Nicht lange über mögliche Inszenierungen reden, sondern jede Idee gleich ausprobieren.
 - **Regeln einhalten:** Veränderungsverbot und Wiederholungsgebot gelten durchgehend.
@@ -177,7 +177,7 @@ Im Rollenspiel übernehmen Schülerinnen und Schüler mehr oder weniger genau vo
 
 ### Wann passt es?
 
-Das Rollenspiel ist anspruchsvoll und zeitintensiv. Es lohnt sich nur, wenn es zu Ziel, Inhalt und Methoden passt: um eine Fragehaltung zu vertiefen, eine Konfliktlösung zu erproben oder Erarbeitetes anzuwenden. Die Lernenden
+Das Rollenspiel ist anspruchsvoll und zeitintensiv. Es lohnt sich nur, wenn es zu Ziel, Inhalt und Methoden passt: um Erarbeitetes anzuwenden, eine Fragehaltung zu vertiefen oder eine Konfliktlösung zu erproben. Die Lernenden
 
 - erfahren am eigenen Leib, was auf dem Spiel steht, und verstehen eigenes und fremdes Handeln,
 - probieren neue Verhaltensmuster aus und schätzen deren Wirkung ein,
@@ -284,7 +284,7 @@ Durchführung:
 
 Thema *Tourismus* am Ende der Sekundarstufe I, fünf Stationen:
 
-1. Reise-Mitbringsel ertasten, erraten und nach Kriterien beurteilen: Stammen sie aus der heimischen Wirtschaft oder aus China? In welcher sozialen Situation leben die Menschen, die sie verkaufen? Auf Wunsch gibt es einen Lösungszettel.
+1. Reise-Mitbringsel ertasten, erraten und nach Kriterien beurteilen: Ist ihre Herkunft die heimische Wirtschaft oder China? Unter welchen sozialen Bedingungen leben die Verkaufenden? Auf Wunsch gibt es einen Lösungszettel.
 2. Den ökologischen Fussabdruck (Mass für die Umweltbelastung) einer Flugreise und einer Pkw- und Schiffsreise berechnen und vergleichen. Tabellen und Diagramme liegen bereit. Strecken: Düsseldorf – Palma de Mallorca und zurück, Helgoland und zurück.
 3. Pro und Kontra von Urlaub in Clubs: Motive der Reisenden, Vorteile für wen, Eindrücke von der fremden Kultur.
 4. Eine Einkaufsliste für den Markt einer fremden Stadt erstellen, mit dem eigenen Markt vergleichen, ein Rezept aus dem Urlaubsland suchen.

@@ -31,7 +31,8 @@ Das Inhaltsverzeichnis zeigt H1 und H2 (anklickbar). Beim Zusammensetzen gilt:
     «## Auf einen Blick» und «## Kurzkarten» werden fette Zwischentitel;
     die Kurzkarten («### Tn-xx …») werden wie die ausführlichen Karten H2.
   - In der H1 von T11 wird die Klammer «(Meyer/Junghans, …)» entfernt.
-  - Gender-Stern («Lerner*innen») wird für Pandoc maskiert.
+  - Gender-Stern («Lerner*innen») wird für Pandoc maskiert; vor Listen ohne
+    vorangehende Leerzeile wird eine Leerzeile gesetzt (sonst erscheinen sie als Fliesstext).
   - Die Zeilen «Zum Weiterlesen:» und «Fundstelle:» erhalten die Formatvorlage
     «Fundstelle», «Kurzprofil:» wird fett gesetzt.
   - Der Hinweiskasten zu den Effektstärken wird (als umrahmter Kasten) im Teil-B-
@@ -115,7 +116,7 @@ LITERATUR_VOLL = {
         'Frey, K. (2010). Die Projektmethode. (11. überarb. Aufl.) Weinheim: Beltz.',
     'Greving & Paradies (2018)':
         'Greving, J. & Paradies, L. (2018). Unterrichtseinstiege. (11. Aufl.) Berlin: Cornelsen.',
-    'Gropengiesser et al. (2020)':
+    'Gropengießer et al. (2020)':
         'Gropengießer, H. / Harms, U. & Kattmann, U. (2020). Fachdidaktik Biologie. (12. Aufl.) Seelze: Aulis.',
     'Gudjons (2003)':
         'Gudjons, H. (2003). Frontalunterricht – neu entdeckt. Bad Heilbrunn: Klinkhardt.',
@@ -233,6 +234,17 @@ def formatiere_zeilen(text):
             zeile = '**Kurzprofil:**' + zeile[len('Kurzprofil:'):]
         aus.append(zeile)
     leere()
+    return '\n'.join(aus)
+
+
+def liste_absetzen(text):
+    """Pandoc erkennt Listen nur nach einer Leerzeile: vor Listenbeginn eine Leerzeile setzen."""
+    aus = []
+    for z in text.split('\n'):
+        if (aus and aus[-1].strip() and re.match(r'(?:[-*+]|\d+\.) \S', z)
+                and not re.match(r'\s*(?:[-*+]|\d+\.) |\s{2,}\S|\||:::|#', aus[-1])):
+            aus.append('')
+        aus.append(z)
     return '\n'.join(aus)
 
 
@@ -388,7 +400,7 @@ def setze_zusammen():
     for k in ('register', 'landkarte', 'grundlagen', 'karten'):
         teile[k] = formatiere_zeilen(teile[k])
     for k in teile:
-        teile[k] = maskiere_gender(teile[k])
+        teile[k] = liste_absetzen(maskiere_gender(teile[k]))
     return teile, abschnitt
 
 

@@ -8,7 +8,7 @@ Die ersten drei Karten behandeln den konventionellen Gruppenunterricht und seine
 
 Drei weitere Karten liefern das Handwerkszeug für den Einsatz. T9-04 erklärt, wie Gruppen zusammengesetzt werden, und T9-06 beschreibt mit dem Postkartenpuzzle eine konkrete Technik dafür. T9-05 zeigt, wie ein Arbeitsauftrag für die Gruppenarbeit aufgebaut wird. T9-07 widmet sich Spielregeln und Rollenverteilung. T9-08 fasst Stärken und Stolpersteine des Gruppenunterrichts in einer SOFT-Analyse zusammen.
 
-Die Karte T9-09 betrachtet schliesslich Lehren und Lernen im hybriden Sozialformen-Mix. Weitere Stichworte, etwa Raum, Zeit, Beobachtung, Gruppennamen und die weiteren Grundformen, stehen im Register.
+Die Karte T9-09 betrachtet schliesslich Lehren und Lernen im hybriden Sozialformen-Mix. Raum, Zeit, Beobachtung und Gruppennamen sind in den Karten behandelt (→ T9-01, T9-04, T9-05, T9-07). Die weiteren Grundformen (Gruppenunterricht in digitalen Settings, in offenen Unterrichtsformen und als Grossgruppenunterricht) stehen im Anhang-Register.
 
 Zur Wahl der Methode: Gruppenarbeit lohnt sich nur, wenn die Qualität der Lösung davon abhängt, dass mehrere Perspektiven zusammenkommen. Passt Einzel- oder Tandemarbeit besser zum Thema, sind diese Formen vorzuziehen. Wer neu mit Gruppenarbeit beginnt, gibt zuerst geschlossene Aufträge (→ T9-05).
 
@@ -65,7 +65,7 @@ Die Form wird besonders in Erarbeitungsphasen eingesetzt, nachdem der Einstieg d
 Von vier Grundformen beschreibt diese Karte die erste. Die zweite ist Gruppenunterricht in digitalen Settings, z. B. als zweiter Schritt eines Think-Pair-Share (→ T5-03), die dritte Gruppenarbeit in Planarbeit, Freiarbeit und Projektunterricht, die vierte Grossgruppenunterricht, etwa World-Café mit sehr vielen Teilnehmenden (→ T4-17). Innerhalb der ersten Form lassen sich themengleiche (→ T9-02) und themendifferenzierte Arbeit (→ T9-03) sowie leistungshomogene und -heterogene Gruppen kombinieren.
 
 ### Beispiel
-Andernorts bekommen am Ende einer Gruppenarbeitsphase die Gruppen Lila, Rosa und Ocka noch sieben Minuten. Die Gruppen Panta und Rhei üben, ihr Ergebnis als Dialog oder simuliertes Streitgespräch zu präsentieren.
+Andernorts erhalten am Ende einer Gruppenarbeitsphase die Gruppen Lila, Rosa und Ocka weitere sieben Minuten. Panta und Rhei, die beiden übrigen Gruppen, üben, ihr Ergebnis als Dialog oder simuliertes Streitgespräch zu präsentieren.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2, S. 392–405.
 
@@ -201,7 +201,7 @@ Die Lehrperson überlegt vorab die Zusammensetzung und bestimmt die Gruppen selb
 - **Vorbereitung im Plenum:** Die Rollenverteilung lässt sich schon dort besprechen.
 
 ### Beispiel
-Mit Namen lassen sich Gruppen einzeln ansprechen, zum Beispiel: Die Gruppen Lila, Rosa und Ocka bekommen noch sieben Minuten, die Gruppen Panta und Rhei üben, ihr Ergebnis als Dialog oder simuliertes Streitgespräch zu präsentieren.
+Mit Namen lassen sich Gruppen einzeln ansprechen, zum Beispiel: Lila, Rosa und Ocka haben weitere sieben Minuten Zeit, während Panta und Rhei üben, ihr Ergebnis als Dialog oder simuliertes Streitgespräch zu präsentieren.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2, S. 398–405.
 

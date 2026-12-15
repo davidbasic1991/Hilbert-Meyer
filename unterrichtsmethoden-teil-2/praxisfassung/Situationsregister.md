@@ -14,7 +14,7 @@
 
 ### Ich will Vorwissen erheben
 - → T1-04 Lehrerfrage und Gesprächsführung (PL, Wartezeit 10 Sek. bis 1 Min.)
-- → T2-16 Mündliches Abfragen mit oder ohne Tafelanschrieb (PL, ≈ wenige Min.)
+- → T2-16 Mündliches Abfragen (PL, ≈ wenige Min.)
 - → T2-17 Sprechsteinrunde (PL im Kreis, ≈ 5–15 Min.)
 - → T2-04 Brainstorming mit Karteikarten (EA → PL, ≈ 10–15 Min.)
 - → T2-03 Meinungslinie – analog und digital (PL, ≈ 10–15 Min.)
@@ -64,7 +64,7 @@
 - → T11-03 Direkte Instruktion (PL, Dauer variabel)
 
 ### Ich will einen Inhalt im Gespräch erschliessen und prüfen, ob alle mitkommen
-- → T8-09 Lerngerüste für den Plenumsunterricht, u. a. Tuschelrunde (TA im PL, Tuschelrunde 3–4 Min.)
+- → T8-09 Lerngerüste für den Plenumsunterricht (Tuschelrunde; TA im PL, 3–4 Min.)
 - → T4-05 Gelenktes Unterrichtsgespräch (PL, ≈ 10–20 Min.)
 - → T4-06 Fragend-entwickelndes Gespräch (PL, ≈ 10–20 Min.; setzt Vorwissen voraus)
 - → T8-06 Tafelarbeit (PL, laufend; nimmt Beiträge der Klasse auf)
@@ -187,7 +187,7 @@
 - → T7-05 Karteikartenabfrage (EA, ≈ 5–10 Min.; ab 5. Klasse)
 - → T7-04 Feedbackscheibe (EA → PL, ≈ 5–10 Min.)
 - → T7-06 Fragebögen (EA, ≈ 10–15 Min. plus Auswertung)
-- → T7-01 Schülerfeedback, Grundverfahren (PL / EA, kostet anfangs Lernzeit)
+- → T7-01 Schülerfeedback (Grundverfahren) (PL / EA, kostet anfangs Lernzeit)
 
 ### Ich will von älteren Lernenden ein differenziertes Urteil bekommen
 - → T7-08 Kopfstandmethode (PL / EA, ≈ 10–15 Min.)
@@ -207,9 +207,9 @@
 - → T7-11 SOFT-Analyse (EA, ≈ 15–20 Min.; z. B. zur Klassengemeinschaft)
 
 ### Ich will meine eigene Wirkung als Lehrperson überprüfen
-- → T1-07 Kommunikationshygiene: 10 Ratschläge (Lehrperson, laufend)
+- → T1-07 Kommunikationshygiene: 10 Ratschläge für das Klassenzimmer (Lehrperson, laufend)
 - → T1-06 Ausblendexperiment (GA → PL, 12 Min. Gespräch plus 20 Min. Auswertung)
-- → T9-08 Stärken und Stolpersteine des Gruppenunterrichts (SOFT-Analyse) (Planung, Lehrperson)
+- → T9-08 SOFT-Analyse Gruppenunterricht (Planung, Lehrperson)
 
 ## Klassenführung und Klassenklima
 
@@ -227,7 +227,7 @@
 - → T11-02 Einrichtungsarbeit (PL, 5–20 % des Gesamtunterrichts)
 
 ### Ich will Unterrichtsstörungen analysieren und Massnahmen planen
-- → T1-08 Analyserahmen Unterrichtsstörungen (Lehrperson, ausserhalb des Unterrichts)
+- → T1-08 Analyserahmen zum Umgang mit Unterrichtsstörungen (Lehrperson, ausserhalb des Unterrichts)
 - → T1-10 Neun-Felder-Matrix (Lehrperson, Planung einer Massnahme)
 - → T1-09 Reflexionsspirale (Lehrperson und Kollegium, ausserhalb des Unterrichts)
 
@@ -261,9 +261,9 @@
 - → T11-06 Freiarbeit (EA, Zeit bestimmen die Lernenden)
 
 ### Ich will den Unterricht ausgewogen planen
-- → T9-08 Stärken und Stolpersteine des Gruppenunterrichts (SOFT-Analyse) (Planung)
+- → T9-08 SOFT-Analyse Gruppenunterricht (Planung)
 - → T11-01 Grundformen und Drei-Säulen-Modell (Rahmen)
-- → T11-14 Unterrichtsentwicklung: Muster 1–3, Mischwald (Planungsebene)
+- → T11-14 Unterrichtsentwicklung mit dem Drei-Säulen-Modell (Muster 1–3, Mischwald; Planungsebene)
 
 ### Ich will ausserhalb der Schule lernen lassen
 - → T11-11 Erkundungen (GA / PL ausserhalb der Schule, ≈ halber Tag oder mehr)
@@ -276,9 +276,9 @@ Die Einordnung stützt sich nur auf den Zeitbedarf in der Methodenlandkarte. Bei
 
 | Zeit | Karten |
 |---|---|
-| Unter 10 Min. (bis höchstens 10 Min.) | T1-03 Inszenierungstechniken · T1-04 Lehrerfrage · T2-01 Schrotschuss-Einstieg · T2-02 Stundeneröffnungsritual · T2-08 Welcome Diversity · T2-09 Grosse Maschine · T2-12 Informierender Unterrichtseinstieg · T2-13 Übende Wiederholung · T2-14 Hausaufgabenkontrolle · T2-16 Mündliches Abfragen · T2-20 Stadtspaziergang · T3-04 Mündliche Zusammenfassung (je Gruppe) · T4-01 Lehrervortrag · T7-02 Sprechsteinrunde (Blitzlicht) · T7-03 Ampelfeedback · T7-04 Feedbackscheibe · T7-05 Karteikartenabfrage · T7-07 Fünf-Finger-Feedback · T8-05 Unterrichtsrituale · T8-09 Tuschelrunde · T9-06 Postkartenpuzzle |
-| 10–30 Min. | T2-03 Meinungslinie · T2-04 Brainstorming mit Karteikarten · T2-06 Neunerfeld · T2-07 Themenbörse · T2-10 Morgenkreis · T2-11 Offener Unterrichtsbeginn · T2-15 Advance Organizer · T2-17 Sprechsteinrunde · T2-19 Fantasiereise · T3-01 Mindmapping · T3-02 Conceptmapping · T3-03 Placemat · T3-05 Galeriegang · T3-06 Vier-Ecken-Gespräch · T3-07 Fishbowl · T3-08 Stummes Schreibgespräch · T4-02 Zettelreferat · T4-04 Geschichtenerzählen · T4-05 Gelenktes Unterrichtsgespräch · T4-06 Fragend-entwickelndes Gespräch · T4-07 Schülerdiskussion · T4-09 Sprechmühle · T5-01 Arbeitsblätter · T5-03 Think-Pair-Share · T5-06 Partnerpuzzle · T5-07 Partnerinterview · T6-02 Statuentheater · T7-06 Fragebögen · T7-08 Kopfstandmethode · T7-10 Werkzeugfeedback · T7-11 SOFT-Analyse · T10-01 Tandemarbeit · T11-08 Lesezeit |
-| Eine Lektion (etwa 30–90 Min.) | T2-05 Methodisches Provozieren · T2-18 Themenbezogene Selbstdarstellung · T4-08 Pro-und-Kontra-Debatte · T5-04 Freiflug · T5-08 Lerntempoduett · T5-09 Gruppenpuzzle · T6-01 Standbildbauen · T6-03 Texttheater · T7-12 Zehnerkatalog · T8-07 Textarbeit · T9-01 Konventioneller Gruppenunterricht (+) · T9-02 Themengleicher Gruppenunterricht · T9-09 Hybrider Sozialformen-Mix (+) · T10-04 Lerntheke (+) |
-| Mehrere Lektionen, Tage oder Wochen | T5-05 Learn-Present-Share · T5-10 Gruppenrallye · T6-05 Stationenlernen · T6-06 Planspiel · T6-07 Szenariotechnik · T6-08 Zukunftswerkstatt · T9-03 Thematisch differenzierender Gruppenunterricht · T10-05 Facharbeit · T11-09 Kooperativer Unterricht · T11-10 Projektarbeit · T11-11 Erkundungen · T11-12 Werkstattarbeit · T11-16 Praktika · T11-17 Exkursionen und Klassenfahrten · T11-18 Herausforderungen |
+| Unter 10 Min. (bis höchstens 10 Min.) | T1-03 Inszenierungstechniken · T1-04 Lehrerfrage und Gesprächsführung · T2-01 Schrotschuss-Einstieg · T2-02 Stundeneröffnungsritual · T2-08 Welcome Diversity · T2-09 Grosse Maschine · T2-12 Informierender Unterrichtseinstieg · T2-13 Übende Wiederholung · T2-14 Hausaufgabenkontrolle · T2-16 Mündliches Abfragen · T2-20 Stadtspaziergang · T3-04 Mündliche Zusammenfassung (je Gruppe) · T4-01 Lehrervortrag · T7-02 Sprechsteinrunde (Blitzlicht) · T7-03 Ampelfeedback · T7-04 Feedbackscheibe · T7-05 Karteikartenabfrage · T7-07 Fünf-Finger-Feedback · T8-05 Unterrichtsrituale · T8-09 Lerngerüste für den Plenumsunterricht (Tuschelrunde) · T9-06 Postkartenpuzzle |
+| 10–30 Min. | T2-03 Meinungslinie – analog und digital · T2-04 Brainstorming mit Karteikarten · T2-06 Neunerfeld · T2-07 Themenbörse · T2-10 Morgenkreis / Stuhlkreis · T2-11 Offener Unterrichtsbeginn · T2-15 Advance Organizer · T2-17 Sprechsteinrunde · T2-19 Fantasiereise · T3-01 Mindmapping · T3-02 Conceptmapping · T3-03 Placemat · T3-05 Galeriegang · T3-06 Vier-Ecken-Gespräch · T3-07 Fishbowl · T3-08 Stummes Schreibgespräch · T4-02 Zettelreferat · T4-04 Geschichtenerzählen · T4-05 Gelenktes Unterrichtsgespräch · T4-06 Fragend-entwickelndes Gespräch · T4-07 Schülerdiskussion · T4-09 Sprechmühle · T5-01 Arbeitsblätter · T5-03 Think-Pair-Share · T5-06 Partnerpuzzle · T5-07 Partnerinterview · T6-02 Statuentheater · T7-06 Fragebögen · T7-08 Kopfstandmethode · T7-10 Werkzeugfeedback · T7-11 SOFT-Analyse · T10-01 Tandemarbeit · T11-08 Lesezeit |
+| Eine Lektion (etwa 30–90 Min.) | T2-05 Methodisches Provozieren · T2-18 Themenbezogene Selbstdarstellung · T4-08 Pro-und-Kontra-Debatte · T5-04 Freiflug · T5-08 Lerntempoduett · T5-09 Gruppenpuzzle · T6-01 Standbildbauen · T6-03 Texttheater · T7-12 Stärken-Schwächen-Analyse mit dem Zehnerkatalog · T8-07 Textarbeit · T9-01 Konventioneller Gruppenunterricht (+) · T9-02 Themengleicher Gruppenunterricht · T9-09 Hybrider Sozialformen-Mix (+) · T10-04 Lerntheke oder «Käse-Igel» (+) |
+| Mehrere Lektionen, Tage oder Wochen | T5-05 Learn-Present-Share · T5-10 Gruppenrallye · T6-05 Stationenlernen · T6-06 Planspiel · T6-07 Szenariotechnik · T6-08 Zukunftswerkstatt · T9-03 Thematisch differenzierender Gruppenunterricht · T10-05 Facharbeit · T11-09 Kooperativer Unterricht · T11-10 Projektarbeit · T11-11 Erkundungen · T11-12 Werkstattarbeit · T11-16 Praktika und Berufsfelderkundungen · T11-17 Exkursionen und Klassenfahrten · T11-18 Herausforderungen |
 
 Karten ohne vergleichbare Zeitangabe in der Methodenlandkarte stehen nicht in der Tabelle, zum Beispiel T6-04 Rollenspiel («zeitintensiv»), T7-01 Schülerfeedback, T8-06 Tafelarbeit, T11-03 Direkte Instruktion und T11-05 Planarbeit.

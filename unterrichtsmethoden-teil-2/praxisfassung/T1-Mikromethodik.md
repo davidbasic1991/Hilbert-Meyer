@@ -92,7 +92,7 @@ Merkmale:
 
 ### Wann passt es?
 
-Operatoren helfen, Unterricht zu analysieren und zu planen (Orientierungsfunktion). Ein Lehr-Lernziel mit Operatoren lautet etwa: Die Lernenden kennen wesentliche Fachbegriffe, können sie benennen und im Zusammenhang anwenden. Lehrpersonen und Lernende setzen Operatoren auch bei der methodischen Gestaltung von Handlungssituationen ein (→ T1-01).
+Operatoren helfen, Unterricht zu analysieren und zu planen (Orientierungsfunktion). Ein Lehr-Lernziel mit Operatoren lautet etwa: Die Lernenden können wesentliche Fachbegriffe benennen. Ausserdem wenden sie diese im Zusammenhang an. Lehrpersonen und Lernende setzen Operatoren auch bei der methodischen Gestaltung von Handlungssituationen ein (→ T1-01).
 
 ### So geht's
 
@@ -148,7 +148,7 @@ Inszenierungstechniken sind «Kniffe, Gesten und Drehs», mit denen Lehrpersonen
 
 ### Wann passt es?
 
-Je nachdem, wo eine Technik im Unterrichtsverlauf steht, erfüllt sie eine, zwei oder mehr Funktionen. Verfremden und Verrätseln (einen Gegenstand fremd oder rätselhaft erscheinen lassen) können Neugier wecken. Visualisierungen können den Gegenstand veranschaulichen. Das Vormachen soll das Nachmachen steuern. Ein Einfühlungsgespräch (man versetzt sich in andere hinein) kann helfen, eine Rolle zu übernehmen. Verschiedene Symbolisierungsformen (Ausdrucksweisen wie Sprache, Zahl, Bild, Musik) können die Selbsttätigkeit fördern und den Unterricht lebendig machen. Verfremdungstechniken können die kognitive Aktivierung (gedankliches Mitarbeiten) unterstützen.
+Je nachdem, wo eine Technik im Unterrichtsverlauf steht, erfüllt sie eine, zwei oder mehr Funktionen. Verfremden und Verrätseln (einen Gegenstand fremd oder rätselhaft erscheinen lassen) können Neugier wecken. Visualisierungen können den Gegenstand veranschaulichen. Durch Vormachen lässt sich das Nachmachen steuern. Ein Einfühlungsgespräch (man versetzt sich in andere hinein) kann die Übernahme einer Rolle erleichtern. Verschiedene Symbolisierungsformen (Ausdrucksweisen wie Sprache, Zahl, Bild, Musik) können die Selbsttätigkeit fördern und den Unterricht lebendig machen. Verfremdungstechniken können die kognitive Aktivierung (gedankliches Mitarbeiten) unterstützen.
 
 Eine feste Phase gibt es nicht. Im Prinzip passen die Techniken in alle Fächer. Verfremdungstechniken eignen sich besser für sprachliche und künstlerische Fächer, sind aber auch in den Naturwissenschaften denkbar. Vormachen und Zeigen sind im Sport grundlegend, aber in jedem Fach möglich. Vorgaben, welche Techniken einzusetzen sind, gibt es so gut wie keine. Hier gilt die Methodenfreiheit der Lehrperson.
 
@@ -200,11 +200,11 @@ Kurzprofil: Einstieg, Sicherung, Wissensprüfung · PL · Wartezeit 10 Sek. bis 
 
 ### Worum geht es?
 
-Die Lehrerfrage setzt den Unterricht in Gang und hält ihn am Laufen. Sie gilt als wichtigste Inszenierungstechnik im Plenumsunterricht (Unterricht im ganzen Klassenverband). Ihr Paradox: Im Alltag fragt man, um etwas zu erfahren; die Lehrperson fragt meist, obwohl sie die Antwort kennt. Die Lernenden sollen durch geschickte Fragetechnik etwas lernen, was sie vorher nicht wussten oder konnten. Man nennt das auch fragend-entwickelndes Unterrichtsgespräch (→ T4-06).
+Die Lehrerfrage setzt den Unterricht in Gang und hält ihn am Laufen. Sie gilt als wichtigste Inszenierungstechnik im Plenumsunterricht (ganze Klasse). Ihr Paradox: Im Alltag fragt man, um etwas zu erfahren; die Lehrperson fragt meist, obwohl sie die Antwort kennt. Durch geschickte Fragetechnik sollen die Lernenden lernen, was sie vorher nicht wussten oder konnten. Auch genannt: fragend-entwickelndes Unterrichtsgespräch (→ T4-06).
 
 ### Wann passt es?
 
-Im Plenum passt die Lehrerfrage zur Eröffnung eines Themas, zur Ergebnissicherung und zur Wissensüberprüfung. Je nach Absicht erfüllt sie unterschiedliche Funktionen; diese bestimmen Formulierung, Betonung und Körpersprache der Frage. Die Lernenden registrieren genau, welche Technik und Haltung dahintersteckt. Mit ihr lassen sich:
+Im Plenum passt die Lehrerfrage zur Eröffnung eines Themas, zur Ergebnissicherung und zur Wissensüberprüfung. Je nach Absicht erfüllt sie unterschiedliche Funktionen; diese bestimmen Formulierung, Betonung und Körpersprache der Frage; die Lernenden registrieren genau die dahinterstehende Technik und Haltung. Mit ihr lassen sich:
 
 - Vorkenntnisse beim Start eines Themas ermitteln,
 - Aufmerksamkeit wecken und motivieren,
@@ -225,19 +225,19 @@ Nach der Frage wartet die Lehrperson zehn Sekunden, manchmal eine ganze Minute (
 
 ### Darauf achten
 
-- **Anspruchsniveau anpassen:** Nur eine Frage mit passender Schwierigkeit motiviert und lässt sich sinnvoll beantworten. In heterogenen Klassen und im inklusiven Setting helfen zwei oder drei Fragen auf unterschiedlichen Niveaus zum selben Gegenstand.
-- **Wenige, gute Fragen stellen:** Nicht das Fragen ist das Problem, sondern das Übermass.
+- **Anspruchsniveau anpassen:** Nur eine Frage mit passender Schwierigkeit motiviert und lässt sich sinnvoll beantworten. In heterogenen und inklusiven Klassen helfen zwei oder drei Fragen auf unterschiedlichen Niveaus zum selben Gegenstand.
+- **Wenige, gute Fragen stellen:** Nicht das Fragen, das Übermass ist das Problem.
 - **Offen fragen:** Die Lehrperson will mehr wissen, statt alles besser zu wissen, und entwickelt so die Fragehaltung der Lernenden.
 - **Osterhasenpädagogik vermeiden:** Diethelm Wahl karikiert so das Fragen: Die Lehrperson versteckt die Lösung in einer Fragenkette, bis die Lernenden die vorgesehene Stelle finden.
 - **Nicht verschachteln:** Teilfragen mit Sachinformationen überfordern. Besser präzise fragen, gelassen abwarten.
 - **Nicht umformulieren:** Berufseinsteigende formulieren unverstandene Fragen gern neu, manchmal zweimal. Besser die erste Frage wiederholen, Zeit geben.
-- **Keine Suggestivfragen:** Sie verpacken eine Aufforderung zur Zustimmung in eine Frage.
+- **Keine Suggestivfragen:** Sie verpacken eine Zustimmungsaufforderung in eine Frage.
 - **Nase-Pul-Fragen meiden:** Gemeint sind diffuse Fragen, auf die eine ganz konkrete Antwort erwartet wird; man bohrt nach, bis sie fällt.
-- **Nicht blossstellen:** Einen träumenden oder störenden Schüler aufzurufen, um ihn blosszustellen, ist eine Killerfrage; ebenso ironische Scheinfragen.
+- **Nicht blossstellen:** Einen träumenden oder störenden Schüler aufzurufen, um ihn blosszustellen, ist eine Killerfrage, ebenso ironische Scheinfragen.
 
 ### Varianten und Kombinationen
 
-- **Formen der Lehrerfrage,** nach Offenheit sortiert:
+- **Formen,** nach Offenheit sortiert:
   - geschlossene Frage (eindeutige Antwort), etwa nach der Hauptstadt eines Landes
   - Denkfrage, z. B. wie ein bestimmter Künstler eine Plastik gestalten würde
   - Pro- und Kontrafrage: Was spricht dafür, was dagegen?
@@ -251,11 +251,11 @@ Nach der Frage wartet die Lehrperson zehn Sekunden, manchmal eine ganze Minute (
 
 ### Was die Forschung sagt
 
-Nach dem US-Forscher Ned A. Flanders bestreitet die Lehrperson bei Direkter Instruktion (Unterrichtsform, in der sie das Gespräch führt) rund zwei Drittel der Sprechanteile, die Lernenden ein Drittel (S. 204). Meyer/Junghans betonen: Das sogenannte «Gesetz der zwei Drittel» ist kein Gesetz, sondern eine Tatsachenfeststellung (S. 205). Neuere deutschsprachige Untersuchungen bestätigen: Die Lehrperson stellt die meisten Fragen, oft anspruchsarm und wenig offen (S. 205). Für den Unterricht heisst das: Wer vom Normalfall mit zwei Dritteln Lehrerredeanteil abweichen will, stellt weniger und offenere Fragen.
+Nach dem US-Forscher Ned A. Flanders bestreitet die Lehrperson bei Direkter Instruktion (Unterrichtsform mit führender Lehrperson) rund zwei Drittel der Sprechanteile, die Lernenden ein Drittel (S. 204). Meyer/Junghans betonen: Das sogenannte «Gesetz der zwei Drittel» ist kein Gesetz, sondern eine Tatsachenfeststellung (S. 205). Neuere deutschsprachige Untersuchungen bestätigen: Die Lehrperson stellt die meisten Fragen, oft anspruchsarm und wenig offen (S. 205). Für den Unterricht heisst das: Wer vom Normalfall mit zwei Dritteln Lehrerredeanteil abweichen will, stellt weniger und offenere Fragen.
 
 ### Beispiel
 
-*Die Hunte in Oldenburg.* In einer ersten Klasse nennt die Lehrerin die Hunte, einen kleineren Fluss, richtig breit. Ein Kind meint, der Orinoko sei viel breiter. Die Lehrerin bittet es, mehr zu erzählen. Es rät ihr, im Atlas unter Südamerika nachzusehen. Erstklässler durchschauen die Absicht einer Lehrerfrage noch nicht immer.
+*Die Hunte in Oldenburg.* In einer ersten Klasse nennt die Lehrerin die Hunte, einen kleinen Fluss, richtig breit. Ein Kind meint, der Orinoko sei viel breiter. Die Lehrerin fragt nach. Es rät ihr, im Atlas unter Südamerika nachzusehen. Erstklässler durchschauen die Absicht einer Lehrerfrage noch nicht immer.
 
 *Drei Fragen zu einem Bild.* Anforderungsbereiche (AFB) stufen den Anspruch einer Aufgabe. AFB I: das Bild genau beschreiben. AFB II: das Thema nennen und Details deuten. AFB III: die Botschaft des Zeichners erschliessen, mit dem Thema der Einheit verbinden und beurteilen.
 
@@ -293,7 +293,7 @@ Im Plenum fragt und ruft die Lehrperson auf, achtet darauf, dass möglichst viel
 
 ### Material und Vorbereitung
 
-Gebraucht werden eine laminierte, durchsichtige Folie mit fünf oder sechs Fächern neben der Tafel, eine Namenskarte pro Person und ein ausgewiesener Platz mit zwei freien Stühlen.
+Gebraucht werden eine laminierte, durchsichtige Folie mit fünf oder sechs Fächern neben der Tafel und eine Namenskarte pro Person. Dazu kommt ein ausgewiesener Platz mit zwei freien Stühlen.
 
 ### Darauf achten
 
@@ -316,7 +316,7 @@ Studien zeigen Routinen beim Drannehmen. Leistungsstarke werden insgesamt häufi
 
 *Rechenbeispiel zum Zuhören.* Der durchschnittliche Sprechanteil liegt bei 33 Prozent. In einer Grundschulklasse sitzen durchschnittlich 21, in einer Sekundarschulklasse 24 Lernende. Rechnerisch sind 33 Prozent einer 45-Minuten-Stunde rund 15 Minuten. Bei 15 Minuten Sprechanteil aller Lernenden bleiben jeder Person ungefähr 45 Sekunden Sprechzeit. Die restlichen gut 44 Minuten verbringt sie mit Zuhören, Abschreiben, Lesen und anderen Tätigkeiten.
 
-*Schülerrezepte.* Ein Oberstufenschüler hat aus der Erinnerung Rezepte notiert, wie man nicht drankommt: Zu Beginn eine dumme Frage stellen, dann ist man dran gewesen, und die Lehrperson fragt nicht mehr. Desinteressiert gucken (hilft nicht, wenn die Lehrperson einen nicht mag). Bei vielen Meldungen einfach mitmelden, auch ohne die Antwort zu wissen. Sich weit nach hinten setzen, weil oft Vorder- und Mittelfeld aufgerufen werden. Sich zu melden ist für Lernende ein Balanceakt zwischen sachlichem Interesse, Leistungsdruck und Wahrscheinlichkeitsrechnung.
+*Schülerrezepte.* Ein Oberstufenschüler hat aus der Erinnerung Rezepte notiert, wie man nicht drankommt. Zu Beginn eine dumme Frage stellen, dann ist man dran gewesen, und die Lehrperson fragt nicht mehr. Man kann auch desinteressiert gucken (hilft nicht, wenn die Lehrperson einen nicht mag). Bei vielen Meldungen einfach mitmelden, auch ohne die Antwort zu wissen. Sich weit nach hinten setzen, weil oft Vorder- und Mittelfeld aufgerufen werden. Sich zu melden ist für Lernende ein Balanceakt zwischen sachlichem Interesse, Leistungsdruck und Wahrscheinlichkeitsrechnung.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.5, S. 208–210.
 
@@ -402,7 +402,7 @@ Die zehn Ratschläge:
 6. **Den richtigen Standort wählen:** Ort und Haltung passen zu Sozialform und Stand des Unterrichts. Beim Vortrag steht man gut sichtbar, meist vorn. Bei Einzel- oder Tandemarbeit (Zweierteams) bleibt man zunächst vorn, damit Ruhe einkehrt, und geht erst später herum, um einzelnen zu helfen.
 7. **Die Intimzone respektieren:** Nähe signalisiert oft Zuwendung, wird aber nicht immer so gedeutet. Bei weniger als 50 Zentimetern reagieren Menschen mit Erregung, die sich am Hautwiderstand messen lässt (Intimzone nach Edward T. Hall). Sich herabzubeugen, neben eine Schülerin zu setzen oder hinter ihr zu stehen und ihr Arbeiten zu kontrollieren, ist ihr oft unangenehm.
 8. **Körperkontakt kontrollieren:** In Sport, Musik oder Technik ist Kontakt bei Hilfestellungen unproblematisch, in der Grundschule akzeptiert. In der Sekundarstufe I und II gelten eindeutige Erlasse (amtliche Vorschriften) zum Schutz vor sexuellen Übergriffen. Sie erschweren Rollenspiel (→ T6-04), Standbild-Bauen (→ T6-01) oder Meditation, machen sie aber nicht unmöglich. Sek-I-Lernende unterscheiden sexuell getönte Annäherung genau von arbeitsbedingtem Kontakt und sollen sich an die Vertrauenslehrperson wenden können.
-9. **Lernenden mehr Bewegung im Raum erlauben:** Die Lehrperson darf ungefragt aufstehen und herumgehen und beansprucht mehr persönlichen Raum (Raumglocke) als Lernende, die meist zu zweit einen Tisch teilen. Planarbeit (→ T11-05) und Projektarbeit (→ T11-10), Arbeitsformen mit mehr Bewegung für Lernende, ausbauen.
+9. **Lernenden mehr Bewegung im Raum erlauben:** Die Lehrperson darf ungefragt aufstehen und herumgehen. Sie beansprucht mehr persönlichen Raum (Raumglocke) als Lernende, die meist zu zweit einen Tisch teilen. Planarbeit (→ T11-05) und Projektarbeit (→ T11-10), Arbeitsformen mit mehr Bewegung für Lernende, ausbauen.
 10. **Widersprüche zwischen Verbal- und Körpersprache vermeiden:** Klingt die Stimme freundlich, wirkt die Haltung aber bedrohlich, halten jüngere Lernende eher das Bedrohliche für wahr. Ein Lob überhören sie dann.
 
 ### Darauf achten
@@ -447,7 +447,7 @@ Bausteine ohne festen Ablauf:
 1. **Begriff klären.** Statt «Disziplinschwierigkeiten», das vorschnell Schuld zuweist, den neutralen Begriff Störung verwenden. Er benennt eine Schieflage des Unterrichts nüchtern.
 2. **Vorsicht bei Rezepten.** Fertige Rezepte aus der Literatur passen nicht auf die eigene Situation.
 3. **Sicht- und Tiefenstruktur trennen.** Das direkt Sichtbare und die dahinterliegenden Gründe getrennt analysieren.
-4. **Verschlüsselte Botschaften deuten.** Fragen, wozu das Verhalten der Schülerin oder dem Schüler dienen könnte.
+4. **Verschlüsselte Botschaften deuten.** Fragen, wozu das Verhalten dienen könnte.
 5. **Leise Störungen wahrnehmen.** Auch stille Signale von Anfang an beobachten.
 6. **Konsequent bleiben.** Alles zu schlucken, ist keine Lösung. Angekündigte Massnahmen werden umgesetzt, nicht bei jeder Störung reflexartig, Ausnahmen brauchen aber eine Begründung.
 7. **Rat einholen.** Bei häufigen Störungen eine vertraute Kollegin oder einen Seminarleiter mit gezieltem Beobachtungsauftrag in den Unterricht holen und danach die Ursachen besprechen. → T1-36
@@ -478,7 +478,7 @@ Die Beseitigung von Störungen bedeutet viel Mehrarbeit: aufwendigere Vorbereitu
 - **Verschlüsselte Botschaft:** Ein störender Schüler will vielleicht Zuwendung, weil er zu Hause gelernt hat, dass sie so zu bekommen ist. Oder er rächt sich für eine als ungerecht erlebte Behandlung oder testet in der Pubertät seine Grenzen aus.
 - **Normabweichungen:** Das Klingeln zur Pause ist objektiv eine Störung, gilt aber nicht so. Geringfügig sind etwa ein Schüler, der drauflos plappert, eine Schülerin ohne Schreibgerät oder eine Lehrperson, die die Stunde nie pünktlich beendet. Schwerwiegend sind etwa eine betrunkene Lehrperson oder Mobbing.
 - **Rat einholen:** Hilbert Meyer kämpfte als Junglehrer über ein Jahr mit Störungen. Seine frühere Klassenlehrerin besuchte den Unterricht. Nach 45 Minuten sagte sie sinngemäss, nicht die Klasse sei das Problem, er trage mit Ungeduld und Hektik die Unruhe hinein. Er liess sich mehr Zeit, gab klarere Arbeitsaufträge, und nach einigen Wochen half das.
-- Ein weiteres Beispiel, das Schummeln, steht in → T1-01.
+- Beispiel Schummeln: → T1-01.
 
 Zum Weiterlesen: Kounin (2006).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 225–229.
@@ -505,7 +505,7 @@ Eine feste Reihenfolge gibt es nicht. Die ersten vier Schritte sind die Statione
 4. **Massnahmen planen.** Zwischen Vorsorge (Vorbeugung), Handeln in der Situation und Nachsorge (Nacharbeit nach dem Vorfall) unterscheiden.
 5. **Handeln.** Die Massnahme kann intuitiv (spontan aus dem Moment), regelgeleitet (nach festen Regeln) oder wohl überlegt erfolgen.
 
-Bei wiederkehrenden Störungen holt die Lehrperson eine Kolleg*in oder die Seminarleitung in den Unterricht, gibt einen gezielten Beobachtungsauftrag und bespricht danach alles und vereinbart erste Schritte. Die beobachtende Person nennt die Ursachen, die sie für ausschlaggebend hält, und sagt, was sie an Stelle der Lehrperson tun würde. In Pausen sucht die Lehrperson das Gespräch mit störenden Schüler*innen.
+Bei wiederkehrenden Störungen holt die Lehrperson eine Kolleg*in oder die Seminarleitung in den Unterricht. Sie gibt einen gezielten Beobachtungsauftrag, bespricht danach alles und vereinbart erste Schritte. Die beobachtende Person nennt die Ursachen, die sie für ausschlaggebend hält, und sagt, was sie an Stelle der Lehrperson tun würde. In Pausen sucht die Lehrperson das Gespräch mit störenden Schüler*innen.
 
 ### Material und Vorbereitung
 
@@ -542,7 +542,7 @@ Kurzprofil: Planung einer Intervention · Lehrperson
 
 ### Worum geht es?
 
-Die Neun-Felder-Matrix ist ein Planungsinstrument für den Umgang mit Unterrichtsstörungen. Die Lehrperson nutzt sie, bevor sie eine Massnahme (gezieltes Eingreifen, auch Intervention) festlegt. Sie klärt, wo man ansetzen kann und wann man eingreifen soll. Die Zeilen sind die drei Handlungsebenen (Bereiche, in denen eine Lehrperson etwas verändern kann), die Spalten die drei Zeitpunkte. Die neun Felder entstehen, wo sich Zeile und Spalte kreuzen; die Tabelle zeigt, wo die drei Beispiele unten stehen.
+Die Neun-Felder-Matrix ist ein Planungsinstrument für den Umgang mit Unterrichtsstörungen. Die Lehrperson nutzt sie, bevor sie eine Massnahme (gezieltes Eingreifen, auch Intervention) festlegt. Die Zeilen sind die drei Handlungsebenen (Bereiche, in denen eine Lehrperson etwas verändern kann), die Spalten die drei Zeitpunkte. Die neun Felder entstehen, wo sich Zeile und Spalte kreuzen; die Tabelle ordnet die drei Beispiele unten zu.
 
 | Handlungsebene | Prävention (vorher) | Handeln in der Situation | Nachsorge (danach) |
 |---|---|---|---|
@@ -559,15 +559,15 @@ Die Matrix hilft, Handlungsspielräume auszuloten: Auf welcher Ebene lässt sich
 Bausteine ohne feste Reihenfolge:
 
 1. **Vorarbeit.** Die Ursachen nicht vollständig ermitteln, sondern ein bis zwei gut begründete Hypothesen (Vermutungen) bilden.
-2. **Handlungsebene klären** (in Anlehnung an Gert Lohmann, 2013):
+2. **Handlungsebene klären** (nach Gert Lohmann, 2013):
    - **Klassenführung:** Den Unterrichtsablauf klarer strukturieren. Sind Aufgabenstellung und Arbeitsaufträge verständlich? Lassen sich Medien und Materialien sortierter anbieten und Phasenübergänge besser organisieren? Braucht es mehr innere Differenzierung (Aufgaben für unterschiedliche Lernstände)? Hilft es, störende Schüler*innen an der Planung zu beteiligen?
    - **Beziehungspflege (→ T1-41):** Die Massnahme richtet sich gegen das Verhalten, nicht gegen die Person. Die Atmosphäre bereinigen durch ein freundliches Wort, ein Einzelgespräch oder die Erinnerung an die Spielregeln. Alle behandeln, auch den Störenfried, respektvoll und gerade deshalb die Klassenregeln einfordern. In den Pausen das Gespräch mit störenden Schüler*innen suchen.
    - **Fordern und Fördern:** Unter- und Überforderung sind oft Störungsursachen. Prüfen, ob die Lernausgangslage (Wissensstand und Voraussetzungen) genau genug ermittelt ist und die Methoden zur Klasse passen. Mehr handlungsorientierte Methoden können helfen.
-3. **Zeitpunkt klären.** Soll die Massnahme vorher, in der Störungssituation oder danach wirken?
+3. **Zeitpunkt klären:** vorher, in der Störungssituation oder danach?
    - **Prävention (→ T1-40):** Störungsanlässe durch veränderte Planung verringern: fünf Minuten vor Stundenbeginn im Klassenraum sein und Kleinigkeiten regeln, mehr innere Differenzierung, ein Lernvertrag (→ T1-37; Vereinbarung mit einzelnen Schüler*innen).
    - **Handeln in der Situation (→ T1-42):** Bewusstes Ignorieren ist keine Dauerlösung, Humor hilft nur kurzfristig, Ironie ist vorsichtig zu handhaben. Angekündigte Massnahmen verhängen. Hinausschicken auf den Flur ist hoch riskant. Der Trainingsraum (Ort für eine Auszeit) ist eine Option, offen bleibt, was danach geschieht. Ein schnelles Rezept gibt es nicht; helfen können die Reflexionsspirale (→ T1-09) und der Austausch mit Kolleg*innen.
    - **Nachsorge:** Sie soll den Umfang der Störungen nachhaltig verringern. Sitzordnung prüfen, das zu Beginn geschlossene Arbeitsbündnis (Vereinbarung über die Zusammenarbeit) präzisieren (→ T1-39) oder eine Klassenstunde mit Metaunterricht halten (→ T1-38), in der über helfende und störende Arbeitsbedingungen gesprochen wird.
-4. **Massnahmen den Feldern zuordnen,** indem sie in der Tabelle angekreuzt werden.
+4. **Massnahmen den Feldern zuordnen** und in der Tabelle ankreuzen.
 
 ### Darauf achten
 
@@ -579,12 +579,11 @@ Bausteine ohne feste Reihenfolge:
 
 ### Varianten und Kombinationen
 
-- Eine Massnahme kann in mehreren Feldern passen.
-- Analyserahmen: → T1-08
+- Eine Massnahme kann in mehreren Feldern passen. Analyserahmen: → T1-08
 
 ### Beispiel
 
-- **Beispiel 1 (Prävention; Classroom-Management und Beziehungsebene):** Eine konventionelle Sportstunde beginnt mit fünf Minuten Einstieg in der Turnhalle. Die Kinder dürfen dort toben und kreischen, so viel sie wollen. Das wirkte, zumindest vor 50 Jahren, vorbeugend: Der Bewegungsdrang vom Warten vor der Halle wurde abgebaut. Erst danach konnten sich die Lernenden auf bestimmte sportliche Aufgaben einlassen.
+- **Beispiel 1 (Prävention; Classroom-Management und Beziehungsebene):** Eine konventionelle Sportstunde beginnt mit fünf Minuten Einstieg in der Turnhalle. Die Kinder dürfen dort nach Belieben toben und kreischen. Das wirkte, zumindest vor 50 Jahren, vorbeugend: Der Bewegungsdrang vom Warten vor der Halle wurde abgebaut. Erst danach konnten sich die Lernenden auf bestimmte sportliche Aufgaben einlassen.
 - **Beispiel 2 (Prävention; Fordern und Fördern):** Schüler Eckehart findet den Unterricht langweilig. Die Lehrperson schliesst mit ihm einen Vertrag: Er arbeitet in bestimmten Phasen selbstständig am Thema und hilft hin und wieder Mitschüler*innen.
 - **Beispiel 3 (Beziehungspflege und Nachsorge):** An der Klassentür steht die Mutter von Jakob, die bisher keiner Einladung gefolgt ist. Ein Gespräch ist zu Stundenbeginn schlecht möglich. Die Lehrperson würdigt den Besuch kurz und zeigt ihre Freude (Beziehungspflege) und vereinbart sofort einen Termin (Nachsorge). In der Tabelle steht Beispiel 3 zusätzlich bei Handeln in der Situation, in Classroom-Management und in Beziehungsebene.
 

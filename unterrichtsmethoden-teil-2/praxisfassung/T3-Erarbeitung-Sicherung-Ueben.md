@@ -12,7 +12,7 @@ Vorgeschlagen sind drei Qualitätskriterien:
 2. Die Methoden- und Sozialkompetenz bewusst weiterentwickeln.
 3. Das selbstständige Arbeiten am Lernprodukt unterstützen, das in der Einstiegsphase vereinbart wurde.
 
-Die Kriterien 2 und 3 ergeben sich nicht von selbst. Die Lehrperson soll die Lernenden zu möglichst selbstständiger Aneignung führen und zugleich für fachlich korrekte Ergebnisse sorgen. Verbale Ermahnungen oder Detailregeln bis ins Kleinste helfen dabei nicht. Die Lehrperson gibt die Lernenden zu einem Teil frei und ermutigt sie, selbst methodisch zu denken und zu handeln. Gelegentlicher Metaunterricht (Unterricht über das eigene Lernen und Verstehen) unterstützt das wirkungsvoll.
+Die Kriterien 2 und 3 ergeben sich nicht von selbst. Die Lehrperson soll die Lernenden zu möglichst selbstständiger Aneignung führen und zugleich für fachlich korrekte Ergebnisse sorgen. Verbale Ermahnungen oder Detailregeln bis ins Kleinste helfen dabei nicht. Die Lehrperson gibt die Lernenden zu einem Teil frei und ermutigt sie, selbst methodisch zu denken und zu handeln. Gelegentlicher Metaunterricht (→ T11-43; Unterricht über das eigene Lernen und Verstehen) unterstützt das wirkungsvoll.
 
 Die Gruppe enthält acht ausführliche Karten und mehrere Kurzkarten. Zur Erarbeitung: Mindmapping (→ T3-01) und Conceptmapping (→ T3-02) ordnen Zusammenhänge zeichnerisch, das Placemat (→ T3-03) bündelt die Ideen einer Vierergruppe in einem gemeinsamen Ergebnis. Zur Ergebnissicherung: Die mündliche Zusammenfassung (→ T3-04) ist die Standardform, Arbeitsergebnisse vorzustellen und auszuwerten. Der Galeriegang (→ T3-05) zeigt Gruppenergebnisse auf Postern. Das Vier-Ecken-Gespräch (→ T3-06), die Fishbowl (→ T3-07) und das Stumme Schreibgespräch (→ T3-08) vertiefen. Kurzkarten behandeln ausserdem Arbeitstechniken, Lernstrategien, Querschnittaufgaben und das Üben.
 
@@ -263,7 +263,7 @@ Die Lehrperson hängt zentrale Kategorien (Schlüsselbegriffe zum Thema) im Raum
 - Ergebnisse sollen vertieft werden.
 - Die Lernenden sollen Begriffe in Beziehung setzen und diese Beziehungen sichtbar machen, durch Anordnung, Pfeile, Linien oder Einkreisungen.
 - Die Methode kann zusätzlich eine Verständigung darüber einleiten, was verstanden wurde. Dazu passt der Metaunterricht, also Unterricht über das eigene Lernen und Verstehen.
-- Sie wird als zweiter Schritt nach dem Präsentieren der Arbeitsergebnisse empfohlen.
+- Empfohlen wird sie als zweiter Schritt, sobald die Arbeitsergebnisse präsentiert sind.
 
 ### So geht's
 

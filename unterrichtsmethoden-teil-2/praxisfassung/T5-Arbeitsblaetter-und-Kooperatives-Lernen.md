@@ -329,7 +329,7 @@ Die Lehrperson teilt ein Thema in zwei gleich schwere Hälften. Jede Person erar
 ### Varianten und Kombinationen
 
 - **Expertenrunden A und B:** Alle mit Text A treffen sich in einer Expertenrunde A, lesen leise und tauschen sich aus. Ebenso arbeitet Runde B. Danach geht jede Person zur Tandempartnerin oder zum Tandempartner aus der anderen Runde. Zuerst lässt sie sich belehren, dann vermittelt sie das eigene Teilthema.
-- **Niveaustufen:** Die Texte werden auf verschiedenen Niveaus angeboten (innere Differenzierung, also Anpassung an unterschiedliche Lernvoraussetzungen). Lernende mit niedriger Lesekompetenz erhalten etwa einen aufbereiteten Text mit markierten Schlüsselbegriffen, Visualisierungen, einfacherem Satzbau und einem Glossar als Zusatz.
+- **Niveaustufen:** Die Texte werden auf verschiedenen Niveaus angeboten (innere Differenzierung, also Anpassung an unterschiedliche Lernvoraussetzungen). Lernende mit niedriger Lesekompetenz erhalten etwa einen aufbereiteten Text mit markierten Schlüsselbegriffen, Visualisierungen und einfacherem Satzbau, dazu ein zusätzliches Glossar.
 - **Partnerinterview:** Sehr ähnliches Verfahren (→ T5-07).
 - **Vorbereitung auf das Gruppenpuzzle:** Die Tandemformen bereiten gut auf das deutlich komplexere Gruppenpuzzle vor (→ T5-09).
 

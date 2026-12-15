@@ -243,7 +243,7 @@ Individualisierender Unterricht ist die dritte Säule des Drei-Säulen-Modells. 
 
 ### Wann passt es?
 
-Die Lernenden entscheiden in wachsendem Umfang selbst. Sie entwickeln ein individuelles Bildungsprofil, erleben Autonomie, Kompetenz und Selbstwirksamkeit und bauen Methodenkompetenz auf. Das stärkt Selbstwertgefühl und Persönlichkeit. Das Lernpotenzial gilt im Prinzip als hoch. Die Grundform ist ein zentraler Baustein für die Digitalisierung des Lernens, für Distanzlernen und Hybridunterricht.
+Die Lernenden entscheiden in wachsendem Umfang selbst. Sie entwickeln ein individuelles Bildungsprofil, erleben Autonomie, Kompetenz und Selbstwirksamkeit und bauen Methodenkompetenz auf. Das stärkt Selbstwertgefühl und Persönlichkeit. Das Lernpotenzial gilt im Prinzip als hoch. Die Grundform bildet einen zentralen Baustein, wenn das Lernen digitalisiert wird, etwa für Distanzlernen und Hybridunterricht.
 
 Sozialform ist vor allem Einzelarbeit, hin und wieder Tandemarbeit. Kurze Plenumsphasen für einzelne Lernende, Gruppen oder die ganze Klasse sind möglich, etwa für Fachwissen und Metaunterricht.
 
@@ -686,7 +686,7 @@ Der Raum liegt ausserhalb des Klassenzimmers. Mögliche Orte sind Natur- und Bau
 - Zeitpunkt: Einführung, Vertiefung oder Abschluss.
 - Zum Kooperativen Unterricht zählen auch Projektarbeit (→ T11-10), kooperatives Lernen (→ T5-02), Werkstattarbeit (→ T11-12) und Exkursionen (→ T11-17).
 
-Zum Weiterlesen: Gropengiesser et al. (2020) für Biologie; Achour et al. (2020) für Politik; Mayer et al. (2016) für Geschichte.
+Zum Weiterlesen: Gropengießer et al. (2020) für Biologie; Achour et al. (2020) für Politik; Mayer et al. (2016) für Geschichte.
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 435.
 
 ## T11-12 Werkstattarbeit
@@ -724,7 +724,7 @@ Gebraucht werden Werkzeug und Material für das jeweilige Handwerk. Als klassisc
 
 - **Ansprüche klären:** Die Lernenden brauchen klare Ansprüche an das fertige Werkstück. Die Fachperson zeigt, wie man sie selbst überprüft.
 - **Nutzwert und Theorie verbinden:** Die Kompetenzen sollen praktischen Nutzwert und theoretischen Bezug haben.
-- **Zwischendurch rückmelden:** Allgemein gilt: Je offener der Unterricht, desto wichtiger die Rückmeldungen, über Reflexionsrunden und Feedback.
+- **Zwischendurch rückmelden:** Allgemein gilt: Je offener der Unterricht, desto wichtiger werden Rückmeldungen in Form von Reflexionsrunden und Feedback.
 - **Gute Beziehungen nutzen:** Ob zusätzlich zur Lehrperson eine Fachfrau oder ein Fachmann zur Verfügung steht, hängt von guten Beziehungen ab.
 - **Uneinheitliche Zuordnung:** Die Werkstattarbeit wird teils dem Kooperativen, teils dem Individualisierenden Unterricht zugeordnet. Eine eindeutige Zuordnung ist nicht möglich.
 
@@ -788,7 +788,7 @@ Als Räume kommen Aula, Turnhalle, ein zum Forum umfunktionierter Pausenflur, ei
 
 ### Darauf achten
 
-- **Übermut bremsen:** Lehrpersonen sollen als Kritische Freunde dafür sorgen, dass die Stars nicht übermütig werden.
+- **Übermut bremsen:** Lehrpersonen sollen als Kritische Freunde verhindern, dass die Stars übermütig werden.
 - **Alle zeigen lassen:** Lehrpersonen sollen darauf achten, dass alle ihre Stärken zeigen können.
 - **Als Team auftreten lassen:** Nach Möglichkeit treten die Lernenden als Team auf, nicht nur einzeln.
 - **Coaching und Zeit geben:** Besonders für die Talentshow brauchen die Lernenden ausreichend Coaching und Vorbereitungszeit.
@@ -996,7 +996,7 @@ Der Ort liegt ausserhalb des Klassenzimmers, an einem ausserschulischen Lernort.
 
 - Erkundungen sind eine eigene Form (→ T11-11).
 
-Zum Weiterlesen über Erkundungen und Exkursionen: Biologie Gropengiesser et al. (2020); Politik Achour et al. (2020); Geschichte U. Mayer et al. (2016).
+Zum Weiterlesen über Erkundungen und Exkursionen: Biologie Gropengießer et al. (2020); Politik Achour et al. (2020); Geschichte U. Mayer et al. (2016).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 435.
 
 ## T11-18 Herausforderungen
