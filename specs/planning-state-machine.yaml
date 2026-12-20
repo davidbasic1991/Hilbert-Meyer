@@ -8,6 +8,7 @@ meta:
   status: entwurf_zum_review
   date: 2026-12-20
   planning_unit: Lernsituation FaBe        # [Setzung/Profil]
+  context_schema: specs/fabe-context-schema.md   # Rahmendaten und K-Stufen-Regel (k_stufe_planung, k_abweichung_bildungsplan)
   scope: planung                           # Durchführung und Reflexion liegen ausserhalb
   evidence_tags:
     belegt: "steht im GH wörtlich oder fast wörtlich"
@@ -190,6 +191,12 @@ states:
         proof: "Ergebnisse als Möglichkeiten formuliert («Ich könnte doch …, weil …»)."
         measure: "Entscheide in Schritt 4 verschieben."
         tag: sinngemaess                   # GH:995, 1013
+      - id: 3-6                            # K-Stufen-Gate, neu
+        subject: K-Stufe der Ziele
+        criterion: "Jedes Ziel im Zielkatalog trägt k_stufe_planung nach der K-Stufen-Regel des Kontextschemas (SLP führend); ist k_abweichung_bildungsplan gesetzt, ist die Abweichung im Zielkatalog vermerkt."
+        proof: "Zielkatalog mit K-Stufe je Ziel und Vermerk bei Abweichung liegt vor."
+        measure: "K-Stufe nach specs/fabe-context-schema.md bestimmen und eintragen (3b)."
+        tag: setzung_profil
     transitions:
       on_pass:
         target: s4
@@ -250,6 +257,12 @@ states:
         proof: "Eigene Lösung und Passungsbefund liegen vor."
         measure: "Aufgabe lösen; bei fehlender Passung Aufgabe anpassen oder Rücksprung zu s2."
         tag: belegt                        # GH:1637, 1639, 2739–2763
+      - id: 4-8                            # K-Stufen-Gate, neu
+        subject: K-Stufe der Aufgabenkette
+        criterion: "Die Aufgabenkette erreicht k_stufe_planung jedes Ziels; eine einzelne Aufgabe liegt höchstens eine Stufe darunter; K6 kommt nicht vor."
+        proof: "K-Stufe je Aufgabe notiert, höchste Stufe der Kette je Ziel ausgewiesen."
+        measure: "Aufgabe ergänzen oder anheben (4b); reicht das nicht, Rücksprung zu s3."
+        tag: setzung_profil                # Regel aus 00_Leistungsziele_nach_HK.md (status: ungeprüft), E-283
     transitions:
       on_pass:
         target: s5
@@ -263,6 +276,12 @@ states:
           reason: "Passung Aufgabe und Lernausgangslage fehlt"
           condition: "Aufgabe passt nicht zur Lernausgangslage (4-4 oder 4-7)."
           tag: sinngemaess                 # GH:1637, 2759
+        - target: s3
+          max_retries: 2
+          reason: "Aufgabenkette erreicht die K-Stufe der Ziele nicht"
+          substep: 3b
+          condition: "4-8 nicht erfüllt und durch Anpassen der Aufgaben nicht behebbar: Ziel oder K-Stufe in 3b klären."
+          tag: setzung_profil
 
   - id: s5
     name: Vorüberlegung zur Auswertung
@@ -307,6 +326,12 @@ states:
         proof: "Hypothese liegt vor."
         measure: "Hypothese formulieren."
         tag: belegt                        # GH:1235, 1660, 2010
+      - id: 5-7                            # K-Stufen-Gate, neu
+        subject: K-Stufe der Erfolgskriterien
+        criterion: "Die Erfolgskriterien prüfen jedes Ziel auf seiner k_stufe_planung; Abweichungen zum Bildungsplan bleiben vermerkt."
+        proof: "K-Stufe je Kriterium in der Kriterienliste notiert."
+        measure: "Kriterium auf die K-Stufe des Ziels anpassen."
+        tag: setzung_profil
     handoffs:
       - to: ausserhalb
         note: "Die Praktikertheorie geht an die Reflexion nach dem Unterricht."
@@ -321,6 +346,13 @@ states:
           substep: 3b
           condition: "Aus den Zielen lassen sich keine Kriterien ableiten."
           tag: setzung_profil
+        - target: s3
+          max_retries: 2
+          reason: "Erfolgskriterien passen nicht zur K-Stufe der Ziele"
+          substep: 3b
+          condition: "5-7 nicht erfüllt und durch Anpassen der Kriterien nicht behebbar: Ziel oder K-Stufe in 3b klären."
+          tag: setzung_profil
+          counter_note: "Teilt den Zähler mit dem anderen Rücksprung s5 -> s3 (retry_policy: pro Paar)."
 
   - id: s6
     name: Verlaufsplanung
