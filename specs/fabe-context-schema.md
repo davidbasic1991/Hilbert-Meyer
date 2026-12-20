@@ -16,7 +16,7 @@ Ausbildungsprogramm, Bildungsplan FaBe, Schullehrplan FaBe und die Liste der BFS
 |---|---|---|---|---|---|---|
 | `ls_id` | Kennung der Lernsituation | Schullehrplan FaBe | ja | ja | alle Schritte (Bezug) | offen, Quelle fehlt |
 | `ls_titel` | Titel der Lernsituation | Schullehrplan FaBe | ja | ja | s1b Themenstellung | offen, Quelle fehlt |
-| `fachrichtung` | Kind, MmB oder generalistisch | Bildungsplan FaBe | ja | ja | s2 Bedingungsanalyse | offen, Quelle fehlt |
+| `fachrichtung` | Fachrichtung der Lernenden (Werteliste: offen, Quelle fehlt) | Bildungsplan FaBe | ja | ja | s2 Bedingungsanalyse | offen, Quelle fehlt |
 | `lehrjahr_semester` | Ort der Lernsituation in der Ausbildung | Schullehrplan FaBe | ja | nein | s2 Lernausgangslage | offen, Quelle fehlt |
 | `unterrichtsthemen` | Liste der Unterrichtsthemen der Lernsituation | Schullehrplan FaBe | ja | ja | s6 Aufteilung (6-1) | offen, Quelle fehlt |
 | `handlungskompetenzbereich` | Übergeordneter Bereich im Bildungsplan | Bildungsplan FaBe | nein | ja | s1b Verankerung (1b-1) | offen, Quelle fehlt |
