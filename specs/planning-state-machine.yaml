@@ -1,0 +1,425 @@
+# Zustandsmaschine der Unterrichtsplanung nach dem «Check Unterrichtsplanung»
+# Grundlage: Check (Schritte 1a bis 7), Belege aus etappe-4/Gesamthandbuch.md (GH:Zeile)
+# Audit und Korrekturen K1 bis K5: docs/meyer-system/check-audit.md
+# Schlüssel englisch, Inhalte deutsch.
+
+meta:
+  version: 0.1.0
+  status: entwurf_zum_review
+  date: 2026-12-20
+  planning_unit: Lernsituation FaBe        # [Setzung/Profil]
+  scope: planung                           # Durchführung und Reflexion liegen ausserhalb
+  evidence_tags:
+    belegt: "steht im GH wörtlich oder fast wörtlich"
+    sinngemaess: "Gedanke im GH, Wortlaut nicht"
+    handbuchwert: "Wert aus dem GH übernommen (K5)"
+    setzung_profil: "eigene Setzung oder BFS/FaBe-Anpassung, kein Meyer-Beleg"
+    offen: "kein Beleg, Entscheid ausstehend"
+
+retry_policy:
+  max_retries: 2
+  counts: "Rücksprünge pro Paar (from, to) innerhalb einer Planung"
+  on_exceeded: halt_for_teacher_decision   # Maschine hält an, die Lehrperson entscheidet
+  in_step_measures: "Massnahme umsetzen und Prüfpunkt erneut prüfen; zählt nicht als Rücksprung"
+
+gate_rule: "Freigabe zum nächsten Zustand, wenn alle required_evidence erfüllt sind."
+
+initial_state: s1a
+final_state: planung_abgeschlossen
+
+states:
+
+  - id: s1a
+    name: Planungsidee und Planungsskizze
+    purpose: "Erste grobe Skizze der ganzen Lernsituation, zwingt zu Vorentscheidungen."
+    inputs: [Ausbildungsprogramm, Bildungsplan FaBe, Schullehrplan FaBe, BFS-Leistungs- und Lernziele, Lektionenzahl]
+    output: Blaupause                      # Begriff [Setzung/Profil]
+    required_evidence:
+      - id: 1a-1
+        subject: Thema
+        criterion: "Thema, Unterrichtsthemen, BFS-Leistungs- und Lernziele und Lektionenzahl sind aus den Plänen bestimmt."
+        proof: "Angaben stehen mit Planverweis in der Skizze."
+        measure: "Pläne nachschlagen und Angaben ergänzen."
+        tag: setzung_profil
+      - id: 1a-2
+        subject: Lernausgangslage
+        criterion: "Zum Thema bestimmt, nicht pauschal."
+        proof: "Alle drei Leitfragen sind beantwortet."
+        measure: "Fehlende Leitfragen beantworten."
+        tag: setzung_profil                # «drei Leitfragen» ohne GH-Wert
+      - id: 1a-3
+        subject: Nächste Zone
+        criterion: "Ziel knüpft an die Lernausgangslage an und ist realistisch."
+        proof: "Ziel zu Wissen, Können und Haltung notiert."
+        measure: "Ziel an die Lernausgangslage anpassen."
+        tag: offen                         # «realistisch» vs. «herausfordernd» GH:1011
+      - id: 1a-4
+        subject: Gemeinsame Aufgabe
+        criterion: "Aus der Struktur des Lerngegenstands entwickelt."
+        proof: "Aufgabe mit ein bis zwei methodischen Ideen formuliert."
+        measure: "Aufgabe neu formulieren."
+        tag: belegt                        # GH:1017
+      - id: 1a-5
+        subject: Arbeitsschritte
+        criterion: "Drei oder vier mögliche Arbeitsschritte, Sozialform je Schritt geklärt."
+        proof: "Abfolge ist notiert."
+        measure: "Abfolge ergänzen."
+        tag: handbuchwert                  # GH:984
+    transitions:
+      on_pass:
+        target: s1b
+        reason: "Skizze vollständig"
+      backjumps: []
+
+  - id: s1b
+    name: Ausformulierung der Themenstellung
+    purpose: "Thema im Standardraster und in den verbindlichen Grundlagen verankern."
+    inputs: [s1a.output]
+    output: ausformulierte Themenstellung  # K1
+    required_evidence:
+      - id: 1b-1
+        subject: Verankerung
+        criterion: "Thema ist einer verbindlichen Grundlage zugeordnet (Ausbildungsprogramm, Bildungsplan, Schullehrplan)."
+        proof: "Verweis steht im Entwurf."
+        measure: "Verweis ergänzen."
+        tag: setzung_profil
+      - id: 1b-2
+        subject: Themenstellung
+        criterion: "Ausformuliert und aus der Planungsskizze weiterentwickelt."
+        proof: "Themenstellung steht im Entwurf."
+        measure: "Themenstellung ausformulieren."
+        tag: belegt                        # GH:988, 1811
+    transitions:
+      on_pass:
+        target: s2
+        reason: "Themenstellung ausformuliert und verankert"
+      backjumps:
+        - target: s1a
+          max_retries: 2
+          reason: "Verankerung fehlt"
+          condition: "Thema passt nicht zur Verankerung."
+          tag: setzung_profil
+
+  - id: s2
+    name: Bedingungsanalyse
+    purpose: "Erfassen, was diese Klasse tatsächlich weiss und kann, und was die Lehrperson mitbringt."
+    inputs: [s1b.output]
+    output: Lernausgangslage mit Weil-Sätzen
+    required_evidence:
+      - id: 2-1
+        subject: Lernvoraussetzungen
+        criterion: "Themen- und methodenspezifisch erfasst, nicht pauschal."
+        proof: "Leitfragen in den sechs Q3-Bereichen beantwortet (Interessen; Vorkenntnisse und Fachbegriffe; Methodenkompetenzen; Arbeits- und Sozialverhalten; Sprachkompetenzen; Förderbedarf bzw. chronische Krankheiten)."
+        measure: "Fehlende Leitfragen beantworten."
+        tag: handbuchwert                  # GH:1001; ersetzt «neun Leitfragen», offen: Q4 acht Fragen GH:2651
+      - id: 2-2
+        subject: Kompetenzstufe
+        criterion: "Kompetenzstufe und nächste Zone sind bestimmt."
+        proof: "Beide sind notiert."
+        measure: "Am Kompetenzstufenmodell bestimmen."
+        tag: belegt                        # GH:990, 1627
+      - id: 2-3
+        subject: Lehrvoraussetzungen
+        criterion: "Professionswissen, Handlungskompetenz, sozial-kommunikative Kompetenz und Selbstkompetenz sind eingeschätzt."
+        proof: "Einschätzung liegt vor."
+        measure: "Einschätzung ergänzen."
+        tag: handbuchwert                  # GH:1629; ersetzt Dreiteilung, offen
+      - id: 2-4
+        subject: Bedingungsfelder
+        criterion: "Zu jedem der vier Felder liegt mindestens eine Aussage vor."
+        proof: "Befunde liegen schriftlich vor."
+        measure: "Fehlendes Feld ergänzen."
+        tag: belegt                        # GH:1597
+      - id: 2-5
+        subject: Weil-Sätze
+        criterion: "Jede Beobachtung hat einen Satz «Weil …, plane ich …»."
+        proof: "Liste mit den Beobachtungen abgeglichen."
+        measure: "Fehlende Sätze ergänzen."
+        tag: setzung_profil                # nicht belegt / Auszug unvollständig
+      - id: 2-6
+        subject: Planungsfolgen
+        criterion: "Keine Beschreibung ohne Planungsfolge."
+        proof: "Analyse auf Beschreibungen ohne Folge durchgesehen."
+        measure: "Planungsfolge ergänzen oder Beschreibung streichen."
+        tag: belegt                        # GH:1870–1873
+    handoffs:
+      - to: s4
+        note: "Fehlende Voraussetzungen: Aufgabenstellung in 4b darauf abstimmen."
+      - to: s4
+        note: "Fehlende Methoden oder Spielregeln: vorher einführen oder in 4 andere Methode wählen."
+    transitions:
+      on_pass:
+        target: s3
+        reason: "Lernausgangslage erfasst"
+      backjumps: []
+
+  - id: s3
+    name: Didaktische Analyse
+    purpose: "Untersuchen und erklären, noch nicht entscheiden (GH:995)."
+    substeps: [3a Sachanalyse, 3b Zielanalyse, 3c Methodische Analyse]
+    inputs: [s2.output]
+    output: "Lernpotenzialsatz, Zielkatalog, methodischer Gang, zwei bis drei Handlungsmuster als Kandidaten"
+    required_evidence:
+      - id: 3-1
+        subject: Sachanalyse
+        criterion: "Inhalt fachlich korrekt, Inhaltsstruktur geklärt, Lernpotenzial in einem Satz."
+        proof: "Lernpotenzialsatz liegt vor."
+        measure: "Satz mit der Satzvorlage formulieren (3a)."
+        tag: belegt                        # GH:1009
+      - id: 3-2
+        subject: Thematischer Gang
+        criterion: "Eines der sechs Modelle gewählt, Sach-, Lehr- und Lernlogik unterschieden."
+        proof: "Thematischer Gang ist notiert."
+        measure: "Modell wählen (3a)."
+        tag: belegt                        # GH:1009; drei Logiken nur GH:613
+      - id: 3-3
+        subject: Zielanalyse
+        criterion: "Kompetenzbezogen und herausfordernd, als Haupt- und Teilziele mit Tätigkeitsverben."
+        proof: "Zielkatalog liegt vor."
+        measure: "Ziele umformulieren (3b)."
+        tag: belegt                        # GH:1011, 1901
+      - id: 3-4
+        subject: Methodische Analyse
+        criterion: "Prozess-, Handlungs-, Sozial- und Raumstruktur geklärt."
+        proof: "Methodischer Gang mit drei oder vier Schritten und zwei bis drei Handlungsmuster liegen vor."
+        measure: "Fehlende Struktur klären (3c)."
+        tag: handbuchwert                  # GH:984, 1013; ersetzt «drei bis fünf»
+      - id: 3-5
+        subject: Offenheit
+        criterion: "Noch keine endgültigen Entscheide."
+        proof: "Ergebnisse als Möglichkeiten formuliert («Ich könnte doch …, weil …»)."
+        measure: "Entscheide in Schritt 4 verschieben."
+        tag: sinngemaess                   # GH:995, 1013
+    transitions:
+      on_pass:
+        target: s4
+        reason: "Analyse abgeschlossen, Kandidaten liegen vor"
+      backjumps:
+        - target: s2
+          max_retries: 2
+          reason: "Passung Ziel und nächste Zone fehlt"
+          condition: "Ziele passen nicht zur nächsten Zone."
+          tag: sinngemaess                 # GH:1637, 1034
+
+  - id: s4
+    name: Didaktische Strukturierung
+    purpose: "Entscheiden: Begründungszusammenhang von Ziel-, Inhalts- und Methodenentscheidungen (GH:1017, 1633)."
+    substeps: [4a Grundentscheidungen, 4b Aufgabenkonstruktion]
+    inputs: [s3.output, s2.handoffs]
+    output: "Methodische Leitfrage, endgültige Themenstellung, ausgefülltes Sechseck, Aufgabenstellung, Arbeitsaufträge, Hilfen und Kontrollen"
+    required_evidence:
+      - id: 4-1
+        subject: Methodische Leitfrage
+        criterion: "Formuliert und verbindet Ziel, Inhalt und Methode."
+        proof: "Leitfrage steht im Entwurf."
+        measure: "Leitfrage formulieren (4a)."
+        tag: belegt                        # GH:1019
+      - id: 4-2
+        subject: Makroform
+        criterion: "Direkte Instruktion, Individualisierender und Kooperativer Unterricht sind in Balance."
+        proof: "Anteile im Entwurf erkennbar."
+        measure: "Anteile ausgleichen (4a)."
+        tag: belegt                        # GH:708, 1903
+      - id: 4-3
+        subject: Sechseck
+        criterion: "Alle sechs Ecken ausgefüllt, Unstimmigkeiten reduziert, keine unaufgelösten Widersprüche."   # K4
+        proof: "Ausgefülltes Sechseck liegt vor."
+        measure: "Ecke ergänzen und die anderen fünf zurückprüfen (4a)."
+        tag: belegt                        # GH:1635, 226
+      - id: 4-4
+        subject: Aufgabenstellung
+        criterion: "Grad der Offenheit passt zur Lernausgangslage, Pflicht und Kür unterschieden."
+        proof: "Aufgabenstellung liegt schriftlich vor."
+        measure: "Grad der Offenheit anpassen (4b)."
+        tag: belegt                        # GH:1017
+      - id: 4-5
+        subject: Arbeitsaufträge
+        criterion: "Kurz, verständlich und für die Lernenden sichtbar."
+        proof: "Arbeitsaufträge liegen schriftlich vor."
+        measure: "Arbeitsaufträge umformulieren (4b)."
+        tag: belegt                        # GH:2776–2778
+      - id: 4-6
+        subject: Aufgabenkonstruktion
+        criterion: "Hilfen und Kontrollen festgelegt, die sechs Prüffragen erfüllt."
+        proof: "Prüffragen beantwortet."
+        measure: "Nicht erfüllte Prüffrage nachbessern (4b)."
+        tag: belegt                        # GH:1021–1028
+      - id: 4-7                            # K3, neu
+        subject: Aufgaben- und Lernstandsanalyse
+        criterion: "Aufgabe von der Lehrperson selbst gelöst; Passung der Aufgabe zur Lernausgangslage aus Schritt 2 geprüft."
+        proof: "Eigene Lösung und Passungsbefund liegen vor."
+        measure: "Aufgabe lösen; bei fehlender Passung Aufgabe anpassen oder Rücksprung zu s2."
+        tag: belegt                        # GH:1637, 1639, 2739–2763
+    transitions:
+      on_pass:
+        target: s5
+        reason: "Entscheide getroffen und begründet"
+      in_step_loops:
+        - "Handlungsmuster besteht die vier Leitfragen aus 3c nicht: Alternative prüfen."
+        - "Jede Änderung an einer Ecke auf die fünf anderen zurückprüfen."
+      backjumps:
+        - target: s2
+          max_retries: 2
+          reason: "Passung Aufgabe und Lernausgangslage fehlt"
+          condition: "Aufgabe passt nicht zur Lernausgangslage (4-4 oder 4-7)."
+          tag: sinngemaess                 # GH:1637, 2759
+
+  - id: s5
+    name: Vorüberlegung zur Auswertung
+    purpose: "Festlegen, woran Erfolg erkannt wird, bevor der Verlauf geplant wird."
+    position_note: "Vor s6 ist [Setzung/Profil]; das GH stellt den Verlauf vor die Auswertung."
+    inputs: [s3.output, s4.output]
+    output: "Kriterienliste, Bezugsnorm, Feedbackformen, Auswertungsplan, Praktikertheorie"
+    required_evidence:
+      - id: 5-1
+        subject: Erfolgskriterien
+        criterion: "Aus den Zielen in 3b abgeleitet und vor Arbeitsbeginn festgelegt."
+        proof: "Kriterienliste liegt vor."
+        measure: "Kriterien aus dem Zielkatalog ableiten."
+        tag: setzung_profil
+      - id: 5-2
+        subject: Sichtbarkeit
+        criterion: "Die Klasse kennt die Kriterien vor Arbeitsbeginn."
+        proof: "Medium ist festgelegt; der Zeitpunkt wird in s6 eingeplant."   # K2
+        measure: "Medium festlegen."
+        tag: sinngemaess
+      - id: 5-3
+        subject: Bezugsnorm
+        criterion: "Eine Bezugsnorm ist gewählt."
+        proof: "Im Entwurf notiert."
+        measure: "Bezugsnorm wählen."
+        tag: belegt                        # GH:517–523
+      - id: 5-4
+        subject: Feedbackformen
+        criterion: "Die Formen des formativen Feedbacks sind festgelegt."   # K2: nur Formen, keine Zeitpunkte
+        proof: "Formen sind benannt."
+        measure: "Formen festlegen."
+        tag: setzung_profil                # nicht belegt / Auszug unvollständig
+      - id: 5-5
+        subject: Auswertungsform
+        criterion: "Festgelegt, wie die Lernsituation ausgewertet wird (fünf W-Fragen)."
+        proof: "Auswertungsplan liegt vor."
+        measure: "Auswertungsform wählen."
+        tag: belegt                        # GH:1049, 2014
+      - id: 5-6
+        subject: Praktikertheorie
+        criterion: "Annahme in Wenn-dann-Form formuliert."
+        proof: "Hypothese liegt vor."
+        measure: "Hypothese formulieren."
+        tag: belegt                        # GH:1235, 1660, 2010
+    handoffs:
+      - to: ausserhalb
+        note: "Die Praktikertheorie geht an die Reflexion nach dem Unterricht."
+    transitions:
+      on_pass:
+        target: s6
+        reason: "Auswertung festgelegt"
+      backjumps:
+        - target: s3
+          max_retries: 2
+          reason: "Kriterien nicht ableitbar"
+          substep: 3b
+          condition: "Aus den Zielen lassen sich keine Kriterien ableiten."
+          tag: setzung_profil
+
+  - id: s6
+    name: Verlaufsplanung
+    purpose: "Alle Entscheide in eine realistische zeitliche Abfolge bringen."
+    inputs: [s4.output, s5.output]
+    output: "Aufteilung in Unterrichtseinheiten, Spaltenraster je Einheit"
+    required_evidence:
+      - id: 6-1
+        subject: Aufteilung
+        criterion: "Jede Unterrichtseinheit hat Unterrichtsthemen und Lektionenzahl; zusammen ergeben sie die Lektionen der Lernsituation."
+        proof: "Aufteilung liegt vor."
+        measure: "Aufteilung anpassen."
+        tag: setzung_profil
+      - id: 6-2
+        subject: Abfolge
+        criterion: "Jede Einheit hat eine plausible Abfolge der Arbeitsschritte."
+        proof: "Spaltenraster ist ausgefüllt (AVIVA, Methodenkreuz, Kurzsymbole)."
+        measure: "Abfolge ergänzen."
+        tag: belegt                        # GH:1963, 1957, 1966
+      - id: 6-3
+        subject: Zeiten
+        criterion: "Die Zeiten jeder Einheit ergeben ihre Lektionen à 45 Minuten."
+        proof: "Summe im Spaltenraster stimmt."
+        measure: "Zeiten anpassen oder kürzen."
+        tag: setzung_profil                # GH relativiert den Takt, GH:549, 980
+      - id: 6-4
+        subject: Ergebnissicherung
+        criterion: "Eigene, feste Zeit."
+        proof: "Im Raster eingetragen."
+        measure: "Zeit reservieren."
+        tag: belegt                        # GH:458, 565
+      - id: 6-5
+        subject: Puffer
+        criterion: "Übergänge, Puffer und Kürzungsoptionen geplant."
+        proof: "Im Verlaufsplan markiert."
+        measure: "Ergänzen."
+        tag: belegt                        # Puffer GH:1584, 1959; «Kürzungsoptionen» setzung_profil
+      - id: 6-6
+        subject: Feedbackmomente
+        criterion: "Die Feedbackformen aus s5 und der Zeitpunkt der Kriterienbekanntgabe sind im Verlauf eingeplant."   # K2
+        proof: "Momente im Raster eingetragen."
+        measure: "Momente einplanen."
+        tag: setzung_profil
+    transitions:
+      on_pass:
+        target: s7
+        reason: "Verlauf vollständig und im Zeitbudget"
+      backjumps:
+        - target: s4
+          max_retries: 2
+          reason: "Zeitbudget überschritten"
+          condition: "Zeit reicht nicht: Methoden reduzieren."
+          tag: setzung_profil
+        - target: s3
+          max_retries: 2
+          reason: "Zeitbudget überschritten"
+          substep: 3b
+          condition: "Zeit reicht nicht: Ziele reduzieren."
+          tag: setzung_profil
+
+  - id: s7
+    name: Gesamtprüfung
+    purpose: "Das Ganze am Sechseck und an der Skizze aus 1a prüfen."
+    inputs: [s1a.output, s2.output, s3.output, s4.output, s5.output, s6.output]
+    output: freigegebene Planung
+    required_evidence:
+      - id: 7-1
+        subject: Sechseck
+        criterion: "Unstimmigkeiten zwischen den Ecken reduziert, keine unaufgelösten Widersprüche."   # K4
+        proof: "Sechseck mit den vier Stimmigkeitsfragen geprüft."
+        measure: "Zum betroffenen Schritt zurückgehen."
+        tag: belegt                        # GH:1975, 226
+      - id: 7-2
+        subject: Abgleich
+        criterion: "Ziele, Aufgaben, Auswertung und Verlauf passen zusammen."
+        proof: "Abgleich ist festgehalten."
+        measure: "Zum betroffenen Schritt zurückgehen."
+        tag: sinngemaess
+      - id: 7-3
+        subject: Planungsskizze
+        criterion: "Abweichungen von der Skizze aus 1a sind begründet."
+        proof: "Begründungen liegen vor."
+        measure: "Begründungen ergänzen."
+        tag: setzung_profil
+    transitions:
+      on_pass:
+        target: planung_abgeschlossen
+        reason: "Gesamtprüfung bestanden"
+      backjumps:
+        - target: [s2, s3, s4, s5, s6]
+          max_retries: 2
+          reason: "Widerspruch oder fehlender Abgleich"
+          condition: "Prüfpunkt 7-1 oder 7-2 nicht erfüllt: zum betroffenen Schritt."
+          tag: setzung_profil
+
+open_points:
+  - "1a-3: «realistisch» oder «herausfordernd» (GH:1011)?"
+  - "2-1: sechs Q3-Bereiche (GH:1001) oder acht Q4-Leitfragen (GH:2651–2660)?"
+  - "2-3: drei Bereiche (Check) oder vier Bereiche (GH:1629)?"
+  - "Check Schritt 2 PP6 verweist auf «Nr. 5»: prüfen."
+  - "«Vier Funktionen der Sachanalyse» streichen oder als Setzung begründen?"
+  - "Ergänzungen aus dem GH: Sparsamkeitsregel (GH:1599), Bedingungsanalyse endet erst im Unterricht (GH:1872), Authentizität, Offenheit, fachliche Korrektheit (GH:1593)."
