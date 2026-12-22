@@ -296,11 +296,13 @@ Die folgenden drei Punkte sind Vorschläge von Claude, kein Entscheid von David:
 
 ### 13.0 Korrekturrunde (22. Dezember 2026)
 
-Entscheide von David: Das Buch bleibt allgemein. Fertig heisst: keine bekannten sachlichen Fehler und ein kurzer Test, in dem er drei passende Methoden schnell findet; die Prozentzahl (T14) ist nur ein Hinweis. «Lernende» bleibt. Überall neutrale Anrede, kein «Sie». T3-13 und T3-26 behalten ihre Listen (Ausnahme zu E5). Karten fortlaufend, für Bildschirm und Farbdruck. `main` erst nach seinem ausdrücklichen OK. FaBe-Beispiele sind gewünscht; Umfang und Zeitpunkt sind noch offen.
+Entscheide von David: Das Buch bleibt allgemein. Fertig heisst: keine bekannten sachlichen Fehler und ein kurzer Test, in dem er drei passende Methoden schnell findet; die Prozentzahl (T14) ist nur ein Hinweis. «Lernende» bleibt. Überall neutrale Anrede, kein «Sie». T3-13 und T3-26 behalten ihre Listen (Ausnahme zu E5). Karten fortlaufend, für Bildschirm und Farbdruck. `main` erst nach seinem ausdrücklichen OK. Zusätzlich (gleicher Tag): Design nach seinem Designsystem Basix (Editorial, Gold) mit Grafiken; keine T-Nummern im Buch, nur Methodennamen; je echte Methode ein FaBe-Beispiel, abwechselnd Kind und MmB; das Gesamthandbuch bekommt danach dasselbe Design.
 
 Umgesetzt: Situationsregister im Anhang, Ausgabe heisst `Methodenhandbuch.docx/.pdf/.md`, Kurzkarten auf 3–5 Sätze gekürzt (ausser T3-13, T3-26), Befunde der Inhaltsprüfung eingearbeitet (33 Karten sowie B2/B3: 0 kritisch, 6 mittel, 17 gering), neutrale Anrede, neues Design (`handbuch/werkzeuge/gestaltung.py`).
 
-Gemessen nach dem Neubau: 298 Seiten (267 ohne Teil B; mehr Seiten wegen des Designs, nicht wegen mehr Text) · 2258 klickbare Links · 183 Seitenzahlen im Situationsregister · interne Vermerke 0.
+Basix-Fassung: `namen.py` ersetzt beim Bauen die Nummern durch verlinkte Methodennamen (die Quelldateien behalten die Nummern als Schlüssel). `grafiken.py` zeichnet 16 Kapitelbilder, 23 Skizzen und die Symbole. `_beispiele-fabe.md` enthält 89 FaBe-Beispiele (nicht von Meyer/Junghans; Grundlage: Zusammenfassungen der Lernsituationen); 84 davon unabhängig gegengeprüft, 19 korrigiert. Neu im Anhang: alle Methoden von A bis Z. Abweichungen von Basix: Randspalte 24 statt 44 mm, Methodentitel 18 statt 14 pt.
+
+Gemessen nach dem Neubau: 323 Seiten (292 ohne Teil B) · 0 T-Nummern im Buch · 214 Seitenzahlen der A–Z-Liste geprüft, alle richtig · Word-Datei besteht die Schemaprüfung.
 
 Offen:
 

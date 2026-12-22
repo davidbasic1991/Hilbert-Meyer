@@ -10,10 +10,10 @@ Die Methoden dieses Handbuchs folgen einem Ebenenmodell: Mikro-, Meso- und Makro
 
 | Ebene | Gegenstand | Kapitel mit Methodenkarten |
 |---|---|---|
-| Mikromethodik | kleinste Handlungseinheiten | T1 Mikromethodik |
-| Prozessstruktur | Einstieg, Erarbeitung, Ergebnissicherung | T2 Einstieg; T3 Erarbeitung, Sicherung, Üben |
-| Mesomethodik: Handlungsmuster | sieben Familien von Handlungsmustern | T4 Vortrags- und Gesprächsformen; T5 Arbeitsblätter und Kooperative Lernformen; T6 Spielformen und Komplexmethoden; T7 Feedback |
-| Mesomethodik: Sozialformen | Plenum, Gruppe, Tandem, Einzelarbeit | T8 Plenum; T9 Gruppenunterricht und hybrider Mix; T10 Tandem- und Einzelarbeit |
+| Mikromethodik | kleinste Handlungseinheiten | T1 |
+| Prozessstruktur | Einstieg, Erarbeitung, Ergebnissicherung | T2; T3 |
+| Mesomethodik: Handlungsmuster | sieben Familien von Handlungsmustern | T4; T5; T6; T7 |
+| Mesomethodik: Sozialformen | Plenum, Gruppe, Tandem, Einzelarbeit | T8; T9; T10 |
 | Makromethodik | fünf Grundformen | T11 |
 
 Die sieben Familien von Handlungsmustern sind:
@@ -422,7 +422,7 @@ Zur politischen Zurückhaltung siehe den Beutelsbacher Konsens.
 | Mikromethodik: Ordnen | sammeln, ein- und aussortieren, zerteilen, ersetzen, vervollständigen, klassifizieren |
 | Mikromethodik: Prüfen | analysieren, erproben, vergleichen, bestätigen, widerlegen, korrigieren |
 
-Die Methoden der meisten Familien stehen als Karten in den Kapiteln → T1 bis → T11.
+Die Methoden der meisten Familien stehen als Karten in Teil C.
 
 **Was daraus folgt.** Die Karte macht, so die Autoren, den grossen Reichtum bekannter Handlungsmuster und Inszenierungstechniken sichtbar. Das hat Vor- und Nachteile: Unterricht wird für Lehrende komplizierter und anspruchsvoller. Für Lernende wird er abwechslungsreicher, aber auch unübersichtlicher. Eine innere Ordnung des Angebots zeigen die fünf Grundformen (→ B2, → T11). Zwischen den drei senkrechten Bahnen gibt es fliessende Übergänge. Lehrgangsmässiger Unterricht kommt ohne die linken Muster aus. Er gewinnt aber an Qualität und Akzeptanz, wenn er hin und wieder kooperative Formen, Erkundungen oder Planspiele einbezieht.
 

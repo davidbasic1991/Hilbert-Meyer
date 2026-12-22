@@ -1,32 +1,38 @@
+::: {custom-style="Kicker"}
+Handbuch | Praxisfassung
+:::
+
+::: {custom-style="Akzentstrich"}
+\ 
+:::
+
 ::: {custom-style="Title"}
-Unterrichtsmethoden in der Praxis – Methodenhandbuch
+Methodenhandbuch
 :::
 
 ::: {custom-style="Subtitle"}
-Praxisfassung nach Hilbert Meyer und Carola Junghans, *Unterrichtsmethoden II*
+Unterrichtsmethoden in der Praxis
 :::
 
 ::: {custom-style="Titelvermerk"}
-Nur für den eigenen Gebrauch
+Nach Hilbert Meyer und Carola Junghans, *Unterrichtsmethoden II*
 :::
 
-::: {custom-style="Titelvermerk"}
-Stand: Dezember 2026
-:::
+# Gebrauchsanleitung
 
-# Gebrauchsanleitung: So findet man die passende Methode
-
-Dieses Handbuch beantwortet eine Frage: Welche Methode passt zu meiner Situation, und wie setze ich sie um? Jede Methode ist auf einer Karte beschrieben, die sich in etwa zwei Minuten überfliegen lässt.
+Dieses Handbuch beantwortet eine Frage: Welche Methode passt zu meiner Situation, und wie setze ich sie um? Jede Methode ist auf einer Karte beschrieben, die sich in etwa zwei Minuten überfliegen lässt. Teil B erläutert die Grundlagen der Methodenwahl. Im Anhang stehen Situationsregister, Methodenliste, Register, Glossar und Literatur.
 
 ### Drei Zugänge
 
 1. **Situationsregister «Ich will …»** (im Anhang). Jede Zeile beschreibt eine Lage aus dem Unterricht, zum Beispiel «Ich will ein neues Thema einführen». Darunter stehen zwei bis sechs Karten, vom einfachsten zum aufwendigsten Vorgehen. Das ist der schnellste Weg.
 2. **Methodenlandkarte (Teil A).** Alle Karten stehen in Tabellen, geordnet nach Unterrichtsphase, Sozialform, Ziel und Zeitbedarf. Sie eignet sich, um Methoden zu vergleichen oder eine bestimmte Sozialform zu suchen.
-3. **Kapitel T1 bis T11 (Teil C).** Die Karten sind nach Themenbereichen geordnet, zum Beispiel T5 für kooperatives Lernen. Das Kapitel eignet sich, wenn der Name der Methode schon bekannt ist.
+3. **Methodenkarten (Teil C).** Die Karten sind nach elf Themenbereichen geordnet, zum Beispiel Einstiegsmethoden oder kooperatives Lernen. Die Liste «Alle Methoden von A bis Z» im Anhang führt vom Namen direkt zur Seite.
 
 ### So ist eine Karte aufgebaut
 
-Jede Karte trägt eine Nummer der Form Tn-xx (T5-09 ist die neunte Karte im Kapitel T5, das Gruppenpuzzle). Das Kurzprofil darunter nennt Phase, Sozialform, Zeitbedarf, Vorbereitung und Selbstständigkeit. Bei Rahmen- und Werkzeugkarten fehlen Angaben, die dort nicht sinnvoll sind. Es folgen acht Abschnitte: Worum geht es? · Wann passt es? · So geht's · Material und Vorbereitung · Darauf achten · Varianten und Kombinationen · Was die Forschung sagt · Beispiel. Nicht jede Karte hat alle Abschnitte. Kurzkarten fassen das Wichtigste in wenigen Sätzen zusammen. Am Ende steht die Fundstelle im Grundlagenwerk.
+Unter dem Namen der Methode steht das Kurzprofil. Es nennt Phase, Sozialform, Zeitbedarf, Vorbereitung und Selbstständigkeit. Bei Rahmen- und Werkzeugkarten fehlen Angaben, die dort nicht sinnvoll sind. Es folgen acht Abschnitte: Worum geht es? · Wann passt es? · So geht's · Material und Vorbereitung · Darauf achten · Varianten und Kombinationen · Was die Forschung sagt · Beispiel. Nicht jede Karte hat alle Abschnitte. Kurzkarten fassen das Wichtigste in wenigen Sätzen zusammen. Am Ende steht die Fundstelle im Grundlagenwerk. Unterstrichene Methodennamen sind Verweise; ein Klick führt zur Karte.
+
+Der Kasten «Beispiel FaBe» zeigt, wie sich die Methode mit einem Thema aus der Ausbildung Fachfrau/Fachmann Betreuung umsetzen lässt. Diese Beispiele stammen nicht von Meyer und Junghans, sondern stützen sich auf die Lernsituationen der Berufsfachschule. Sie wechseln zwischen den Fachrichtungen Kind und Menschen mit Beeinträchtigung (MmB).
 
 ### Abkürzungen
 
@@ -35,7 +41,3 @@ EA = Einzelarbeit, TA = Tandem (zu zweit), GA = Gruppenarbeit, PL = Plenum (ganz
 ### Wirkungsangaben lesen
 
 Werte wie «d = 0,61» sind Effektstärken. Sie geben Orientierung, aber keine Rangliste. Seitenzahlen in diesen Abschnitten, zum Beispiel «(S. 323)», meinen das Grundlagenwerk von Meyer und Junghans. Wie weit die Werte tragen, erklärt der Hinweis «Was Effektstärken leisten – und was nicht» in Teil B, Abschnitt B2.
-
-### Weitere Teile
-
-Teil B erläutert die Grundlagen der Methodenwahl. Im Anhang stehen das Situationsregister, ein Register, ein Glossar und das Literaturverzeichnis.

@@ -398,10 +398,10 @@ def s_neunerfeld():
 
 
 def s_debatte():
-    a = tisch(870, 110, 260, 70, MITTEL) + mensch(870, 62, .85, DUNKEL) + tx(870, 122, 'Moderation', 28, WEISS)
+    a = mensch(870, 60, .85, DUNKEL) + tisch(870, 136, 260, 62, MITTEL) + tx(870, 146, 'Moderation', 28, WEISS)
     for i in range(3):
-        a += mensch(500, 150 + i * 85, .85, GOLD) + mensch(1240, 150 + i * 85, .85, BRAUN)
-    a += re_(560, 125, 60, 240, SAND) + re_(1120, 125, 60, 240, SAND)
+        a += mensch(500, 95 + i * 108, .85, GOLD) + mensch(1240, 95 + i * 108, .85, BRAUN)
+    a += re_(560, 60, 60, 300, SAND) + re_(1120, 60, 60, 300, SAND)
     a += tx(360, 245, 'Pro', 44, BRAUN, fett=True) + tx(1385, 245, 'Kontra', 44, BRAUN, fett=True)
     a += pfeil(760, 250, 980, 250) + pfeil(980, 250, 760, 250)
     for i in range(12):
@@ -538,8 +538,8 @@ def s_scheibe():
 
 
 def s_stuhlkreis():
-    a = kreis_leute(600, 270, 350, 14, .8, (BRAUN, MITTEL), 170) + mensch(600, 96, .9, GOLD)
-    a += tx(1100, 210, 'Alle sehen einander', 34, BRAUN, 'start', True) + tx(1100, 252, 'Die Lehrperson sitzt mit im Kreis,\nes stehen keine Tische dazwischen.', 28, a='start')
+    a = kreis_leute(600, 260, 390, 12, .8, (GOLD,) + (BRAUN, MITTEL) * 6, 180, start=-90)
+    a += tx(1100, 210, 'Alle sehen einander', 34, BRAUN, 'start', True) + tx(1100, 252, 'Die Klasse sitzt im Kreis, der Reihe\nnach kommen alle zu Wort.', 28, a='start')
     return rahmen(B, 520, a)
 
 

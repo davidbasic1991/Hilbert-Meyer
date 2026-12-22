@@ -66,6 +66,8 @@ import tempfile
 import time
 import zipfile
 
+import namen       # Methodennamen statt Nummern: handbuch/werkzeuge/namen.py
+import grafiken    # Zeichnungen: handbuch/werkzeuge/grafiken.py
 import gestaltung  # Aussehen: handbuch/werkzeuge/gestaltung.py
 
 BASIS = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
@@ -241,13 +243,15 @@ def anker_karten(text):
     def f(m):
         ids.add(m.group(2).lower())
         return f'{m.group(1)}{m.group(2)}{m.group(3)} {{#{m.group(2).lower()}}}'
-    text = re.sub(r'(?m)^(## )(T\d+-\d+|B\d)(\b.*?)\s*$', f, text)
+    text = re.sub(r'(?m)^(## )(B\d)(\b.*?)\s*$', f, text)
+    text = re.sub(r'(?m)^# T\d+ .*$|^#{2,3} T\d+(?:-\d+| –) .*$', lambda m: namen.ueberschrift(m.group(0)), text)
+    ids |= set(re.findall(r'\{#(t\d+-\d+)\}', text))
     return text, ids
 
 
-def seitenverweis(anker):
+def seitenverweis(anker, vor=' · S. '):
     """Inline-Feld «· S. n» (PAGEREF) für docx; Zwischenwert «–»."""
-    return ('`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r>'
+    return (f'`<w:r><w:t xml:space="preserve">{vor}</w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r>'
             f'<w:r><w:instrText xml:space="preserve"> PAGEREF {anker} \\h </w:instrText></w:r>'
             '<w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r>'
             '<w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}')
@@ -264,16 +268,13 @@ def verlinke(text, ids, seiten=False):
             aus.append(z)
             continue
 
-        def karte(m):
-            a = f'T{int(m.group(1))}-{m.group(2)}'
-            return f'[{m.group(0)}](#{a.lower()})' if a.lower() in ids else m.group(0)
-        z2 = KARTE.sub(karte, z)
+        z2 = namen.ohne_nummern(z)
         z2 = B_REF.sub(lambda m: f'→ [B{m.group(1)}](#b{m.group(1)})' if f'b{m.group(1)}' in ids
                        else m.group(0), z2)
         if seiten:
-            m = re.match(r'- → \[(T\d+-\d+)\]', z2)
+            m = re.match(r'- → \[[^\]]+\]\(#(t\d+-\d+)\)', z2)
             if m:
-                z2 += seitenverweis(m.group(1).lower())
+                z2 += seitenverweis(m.group(1))
         aus.append(z2)
     return '\n'.join(aus)
 
@@ -297,14 +298,51 @@ def teil_grundlagen():
     ende = next((i for i in range(erst + 1, len(zeilen)) if zeilen[i].startswith('## ')), len(zeilen))
     fund = next(i for i in range(erst, ende) if zeilen[i].startswith('Fundstelle:'))
     abschnitt = zeilen[start]
-    kasten = [('**' + z[4:].strip() + '**') if z.startswith('### ') else z for z in kasten]
-    zeilen[fund:fund] = ['::: {custom-style="Kasten"}', ''] + kasten + ['', ':::', '']
+    kasten = [f'::: {{custom-style="Kastentitel"}}\n{z[4:].strip()}\n:::\n\n::: {{custom-style="Kasten"}}' if z.startswith('### ') else z for z in kasten]
+    zeilen[fund:fund] = kasten + ['', ':::', '']
     return '\n'.join(zeilen), abschnitt
+
+
+def beispiele_fabe():
+    """_beispiele-fabe.md: «## Tn-xx | Fachrichtung | LS | Titel» und ein Absatz."""
+    aus = {}
+    for m in re.finditer(r'(?ms)^## (T\d+-\d+) \| (\w+) \| ([\d.]+) \| ([^\n]+)\n(.*?)(?=^## |\Z)', lies('_beispiele-fabe.md')):
+        richtung = {'Kind': 'Kind', 'MmB': 'Menschen mit Beeinträchtigung'}[m.group(2)]
+        aus[m.group(1)] = '\n'.join(
+            gestaltung._div('Beispieltitel', ['Beispiel FaBe'])
+            + gestaltung._div('Beispielkopf', [f'Fachrichtung {richtung} | Lernsituation {m.group(3)}: {m.group(4)}'])
+            + gestaltung._div('Beispiel FaBe', [m.group(5).strip()]))
+    return aus
+
+
+def setze_beispiele(text):
+    bsp = beispiele_fabe()
+    teile = re.split(r'(?m)^(?=## )', text)
+    for i, t in enumerate(teile):
+        m = re.match(r'## (T\d+-\d+) ', t)
+        if m and m.group(1) in bsp:
+            j = re.search(r'(?m)^(Zum Weiterlesen|Fundstelle:)', t).start()
+            teile[i] = t[:j] + bsp.pop(m.group(1)) + '\n' + t[j:]
+    return ''.join(teile)
+
+
+def methodenliste():
+    """Alle Methoden von A bis Z mit Kapitel und Seite."""
+    def schluessel(n):
+        for a, b in (('ä', 'a'), ('ö', 'o'), ('ü', 'u'), ('«', '')):
+            n = n.lower().replace(a, b)
+        return n
+    zeilen = ['## Alle Methoden von A bis Z', '', '| Methode | Kapitel | Seite |', '|---|---|---|']
+    alle = {k: namen.kurz(k) if k in namen.DOPPELT else n for k, n in namen.NAME.items()}
+    for k, n in sorted(alle.items(), key=lambda x: schluessel(x[1])):
+        kap = int(re.match(r'T(\d+)', k).group(1))
+        zeilen.append(f'| [{n}](#{k.lower()}) | {namen.KAPITEL[kap]} | {seitenverweis(k.lower(), "")} |')
+    return '\n'.join(zeilen) + '\n'
 
 
 def teil_kapitel(datei):
     aus, in_kurz = [], False
-    for z in lies(datei).split('\n'):
+    for z in gestaltung.uebersicht(namen.tabelle_ohne_nr(lies(datei).split('\n'))):
         if z.startswith('# '):
             z = re.sub(r'\s*\(Meyer/Junghans[^)]*\)\s*$', '', z)
             in_kurz = False
@@ -318,7 +356,8 @@ def teil_kapitel(datei):
         elif in_kurz and z.startswith('### '):
             z = z[1:]  # «### Tn-xx» -> H2, gleiche Ebene wie die ausführlichen Karten
         aus.append(z)
-    return '\n'.join(aus)
+    text = setze_beispiele(gestaltung.skizzen('\n'.join(aus)))
+    return gestaltung.kapitelbild(text, re.match(r'T\d+', datei).group(0).lower())
 
 
 def kapitel_dateien():
@@ -403,24 +442,28 @@ MARKE_QUER = 'SEKTIONQUER'   # Ende des Querformat-Abschnitts (Teil A, breite Ta
 
 
 def setze_zusammen():
+    namen.lade(lies(d) for d in kapitel_dateien())
     teile = {}
     vor = lies('_vorspann.md')
     i = vor.index('\n# ')  # erste H1 = Gebrauchsanleitung; davor steht die Titelseite
     teile['titel'] = vor[:i]
-    teile['gebrauch'] = vor[i + 1:]
+    teile['gebrauch'] = gestaltung.kapitelbild(vor[i + 1:], 'gebrauch')
     teile['toc'] = (SEITENUMBRUCH + '\n::: {custom-style="TOC Heading"}\nInhaltsverzeichnis\n:::\n\n'
                     + f'{TOC_PLATZHALTER}\n')
     # Situationsregister ist der erste Teil des Anhangs (Plan 6.1 und 12.2): H1 wird H2
-    teile['anhang_titel'] = '# Anhang\n'
+    teile['anhang_titel'] = gestaltung.kapitelbild('# Anhang\n', 'anhang')
     teile['register'] = verschiebe_ueberschriften(lies('Situationsregister.md'), 1)
-    teile['landkarte'] = (f'{MARKE_HOCH}\n\n' + lies('Methodenlandkarte.md') + f'\n{MARKE_QUER}\n')
+    teile['landkarte'] = (f'{MARKE_HOCH}\n\n' + gestaltung.kapitelbild('\n'.join(
+        namen.tabelle_ohne_nr(lies('Methodenlandkarte.md').replace('\n---\n', '\n').split('\n'))), 'landkarte') + f'\n{MARKE_QUER}\n')
     teile['grundlagen'], abschnitt = teil_grundlagen()
-    teile['karten_kopf'] = ('# Teil C: Methodenkarten\n\n'
-                            'Dieser Teil enthält die Methodenkarten, geordnet nach den Kapiteln T1 bis T11. '
-                            'Jede Karte hat eine Nummer (Tn-xx), ein Kurzprofil und die Abschnitte '
-                            '«Worum geht es?» bis «Beispiel».\n')
+    teile['grundlagen'] = gestaltung.kapitelbild(gestaltung.skizzen(teile['grundlagen']), 'grundlagen')
+    teile['karten_kopf'] = gestaltung.kapitelbild('# Teil C: Methodenkarten\n\n'
+                            'Dieser Teil enthält die Methodenkarten, geordnet nach elf Kapiteln. '
+                            'Jede Karte hat ein Kurzprofil und die Abschnitte «Worum geht es?» bis '
+                            '«Beispiel». Der Kasten «Beispiel FaBe» zeigt eine Umsetzung in der Ausbildung '
+                            'Fachfrau/Fachmann Betreuung.\n', 'karten')
     teile['karten'] = '\n'.join(teil_kapitel(d) for d in kapitel_dateien())
-    anhang = []
+    anhang = [methodenliste(), '']
     if os.path.exists(os.path.join(PRAXIS, 'Anhang-Register.md')):
         reg = lies('Anhang-Register.md')
         ebene = len(re.match(r'(?m)^(#+) ', reg).group(1))
@@ -436,7 +479,7 @@ def setze_zusammen():
     for k in teile:
         teile[k] = liste_absetzen(maskiere_gender(teile[k]))
     ids = set()
-    for k in ('grundlagen', 'karten'):
+    for k in ('grundlagen', 'karten', 'landkarte'):
         teile[k], i = anker_karten(teile[k])
         ids |= i
     for k in teile:
@@ -641,7 +684,7 @@ def erzeuge_referenz(pfad):
     sec.page_width, sec.page_height = Cm(21), Cm(29.7)
     sec.left_margin = Cm(gestaltung.RAND_LINKS_CM)
     sec.right_margin = Cm(gestaltung.RAND_RECHTS_CM)
-    sec.top_margin, sec.bottom_margin = Cm(2.0), Cm(1.8)
+    sec.top_margin, sec.bottom_margin = Cm(2.2), Cm(2.4)
     sec.different_first_page_header_footer = True
     p = sec.footer.paragraphs[0]
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -711,7 +754,7 @@ def nachbearbeite_docx(pfad):
     hoch = m.group(0)
     quer = re.sub(r'<w:titlePg ?/>', '', hoch)
     quer = re.sub(r'<w:pgSz[^>]*/>', '<w:pgSz w:w="16838" w:h="11906" w:orient="landscape"/>', quer)
-    quer = re.sub(r'w:right="\d+"', 'w:right="1134"', quer)
+    quer = re.sub(r'w:right="\d+"', 'w:right="1020"', quer)
     ende = re.sub(r'<w:titlePg ?/>', '', hoch)
     doc = doc[:m.start()] + ende + doc[m.end():]
     for marke, sect in ((MARKE_HOCH, hoch), (MARKE_QUER, quer)):
@@ -816,7 +859,7 @@ def trage_seiten_ein(pfad, seiten):
 
 
 def pandoc_plain(md_text):
-    p = subprocess.run(['pandoc', '-f', 'markdown+hard_line_breaks', '-t', 'plain', '--wrap=none'],
+    p = subprocess.run(['pandoc', '-f', 'markdown+hard_line_breaks-implicit_figures', '-t', 'plain', '--wrap=none'],
                        input=md_text, capture_output=True, text=True, check=True)
     return p.stdout
 
@@ -868,9 +911,9 @@ def main():
         if args.md:
             schreibe(AUSGABE + '.md', md)
         docx = AUSGABE + '.docx'
-        subprocess.run(['pandoc', quelle, '-f', 'markdown+hard_line_breaks', '-t', 'docx',
+        subprocess.run(['pandoc', quelle, '-f', 'markdown+hard_line_breaks-implicit_figures', '-t', 'docx',
                         '--reference-doc', ref, '--lua-filter', lua, '--wrap=none',
-                        '--metadata', 'lang=de-CH', '-o', docx], check=True)
+                        '--metadata', 'lang=de-CH', '--resource-path', PRAXIS, '-o', docx], check=True)
         n_toc = nachbearbeite_docx(docx)
         gestaltung.gestalte_docx(docx)
         pdf = None

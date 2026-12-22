@@ -1,6 +1,6 @@
 # Teil A: Methodenlandkarte
 
-Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karten nicht: Ablauf, Rollen und Stolpersteine stehen auf der Karte, deren Nummer in der ersten Spalte steht. Teil 1 listet alle Karten nach Phase, Sozialform, Hauptziel, Zeit, Vorbereitung und Selbstständigkeit; Teil 2 ordnet sie nach Phasen, Teil 3 nach Zielen, Teil 4 zeigt verwandte Methoden, Teil 5 die Grundgedanken der Methodenwahl.
+Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karten nicht: Ablauf, Rollen und Stolpersteine stehen auf der Karte selbst. Ein Klick auf den Namen führt dorthin. Teil 1 listet alle Karten nach Phase, Sozialform, Hauptziel, Zeit, Vorbereitung und Selbstständigkeit; Teil 2 ordnet sie nach Phasen, Teil 3 nach Zielen, Teil 4 zeigt verwandte Methoden, Teil 5 die Grundgedanken der Methodenwahl.
 
 **Abkürzungen:** EA = Einzelarbeit, TA = Tandem (zu zweit), GA = Gruppenarbeit, PL = Plenum (ganze Klasse), Mix = Kombination; ein Pfeil (EA → TA → PL) zeigt die Abfolge. **Art:** R = Rahmenkarte (Modell oder Überblick), G = methodische Grundform, L = Werkzeug für die Lehrperson. Phasen in Klammern sind möglich, aber nicht der Schwerpunkt. Werte mit ≈ sowie die Spalten «Vorbereitung» und «Selbstständigkeit» sind Einschätzungen. Ein Strich (–) heisst: Die Einordnung ergibt hier keinen Sinn.
 
@@ -8,7 +8,7 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 
 ## 1. Übersichtstabelle aller Karten
 
-119 Karten aus den Kapiteln T1 bis T11 (108 ausführlich, 11 kurz); weitere Kurzkarten stehen am Ende der Kapitel. Der Theorierahmen steht in Teil B (siehe auch Teil 5).
+119 Karten aus den elf Kapiteln (108 ausführlich, 11 kurz); weitere Kurzkarten stehen am Ende der Kapitel. Der Theorierahmen steht in Teil B (siehe auch Teil 5).
 
 ### T1 – Mikromethodik
 
@@ -188,7 +188,7 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 
 ## 2. Ordnung nach Unterrichtsphasen
 
-Alle Phasenschemata lassen sich auf den methodischen Grundrhythmus **Einstieg – Erarbeitung – Ergebnissicherung** zurückführen. Übung und Reflexion sind hier als eigene Gruppen ergänzt, weil die Karten sie ausdrücklich so nennen (Üben: T3; Feedback: T7). Viele Methoden passen in mehrere Phasen; sie stehen dann mehrfach und sind mit ↔ markiert. Innerhalb jeder Gruppe stehen zuerst die Methoden, deren Schwerpunkt in dieser Phase liegt.
+Alle Phasenschemata lassen sich auf den methodischen Grundrhythmus **Einstieg – Erarbeitung – Ergebnissicherung** zurückführen. Übung und Reflexion sind hier als eigene Gruppen ergänzt, weil die Karten sie ausdrücklich so nennen (Üben im Kapitel «Erarbeitung, Ergebnissicherung, Üben», Feedback im Kapitel «Feedback- und Reflexionsverfahren»). Viele Methoden passen in mehrere Phasen; sie stehen dann mehrfach und sind mit ↔ markiert. Innerhalb jeder Gruppe stehen zuerst die Methoden, deren Schwerpunkt in dieser Phase liegt.
 
 ### Einstieg
 
@@ -343,11 +343,11 @@ Grundlage sind die Abschnitte «Varianten und Kombinationen» der Karten und die
 Die folgenden Linien zeigen, wie man eine Klasse schrittweise an anspruchsvollere Formen heranführen kann. Die Reihenfolge ist ein Vorschlag, keine Vorgabe der Karten. Sie folgt dem Gedanken, dass die Lernenden in wachsendem Umfang selbstgesteuert arbeiten sollen und dass Führung und Selbsttätigkeit auszubalancieren sind.
 
 1. **Kooperation:** T5-03 Think-Pair-Share → T5-07 Partnerinterview / T5-06 Partnerpuzzle → T3-03 Placemat → T5-09 Gruppenpuzzle / T5-10 Gruppenrallye → T9-01 bis T9-03 Gruppenunterricht (mit T9-07 Spielregeln und Rollenverteilung) → T11-10 Projektarbeit → T11-18 Herausforderungen.
-2. **Selbststeuerung:** T10-02 angeleitete, dann selbstständige Einzelarbeit (Stufen der Selbstregulation, Karte T10-02) → T5-08 Lerntempoduett → T6-05 Stationenlernen / T10-04 Lerntheke → T11-05 Planarbeit → T10-05 Facharbeit / T11-16 Praktika → T11-06 Freiarbeit (die radikalste Form der Individualisierung).
+2. **Selbststeuerung:** T10-02 Einzelarbeit, zuerst angeleitet, dann selbstständig (Stufen der Selbstregulation) → T5-08 Lerntempoduett → T6-05 Stationenlernen / T10-04 Lerntheke → T11-05 Planarbeit → T10-05 Facharbeit / T11-16 Praktika → T11-06 Freiarbeit (die radikalste Form der Individualisierung).
 3. **Präsentieren:** T3-04 Mündliche Zusammenfassung → T3-05 Galeriegang → T4-03 Schülerreferat (auch Dialogreferat) → T11-13 Marktplatzarbeit mit gestufter Öffentlichkeit.
 4. **Gespräch und Diskussion:** T4-05 Gelenktes Unterrichtsgespräch → stärker formalisierte Formen wie T3-07 Fishbowl, T4-08 Pro-und-Kontra-Debatte, T4-15 Hearing und T4-16 Talkshow (Kurzkarten T4) → T4-07 Schülerdiskussion als freieste Gesprächsform. Die Linie folgt der Gliederung der Gesprächsformen nach inhaltlicher Öffnung und Selbstregulation: Die festen Regeln der formalisierten Formen geben Halt, bevor die Klasse frei diskutiert.
 5. **Szenisches Spiel:** T6-01 Standbildbauen → T6-02 Statuentheater → T6-03 Texttheater → T6-04 Rollenspiel (Kompetenzstufen 0 bis 3) → T6-06 Planspiel.
-6. **Feedback:** T7-03 Ampelfeedback / T7-02 Blitzlicht → T7-05 Karteikarten / T7-07 Fünf-Finger-Feedback → T7-04 Feedbackscheibe / T7-06 Fragebogen → T7-11 SOFT-Analyse / T7-12 Zehnerkatalog → T7-09 Lerntagebuch. Das Grundverfahren T7-01 rahmt alle Stufen.
+6. **Feedback:** T7-03 Ampelfeedback / T7-02 Blitzlicht → T7-05 Karteikarten / T7-07 Fünf-Finger-Feedback → T7-04 Feedbackscheibe / T7-06 Fragebogen → T7-11 SOFT-Analyse / T7-12 Zehnerkatalog → T7-09 Lerntagebuch. Das Grundverfahren (→ T7-01) rahmt alle Stufen.
 7. **Visualisieren:** T2-15 Advance Organizer (vorgegeben) → T3-02 Conceptmapping (Begriffe vorgegeben) → T3-01 Mindmapping (frei) → T3-03 Placemat (gemeinsam).
 
 ---

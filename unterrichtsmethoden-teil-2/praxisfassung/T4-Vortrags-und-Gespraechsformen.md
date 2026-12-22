@@ -22,7 +22,7 @@ Die meisten Gespräche finden im Plenum statt, also mit der ganzen Klasse. Gespr
 |---|---|---|
 | T4-01 | Lehrervortrag | Einstieg, Sicherung, Arbeitsauftrag · PL · 5 bis max. 10 Min. in der Sek. I · Vorbereitung mittel · Selbstständigkeit gering |
 | T4-02 | Zettelreferat | Einstieg, Erarbeitung · PL im Stuhlhalbkreis · 10–15 Min. · Vorbereitung mittel · Selbstständigkeit gering |
-| T4-03 | Schülerreferat | Einstieg, Sicherung, Arbeitsauftrag (wie beim Lehrervortrag, → T4-01) · EA-Vorbereitung → PL · ≈ Vorbereitung über Tage, Vortrag kurz · Vorbereitung mittel (zwei Vorbesprechungen) · Selbstständigkeit hoch |
+| T4-03 | Schülerreferat | Einstieg, Sicherung, Arbeitsauftrag (wie beim Lehrervortrag) · EA-Vorbereitung → PL · ≈ Vorbereitung über Tage, Vortrag kurz · Vorbereitung mittel (zwei Vorbesprechungen) · Selbstständigkeit hoch |
 | T4-04 | Geschichtenerzählen | Einstieg (auch Tages- und Wochenschluss) · PL · ≈ 10–15 Min. · Vorbereitung mittel · Selbstständigkeit gering |
 | T4-05 | Gelenktes Unterrichtsgespräch | Einstieg, Erarbeitung, Sicherung · PL · ≈ 10–20 Min. · Vorbereitung gering · Selbstständigkeit gering |
 | T4-06 | Fragend-entwickelndes Gespräch | Erarbeitung · PL · ≈ 10–20 Min. · Vorbereitung mittel · Selbstständigkeit gering |
@@ -127,7 +127,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.2.2, S. 294–
 
 ## T4-03 Schülerreferat
 
-Kurzprofil: Einstieg, Sicherung, Arbeitsauftrag (wie beim Lehrervortrag, → T4-01) · EA-Vorbereitung → PL · ≈ Vorbereitung über Tage, Vortrag kurz · Vorbereitung mittel (zwei Vorbesprechungen) · Selbstständigkeit hoch
+Kurzprofil: Einstieg, Sicherung, Arbeitsauftrag (wie beim Lehrervortrag) · EA-Vorbereitung → PL · ≈ Vorbereitung über Tage, Vortrag kurz · Vorbereitung mittel (zwei Vorbesprechungen) · Selbstständigkeit hoch
 
 ### Worum geht es?
 
