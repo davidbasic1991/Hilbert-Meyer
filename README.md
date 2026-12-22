@@ -61,6 +61,7 @@ Die Quellen selbst (urheberrechtlich geschützte Bücher) sind bewusst nicht in 
 - `Gesamthandbuch.pdf`: gestaltete PDF-Fassung
 - `pdf-build/`: Skripte, Stylesheet, Schriften und Grafiken, mit denen die PDF-Fassung gebaut wurde
 - `Einschaetzung-Leitfaden-Lesbarkeit.md`: Bewertung nach dem Acht-Punkte-Leitfaden mit Kennzahlen (≈ 53 %)
+- `praxisfassung/Methodenhandbuch.pdf` und `.docx`: **fertiges Methodenhandbuch** (Dezember 2026, Design Basix, mit FaBe-Beispielen). Quelltexte im selben Ordner, neu bauen mit `python3 handbuch/werkzeuge/build_praxis.py --pdf --md`.
 - `Abarbeitungsplan-Praxisfassung.md`: Befunde, Entscheidungen, Arbeitspakete und Tests für die Praxisfassung
 - `werkzeuge/messung.py`: Messskript für die Kennzahlen und Tests
 

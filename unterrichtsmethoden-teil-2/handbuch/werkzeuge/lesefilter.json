@@ -1,0 +1,89 @@
+{
+ "_hinweis": "Lesefilter für die Fassung für Lesende (build_handbuch.js --lesefassung). Quellen in karten/ und M2-Methodenlandkarte.md bleiben unverändert (Regel R7). Reihenfolge der Anwendung: Ersetzungen, dann Abschnitte, dann Zeilen. Dateiname ohne Pfad; '*' = alle Dateien.",
+ "abschnitte": [
+  {
+   "datei": "*",
+   "ueberschrift": "^(\\d+\\. )?Qualitätscheck$",
+   "grund": "Interne Prüfvermerke (Abgedeckt, Nicht übernommen, Gemini, Skript, PDF-Hinweise) in T0–T11 und Landkarte Teil 6; gehören nicht in die Fassung für Lesende (B1–B3)."
+  },
+  {
+   "datei": "T0-Rahmen.md",
+   "ueberschrift": "^10\\. Verweisliste: Welche Methode steht in welchem Block\\?",
+   "grund": "Entscheid David 15.12.2026: ganz weglassen. Abschnitt besteht aus Inventar-Block-Zuordnungen (block01–03, Dateipfade) ohne Nutzen für Lesende."
+  }
+ ],
+ "zeilen": [
+  {
+   "datei": "T0-Rahmen.md",
+   "muster": "^\\| Welche Methode aus den Lektionen 1 bis 6 steht in welchem Block\\? \\| 10 \\(Verweisliste\\) \\|$",
+   "grund": "Verweis auf den weggelassenen T0-Abschnitt 10 in der Leseübersicht von T0."
+  },
+  {
+   "datei": "T11-Makromethodik.md",
+   "muster": "^22\\. Qualitätscheck$",
+   "grund": "Gliederungspunkt zum entfernten Qualitätscheck."
+  }
+ ],
+ "ersetzungen": [
+  {
+   "datei": "T0-Rahmen.md",
+   "suche": " (PDF-Seite minus 2)",
+   "ersatz": "",
+   "grund": "PDF-Hinweis (B1)."
+  },
+  {
+   "datei": "T0-Rahmen.md",
+   "suche": "Ausklapptafeln auf PDF-Seite 499 und 501, Abbildung",
+   "ersatz": "Ausklapptafeln, Abbildung",
+   "grund": "PDF-Seitenangabe (B1); Satz bleibt sinnvoll."
+  },
+  {
+   "datei": "T0-Rahmen.md",
+   "suche": " / `block00c_Landkarte-Nr2.md`",
+   "ersatz": "",
+   "grund": "Dateiverweis auf Inventardatei (B2)."
+  },
+  {
+   "datei": "T2-Einstiegsmethoden.md",
+   "suche": "Q3 gibt für das Würfeln",
+   "ersatz": "Meyer/Junghans geben für das Würfeln",
+   "grund": "Kürzel Q3 ersetzt (B2)."
+  },
+  {
+   "datei": "T3-Erarbeitung-Sicherung-Ueben.md",
+   "suche": "(S. 263; Wortlaut der drei Kriterien im illustrierten Kasten gemäss Inventar `block05_L8.md` nach Seitenbild S. 263):",
+   "ersatz": "(S. 263):",
+   "grund": "Verweis auf Inventardatei und Seitenbild (B2)."
+  },
+  {
+   "datei": "T8-Plenumsunterricht.md",
+   "suche": "; PDF-Seite = gedruckte Seite plus 2)",
+   "ersatz": ")",
+   "grund": "PDF-Hinweis in der Quellenzeile (B1)."
+  },
+  {
+   "datei": "T9-Gruppenunterricht-und-hybrider-Mix.md",
+   "suche": "Sie wurde visuell vom PDF abgelesen und bildet die Grundlage",
+   "ersatz": "Sie bildet die Grundlage",
+   "grund": "PDF-Hinweis (B1)."
+  },
+  {
+   "datei": "M2-Methodenlandkarte.md",
+   "suche": "**Zusatzmodul Methodenhandbuch, Etappe M2** · Grundlage: Methodenkarten N7 (T0 bis T11, Stand `main`, Commit `b1f28a5`) · Prüfquelle: Meyer/Junghans, *Unterrichtsmethoden II – Praxisband* (Q3), gedruckte Seitenzahlen.",
+   "ersatz": "Quelle: Meyer/Junghans, *Unterrichtsmethoden II – Praxisband*, gedruckte Seitenzahlen.",
+   "grund": "Kopfzeile mit Etappe M2, N7, main, Commit, Q3 (B2)."
+  },
+  {
+   "datei": "M2-Methodenlandkarte.md",
+   "suche": "- **Nr.** verweist auf die Karte in `karten/` (z. B. T5-09 = Datei `T5-Arbeitsblaetter-und-Kooperatives-Lernen.md`, Karte 09).",
+   "ersatz": "- **Nr.** verweist auf die Karte im Kartenteil (z. B. T5-09 = Kartengruppe T5, Karte 09).",
+   "grund": "Dateiverweis in der Legende (B2)."
+  },
+  {
+   "datei": "M2-Methodenlandkarte.md",
+   "suche": "in `karten/T0-Rahmen.md`",
+   "ersatz": "im Rahmenkapitel T0",
+   "grund": "Dateipfad durch Kapitelbezeichnung ersetzt (B2)."
+  }
+ ]
+}
