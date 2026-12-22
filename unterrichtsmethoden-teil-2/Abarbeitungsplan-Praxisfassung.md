@@ -249,6 +249,9 @@ python3 unterrichtsmethoden-teil-2/handbuch/werkzeuge/messung.py unterrichtsmeth
 ### 12.1 Ablauf (Entscheid David, 15. Dezember 2026)
 
 - Die Zwischenfreigabe der T5-Probe (M2) entfällt. AP2 bis AP9 werden ohne Halt durchgearbeitet. David prüft am Schluss das Gesamtpaket.
+
+Die folgenden drei Punkte sind Vorschläge von Claude, kein Entscheid von David:
+
 - Ersatz für die Zwischenfreigabe: Die T5-Probe wird vor AP3 von einem unabhängigen Prüfdurchgang gegen Vorlage 6.2, R1–R8 und T2–T11 geprüft. Befunde werden vor dem Umschreiben der übrigen Gruppen eingearbeitet.
 - E3: Die 1–2 Zusatzquellen werden vorgeschlagen und bibliografisch verifiziert. Sie sind im Schlussbericht zur Bestätigung durch David markiert.
 - AP10: Zuerst eine interne Prüfung nach dem Prüfauftrag in Abschnitt 10. Lesetest T15 und externe Prüfung folgen nach Davids Durchsicht.
@@ -262,6 +265,17 @@ python3 unterrichtsmethoden-teil-2/handbuch/werkzeuge/messung.py unterrichtsmeth
 | Fundstellen Teil B | Ausnahme zu E4: In Teil B sind Fundstellen mit zwei Seitenbereichen zulässig, weil die Grundlagen Inhalte aus mehreren Stellen zusammenführen. |
 | Kartentyp T6/T7 | Alle Karten in T6 und T7 bleiben ausführliche Karten. |
 | Prüfskript T4 | Reine Seitenangaben «(S. x)» zählen nicht als Klammerzitat (Umsetzung von E4). Die Änderung im Prüfskript ist hiermit bestätigt. |
+
+### 12.3 Entscheide (David, 22. Dezember 2026)
+
+| Punkt | Entscheid |
+|---|---|
+| T0 (E7) | Bleibt vollständig. Die abweichende Fassung «10–15 Seiten» auf zwei anderen Branches gilt nicht. |
+| Ansprache | Sachlich, ohne «du», so wie der Text jetzt steht. |
+| Schweizer Begriffe im Glossar | Bleiben. |
+| Hattie-Werte | Kurzer Verweis auf den Hinweiskasten (B2) bei jedem Abschnitt mit Hattie-Wert. Umgesetzt; es fehlte nur noch T3-26. |
+| Drei Zusatzquellen | Von David geprüft und in Ordnung. |
+
 
 ## 13. Stand der Arbeitspakete (15. Dezember 2026)
 
@@ -280,7 +294,22 @@ python3 unterrichtsmethoden-teil-2/handbuch/werkzeuge/messung.py unterrichtsmeth
 | AP10 | intern erledigt | `Pruefbericht-AP10-Gesamt.md`, `Pruefbericht-AP10-Stichprobe.md`, Befunde eingearbeitet. Lesetest T15 und externe Prüfung nach Davids Durchsicht. |
 | AP11 | offen | Freigabe durch David |
 
-### 13.1 Messwerte (Ist gegenüber Ziel)
+### 13.0 Korrekturrunde (22. Dezember 2026)
+
+Umgesetzt: Situationsregister im Anhang, Ausgabe heisst `Methodenhandbuch.docx/.pdf/.md`, Hattie-Verweis in T3-26, Kennzeichnung in 12.1.
+
+Gemessen nach dem Neubau: 239 Seiten (214 ohne Teil B) · T1 0 · T3 0 · T7 Ø 14,8 Wörter, 5 % über 25 · T8 0,1 % · T13 119/119, kein Verweis ins Leere · 178 Seitenzahlen im Situationsregister.
+
+Nicht erfüllt oder offen:
+
+- E5: 35 Kurzkarten haben mehr als 5 Sätze oder weniger als 3 (Extremfälle T3-13 und T3-26 mit je 14).
+- R6: Die Praxisfassung schreibt «Lernende», die Arbeitsfassung meist «Schüler*innen».
+- K6: Verhältnis Listenpunkte zu Absätzen 1,9.
+- T9: Skriptmeldungen gesichtet; es sind meist Abschnitts- und Seitennummern. Weggelassen sind einzelne Randangaben, z. B. die ältere Studie Hage et al. (1985) in T10-01.
+- T11: 6 Treffer ab 8 Wörtern.
+- T14 nicht neu bewertet (zuletzt 77 %), T15 nur simuliert, externe Prüfung offen.
+
+### 13.1 Messwerte (Ist gegenüber Ziel, Stand 15. Dezember 2026)
 
 | Test | Ziel | Ist |
 |---|---|---|

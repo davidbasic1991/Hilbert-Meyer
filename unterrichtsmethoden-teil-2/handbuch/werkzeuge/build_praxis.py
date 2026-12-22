@@ -12,15 +12,15 @@ Aufruf (aus beliebigem Ordner):
 Das Skript ist beliebig oft wiederholbar: Es liest nur praxisfassung/*.md und
 erzeugt (überschreibt) folgende Dateien:
     praxisfassung/Anhang-Literatur.md               (erzeugt, siehe unten)
-    praxisfassung/Methodenhandbuch-Praxisfassung.docx
-    praxisfassung/Methodenhandbuch-Praxisfassung.pdf  (nur mit --pdf)
+    praxisfassung/Methodenhandbuch.docx
+    praxisfassung/Methodenhandbuch.pdf  (nur mit --pdf)
 
 Reihenfolge im Buch
     _vorspann.md, Titelseite -> Inhaltsverzeichnis -> _vorspann.md, Gebrauchsanleitung
-    (Plan 6.1; die Datei wird an ihrer ersten H1 geteilt) -> Situationsregister.md -> Teil A Methodenlandkarte.md
+    (Plan 6.1; die Datei wird an ihrer ersten H1 geteilt) -> Teil A Methodenlandkarte.md
     -> Teil B Grundlagen.md (mit _kasten-Effektstaerken.md)
     -> Teil C Methodenkarten T1-T11 (T<n>-*.md, numerisch)
-    -> Anhang: Anhang-Register.md (falls vorhanden), Glossar (_glossar-T0.md),
+    -> Anhang: Situationsregister.md, Anhang-Register.md (falls vorhanden), Glossar (_glossar-T0.md),
        Anhang-Literatur.md.
 Nicht eingebunden werden alle Dateien «_teil-*» und «_register-*».
 
@@ -67,7 +67,7 @@ import zipfile
 
 BASIS = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 PRAXIS = os.path.join(BASIS, 'praxisfassung')
-AUSGABE = os.path.join(PRAXIS, 'Methodenhandbuch-Praxisfassung')
+AUSGABE = os.path.join(PRAXIS, 'Methodenhandbuch')
 
 GRUNDLAGENWERK = ('Meyer, H. & Junghans, C. (2021). *Unterrichtsmethoden II – Praxisband*. '
                   '17., komplett überarbeitete Neuauflage. Cornelsen. ISBN 9783589168446.')
@@ -428,7 +428,9 @@ def setze_zusammen():
     teile['gebrauch'] = vor[i + 1:]
     teile['toc'] = (SEITENUMBRUCH + '\n::: {custom-style="TOC Heading"}\nInhaltsverzeichnis\n:::\n\n'
                     + f'{TOC_PLATZHALTER}\n')
-    teile['register'] = lies('Situationsregister.md')
+    # Situationsregister ist der erste Teil des Anhangs (Plan 6.1 und 12.2): H1 wird H2
+    teile['anhang_titel'] = '# Anhang\n'
+    teile['register'] = verschiebe_ueberschriften(lies('Situationsregister.md'), 1)
     teile['landkarte'] = (f'{MARKE_HOCH}\n\n' + lies('Methodenlandkarte.md') + f'\n{MARKE_QUER}\n')
     teile['grundlagen'], abschnitt = teil_grundlagen()
     teile['karten_kopf'] = ('# Teil C: Methodenkarten\n\n'
@@ -436,7 +438,7 @@ def setze_zusammen():
                             'Jede Karte hat eine Nummer (Tn-xx), ein Kurzprofil und die Abschnitte '
                             '«Worum geht es?» bis «Beispiel».\n')
     teile['karten'] = '\n'.join(teil_kapitel(d) for d in kapitel_dateien())
-    anhang = ['# Anhang', '']
+    anhang = []
     if os.path.exists(os.path.join(PRAXIS, 'Anhang-Register.md')):
         reg = lies('Anhang-Register.md')
         ebene = len(re.match(r'(?m)^(#+) ', reg).group(1))
@@ -462,8 +464,8 @@ def setze_zusammen():
     return teile, abschnitt
 
 
-REIHENFOLGE = ['titel', 'toc', 'gebrauch', 'register', 'landkarte', 'grundlagen', 'karten_kopf', 'karten',
-               'anhang_kopf', 'literatur']
+REIHENFOLGE = ['titel', 'toc', 'gebrauch', 'landkarte', 'grundlagen', 'karten_kopf', 'karten',
+               'anhang_titel', 'register', 'anhang_kopf', 'literatur']
 
 # --------------------------------------------------------------------------- Vorlage + Filter
 
