@@ -296,18 +296,18 @@ Die folgenden drei Punkte sind Vorschläge von Claude, kein Entscheid von David:
 
 ### 13.0 Korrekturrunde (22. Dezember 2026)
 
-Umgesetzt: Situationsregister im Anhang, Ausgabe heisst `Methodenhandbuch.docx/.pdf/.md`, Hattie-Verweis in T3-26, Kennzeichnung in 12.1.
+Entscheide von David: Das Buch bleibt allgemein. Fertig heisst: keine bekannten sachlichen Fehler und ein kurzer Test, in dem er drei passende Methoden schnell findet; die Prozentzahl (T14) ist nur ein Hinweis. «Lernende» bleibt. Überall neutrale Anrede, kein «Sie». T3-13 und T3-26 behalten ihre Listen (Ausnahme zu E5). Karten fortlaufend, für Bildschirm und Farbdruck. `main` erst nach seinem ausdrücklichen OK. FaBe-Beispiele sind gewünscht; Umfang und Zeitpunkt sind noch offen.
 
-Gemessen nach dem Neubau: 239 Seiten (214 ohne Teil B) · T1 0 · T3 0 · T7 Ø 14,8 Wörter, 5 % über 25 · T8 0,1 % · T13 119/119, kein Verweis ins Leere · 178 Seitenzahlen im Situationsregister.
+Umgesetzt: Situationsregister im Anhang, Ausgabe heisst `Methodenhandbuch.docx/.pdf/.md`, Kurzkarten auf 3–5 Sätze gekürzt (ausser T3-13, T3-26), Befunde der Inhaltsprüfung eingearbeitet (33 Karten sowie B2/B3: 0 kritisch, 6 mittel, 17 gering), neutrale Anrede, neues Design (`handbuch/werkzeuge/gestaltung.py`).
 
-Nicht erfüllt oder offen:
+Gemessen nach dem Neubau: 298 Seiten (267 ohne Teil B; mehr Seiten wegen des Designs, nicht wegen mehr Text) · 2258 klickbare Links · 183 Seitenzahlen im Situationsregister · interne Vermerke 0.
 
-- E5: 35 Kurzkarten haben mehr als 5 Sätze oder weniger als 3 (Extremfälle T3-13 und T3-26 mit je 14).
-- R6: Die Praxisfassung schreibt «Lernende», die Arbeitsfassung meist «Schüler*innen».
-- K6: Verhältnis Listenpunkte zu Absätzen 1,9.
-- T9: Skriptmeldungen gesichtet; es sind meist Abschnitts- und Seitennummern. Weggelassen sind einzelne Randangaben, z. B. die ältere Studie Hage et al. (1985) in T10-01.
-- T11: 6 Treffer ab 8 Wörtern.
-- T14 nicht neu bewertet (zuletzt 77 %), T15 nur simuliert, externe Prüfung offen.
+Offen:
+
+- T14: 71 % in einer blinden Bewertung vor den letzten Korrekturen (15.12.: 77 %).
+- T15: Der kurze Test mit David steht aus.
+- T16: Nur mit LibreOffice geprüft, nicht mit Word.
+- Literatur: Bauer (2003) und Grell & Grell (1980) ohne Vollangabe; Helmke (MARKUS) und Kaiser et al. fehlen im Verzeichnis.
 
 ### 13.1 Messwerte (Ist gegenüber Ziel, Stand 15. Dezember 2026)
 

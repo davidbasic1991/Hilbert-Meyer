@@ -24,15 +24,15 @@ Inhaltsverzeichnis
 
 TOCPLATZHALTER
 
-# Gebrauchsanleitung: So finden Sie die passende Methode
+# Gebrauchsanleitung: So findet man die passende Methode
 
-Dieses Handbuch beantwortet eine Frage: Welche Methode passt zu meiner Situation, und wie setze ich sie um? Jede Methode ist auf einer Karte beschrieben, die Sie in etwa zwei Minuten überfliegen können.
+Dieses Handbuch beantwortet eine Frage: Welche Methode passt zu meiner Situation, und wie setze ich sie um? Jede Methode ist auf einer Karte beschrieben, die sich in etwa zwei Minuten überfliegen lässt.
 
 ### Drei Zugänge
 
-1. **Situationsregister «Ich will …»** (im Anhang). Suchen Sie die Zeile, die Ihrer Lage am nächsten kommt, zum Beispiel «Ich will ein neues Thema einführen». Sie finden zwei bis sechs Karten, vom einfachsten zum aufwendigsten Vorgehen. Das ist der schnellste Weg.
-2. **Methodenlandkarte (Teil A).** Alle Karten stehen in Tabellen, geordnet nach Unterrichtsphase, Sozialform, Ziel und Zeitbedarf. Sie eignet sich, wenn Sie Methoden vergleichen oder eine bestimmte Sozialform suchen.
-3. **Kapitel T1 bis T11 (Teil C).** Die Karten sind nach Themenbereichen geordnet, zum Beispiel T5 für kooperatives Lernen. Das Kapitel eignet sich, wenn Sie den Namen der Methode schon kennen.
+1. **Situationsregister «Ich will …»** (im Anhang). Jede Zeile beschreibt eine Lage aus dem Unterricht, zum Beispiel «Ich will ein neues Thema einführen». Darunter stehen zwei bis sechs Karten, vom einfachsten zum aufwendigsten Vorgehen. Das ist der schnellste Weg.
+2. **Methodenlandkarte (Teil A).** Alle Karten stehen in Tabellen, geordnet nach Unterrichtsphase, Sozialform, Ziel und Zeitbedarf. Sie eignet sich, um Methoden zu vergleichen oder eine bestimmte Sozialform zu suchen.
+3. **Kapitel T1 bis T11 (Teil C).** Die Karten sind nach Themenbereichen geordnet, zum Beispiel T5 für kooperatives Lernen. Das Kapitel eignet sich, wenn der Name der Methode schon bekannt ist.
 
 ### So ist eine Karte aufgebaut
 
@@ -44,11 +44,11 @@ EA = Einzelarbeit, TA = Tandem (zu zweit), GA = Gruppenarbeit, PL = Plenum (ganz
 
 ### Wirkungsangaben lesen
 
-Werte wie «d = 0,61» sind Effektstärken. Sie geben Orientierung, aber keine Rangliste. Wie weit sie tragen, erklärt der Hinweis «Was Effektstärken leisten – und was nicht» in Teil B, Abschnitt B2.
+Werte wie «d = 0,61» sind Effektstärken. Sie geben Orientierung, aber keine Rangliste. Seitenzahlen in diesen Abschnitten, zum Beispiel «(S. 323)», meinen das Grundlagenwerk von Meyer und Junghans. Wie weit die Werte tragen, erklärt der Hinweis «Was Effektstärken leisten – und was nicht» in Teil B, Abschnitt B2.
 
 ### Weitere Teile
 
-Teil B erläutert die Grundlagen der Methodenwahl. Im Anhang finden Sie das Situationsregister, ein Register, ein Glossar und das Literaturverzeichnis.
+Teil B erläutert die Grundlagen der Methodenwahl. Im Anhang stehen das Situationsregister, ein Register, ein Glossar und das Literaturverzeichnis.
 
 SEKTIONHOCH
 
@@ -129,7 +129,7 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 | [T4-06](#t4-06) | Fragend-entwickelndes Gespräch |  | Erarbeitung | PL | Denkschritte aus eigener Kraft gehen | ≈ 10–20 Min. | mittel | gering |
 | [T4-07](#t4-07) | Schülerdiskussion |  | Einstieg, Abschluss oder Zwischenschritt | PL | eigene Meinung bilden und begründen | ≈ 15–30 Min. | gering | hoch |
 | [T4-08](#t4-08) | Pro-und-Kontra-Debatte |  | Erarbeitung / Anwendung | GA → PL | argumentieren, Positionen abwägen | 45–60 Min. | mittel | hoch |
-| [T4-09](#t4-09) | Sprechmühle |  | Erfahrungen aktivieren oder Abschluss einer Sequenz | PL in Bewegung, wechselnde Paare | Austausch über Gelerntes und Erfahrungen | 15 bis max. 20 Min. | gering | mittel |
+| [T4-09](#t4-09) | Sprechmühle |  | Erfahrungen aktivieren oder Abschluss einer Sequenz | PL in Bewegung, wechselnde Paare | Austausch über Gelerntes und Erfahrungen | 15 bis max. 20 Min. | mittel | mittel |
 
 ### T5 – Arbeitsblätter und Kooperatives Lernen
 
@@ -144,7 +144,7 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 | [T5-07](#t5-07) | Partnerinterview |  | Vertiefung nach Plenum | EA → TA | Inhalt wiederholen und vertiefen | ≈ 15–20 Min. | gering | mittel |
 | [T5-08](#t5-08) | Lerntempoduett |  | Erarbeitung, Übung | EA → TA | im eigenen Tempo arbeiten, Differenzierung | mind. 25 Min., bis 1 Lektion | mittel | hoch |
 | [T5-09](#t5-09) | Gruppenpuzzle |  | Erarbeitung, Sicherung durch Test oder Produkt | EA → GA (Experten- und Stammgruppen) → PL; Test in EA | Lernen durch Lehren | 50–65 Min. ohne Eröffnung und Auswertung | hoch | hoch |
-| [T5-10](#t5-10) | Gruppenrallye |  | Erarbeitung, Übung mit Quiz | GA (Teams) + EA (Test) | sich im Team unterstützen, Wissen sichern | ≈ 1–2 Lektionen | hoch | mittel |
+| [T5-10](#t5-10) | Gruppenrallye |  | Erarbeitung, Übung mit Quiz | GA (Teams), dann Quiz | sich im Team unterstützen, Wissen sichern | ≈ 1–2 Lektionen | hoch | mittel |
 
 ### T6 – Spielformen und Komplexmethoden
 
@@ -494,6 +494,7 @@ Am Ende sollten zwei oder drei Handlungsmuster in der engeren Wahl stehen.
 4. **Wo im Grundrhythmus steht die Methode, und wer führt in dieser Phase?** Hier geht es um Führung und Selbsttätigkeit.
 5. **Wie erfahre ich, ob es gewirkt hat?** Bei offenen Formen sind Reflexion und Feedback besonders wichtig.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, S. 20–21, 28–35, 76–82, 90–94, 146, 241, 375, 417–421, 438–441.
@@ -510,7 +511,7 @@ SEKTIONQUER
 Dieser Grundlagenteil erklärt das Gerüst, in das alle Methodenkarten eingehängt sind. Er enthält selbst keine Methodenkarten. Zuerst zeigt er, wie Unterrichtsmethoden geordnet werden (→ [B0](#b0)). Dann klärt er, was Unterrichtsmethoden sind und warum Methodentiefe wichtiger ist als Methodenvielfalt (→ [B1](#b1)). Die weiteren Abschnitte behandeln Ordnungsmodelle, Denkwerkzeuge und Massstäbe der Methodenwahl, die Didaktischen Landkarten, Stufen der Methodenkompetenz, Planung, Auswertung und digitale Medien. Wer eine Methode sucht, findet sie über die Methodenlandkarte und in den Methodenkarten der Kapitel T1 bis T11. Wer eine Methode begründet wählen, planen und auswerten will, liest hier nach.
 
 ## B0 Überblick: Wie Unterrichtsmethoden geordnet werden {#b0}
-Die Methoden dieses Handbuchs folgen einem Ebenenmodell: Mikro-, Meso- und Makromethodik. Die Kapitel folgen diesem Modell, aber «nicht sklavisch», wie die Autoren selbst sagen. Daraus ergibt sich, in welchem Kapitel welche Methoden stehen. Das Handbuch endet mit einem Ausblick, der keine Methodenkarten enthält.
+Die Methoden dieses Handbuchs folgen einem Ebenenmodell: Mikro-, Meso- und Makromethodik. Die Kapitel folgen diesem Modell, aber «nicht sklavisch», wie die Autoren selbst sagen. Daraus ergibt sich, in welchem Kapitel welche Methoden stehen.
 
 | Ebene | Gegenstand | Kapitel mit Methodenkarten |
 |---|---|---|
@@ -544,6 +545,7 @@ Die sieben Familien von Handlungsmustern sind:
 | Wie wird Unterricht ausgewertet (Strukturiertes Kreisgespräch)? | → [B8](#b8) |
 | Wo stehen digitale Medien im Gerüst, und was prüfen die 12 Prüfsteine? | → [B9](#b9) |
 | Welche zentralen Fachbegriffe gibt es, einschliesslich Schweizer Schulbegriffen? | → Glossar im Anhang |
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -623,6 +625,7 @@ Methodentiefe heisst jetzt, was früher Methodenvielfalt hiess. Im Uhrzeigersinn
 
 Vor isoliertem Methodentraining ist zu warnen, etwa vor Trainingstagen zu Beginn der 5. Klasse. Die Lernenden werden dabei zu wenig für das Zusammenspiel von Zielen, Methoden und Inhalten sensibilisiert. Eine Show, in der die Lehrperson als grosser Zampano Methode um Methode vorführt, bringt wenig und kann sogar schaden.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 1.1 und 1.4, S. 15–35.
@@ -633,7 +636,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 1.1 und 1.4, S.
 ## B2 Das Ordnungsgerüst: Mikro-, Meso- und Makromethodik, Drei-Säulen-Modell, Mischwald {#b2}
 ### Mikro-, Meso- und Makromethodik
 
-Über alle Unterrichtsmethoden legt sich ein Ordnungsraster mit drei Ebenen: der Mikro-, der Meso- und der Makroebene. Dieses Ebenenmodell bildet das theoretische Gerüst dieses Methodenhandbuchs.
+Über alle Unterrichtsmethoden legt sich ein Ordnungsraster mit drei Ebenen: der Mikro-, der Meso- und der Makroebene. Dieses Ebenenmodell bildet das theoretische Gerüst bei Meyer und Junghans und gliedert auch diese Kartensammlung.
 
 Zur Einordnung einer Einzelmethode werden drei Kriterien verbunden: ihre didaktische Funktion, ihre Form und ihr Umfang sowie ihre zeitliche Erstreckung. Es bleibt offen, welches Kriterium zu welcher Ebene gehört. Über die Inhalte, die unterrichtet werden sollen, sagt das Modell so gut wie nichts. Das ist Aufgabe der Fachdidaktik.
 
@@ -733,11 +736,14 @@ Diese Zahlen haben Grenzen. Wecker, Vogel und Hetmanek (2017) legen dar, welche 
 
 Kraft (2020) zeigt: Cohens bekannte Richtwerte passen schlecht zur Bildungsforschung. Sie berücksichtigen Merkmale der Studien, Kosten und Skalierbarkeit nicht. Simpson (2017) hält fest, dass standardisierte Effektstärken von Entscheidungen im Forschungsdesign abhängen. Ranglisten aus gebündelten Effektstärken können deshalb in die Irre führen.
 
-**Für den Unterricht heisst das:** Verstehen Sie die Werte als Orientierung, nicht als Rangliste. Ein tiefer Wert ist kein Grund, eine Form aufzugeben. Beim individualisierenden Unterricht (d = 0,23) verweisen Meyer und Junghans auf die anspruchsvolle Umsetzung. Sie braucht noch viel Entwicklungsarbeit.
+**Für den Unterricht heisst das:** Die Werte dienen als Orientierung, nicht als Rangliste. Ein tiefer Wert ist kein Grund, eine Form aufzugeben. Beim individualisierenden Unterricht (d = 0,23) verweisen Meyer und Junghans auf die anspruchsvolle Umsetzung. Sie braucht noch viel Entwicklungsarbeit.
+
+**Zwei Werte für kooperatives Lernen.** In diesem Handbuch stehen d = 0,61 für kooperative Lernformen (→ [T5-02](#t5-02)) und d = 0,47 für kooperatives Lernen (→ [T11-09](#t11-09)). Beide Werte gibt das Grundlagenwerk nach Hattie und Zierer (2020) wieder, ohne den Unterschied zu erklären. Beide liegen über dem Umschlagpunkt von 0,40. Ein genauer Vergleich zwischen Methoden lässt sich daraus nicht ableiten.
 
 Quellen: Wecker, C., Vogel, F. & Hetmanek, A. (2017). Visionär und imposant – aber auch belastbar? Eine Kritik der Methodik von Hatties «Visible Learning». *Zeitschrift für Erziehungswissenschaft*, 20(1), 21–40. https://doi.org/10.1007/s11618-016-0696-0 · Kraft, M. A. (2020). Interpreting Effect Sizes of Education Interventions. *Educational Researcher*, 49(4), 241–253. https://doi.org/10.3102/0013189X20912798 · Simpson, A. (2017). The misdirection of public policy: comparing and combining standardised effect sizes. *Journal of Education Policy*, 32(4), 450–466. https://doi.org/10.1080/02680939.2017.1280183
 
 :::
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -798,7 +804,7 @@ Sicht- und Tiefenstruktur sind weitgehend unabhängig voneinander variierbar. Da
 
 ### Die vier methodischen Prinzipien
 
-Die Unterrichtsprinzipien stammen nicht aus einem bestimmten Unterrichtskonzept. Verschiedene Autorinnen und Autoren haben sie entwickelt. Sie gelten auch für die Methodenkarten dieses Handbuchs.
+Die Unterrichtsprinzipien stammen nicht aus einem bestimmten Unterrichtskonzept. Verschiedene Autorinnen und Autoren haben sie entwickelt. Sie gelten für alle Unterrichtsmethoden, auch für die Karten in Teil C.
 
 **Verschiedenheit nutzen.** Schule soll für Kinder und Jugendliche eine Gemeinschaft sein, in der Verschiedene gleichberechtigt angenommen sind. Die Aufgabe ist, Verschiedenheit didaktisch und methodisch klug zu nutzen.
 
@@ -840,6 +846,7 @@ Stimmigkeit (→ Sechseck, oben) reicht als Qualitätsmassstab nicht aus. Ein be
 5. **Rechenschaftspflicht:** Die Lernenden legen ihr eigenes Lernen und dessen Ergebnisse gegenüber Lehrperson und Mitlernenden offen. Die Lehrenden erläutern Motive und Absichten ihres Handelns.
 
 Die drei übrigen Massstäbe sind hier nicht aufgeführt. Nach Einschätzung der Autoren ist, wer sich an diesen Massstäben orientiert, kein Handlanger des Systems, sondern Fachperson für Lehren und Lernen, mit eigenen Standards und einem ethischen Kodex, den sie begründen kann.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -915,7 +922,7 @@ Am unteren Rand liegt die Mikromethodik in acht Familienkästen. Von links nach 
 - Schülerdiskussion 1,9 %
 - gelenktes Gespräch 49 %
 
-**Quallen-Symbol.** Die eingezeichneten Quallen stehen für Handlungsmuster und Inszenierungstechniken, die nach Einschätzung der Autoren zu oft eingesetzt werden. Gemeint sind das gelenkte Gespräch und ein Übermass an Lehrerfragen. Die Folge: In vielen Klassen ist Zuhören die mit Abstand häufigste Schülertätigkeit. Sechs Quallen stehen auf der Karte:
+**Quallen-Symbol.** Die eingezeichneten Quallen stehen für Handlungsmuster und Inszenierungstechniken, die nach Einschätzung der Autoren zu oft eingesetzt werden. Gemeint sind das gelenkte Gespräch und ein Übermass an Lehrerfragen. Die Folge: In vielen Klassen ist Zuhören die mit Abstand häufigste Schülertätigkeit. Sechs Quallen stehen auf der (hier nicht abgebildeten) Landkarte:
 
 - Lehrervortrag (8,3 %), gelenktes Gespräch (49 %) und Katechisieren (6,9 %) im Pfeilband *Charakterisierung*
 - die drei Mikromethodik-Quallen *Fragen stellen*, *Zuhören* und *Antworten*
@@ -969,6 +976,7 @@ Zur politischen Zurückhaltung siehe den Beutelsbacher Konsens.
 Die Methoden der meisten Familien stehen als Karten in den Kapiteln → T1 bis → T11.
 
 **Was daraus folgt.** Die Karte macht, so die Autoren, den grossen Reichtum bekannter Handlungsmuster und Inszenierungstechniken sichtbar. Das hat Vor- und Nachteile: Unterricht wird für Lehrende komplizierter und anspruchsvoller. Für Lernende wird er abwechslungsreicher, aber auch unübersichtlicher. Eine innere Ordnung des Angebots zeigen die fünf Grundformen (→ [B2](#b2), → T11). Zwischen den drei senkrechten Bahnen gibt es fliessende Übergänge. Lehrgangsmässiger Unterricht kommt ohne die linken Muster aus. Er gewinnt aber an Qualität und Akzeptanz, wenn er hin und wieder kooperative Formen, Erkundungen oder Planspiele einbezieht.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -1060,6 +1068,7 @@ Als Stolpersteine gelten mehrere Punkte:
 - **Entfaltungsniveau unterscheiden:** Das Anspruchsniveau einer Aufgabe (Stufe) ist vom Entfaltungsniveau zu trennen, also davon, wie komplex die Sache ist. Ein exakt angeleiteter Chemieversuch zu einem komplexen Thema liegt auf Stufe 2. Eine eigene Hypothese zum Flüssigkeitsthermometer liegt auf Stufe 3.
 - **Eine Warnung:** Teilnehmenden an Lehrerfortbildungen fällt es erfahrungsgemäss leichter, die dritte Stufe zu beschreiben als die erste. Gerade die untersten Stufen sind aber wichtig, um Lernbarrieren früh zu erkennen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 4.1 bis 4.3, S. 98–117.
@@ -1125,6 +1134,7 @@ Lerngerüste stützen das Lernen im Kompetenzorientierten Unterricht. Die englis
 10. **Portfolio-Arbeit:** Die Lernenden legen eine Mappe mit eigenen und gemeinsamen Arbeitsergebnissen an, etwa Praktikumsberichte, Fotos, Videos oder schriftliche Rückmeldungen.
 
 Zur Einführung gehört der Hinweis, schrittweise vorzugehen: «Small is beautiful!»
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -1213,6 +1223,7 @@ Für die Alltagspraxis gibt es drei alternative Verlaufsschemata:
 2. **Flexible Verlaufsplanung mit Kompetenzmatrix** nach Jeannette Heissler und Petra Hiebl (2016): Nicht für alle wird kleinschrittig sequenziert. Lernaufgaben werden stattdessen über eine fachspezifische zweidimensionale Kompetenzmatrix lokalisiert, allerdings ohne Kompetenzstufung.
 3. **Mindmap als Stundenverlauf (→ [T3-01](#t3-01)):** Das Thema steht im Zentrumskreis, die weiteren Elemente sind wie auf einem Zifferblatt angeordnet. Auf *13 Uhr* folgt die Aufgabenstellung, ab *15 Uhr* folgen vier bis fünf Äste für die Unterrichtsschritte, samt Querästen für Arbeitsaufträge und Individualisierung. Dazu kommen Ergebnissicherung und Hausaufgaben.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 5.1 bis 5.8, S. 126–162.
@@ -1289,6 +1300,7 @@ Drei Grundlagen sollen für das Kreisgespräch unbedingt beachtet werden.
 - **Gesprächshaltung:** Die Beteiligten kommunizieren wertschätzend, transparent, forschend und entwicklungsorientiert. Die Situation ist von Partizipation und Dialog geprägt. Das Klima trägt gegenseitige Akzeptanz und Empathie.
 
 Mit wenigen Modifikationen lässt sich das Strukturierte Kreisgespräch auch für die Arbeit in Professionellen Lerngemeinschaften nutzen.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -1400,6 +1412,7 @@ Zwölf Prüfsteine bilden den Abschluss. Das sind Prüffragen zur kritischen Bew
 
 Die zwölf Prüfsteine dienen der kritischen Bewertung des Erfolgs und der Analyse von Defiziten der schulischen Entwicklungsarbeit mit digitalen Medien. Das Nachdenken über digitale Medien ist ebenso wichtig wie die Arbeit mit ihnen. Wo Teile der Unterrichtsarbeit digitalisiert werden, gehört das in eine kooperative Unterrichtsentwicklung. Ein vergleichbarer Katalog mit sechs Leitlinien findet sich bei Holmes et al. (2018).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 6.1 bis 6.6, S. 171–187.
@@ -1427,7 +1440,13 @@ Das Kapitel enthält zehn ausführliche Karten und 33 Kurzkarten. Die ausführli
 
 Die Kurzkarten gehören zu vier Bereichen: einzelne Inszenierungstechniken (→ [T1-11](#t1-11) bis [T1-25](#t1-25)), Gesprächstechniken rund um die Lehrerfrage (→ [T1-26](#t1-26) bis [T1-32](#t1-32)), kleine Experimente und Rückmeldung zur Körpersprache (→ [T1-33](#t1-33) bis [T1-35](#t1-35)) sowie Einzelmassnahmen bei Unterrichtsstörungen (→ [T1-36](#t1-36) bis [T1-43](#t1-43)). Als Einstieg bietet sich das eigene Anliegen an: Wer Inhalte anschaulicher gestalten will, kann bei den Inszenierungstechniken beginnen. Wer das Unterrichtsgespräch verändern möchte, liest zuerst die Lehrerfrage. Wer Störungen verstehen will, startet beim Analyserahmen. Weitere Begriffe, die nur genannt oder angerissen werden, stehen in einer Verweisliste im Anhang.
 
+
+::: {custom-style="Zwischentitel"}
+
 **Auf einen Blick**
+
+:::
+
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
@@ -1443,7 +1462,12 @@ Die Kurzkarten gehören zu vier Bereichen: einzelne Inszenierungstechniken (→ 
 | [T1-10](#t1-10) | Neun-Felder-Matrix | Planung einer Intervention · Lehrperson |
 
 ## T1-01 Handlungssituation {#t1-01}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** alle · alle · wenige Sekunden bis 3–4 Min. oder länger
+
+:::
+
 
 ### Worum geht es?
 
@@ -1455,6 +1479,8 @@ Mit Handlungssituationen erarbeiten Lehrpersonen Inhalte, steuern den Ablauf und
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Eine feste Schrittfolge gibt es nicht. Typische Bausteine sind:
 
 - Fragen stellen und Antworten abwarten,
@@ -1464,6 +1490,8 @@ Eine feste Schrittfolge gibt es nicht. Typische Bausteine sind:
 - einen Arbeitsauftrag formulieren und darauf vertrauen, dass er verstanden wird.
 
 Die Lehrperson lässt sich auf den Dialog mit den Lernenden ein, stellt Fragen oder Aufträge und erwartet eine Reaktion. Die Lernenden lassen sich ebenfalls ein. Sie überlegen sich selbst, was die Lehrperson mit ihnen bezweckt.
+
+:::
 
 ### Darauf achten
 
@@ -1483,6 +1511,7 @@ Die Lehrperson lässt sich auf den Dialog mit den Lernenden ein, stellt Fragen o
 
 *Schummeln und erwischt werden.* Im Mathematikunterricht arbeiten alle allein an einer Übungsaufgabe. Nach fünf Minuten geht die Lehrperson durch die Reihen. Hinter einem Schüler blickt sie ihm über die Schulter und fragt kritisch, ob er das allein gemacht habe. Der Schüler duckt sich und schweigt. Die Lehrperson kündigt ein Gespräch nach der Stunde an. Die Szene dauert 20 oder 30 Sekunden und läuft über Sprache und Körper. Sie hat einen deutlichen Zugzwang: Ein Nein wäre zugleich ein Schuldeingeständnis. Das Schweigen wird als Nein gedeutet. Beide Seiten handeln nach den Spielregeln der Schule, denn Einzelarbeit heisst, dass die Zusammenarbeit mit dem Nachbarn verboten ist (Tandemarbeit wäre didaktisch sinnvoller). Die Lehrperson besteht auf den Spielregeln, will aber eine Eskalation während der Stunde vermeiden. Beide bringen aus ihrer Schulzeit Deutungsmuster mit, die steuern, wie sie die Situation wahrnehmen und bewerten.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.1, S. 191–193.
@@ -1491,7 +1520,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.1, S. 191–19
 
 
 ## T1-02 Operatoren {#t1-02}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Planung, alle Phasen
+
+:::
+
 
 ### Worum geht es?
 
@@ -1510,7 +1544,11 @@ Operatoren helfen, Unterricht zu analysieren und zu planen (Orientierungsfunktio
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Eine Schrittfolge gibt es nicht. Die Lehrperson plant und analysiert Unterricht anhand der Operatoren, bettet sie in ein Lehr-Lernziel ein und richtet sie auf konkrete fachliche Aufgaben aus. Dazu braucht es didaktisch-methodischen Fachverstand. Die Lernenden zeigen mit ihren Tätigkeiten, was der Operator verlangt.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -1550,6 +1588,7 @@ Kombination: Operatoren beschreiben, was Lernende können sollen. Inszenierungst
 
 Das oben genannte Lehr-Lernziel enthält die Tätigkeiten *benennen* und *anwenden*. Das Gegenbeispiel ist die Häppchenkost: ein Operator als Mittelpunkt einer Stunde, illustriert mit beliebigen Inhalten.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.2, S. 193–196.
@@ -1558,7 +1597,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.2, S. 193–19
 
 
 ## T1-03 Inszenierungstechniken {#t1-03}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** alle, je nach Platzierung · alle · ≈ Sekunden bis Min.
+
+:::
+
 
 ### Worum geht es?
 
@@ -1572,9 +1616,13 @@ Eine feste Phase gibt es nicht. Im Prinzip passen die Techniken in alle Fächer.
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Ein starres Ablaufschema gibt es nicht. Gute Techniken müssen weder lange erklärt noch geübt werden. Ihre Funktion hängt von der Platzierung im Unterrichtsverlauf ab. Je nach Gegenstand geht man induktiv vor (an Beispielen eine Problemsicht entwickeln und den Sinnzusammenhang abstrahieren) oder deduktiv (ein Prinzip an den Anfang stellen und an Beispielen durchdenken).
 
 Die Lehrperson setzt Techniken ein, um Inhalte in Szene zu setzen. Beim Vormachen ist sie zugleich Vorbild. Die Lernenden können alle Techniken übernehmen oder neue entwickeln. Am häufigsten sind auf beiden Seiten Fragen stellen, Zuhören und Antworten.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -1610,6 +1658,7 @@ Ausgeführte Einzeltechniken: → [T1-11](#t1-11) bis [T1-25](#t1-25).
 
 Eine Montessori-Lehrerin will, dass Kinder ein Gefühl für den Grössenunterschied zwischen Sonne und Erde bekommen. Sie legt ein grosses gelbes rundes Tuch in die Raummitte als Modell der Sonne. Die Kinder staunen. Dann zeigt sie eine kleine blaugrüne Glasmurmel. Die Kinder raten auf Raumschiff, Mars oder Erde. Die Lehrerin klärt auf und lädt zum Grössenvergleich ein. Es entsteht eine intensive Diskussion. In der Szene stecken Zeigen, Erklären, massstäbliches Verkleinern, Verrätseln sowie Nahebringen und Fremdmachen zugleich. Ein zweites Beispiel ist der ausgestopfte Igel unter einem Handtuch (→ [T1-25](#t1-25)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 196–203.
@@ -1618,7 +1667,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 196–20
 
 
 ## T1-04 Lehrerfrage und Gesprächsführung {#t1-04}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg, Sicherung, Wissensprüfung · PL · Wartezeit 10 Sek. bis 1 Min. · Vorbereitung gering · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -1637,6 +1691,8 @@ Im Plenum passt die Lehrerfrage zur Eröffnung eines Themas, zur Ergebnissicheru
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Feste Schritte gibt es nicht; typisch ist das Dreischritt-Schema des Plenumsunterrichts, ein Befund und keine Anleitung:
 
 1. Die Lehrperson fragt.
@@ -1645,13 +1701,15 @@ Feste Schritte gibt es nicht; typisch ist das Dreischritt-Schema des Plenumsunte
 
 Nach der Frage wartet die Lehrperson zehn Sekunden, manchmal eine ganze Minute (→ [T1-26](#t1-26)). Die Lernenden hören am häufigsten den Antworten der anderen zu (→ [T1-05](#t1-05)).
 
+:::
+
 ### Darauf achten
 
 - **Anspruchsniveau anpassen:** Nur eine Frage mit passender Schwierigkeit motiviert und lässt sich sinnvoll beantworten. In heterogenen und inklusiven Klassen helfen zwei oder drei Fragen auf unterschiedlichen Niveaus zum selben Gegenstand.
 - **Wenige, gute Fragen stellen:** Nicht das Fragen, das Übermass ist das Problem.
 - **Offen fragen:** Die Lehrperson will mehr wissen, statt alles besser zu wissen, und entwickelt so die Fragehaltung der Lernenden.
 - **Osterhasenpädagogik vermeiden:** Diethelm Wahl karikiert so das Fragen: Die Lehrperson versteckt die Lösung in einer Fragenkette, bis die Lernenden die vorgesehene Stelle finden.
-- **Nicht verschachteln:** Teilfragen mit Sachinformationen überfordern. Besser präzise fragen, gelassen abwarten.
+- **Nicht verschachteln:** Eine Frage nicht in Teilfragen zerlegen und mit Sachinformationen garnieren. Besser präzise fragen, gelassen abwarten.
 - **Nicht umformulieren:** Berufseinsteigende formulieren unverstandene Fragen gern neu, manchmal zweimal. Besser die erste Frage wiederholen, Zeit geben.
 - **Keine Suggestivfragen:** Sie verpacken eine Zustimmungsaufforderung in eine Frage.
 - **Nase-Pul-Fragen meiden:** Gemeint sind diffuse Fragen, auf die eine ganz konkrete Antwort erwartet wird; man bohrt nach, bis sie fällt.
@@ -1673,13 +1731,18 @@ Nach der Frage wartet die Lehrperson zehn Sekunden, manchmal eine ganze Minute (
 
 ### Was die Forschung sagt
 
+::: {custom-style="Forschung"}
+
 Nach dem US-Forscher Ned A. Flanders bestreitet die Lehrperson bei Direkter Instruktion (Unterrichtsform mit führender Lehrperson) rund zwei Drittel der Sprechanteile, die Lernenden ein Drittel (S. 204–205). Meyer/Junghans betonen: Das sogenannte «Gesetz der zwei Drittel» ist kein Gesetz, sondern eine Tatsachenfeststellung (S. 205). Neuere deutschsprachige Untersuchungen bestätigen: Die Lehrperson stellt die meisten Fragen, oft anspruchsarm und wenig offen (S. 205). Für den Unterricht heisst das: Wer vom Normalfall mit zwei Dritteln Lehrerredeanteil abweichen will, stellt weniger und offenere Fragen, reduziert grundsätzlich die Direkte Instruktion (→ [T11-03](#t11-03)) und stärkt individualisierendes und kooperatives Lernen.
+
+:::
 
 ### Beispiel
 
 *Die Hunte in Oldenburg.* In einer ersten Klasse nennt die Lehrerin die Hunte, einen kleinen Fluss, richtig breit. Ein Kind meint, der Orinoko sei viel breiter. Die Lehrerin fragt nach. Es rät ihr, im Atlas unter Südamerika nachzusehen. Erstklässler durchschauen die Absicht einer Lehrerfrage noch nicht immer.
 
 *Drei Fragen zu einem Bild.* Anforderungsbereiche (AFB) stufen den Anspruch einer Aufgabe. AFB I: das Bild genau beschreiben. AFB II: das Thema nennen und Details deuten. AFB III: die Botschaft des Zeichners erschliessen, mit dem Thema der Einheit verbinden und beurteilen.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -1689,7 +1752,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 203–20
 
 
 ## T1-05 Sich melden, Zuhören, Drankommen {#t1-05}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Plenum; Rituale in Arbeitsphasen · PL / EA / GA · ≈ laufend · Vorbereitung mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -1700,6 +1768,8 @@ Es geht darum, wer im Unterricht zu Wort kommt und wie die Lehrperson entscheide
 Die Art des Drannehmens beeinflusst das soziale Klima, die Leistungsbereitschaft und die Kompetenzentwicklung stark. Zuhören ist eine eigene Tätigkeit, die viel Unterrichtszeit einnimmt. Zuhören und das Regulieren des Drankommens gehören ins Plenum. Die Drankommrituale passen in individualisierenden und kooperativen Unterricht, und zwar in die Arbeitsphasen. Die Lernenden arbeiten am eigenen Platz und klären Fragen zuerst mit der Nachbarin oder dem Nachbarn.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
 
 Zwei Rituale regeln das Drankommen.
 
@@ -1716,6 +1786,8 @@ Zwei Rituale regeln das Drankommen.
 3. Die oder der Nächste kommt erst, wenn mindestens ein Platz frei ist.
 
 Im Plenum fragt und ruft die Lehrperson auf, achtet darauf, dass möglichst viele zu Wort kommen, und lässt bei Bedarf eine ganze Antwortkette zu.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -1736,13 +1808,18 @@ Gebraucht werden eine laminierte, durchsichtige Folie mit fünf oder sechs Fäch
 
 ### Was die Forschung sagt
 
+::: {custom-style="Forschung"}
+
 Studien zeigen Routinen beim Drannehmen. Leistungsstarke werden insgesamt häufiger aufgerufen, in höheren Klassen verstärkt. Schwächere erhalten weniger Geduld und werden schneller abgebrochen. Bei falschen Antworten schwächerer Lernender geben Lehrpersonen seltener Hinweise und wiederholen die Frage seltener. Richtige Antworten werden seltener gelobt, die Wahrscheinlichkeit eines Tadels ist grösser als die eines Lobs (S. 209–210). In der DESI-Studie, einer Untersuchung zum Englischunterricht, gaben Lehrpersonen den Aufgerufenen zwischen drei und knapp zehn Sekunden Zeit, bevor sie die nächste Person aufriefen (S. 209–210). Brophy und Good sehen darin einen Teil des heimlichen Lehrplans (ungeschriebene Regeln, die in der Schule unausgesprochen gelten): Lehrpersonen bevorzugen im Durchschnitt die arbeitsamen, folgsamen Lernenden mit hohem Leistungsniveau (S. 210). Für den Unterricht heisst das: Möglichst viele Lernende zu Wort kommen lassen, nicht vor allem die Leistungsstarken aufrufen.
+
+:::
 
 ### Beispiel
 
 *Rechenbeispiel zum Zuhören.* Der durchschnittliche Sprechanteil liegt bei 33 Prozent. In einer Grundschulklasse sitzen durchschnittlich 21, in einer Sekundarschulklasse 24 Lernende. Rechnerisch sind 33 Prozent einer 45-Minuten-Stunde rund 15 Minuten. Bei 15 Minuten Sprechanteil aller Lernenden bleiben jeder Person ungefähr 45 Sekunden Sprechzeit. Die restlichen gut 44 Minuten verbringt sie mit Zuhören, Abschreiben, Lesen und anderen Tätigkeiten.
 
 *Schülerrezepte.* Ein Oberstufenschüler hat aus der Erinnerung Rezepte notiert, wie man nicht drankommt. Zu Beginn eine dumme Frage stellen, dann ist man dran gewesen, und die Lehrperson fragt nicht mehr. Man kann auch desinteressiert gucken (hilft nicht, wenn die Lehrperson einen nicht mag). Bei vielen Meldungen einfach mitmelden, auch ohne die Antwort zu wissen. Sich weit nach hinten setzen, weil oft Vorder- und Mittelfeld aufgerufen werden. Sich zu melden ist für Lernende ein Balanceakt zwischen sachlichem Interesse, Leistungsdruck und Wahrscheinlichkeitsrechnung.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -1752,7 +1829,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.5, S. 208–21
 
 
 ## T1-06 Ausblendexperiment {#t1-06}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion (Seminar, auch Klasse) · GA (mind. drei Personen) → PL · 12 Min. Gespräch + 20 Min. Auswertung · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -1766,6 +1848,8 @@ Eine Gruppe führt ein Gespräch, ohne sich zu sehen. Die Teilnehmenden sitzen R
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Sitzordnung (Schritte 1–4 zusammen 12 Min.).** Die Gruppe setzt sich Rücken gegen Rücken, den Blick zur Wand. Niemand sieht die anderen.
 2. **Gespräch beginnen.** Die Gruppe wählt ein beliebiges Thema, zum Beispiel zur Frage, wie viel Digitalisierung die Schule verträgt, oder zu den Funktionen der Körpersprache.
 3. **Ohne Leitung sprechen.** Niemand führt das Gespräch.
@@ -1775,6 +1859,8 @@ Eine Gruppe führt ein Gespräch, ohne sich zu sehen. Die Teilnehmenden sitzen R
    - Kamen Gestik und Mimik weiter zum Einsatz, obwohl niemand darauf reagieren konnte?
    - Reagierten Frauen und Männer unterschiedlich auf die ungewohnte Situation?
    - Wie wurde das Rederecht vergeben, wenn optische Signale fehlten?
+
+:::
 
 ### Material und Vorbereitung
 
@@ -1797,6 +1883,7 @@ Zeit: 12 Min. für das Gespräch und 20 Min. für die Auswertung, zusammen 32 Mi
 
 Die Auswertung fällt in jeder Runde anders aus. Nach dem Erleben wird aber deutlich, dass Körpersprache den Kommunikationsprozess flüssig hält und keine entbehrliche Zutat ist. Das bestätigen auch die Erfahrungen mit dem digitalen Fernunterricht in der Coronapandemie.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.6.1, S. 211–213.
@@ -1805,7 +1892,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.6.1, S. 211–
 
 
 ## T1-07 Kommunikationshygiene: 10 Ratschläge für das Klassenzimmer {#t1-07}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** laufend
+
+:::
+
 
 ### Worum geht es?
 
@@ -1820,6 +1912,8 @@ Körpersprache untermalt Inhalte, steuert den Unterrichtsablauf und pflegt oder 
 - Verbal- und Körpersprache in Einklang zu bringen.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
 
 Einen zeitlichen Ablauf gibt es nicht. Vorab bewähren sich zwei Schritte:
 
@@ -1839,6 +1933,8 @@ Die zehn Ratschläge:
 9. **Lernenden mehr Bewegung im Raum erlauben:** Die Lehrperson darf ungefragt aufstehen und herumgehen. Sie beansprucht mehr persönlichen Raum (Raumglocke) als Lernende, die meist zu zweit einen Tisch teilen. Planarbeit (→ [T11-05](#t11-05)) und Projektarbeit (→ [T11-10](#t11-10)), Arbeitsformen mit mehr Bewegung für Lernende, ausbauen.
 10. **Widersprüche zwischen Verbal- und Körpersprache vermeiden:** Klingt die Stimme freundlich, wirkt die Haltung aber bedrohlich, halten jüngere Lernende eher das Bedrohliche für wahr. Ein Lob überhören sie dann.
 
+:::
+
 ### Darauf achten
 
 - **Realistisches Ziel setzen:** Körpersprache wird bewusst gemacht und beachtet, nicht umgebaut.
@@ -1855,6 +1951,7 @@ Die zehn Ratschläge:
 
 Zu Ratschlag 4 lässt sich ein Experiment ausprobieren. Man schaut einem Zehnjährigen in die Augen und bittet ihn, 15 mit 21 zu multiplizieren. Er wendet den Blick sofort ab, konzentriert sich und sucht erst mit einem Ergebnis wieder Blickkontakt. Die Blickabwendung ist keine Verweigerung, sondern Folge der Denkbelastung.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.6.5, S. 222–225.
@@ -1863,7 +1960,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.6.5, S. 222–
 
 
 ## T1-08 Analyserahmen zum Umgang mit Unterrichtsstörungen {#t1-08}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** ausserhalb des Unterrichts · Lehrperson, Kollegium
+
+:::
+
 
 ### Worum geht es?
 
@@ -1880,6 +1982,8 @@ Der Rahmen dient dem Nachdenken der Lehrperson allein oder zu zweit mit einer Ko
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Bausteine ohne festen Ablauf:
 
 1. **Begriff klären.** Statt «Disziplinschwierigkeiten», das vorschnell Schuld zuweist, den neutralen Begriff Störung verwenden. Er benennt eine Schieflage des Unterrichts nüchtern.
@@ -1889,6 +1993,8 @@ Bausteine ohne festen Ablauf:
 5. **Leise Störungen wahrnehmen.** Auch stille Signale von Anfang an beobachten.
 6. **Konsequent bleiben.** Alles zu schlucken, ist keine Lösung. Angekündigte Massnahmen werden umgesetzt, nicht bei jeder Störung reflexartig, Ausnahmen brauchen aber eine Begründung.
 7. **Rat einholen.** Bei häufigen Störungen eine vertraute Kollegin oder einen Seminarleiter mit gezieltem Beobachtungsauftrag in den Unterricht holen und danach die Ursachen besprechen. → [T1-36](#t1-36)
+
+:::
 
 ### Material und Vorbereitung
 
@@ -1915,8 +2021,9 @@ Die Beseitigung von Störungen bedeutet viel Mehrarbeit: aufwendigere Vorbereitu
 - **Sicht- und Tiefenstruktur:** Eine Schülerin stört bei der Arbeit. Für die Tiefenstruktur wird gefragt: Langweilt sie sich, ist sie undiszipliniert oder sucht sie Anerkennung? Gleiches Störverhalten kann bei einem Kind Unterforderung, bei einem anderen Überforderung bedeuten.
 - **Verschlüsselte Botschaft:** Ein störender Schüler will vielleicht Zuwendung, weil er zu Hause gelernt hat, dass sie so zu bekommen ist. Oder er rächt sich für eine als ungerecht erlebte Behandlung oder testet in der Pubertät seine Grenzen aus.
 - **Normabweichungen:** Das Klingeln zur Pause ist objektiv eine Störung, gilt aber nicht so. Geringfügig sind etwa ein Kind, das drauflos plappert, eine Schülerin ohne Schreibgerät oder eine Lehrperson, die die Stunde nie pünktlich beendet. Schwerwiegend sind etwa eine betrunkene Lehrperson oder Mobbing.
-- **Rat einholen:** Hilbert Meyer kämpfte als Junglehrer über ein Jahr mit Störungen. Seine frühere Klassenlehrerin besuchte den Unterricht. Nach 45 Minuten sagte sie sinngemäss, nicht die Klasse sei das Problem, er trage mit Ungeduld und Hektik die Unruhe hinein. Er liess sich mehr Zeit, gab klarere Arbeitsaufträge, und nach einigen Wochen half das.
+- **Rat einholen:** Hilbert Meyer kämpfte als Junglehrer über ein Jahr mit Störungen. Seine frühere Klassenlehrerin besuchte den Unterricht. Nach 45 Minuten sagte sie sinngemäss, nicht die Klasse sei das Problem, er trage mit Ungeduld und Hektik die Unruhe hinein. Er gab mehr Zeit und klarere Arbeitsaufträge, und nach einigen Wochen half das.
 - Beispiel Schummeln: → [T1-01](#t1-01).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -1927,7 +2034,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 225–22
 
 
 ## T1-09 Reflexionsspirale {#t1-09}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** ausserhalb des Unterrichts · Lehrperson, Kollegium
+
+:::
+
 
 ### Worum geht es?
 
@@ -1939,6 +2051,8 @@ Die Spirale dient dazu, Störungen nüchtern zu erfassen, Ursachen zu klären un
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Eine feste Reihenfolge gibt es nicht. Die ersten vier Schritte sind die Stationen der Spirale; sie lassen sich mehrmals durchlaufen. Schritt 5 (Handeln) setzt die geplante Massnahme um.
 
 1. **Vorfälle erfassen.** Form, Umfang und Intensität nüchtern festhalten. «Die Klasse ist zu unruhig» reicht nicht. Genauer fragen: Worin besteht die Unruhe? Wann beginnt und endet sie? Lösen sie alle oder wenige aus? Gibt es Unterschiede zwischen Jungen und Mädchen oder zwischen Leistungsstarken und Leistungsschwachen? Laute und leise Störungen unterscheiden. Leise sind etwa gehäuftes Zuspätkommen, nicht erledigte Hausaufgaben, demonstrative Langeweile, offene Nebentätigkeiten oder dauerhaftes Schweigen.
@@ -1948,6 +2062,8 @@ Eine feste Reihenfolge gibt es nicht. Die ersten vier Schritte sind die Statione
 5. **Handeln.** Die Massnahme kann intuitiv (spontan aus dem Moment), regelgeleitet (nach festen Regeln) oder wohl überlegt erfolgen.
 
 Bei wiederkehrenden Störungen holt die Lehrperson eine Kolleg\*in oder die Seminarleitung in den Unterricht. Sie gibt einen gezielten Beobachtungsauftrag, bespricht danach alles und vereinbart erste Schritte. Die beobachtende Person nennt die Ursachen, die sie für ausschlaggebend hält, und sagt, was sie an Stelle der Lehrperson tun würde. In Pausen sucht die Lehrperson das Gespräch mit störenden Lernende.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -1975,6 +2091,7 @@ Die Beseitigung von Störungen bedeutet viel Mehrarbeit: aufwendigere Vorbereitu
 - **Ebenen getrennt betrachten:** Das erleichtert die Wahl der Massnahme. → [T1-10](#t1-10)
 - Analyserahmen mit Beispielen: → [T1-08](#t1-08)
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Kounin (2006).
@@ -1984,7 +2101,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 228–23
 
 
 ## T1-10 Neun-Felder-Matrix {#t1-10}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Planung einer Intervention · Lehrperson
+
+:::
+
 
 ### Worum geht es?
 
@@ -2002,6 +2124,8 @@ Die Matrix hilft, Handlungsspielräume auszuloten: Auf welcher Ebene lässt sich
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Bausteine ohne feste Reihenfolge:
 
 1. **Vorarbeit.** Die Ursachen nicht vollständig ermitteln, sondern ein bis zwei gut begründete Hypothesen (Vermutungen) bilden.
@@ -2014,6 +2138,8 @@ Bausteine ohne feste Reihenfolge:
    - **Handeln in der Situation (→ [T1-42](#t1-42)):** Bewusstes Ignorieren ist keine Dauerlösung, Humor hilft nur kurzfristig, Ironie ist vorsichtig zu handhaben. Angekündigte Massnahmen verhängen. Hinausschicken auf den Flur ist hoch riskant. Der Trainingsraum (Ort für eine Auszeit) ist eine Option, offen bleibt, was danach geschieht. Ein schnelles Rezept gibt es nicht; helfen können die Reflexionsspirale (→ [T1-09](#t1-09)) und der Austausch mit Kolleg\*innen.
    - **Nachsorge:** Sie soll den Umfang der Störungen nachhaltig verringern. Sitzordnung prüfen, das zu Beginn geschlossene Arbeitsbündnis (Vereinbarung über die Zusammenarbeit) präzisieren (→ [T1-39](#t1-39)) oder eine Klassenstunde mit Metaunterricht halten (→ [T1-38](#t1-38)), in der über helfende und störende Arbeitsbedingungen gesprochen wird.
 4. **Massnahmen den Feldern zuordnen** und in der Tabelle ankreuzen.
+
+:::
 
 ### Darauf achten
 
@@ -2033,6 +2159,7 @@ Bausteine ohne feste Reihenfolge:
 - **Beispiel 2 (Prävention; Fordern und Fördern):** Schüler Eckehart findet den Unterricht langweilig. Die Lehrperson schliesst mit ihm einen Vertrag: Er arbeitet in bestimmten Phasen selbstständig am Thema und hilft hin und wieder Mitschüler\*innen.
 - **Beispiel 3 (Beziehungspflege und Nachsorge):** An der Klassentür steht die Mutter von Jakob, die bisher keiner Einladung gefolgt ist. Ein Gespräch ist zu Stundenbeginn schlecht möglich. Die Lehrperson würdigt den Besuch kurz und zeigt ihre Freude (Beziehungspflege) und vereinbart sofort einen Termin (Nachsorge). In der Tabelle steht Beispiel 3 zusätzlich bei Handeln in der Situation, in Classroom-Management und in Beziehungsebene.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Lohmann (2013).
@@ -2041,10 +2168,17 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 231–23
 :::
 
 
+
+::: {custom-style="Zwischentitel"}
+
 **Kurzkarten**
 
+:::
+
+
 ## T1-11 Etwas zeigen {#t1-11}
-Die Lehrperson bringt einen Gegenstand mit oder führt vor, wie etwas funktioniert. Damit ist die Aufmerksamkeit der Klasse fast immer sicher. Das Zeigen gilt als pädagogische «Ur-Geste» (eine sehr alte, grundlegende Form des Lehrens). Berufsanfängerinnen und Berufsanfänger sollten diese Technik häufig nutzen. Als Gegenstände eignen sich z. B. ein Klumpen Rohöl, ein Sonnenkollektor, ein 300 Jahre altes Buch, altes Werkzeug oder eine an Umweltgiften verendete Schleiereule. Der Auftritt kann schon beim Betreten des Raums beginnen, etwa mit einem Hinweis, man habe etwas mitgebracht.
+Die Lehrperson bringt einen Gegenstand mit oder führt vor, wie etwas funktioniert. Damit ist die Aufmerksamkeit der Klasse fast immer sicher. Das Zeigen gilt als pädagogische «Ur-Geste» (eine sehr alte, grundlegende Form des Lehrens) und empfiehlt sich besonders für Berufsanfängerinnen und Berufsanfänger. Als Gegenstände eignen sich z. B. ein Klumpen Rohöl, ein Sonnenkollektor, ein 300 Jahre altes Buch, altes Werkzeug oder eine an Umweltgiften verendete Schleiereule. Der Auftritt kann schon beim Betreten des Raums beginnen, etwa mit einem Hinweis, man habe etwas mitgebracht.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2056,6 +2190,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 199.
 ## T1-12 Vormachen und Nachmachen {#t1-12}
 Die Lehrperson führt vor, wie etwas geht, und die Lernenden machen es nach (auch «Vormacherrolle»). Als natürlichste Inszenierungstechnik überhaupt gilt sie und passt, wenn Lernende etwas Neues lernen sollen. Viele Lehrpersonen reden und problematisieren lieber, als selbst etwas zu tun; das liegt an fehlender Ausbildung in solchen Kompetenzen und an der Fülle an Medien, mit denen man sich der Vormacherrolle entziehen kann. Selbst aktiv werden lässt sich z. B. mit einer Geschichte, einem Gedicht, einem Lied, einer Pantomime, einem Zaubertrick oder einem Experiment. Im Schreiblehrgang schreibt die Lehrperson an der Tafel vor, im Fremdsprachenunterricht spricht sie ein Wort oder einen Satz vor, den die Klasse nachspricht; dafür gibt es inzwischen auch medialen Ersatz.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 199–200.
@@ -2065,6 +2200,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 199–20
 
 ## T1-13 Visualisieren {#t1-13}
 Beim Visualisieren wird etwas mit Fotos, Bildern, Grafiken, Tabellen oder Schemata sichtbar gemacht (auch «Veranschaulichung»). Es ist die vertrauteste Form der Veranschaulichung. Die Wirkung auf den Lernerfolg gilt als empirisch belegt. Die Lernenden können auch selbst visualisieren, z. B. mit einem Flächen- oder Tortendiagramm, einer Mindmap (→ [T3-01](#t3-01); Gedankenkarte mit Begriffen rund um ein Zentrum), einer Conceptmap (→ [T3-02](#t3-02); Begriffskarte mit verbundenen Begriffen) oder einer Skizze zu einer Experimentidee.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2076,6 +2212,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 200.
 ## T1-14 Beobachten {#t1-14}
 Die Lernenden schauen einen Gegenstand genau an, statt ihn nur flüchtig zu betrachten. Genaues Beobachten ist eine Kunst, die vorgemacht und im Unterricht immer wieder geübt werden muss. Es wirkt gegen oberflächliches Hinschauen und vorschnelles Verallgemeinern. Als grösser gilt heute die Gefahr, dass Lernende zu kurz hinschauen und vorschnell Schlüsse ziehen, grösser als die, sich zu sehr in einen Gegenstand zu vertiefen. Verstärkend wirkt laut dieser Sicht die exzessive (übermässige) Internetnutzung.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 200.
@@ -2086,6 +2223,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 200.
 ## T1-15 Beschleunigen und Verlangsamen {#t1-15}
 Ein Vorgang wird künstlich schneller oder langsamer gemacht oder angehalten, damit man ihn gut sehen kann. So wird der Unterrichtsgegenstand anschaulich, und die Lernerfahrungen werden intensiver. Ein Film im Zeitraffer macht z. B. die Entwicklung einer Blüte sichtbar. Auch ein platzender Wassertropfen oder eine auftreffende Gewehrkugel wird sichtbar, wenn man den Vorgang zeitlich streckt. Die Technik lässt sich auf biologische, technische oder kommunikative Prozesse anwenden.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 200.
@@ -2094,7 +2232,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 200.
 
 
 ## T1-16 Vergrössern und Verkleinern {#t1-16}
-Ein Sachverhalt wird grösser oder kleiner dargestellt, damit man ihn besser erfassen kann. Vergrössern macht Phänomene sichtbar, die man mit blossem Auge nicht erkennt, und weckt Neugier, etwa bei Schwungübungen mit den Armen im Schreiblehrgang. Verkleinern hilft, wenn die Lernenden vor lauter Einzelheiten das Ganze aus dem Blick verlieren, etwa beim schriftlichen Dividieren, bei Überblickskarten und Übersichtsskizzen. Bei der Fliehkraft liegen zwei Schokoladenstücke auf einem Plattenteller, eines in der Mitte und eines am Rand. Welches bewegt sich schneller? Die Antworten sind oft falsch, bis die Kinder selbst rotieren, z. B. auf einem Drehkarussell oder mit einem Besenstiel; die meisten Kinder, auch die leistungsschwächeren, können die Frage erst danach beantworten.
+Ein Sachverhalt wird grösser oder kleiner dargestellt, damit man ihn besser erfassen kann. Vergrössern macht für das blosse Auge Unsichtbares sichtbar und weckt Neugier, etwa bei Schwungübungen mit den Armen im Schreiblehrgang. Verkleinern verschafft Überblick, wenn Einzelheiten das Ganze verdecken, etwa beim schriftlichen Dividieren oder mit Übersichtsskizzen und Überblickskarten. Bei der Fliehkraft wird gefragt, welches von zwei Schokoladenstücken auf einem Plattenteller sich schneller bewegt: in der Mitte oder am Rand. Die meisten Kinder können dies erst beantworten, nachdem sie selbst rotiert sind, z. B. auf einem Drehkarussell oder mit einem Besenstiel.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2106,6 +2245,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 200–20
 ## T1-17 Zerlegen und Zusammensetzen {#t1-17}
 Ein Gegenstand, ein Text oder ein Vorgang wird in Teile zerlegt und danach wieder zusammengesetzt, um ihn zu verstehen. Beide Schritte (fachsprachlich Analysieren und Synthetisieren) sind klassische methodische Gestaltungsmittel. Im Leselehrgang zerlegt man Sätze zuerst in Wörter, dann in Buchstaben, und baut sie wieder auf. Im Technikunterricht geschieht das mit Maschinen, in der Informatik mit Algorithmen und im Lateinunterricht mit komplizierten Satzstrukturen. Zum Zusammenfügen gehören auch Tätigkeiten wie ausschneiden, puzzeln, montieren, konstruieren, modellieren oder kombinieren. → [T1-18](#t1-18)
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 201.
@@ -2116,6 +2256,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 201.
 ## T1-18 Montieren {#t1-18}
 Beim Montieren (Zusammenbauen aus einzelnen Teilen) stellen die Lernenden aus Vorhandenem etwas Neues her. Die Montage ist ein wichtiges Konstruktionsverfahren (eine Vorgehensweise, bei der etwas aus Teilen gebaut wird) und eignet sich nicht nur für technische, sondern auch für sprachliche und ästhetische Fächer. Im Deutschunterricht wählen die Lernenden aus einem Gesetzestext, einem Literaturstück oder der Schulordnung Zitate aus und montieren sie zu einer Parodie (verspottende Nachbildung). Montiert werden kann auch mit Tönen (ein neues Musikstück, z. B. am Mischpult) oder mit Bildern. Im Kunstunterricht entsteht eine Collage (aus Teilen zusammengeklebtes Bild), z. B. zum Gegensatz zwischen einer zerstörten und einer unzerstörten Landschaft. → [T1-17](#t1-17)
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 202.
@@ -2124,7 +2265,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 202.
 
 
 ## T1-19 Abstrahieren und Konkretisieren {#t1-19}
-Abstrahieren heisst, vom Einzelfall zum allgemeinen Zusammenhang zu kommen. Konkretisieren heisst, ein allgemeines Prinzip an Beispielen durchzudenken. Verknüpft man beide Schritte geschickt, gewinnen die Lernenden Stück für Stück Klarheit über Struktur, Funktion und Bedeutung eines Gegenstands. Es gibt zwei Vorgehensweisen ohne feste Schrittfolge: induktiv (vom Einzelnen zum Allgemeinen) und deduktiv (vom Allgemeinen zum Einzelnen). Induktiv entwickelt man an konkreten Beispielen eine Problemsicht und leitet daraus den übergreifenden Sinnzusammenhang ab. Deduktiv steht ein Gesetz, Prinzip oder Schema am Anfang und wird an Beispielen durchdacht. Welche Vorgehensweise passt, hängt vom Thema ab; bei bestimmten Themen ist das deduktive Vorgehen von Vorteil.
+Abstrahieren (vom Einzelfall zum Allgemeinen) und Konkretisieren (ein Prinzip an Beispielen durchdenken) schaffen, geschickt verknüpft, schrittweise Klarheit über Struktur, Funktion und Bedeutung eines Gegenstands. Induktiv (vom Einzelnen zum Allgemeinen) entwickelt man an Beispielen eine Problemsicht und leitet daraus den übergreifenden Sinnzusammenhang ab. Deduktiv (vom Allgemeinen zum Einzelnen) steht ein Gesetz, Prinzip oder Schema am Anfang und wird an Beispielen durchdacht. Welche Vorgehensweise passt, hängt vom Thema ab, eine feste Schrittfolge gibt es nicht. Bei bestimmten Themen ist das deduktive Vorgehen von Vorteil.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2136,6 +2278,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 202.
 ## T1-20 Kontrastieren und Vergleichen {#t1-20}
 Etwas wird verdeutlicht, indem man die Gegenposition zeigt (Kontrast) oder Dinge nebeneinanderstellt (Vergleich); erst die Gegenposition macht klar, was gemeint ist. Kontrastierung ist in Literatur, Musik, Bildender Kunst, Journalismus und Wissenschaft beliebt. Frieden wird z. B. deutlich, wenn die Schrecken des Krieges vor Augen stehen, und Gesundheit lässt sich vorläufig als Abwesenheit von Krankheit bestimmen. Verglichen werden z. B. Nah und Fern in Erdkunde, Gegenwart und Vergangenheit in Geschichte sowie der Aufbau der Atome und des Universums in Physik. Eine Unterform ist die «Fixierung des Nicht-Sondern» nach Bertolt Brecht: Dabei halten die Lernenden fest, welche Handlungen der Figuren möglich gewesen wären, aber ausblieben, und deuten so einen Text.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 202.
@@ -2145,6 +2288,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 202.
 
 ## T1-21 Verfremden {#t1-21}
 Verfremden heisst, etwas Vertrautes in ein fremdes Licht zu rücken. Das gelingt nur bei etwas, das den Lernenden vertraut, lieb und alt bekannt ist. Verfremden und Verrätseln können Neugier wecken. Eher geeignet sind sprachliche und künstlerische Fächer; in den Naturwissenschaften ist Verfremden aber auch denkbar. In Literatur, Bildender Kunst und Musik ist die Technik seit Langem bekannt; Genaueres steht in Brechts Schriften zum epischen Theater. → [T1-22](#t1-22)
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2156,6 +2300,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 197 und 
 ## T1-22 Verrätseln {#t1-22}
 Ein Sachverhalt wird als Rätsel gestellt, damit die Lernenden raten und dabei neugierig werden. Ein Kriminalroman verrätselt im Grunde eine Denkaufgabe. Rätselraten macht Spass und ist oft, aber nicht immer lehrreich. Als Gegenbeispiel taugt die Aufforderung, die Note der Mathearbeit zu erraten: Das macht neugierig, lehrt aber nichts. → [T1-21](#t1-21)
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 202.
@@ -2165,6 +2310,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 202.
 
 ## T1-23 Einen Widerspruch konstruieren {#t1-23}
 Zu Beginn der Erarbeitung eines neuen Themas wird ein scheinbarer Widerspruch hergestellt. Die Lernenden können ihn mit ihren Vorkenntnissen noch nicht sofort auflösen. Ihre Neugier wird genutzt, um gemeinsam die Aufgabe zu erarbeiten, mit der sich der Widerspruch klären lässt. Der Widerspruch ist nur scheinbar und soll wegen fehlender Vorkenntnisse nicht sofort lösbar sein.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2176,6 +2322,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 203.
 ## T1-24 Zum Staunen bringen und produktiv Verwirren {#t1-24}
 Die Lernenden werden überrascht oder gezielt verunsichert («produktive Verwirrung»), damit scheinbare Gewissheiten ins Wanken geraten. So sollen sie zu tieferem Verstehen vordringen. Nach Platon ist das Staunen der Anfang aller Philosophie. Für den Physikdidaktiker Wagenschein ist die produktive Verwirrung ein Grundprinzip seines Unterrichtskonzepts. Im Dialog *Menon* gleicht der Lehrer einem Stachelrochen, der Menschen schmerzhaft trifft und so zum Nachdenken zwingt.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 203.
@@ -2185,6 +2332,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 203.
 
 ## T1-25 Technikbündel: Der ausgestopfte Igel {#t1-25}
 Hier kommen mehrere Inszenierungstechniken zusammen zum Einsatz. In Vorlesungen wird ein ausgestopfter Igel unter einem Handtuch gezeigt. Zwei Studierende ertasten ihn und raten, was es ist. Die übrigen Teilnehmenden sollen entschlüsseln, welche Techniken die drei beteiligten Personen einsetzen: Genannt werden Verhüllen und Verrätseln, Fragen, Tasten und Fühlen, Vermuten, Verlangsamen, Enthüllen sowie Kommentieren. Der Kreativität beim Ausdenken von Inszenierungen sind ausser aus ethischen Gründen keine Grenzen gesetzt; einfach ausprobieren, was geht. → [T1-03](#t1-03)
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2196,6 +2344,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 203.
 ## T1-26 Abwarten {#t1-26}
 Nach einer Frage wartet die Lehrperson bewusst etwa zehn Sekunden, manchmal sogar eine ganze Minute, bis sich die Lernenden Gedanken gemacht haben (auch «Wartezeit»). So kommen alle zum Denken, auch die langsameren und gründlicheren. Wer sofort die erste Meldung aufruft, behindert diese Lernenden. Berufseinsteigende tun das oft, weil sie froh sind, dass sich überhaupt jemand meldet. Auch erfahrene Lehrpersonen halten sich oft nicht daran; bewusst warten hilft. → [T1-04](#t1-04)
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
@@ -2206,6 +2355,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
 ## T1-27 Den Lernenden Fragerechte einräumen {#t1-27}
 Die Lehrperson gibt den Lernenden Raum, selbst Fragen zu stellen, statt nur auf Lehrerfragen zu antworten. Je mehr Lernende von sich aus fragen, desto besser. Viele Fragen aus der Klasse gelten als Zeichen für Motivation und ein passendes Anspruchsniveau (Schwierigkeitsgrad, der zu den Lernenden passt). → [T1-04](#t1-04)
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
@@ -2214,7 +2364,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
 
 
 ## T1-28 Beteiligungsrituale: Sprechsteinrunde {#t1-28}
-Beteiligungsrituale sind eingeübte Techniken, mit denen die Gesprächsbeteiligung planmässig geregelt wird. Die Sprechsteinrunde gibt allen gleiche Chancen, sich zu äussern. Die Lehrperson stellt eine präzise Frage, und ein Gegenstand (z. B. ein Stein oder eine Glaskugel) geht im Stuhlkreis oder in Tischreihen reihum. Nur wer ihn in der Hand hält, spricht in Ich-Form. Wer nichts sagen will, reicht ihn ohne Kommentar weiter. Die Technik muss eingeführt und geübt werden, schon in Grundschulklassen. Sie eignet sich im Unterrichtsgespräch, als Einstieg oder als Blitzlicht am Tages- oder Einheitsende. → [T2-17](#t2-17), → [T7-02](#t7-02); verwandt: → [T1-29](#t1-29).
+Die Sprechsteinrunde ist ein Beteiligungsritual mit gleichen Chancen für alle, das schon in Grundschulklassen eingeführt und geübt werden kann. Nach einer präzisen Frage der Lehrperson geht ein Gegenstand (z. B. Stein oder Glaskugel) im Stuhlkreis oder in Tischreihen reihum. Nur wer ihn hält, spricht in Ich-Form oder reicht ihn ohne Kommentar weiter. Die Technik passt ins Unterrichtsgespräch, als Einstieg oder als Blitzlicht am Tages- oder Einheitsende. → [T2-17](#t2-17), → [T7-02](#t7-02); verwandt: → [T1-29](#t1-29).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2224,7 +2375,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207 (Aus
 
 
 ## T1-29 Beteiligungsrituale: Redekette {#t1-29}
-Bei der Redekette wird das Rederecht von Person zu Person weitergegeben, im Unterrichtsgespräch nach einer gestellten Frage. Die Lehrperson nimmt die erste Schülerin oder den ersten Schüler dran. Diese Person äussert sich und gibt das Wort an eine Person ihrer Wahl ab. Auch hier gilt: einführen und üben, was schon in Grundschulklassen geht. Es kann passieren, dass immer dieselben Personen drankommen, etwa die Freundin oder der Freund. Dann hilft es, dies mit den Lernenden zu besprechen. Verwandt: → [T1-28](#t1-28).
+Bei der Redekette nimmt die Lehrperson nach einer Frage im Unterrichtsgespräch die erste Schülerin oder den ersten Schüler dran. Diese Person äussert sich und gibt das Wort an eine Person ihrer Wahl ab. Die Technik muss eingeführt und geübt werden, was schon in Grundschulklassen geht. Kommen immer dieselben Personen dran, etwa die Freundin oder der Freund, hilft ein Gespräch darüber mit den Lernenden. Verwandt: → [T1-28](#t1-28).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2236,6 +2388,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
 ## T1-30 Aktiv zuhören {#t1-30}
 Beim aktiven Zuhören hält sich die Lehrperson mit eigenen Beiträgen zurück. Sie greift Äusserungen der Lernenden in Fragen und Kommentaren auf und gibt sie der Klasse zurück, oft wörtlich, aber mit neuer Betonung («Spiegeln»). So können die Lernenden konkreter formulieren, was sie sagen wollen. Die Lehrperson vertritt dabei keine Gegenposition, sondern hilft beim genaueren Formulieren. Die Technik passt ins Unterrichtsgespräch, immer wenn Lernende etwas äussern.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
@@ -2245,6 +2398,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
 
 ## T1-31 Schweigen der Lehrperson {#t1-31}
 Hier schweigt die Lehrperson bewusst, um Betroffenheit (tiefe Anteilnahme, Ergriffenheit) auszudrücken. Das ist etwas anderes als das Warten auf eine Antwort, und genau dieser Unterschied ist entscheidend. Passend ist es bei einem emotional aufwühlenden Thema oder wenn jemand von schwer lösbaren Problemen erzählt. Zum Abwarten: → [T1-26](#t1-26).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2256,6 +2410,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 208.
 ## T1-32 Schweigen der Lernenden {#t1-32}
 Auch das Schweigen der Lernenden kann als kommunikatives Handeln gelten, also als Verhalten, das anderen eine Botschaft sendet. Die Klasse schweigt dann gemeinsam. Das kommt bei Themen vor, die sie emotional bewegen, etwa bei einem aufwühlenden Thema oder einem schwer lösbaren Problem. Verwandt: → [T1-31](#t1-31).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 208.
@@ -2264,7 +2419,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 208.
 
 
 ## T1-33 Kleines Experiment: Stunde ohne ein Wort der Lehrperson {#t1-33}
-Die Idee: Die Lernenden sprechen während einer ganzen Stunde, die Lehrperson sagt selbst kein einziges Wort. Der Versuch sollte einmal selbst ausprobiert werden. Der Zeitbedarf entspricht nach Aussage eines Kollegen dem einer «normalen» Stunde zum Thema. Er hielt in einer 6. Klasse eine Geografiestunde zur Herkunft der Findlinge in der Lüneburger Heide, ohne selbst zu sprechen. Eine Studierendengruppe beobachtete die Stunde: Sie verlief völlig komplikationslos, die Lernenden waren begeistert.
+In diesem Versuch, den man einmal selbst ausprobieren sollte, sprechen die Lernenden eine ganze Stunde, die Lehrperson sagt kein Wort. Der Zeitbedarf entspricht nach Aussage eines Kollegen dem einer «normalen» Stunde zum Thema. Er hielt so in einer 6. Klasse eine Geografiestunde zur Herkunft der Findlinge in der Lüneburger Heide. Laut der beobachtenden Studierendengruppe verlief die Stunde völlig komplikationslos und mit begeisterten Lernenden.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2274,7 +2430,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.6.3, S. 218.
 
 
 ## T1-34 Kleines Experiment: Blickkontakt beim Kopfrechnen {#t1-34}
-Die Lehrperson schaut einem Kind in die Augen und stellt ihm eine Kopfrechenaufgabe, etwa einem Zehnjährigen: 15 mal 21. Der Junge wendet den Blick sofort ab, konzentriert sich und sucht den Blickkontakt erst wieder, wenn er ein Ergebnis hat. Der Versuch zeigt: Wer eine schwierige Aufgabe löst, kann kaum zugleich in die Augen schauen, weil das Gehirn zu stark belastet wird. Ein abgewendeter Blick ist deshalb nicht automatisch Ausweichen. Er wird schnell so gedeutet, im schlimmeren Fall als Leistungsverweigerung, was oft unangemessen ist. Blickabwendungen sollten richtig gedeutet werden. → [T1-07](#t1-07).
+Die Lehrperson schaut einem Kind in die Augen und stellt ihm eine Kopfrechenaufgabe, etwa einem Zehnjährigen: 15 mal 21. Der Junge wendet den Blick sofort ab und sucht den Blickkontakt erst wieder, wenn er ein Ergebnis hat. Wer eine schwierige Aufgabe löst, kann kaum zugleich in die Augen schauen, weil das Gehirn zu stark belastet wird. Ein abgewendeter Blick ist deshalb nicht automatisch Ausweichen oder gar Leistungsverweigerung, obwohl er oft vorschnell so gedeutet wird. → [T1-07](#t1-07).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2284,7 +2441,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.6.5, S. 223.
 
 
 ## T1-35 Rückmeldung zur eigenen Körpersprache {#t1-35}
-Die eigene Körpersprache wird von Kolleg\*innen oder Mentor\*innen beobachtet, der Unterricht wird eventuell auf Video aufgenommen und danach gründlich besprochen. Ziel ist, die eigene Wirkung bewusst zu machen sowie Stärken und Schwächen zu erkennen. Danach lässt sich an leicht steuerbaren Bausteinen arbeiten: Blickverhalten, Gestik (Handbewegungen) und Proxemik (Bewegung im Raum, Abstand zu anderen). Körpersprache lässt sich nicht beliebig umbauen, es geht nicht darum, sich neu zu erfinden; schon viel ist erreicht, wenn man sie kennt und im Unterricht beachtet. Lehrpersonen bemerken Widersprüche zwischen Verbal- und Körpersprache meist nicht, deshalb ist gelegentliche Supervision (Begleitung mit Rückmeldung durch eine erfahrene Person) geboten; ein Bücherstudium ersetzt die Rückmeldung nicht. → [T1-07](#t1-07).
+Kolleg\*innen oder Mentor\*innen beobachten die eigene Körpersprache, eventuell mit Videoaufnahme, und besprechen danach gründlich Wirkung, Stärken und Schwächen. Anschliessend lässt sich an leicht steuerbaren Bausteinen arbeiten: Blickverhalten, Gestik (Handbewegungen) und Proxemik (Bewegung im Raum, Abstand zu anderen). Neu erfinden muss man sich nicht: Schon viel ist erreicht, wenn man die eigene Körpersprache kennt und im Unterricht beachtet. Widersprüche zwischen Verbal- und Körpersprache bleiben meist unbemerkt, deshalb ist gelegentliche Supervision (Rückmeldung einer erfahrenen Person) geboten, die kein Bücherstudium ersetzt. → [T1-07](#t1-07).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2294,7 +2452,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.6 (S. 211, 222
 
 
 ## T1-36 Rat einholen {#t1-36}
-Bei häufigen Störungen holt die Lehrperson eine vertraute Kollegin, einen Kollegen oder die Seminarleitung in den Unterricht; die grosse Pause eignet sich dafür nicht. Die Person erhält einen gezielten Beobachtungsauftrag und nennt nach der Stunde, welche Ursachen sie für ausschlaggebend hält und was sie an der Stelle der Lehrperson täte. Gemeinsam klären beide, welche Ursachen die Lehrperson selbst verantwortet, und vereinbaren erste Schritte. Dafür braucht es Ehrlichkeit, und die Beseitigung der Störungen kostet viel Mehrarbeit, etwa aufwendigere Vorbereitung und mehr Gespräche mit Lernenden und Eltern. Tröstende Sätze wie «Der ältere Bruder war genauso» sowie Pauschalaussagen über eine schwierige soziale Lage helfen nicht; man fragt, was genau dahintersteckt. Analyse: → [T1-09](#t1-09).
+Bei häufigen Störungen holt die Lehrperson eine vertraute Kollegin, einen Kollegen oder die Seminarleitung in den Unterricht, denn die grosse Pause eignet sich dafür nicht. Die Person beobachtet mit gezieltem Auftrag und nennt danach die aus ihrer Sicht entscheidenden Ursachen und was sie selbst täte. Gemeinsam wird ehrlich geklärt, welche Ursachen die Lehrperson selbst verantwortet, und erste Schritte werden vereinbart. Das kostet Mehrarbeit, etwa für die Vorbereitung und für Gespräche mit Lernenden und Eltern. Tröstende Sätze und Pauschalaussagen über eine schwierige soziale Lage helfen nicht. Analyse: → [T1-09](#t1-09).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2304,7 +2463,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 228–22
 
 
 ## T1-37 Lernvertrag {#t1-37}
-Der Lernvertrag ist eine Vereinbarung zwischen der Lehrperson und einzelnen Lernenden. Er kann manchmal helfen, Störungen vorzubeugen (Prävention: Massnahmen, bevor etwas passiert). Ein Beispiel: Eckehart findet den Unterricht langweilig. In ausgewählten Phasen darf er das Thema selbstständig bearbeiten. Dafür verpflichtet er sich, hin und wieder Mitschülerinnen und Mitschülern zu helfen. Als weitere Vorbeugung kommt mehr innere Differenzierung in Frage (Aufgaben und Hilfen, abgestimmt auf unterschiedliche Lernstände in derselben Klasse). → [T1-40](#t1-40).
+Der Lernvertrag ist eine Vereinbarung zwischen der Lehrperson und einzelnen Lernenden, die manchmal hilft, Störungen vorzubeugen. Beispiel: Eckehart findet den Unterricht langweilig und darf in ausgewählten Phasen das Thema selbstständig bearbeiten. Dafür verpflichtet er sich, hin und wieder Mitschülerinnen und Mitschülern zu helfen. Vorbeugen kann auch mehr innere Differenzierung (auf unterschiedliche Lernstände abgestimmte Aufgaben und Hilfen). → [T1-40](#t1-40).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2316,6 +2476,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 232 und 
 ## T1-38 Klassenstunde mit Metaunterricht {#t1-38}
 In einer eigenen Klassenstunde spricht die ganze Klasse über den Unterricht selbst (Metaunterricht). Ohne den Druck akuter Vorfälle geht es darum, welche Arbeitsbedingungen helfen und welche stören. Das gehört zur Nachsorge nach Störungen und soll deren Umfang nachhaltig verringern. Zur Nachsorge zählt auch → [T1-39](#t1-39).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 232.
@@ -2326,6 +2487,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 232.
 ## T1-39 Nachsorge: Sitzordnung ändern und Arbeitsbündnis präzisieren {#t1-39}
 Nach einer Störung wird geprüft, ob die Sitzordnung geändert werden muss. Ausserdem wird das Arbeitsbündnis präzisiert, also die Vereinbarung über die Zusammenarbeit vom Unterrichtsbeginn. Ziel ist, den Umfang der Störungen nachhaltig zu verringern. «Nachsorge» ist der Oberbegriff für Massnahmen nach einer Störung. Dazu gehört auch → [T1-38](#t1-38).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 232.
@@ -2334,7 +2496,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 232.
 
 
 ## T1-40 Prävention: früher da sein, mehr Differenzierung {#t1-40}
-Vorbeugung verringert Störungsanlässe, indem der Unterricht didaktisch und methodisch verändert wird. Fünf Minuten vor Stundenbeginn im Klassenraum zu sein und kleine Dinge zu regeln, kann beruhigend wirken. Sinnvoll kann auch mehr innere Differenzierung sein: Aufgaben und Hilfen, die auf unterschiedliche Lernstände in derselben Klasse abgestimmt sind. Eine andere Form der Vorbeugung zeigt eine konventionelle Sportstunde: Sie beginnt mit fünf Minuten, in denen die Kinder in der Turnhalle toben und kreischen dürfen. Zumindest vor 50 Jahren wirkte das vorbeugend, der aufgestaute Bewegungsdrang war abgebaut. Ebenfalls zur Vorbeugung: → [T1-37](#t1-37).
+Vorbeugung verringert Störungsanlässe, indem der Unterricht didaktisch und methodisch verändert wird. Fünf Minuten vor Stundenbeginn im Klassenraum zu sein und kleine Dinge zu regeln, kann beruhigend wirken. Sinnvoll kann auch mehr innere Differenzierung sein, also auf unterschiedliche Lernstände abgestimmte Aufgaben und Hilfen. In einer konventionellen Sportstunde durften die Kinder zuerst fünf Minuten toben und kreischen, was zumindest vor 50 Jahren den Bewegungsdrang vorbeugend abbaute. Ebenfalls zur Vorbeugung: → [T1-37](#t1-37).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2344,7 +2507,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 232.
 
 
 ## T1-41 Beziehungspflege nach einer Störung {#t1-41}
-Nach einer Störung wird die Beziehung zur störenden Person wieder in Ordnung gebracht, mit einem freundlichen Wort, in einem Einzelgespräch oder einem Gespräch in der Pause. Die Lernenden sollen merken, dass sich das Eingreifen auf das Verhalten richtet und nicht gegen die Person. Man zeigt allen Respekt, auch der störenden Person, und erwartet gerade deshalb, dass sie die Regeln der Klassengemeinschaft akzeptiert. Möglich ist auch, die ganze Klasse an die vereinbarten Spielregeln zu erinnern. Ein Beispiel: Jakobs Mutter, die keiner Einladung gefolgt ist, steht an der Klassentür. Die Lehrperson vertröstet sie, würdigt den Besuch kurz, zeigt Freude und vereinbart sofort einen Termin. → [T1-43](#t1-43).
+Nach einer Störung wird die Beziehung wieder in Ordnung gebracht, etwa mit einem freundlichen Wort, einem Einzelgespräch oder einem Pausengespräch. Die störende Person soll Respekt erfahren und merken, dass sich das Eingreifen nur auf ihr Verhalten richtet. Gerade deshalb wird erwartet, dass sie die Regeln der Klassengemeinschaft akzeptiert. Auch die ganze Klasse lässt sich an die vereinbarten Spielregeln erinnern. Steht etwa Jakobs Mutter, die keiner Einladung gefolgt ist, an der Klassentür, würdigt man den Besuch kurz freudig und vereinbart sofort einen Termin. → [T1-43](#t1-43).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2356,6 +2520,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 231–23
 ## T1-42 Handeln in der Störungssituation {#t1-42}
 Im Moment der Störung stehen mehrere Reaktionen zur Wahl, ein schnelles Rezept gibt es bewusst nicht. Ignorieren ist keine Dauerlösung, humorvolles Abwiegeln hilft nur kurzfristig, bei ironischen Kommentaren ist Vorsicht geboten. Eine angekündigte Massnahme muss auch verhängt werden; Rausschmeissen (vor die Tür schicken und dort warten lassen) ist hoch riskant. Zum Trainingsraum (Ort für eine Auszeit) fällt die Frage: «Aber was dann?» Bei der Wahl helfen die Reflexionsspirale (→ [T1-09](#t1-09)) und der Austausch mit Kolleginnen und Kollegen; auch ein Aufschub ist möglich: → [T1-43](#t1-43); Beispiel Schummeln: → [T1-01](#t1-01).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 232.
@@ -2364,7 +2529,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 232.
 
 
 ## T1-43 Konfliktregulierung verschieben (in die Pause) {#t1-43}
-Konfliktregulierung meint, einen Konflikt zu klären und zu erledigen; nicht jede Störung verlangt dabei eine sofortige Reaktion. Es kann klüger sein, über eine Massnahme erst in der nächsten Pause zu entscheiden. Blitzschnell ist nur zu entscheiden, ob sofort reagiert werden muss oder die Bearbeitung des Konflikts verschoben werden kann. Der Aufschub darf nicht zum Nichtstun werden: Alles zu schlucken ist keine Lösung, weil Nichtstun regelmässig zur Eskalation (Zuspitzung) führt. Angekündigte Massnahmen müssen umgesetzt werden, Inkonsequenz ist unbedingt zu vermeiden. In den Pausen lässt sich das Gespräch mit störenden Lernenden suchen. → [T1-41](#t1-41); Beispiel Schummeln: → [T1-01](#t1-01).
+Konfliktregulierung heisst, einen Konflikt zu klären und zu erledigen, was nicht immer sofort geschehen muss. Blitzschnell ist nur zu entscheiden, ob sofort reagiert wird oder Entscheidung und Gespräch bis zur nächsten Pause warten können. Zum Nichtstun darf der Aufschub nicht werden, denn das führt regelmässig zur Eskalation (Zuspitzung). Angekündigte Massnahmen müssen umgesetzt werden, Inkonsequenz ist unbedingt zu vermeiden. → [T1-41](#t1-41); Beispiel Schummeln: → [T1-01](#t1-01).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2408,6 +2574,7 @@ Die Karten gruppieren sich nach Funktion:
 - Zufallsgenerator und Themenbörse (→ [T2-06](#t2-06), [T2-07](#t2-07))
 - Aufwärmen (→ [T2-08](#t2-08), [T2-09](#t2-09), [T2-20](#t2-20))
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Greving und Paradies (2018); Mattes (2011); für Deutsch Althoff (2018).
@@ -2415,7 +2582,13 @@ Zum Weiterlesen: Greving und Paradies (2018); Mattes (2011); für Deutsch Althof
 :::
 
 
+
+::: {custom-style="Zwischentitel"}
+
 **Auf einen Blick**
+
+:::
+
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
@@ -2443,7 +2616,12 @@ Zum Weiterlesen: Greving und Paradies (2018); Mattes (2011); für Deutsch Althof
 EA = Einzelarbeit, TA = Tandem (zu zweit), GA = Gruppenarbeit, PL = Plenum (ganze Klasse).
 
 ## T2-01 Schrotschuss-Einstieg {#t2-01}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg · PL · rund 6–7 Min. · Vorbereitung gering · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -2460,6 +2638,8 @@ Sozialform ist der Klassenverband, im Beispiel eine vierte Klasse.
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Vor der Halle.** Die Klasse wartet, dann zieht sie sich in den Umkleideräumen um.
 2. **Material ausgeben.** Die Lehrperson holt Trillerpfeife und drei oder vier Bälle. Die ersten Kinder, die eintreten, erhalten die Bälle.
 3. **Austoben (3–4 Min.).** Alle rennen und toben durch die Halle, werfen und fangen die Bälle. Einige klettern durchs Geräteabteil, um verschossene Bälle zu holen.
@@ -2469,6 +2649,8 @@ Sozialform ist der Klassenverband, im Beispiel eine vierte Klasse.
 7. **Thema nennen.** Erst jetzt kündigt die Lehrperson das Thema an und lässt die Matten holen.
 
 Die Lehrperson gibt alle Signale ohne Worte, das schont Stimme und Nerven.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -2490,6 +2672,7 @@ Einstiege mit gleicher Funktion gibt es auch in anderen Fächern. Beispiele sind
 
 Eine vierte Klasse mit 44 Kindern drängelt sich schon in der Pause vor der Turnhalle. Nach dem Aufschliessen ziehen sich alle rasch um und toben drei oder vier Minuten durch die Halle. Dann pfeift die Lehrperson kurz, schweigt und lässt Bewegungen nachahmen. Mit roten Gesichtern versammelt sich die Klasse, erst dann heisst es: «So, wir machen heute Bodenturnen.»
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.1, S. 243–246.
@@ -2498,7 +2681,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.1, S. 243–
 
 
 ## T2-02 Stundeneröffnungsritual {#t2-02}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg (auch Stundenschluss) · PL · ≈ wenige Min. · Vorbereitung gering · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -2509,6 +2697,8 @@ Bei vielen Lehrpersonen beginnt die Stunde nach einem immer gleichen, festen Mus
 Das Ritual unterstützt die körperliche und geistige Umorientierung vom lauten Schulhof zur sachbezogenen Arbeit. Es holt die Lernenden emotional vom Plenumsunterricht ab. Aufgestaute Spannung (Handlungsstau) kann abfliessen, sodass die Klasse eher bereit ist, sich auf neue Übungen einzulassen. Die Lehrperson schont zugleich Stimme und Nerven. Sozialform ist das Plenum; die ganze Klasse ist beteiligt.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
 
 **Sportstunde (Klasse 4, 44 Kinder):**
 
@@ -2524,6 +2714,8 @@ Das Ritual unterstützt die körperliche und geistige Umorientierung vom lauten 
 2. Sie stehen und sprechen reihum die Formel in der gewählten Sprache.
 3. Die anderen wiederholen sie jeweils im Chor als Antwort.
 4. Als nächster Schritt kann ein Kind den Plan der Stunde vorstellen, den die Lehrperson an der Tafel vorbereitet hat.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -2546,6 +2738,7 @@ Im Sportbeispiel vergehen rund 6–7 Minuten bis zur Ansage. Es braucht Trillerp
 - Stundenabschluss: Empfohlen wird ein festes Abschlussritual, und sei es nur ein freundlicher Satz, der Vorfreude auf die nächste Stunde ausdrückt.
 - Ähnliche Wirkung haben fünf Minuten Kopfrechnen, Vokabel- oder Geschichtszahlenabfragen und ein gesungenes Lied (→ [T2-01](#t2-01)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 249–250.
@@ -2554,7 +2747,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 249–
 
 
 ## T2-03 Meinungslinie – analog und digital {#t2-03}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg · PL · ≈ 10–15 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -2566,6 +2764,8 @@ Die Methode klärt das Vorverständnis (was die Lernenden schon über ein Thema 
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Linie kleben.** Eine Linie von etwa sechs Metern Länge wird mit Kreppband auf den Boden geklebt.
 2. **Personen wählen.** Sechs bis acht Teilnehmende kommen nach vorn.
 3. **Frage nennen.** Die Moderation (in der Regel die Lehrperson) formuliert die Fragestellung möglichst präzise.
@@ -2573,6 +2773,8 @@ Die Methode klärt das Vorverständnis (was die Lernenden schon über ein Thema 
 5. **Aufstellen.** Auf ein Zeichen der Moderation stellen sich die Teilnehmenden dorthin, wo ihre persönliche Einstellung liegt.
 6. **Haltung einnehmen (Zusatzaufgabe).** Alle nehmen eine Körperhaltung ein, die zu ihrer Position passt.
 7. **Begründen lassen.** Die Moderation fragt alle nacheinander, warum sie an dieser Stelle stehen. Jede Person antwortet in ein bis zwei Sätzen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -2590,6 +2792,7 @@ Es braucht eine Rolle Kreppband und Blätter oder Pappen in mindestens DIN A4, b
 - Meinungsdreieck oder Meinungsviereck bei drei oder vier Positionen.
 - Digitale Variante: Ein Umfragetool bildet die Antworten auf einer Skala von 1 bis 10 ab, wobei 1 für pro und 10 für kontra steht. Die Aufstellung im Raum motiviert deutlich mehr als die digitale Variante.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 254–255.
@@ -2598,7 +2801,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 254–
 
 
 ## T2-04 Brainstorming mit Karteikarten {#t2-04}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg · EA → PL · ≈ 10–15 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -2610,11 +2818,15 @@ Die Methode klärt das Vorverständnis, also was die Lernenden schon über ein T
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Thema nennen.** Die Lehrperson gibt das Thema des Brainstormings bekannt.
 2. **Ideen notieren.** Alle sollen zum neuen Thema spontan Ideen entwickeln und notieren.
 3. **Spontan äussern.** Die Lernenden bringen ihre Einfälle ein, ohne inhaltliche Begrenzung.
 4. **Stichworte festhalten.** Zwei Lernende oder die Lehrperson notieren die Ideen in Stichworten auf Karteikarten oder an der Tafel.
 5. **Ordnen.** Die Stichworte werden gruppiert und unter Oberbegriffe gestellt, also mit übergeordneten Begriffen, unter die sich mehrere Stichworte einordnen lassen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -2630,6 +2842,7 @@ Es braucht Karteikarten oder eine Tafel. Mitmachen soll die ganze Lerngruppe.
 
 Die Abfrage mit Karteikarten lässt sich durch digitale Tools erweitern, z. B. durch die Programme Padlet, Mentimeter oder Flinga. Sie erlauben die Weiterarbeit und Nutzung der Ergebnisse über die Unterrichtseinheit hinaus. Entscheidend ist eine didaktische Zielperspektive: Das Tool soll die Abfrage nicht einfach ersetzen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Mattes (2011).
@@ -2639,7 +2852,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 254–
 
 
 ## T2-05 Methodisches Provozieren {#t2-05}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg (riskant) · PL → GA · ≈ 1 Lektion mit Gruppenarbeit · Vorbereitung hoch · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -2653,12 +2871,16 @@ Die Lehrperson eröffnet die Stunde mit einer bewusst zugespitzten Behauptung, d
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Provokation (Plenum).** Die Lehrperson behauptet etwas Zugespitztes über einzelne Lernende.
 2. **Debatte.** Die Klasse reagiert mit Unruhe und Widerspruch. Die Lehrperson lässt die Debatte weiterlaufen.
 3. **Erster Beleg.** Die Lehrperson legt ein Foto vor, zuerst eine Ausschnittvergrösserung, auf der nur die namentlich Genannten zu sehen sind.
 4. **Zweiter Beleg.** Die Debatte geht weiter, bis die Lehrperson eine zweite Kopie zeigt, auf der alle Beteiligten zu erkennen sind.
 5. **Arbeitsgruppen.** Die Lernenden kommentieren das Gesamtfoto als Zeitungsartikel aus der Sicht verschiedener Personengruppen.
 6. **Aufklärung.** Nach dem Einsatz folgt unbedingt sofort die Aufklärung.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -2681,6 +2903,7 @@ Auch Bluffen gilt als riskanter Einstieg; nach dem Einsatz ist ebenfalls sofort 
 
 Ein Oldenburger Student hält seine Prüfungsstunde in einer 7. Realschulklasse. Das Thema ist die Manipulation durch Bilder in der Presse. Drei Wochen vorher war er mit der Klasse im Schlossgarten der Kleinstadt Rastede. Dort fotografierte er unbemerkt, wie viele Lernende über einen hohen Zaun kletterten, statt das Tor zu benutzen. Die Stunde beginnt mit der Behauptung, nur Ella und Kim seien erwischt worden. Die Klasse widerspricht, es seien viel mehr gewesen. Der Student zeigt zuerst die Ausschnittvergrösserung mit Ella und Kim, später die Kopie mit allen Kletternden. Danach kommentieren fünf Arbeitsgruppen das Gesamtfoto als Zeitungsartikel aus der Sicht von Gärtner\*in, Rentner\*in und Schüler\*in. Das gelingt mit Erfolg.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Giesecke (1973; Politikunterricht); Greving und Paradies (2018; gymnasiale Oberstufe).
@@ -2690,7 +2913,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 256–
 
 
 ## T2-06 Neunerfeld {#t2-06}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg · EA im Klassenverband · ≈ 10–20 Min. · Vorbereitung mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -2704,6 +2932,8 @@ Ein grosser Bogen Packpapier mit neun freien Flächen liegt auf dem Boden oder a
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Feld herstellen.** Auf einem grossen Bogen Packpapier entstehen neun freie Flächen. Der Bogen liegt auf dem Fussboden oder einem grossen Tisch.
 2. **Flächen füllen.** Die neun Flächen erhalten unterschiedliche fachliche Inhalte, je nach Fach. Optional liegen die Karten mit der Rückseite nach oben und werden erst aufgedeckt, wenn ein Würfel oder Stein darauf gelandet ist; das erhöht die Spannung.
 3. **Zufall bestimmen.** In Mathematik werfen die Lernenden aus sportlicher Entfernung ein oder zwei Zwei-Euro-Münzen oder kleine, flache Steine. In Musik, Deutsch und Sachunterricht wird mit einem (grossen) Würfel gewürfelt. Wie der Würfel den neun Feldern zugeordnet wird, ist offen und muss die Lehrperson festlegen.
@@ -2712,6 +2942,8 @@ Ein grosser Bogen Packpapier mit neun freien Flächen liegt auf dem Boden oder a
    - Musik: Fünf Würfe ergeben fünf Noten für ein kleines Musikstück.
    - Deutsch: Zwei Würfe ergeben zwei Tiere oder Märchenfiguren, die in einer selbst ausgedachten Geschichte vorkommen.
    - Sachunterricht: Ein Wurf ergibt ein Tier. Dazu sollen möglichst viele Informationen beschafft werden.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -2744,6 +2976,7 @@ Weitere Fachbeispiele:
 - Musik: Fünfmal nacheinander werden mit einem grossen Würfel Noten ermittelt (Karten mit a, h, c, d, e, f usw.). Daraus entsteht ein kleines Musikstück.
 - Deutsch: Zweimal würfeln bestimmt zwei Tiere oder Märchenfiguren für die eigene Geschichte.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 258–259.
@@ -2752,7 +2985,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 258–
 
 
 ## T2-07 Themenbörse {#t2-07}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg (Einführung von Planarbeit) · EA oder GA nach Wahl · ≈ 10–20 Min. · Vorbereitung mittel · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -2766,9 +3004,13 @@ Die Lehrperson möchte bestimmte Themen vergeben, etwa als Schülerreferate (Vor
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Karten vorbereiten.** Mögliche Themen schreibt die Lehrperson auf Karteikarten. Wo nötig, ergänzt sie diese mit untergliedernden Stichworten (sie gliedern das Thema in Teilbereiche) und mit Lesehilfen.
 2. **Themen zeigen.** Die Lehrperson legt die Karten aus, pinnt sie an die Wand oder zeigt sie digital auf dem Whiteboard.
 3. **In Ruhe wählen.** Die Lernenden suchen aus, was sie interessiert. Sie dürfen der Lehrperson Rückfragen stellen. Sie überlegen, ob sie allein oder in Gruppen arbeiten wollen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -2786,6 +3028,7 @@ Die Lehrperson möchte bestimmte Themen vergeben, etwa als Schülerreferate (Vor
 
 Als Einführung in die Planarbeit (→ [T11-05](#t11-05)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 258–260.
@@ -2794,7 +3037,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 258–
 
 
 ## T2-08 Welcome Diversity {#t2-08}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg (Kennenlernen) · PL im Stehkreis · ca. 10 Min. · Vorbereitung gering (ohne Material) · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -2808,12 +3056,16 @@ Alle stehen in einem grossen Kreis. Die Moderation nennt ein Merkmal, zum Beispi
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Kreis bilden.** Alle stellen sich in einem grossen Kreis auf.
 2. **Merkmal nennen.** Die Moderation nennt ein Merkmal.
 3. **In die Mitte treten.** Alle, auf die es zutrifft, gehen in die Kreismitte und lassen sich anschauen.
 4. **Wortlos zurück.** Sie kehren in den Aussenkreis zurück, ohne ein Wort gesagt zu haben.
 5. **Applaus.** Die Personen im Stehkreis dürfen applaudieren.
 6. **Wiederholen.** Die Schritte 2 bis 5 laufen mit weiteren Merkmalen ab.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -2836,6 +3088,7 @@ Alle stehen in einem grossen Kreis. Die Moderation nennt ein Merkmal, zum Beispi
 
 Ein Uni-Seminar dient als Beispiel. Die Moderation nennt Merkmale wie das Mitorganisieren eines Streiks, einen Aufenthalt in Afrika oder China oder die Befürchtung, den falschen Beruf gewählt zu haben. Wer das von sich sagen kann, tritt in die Mitte, lässt sich anschauen und geht wortlos zurück, während der Stehkreis applaudieren darf.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 260–261.
@@ -2844,7 +3097,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 260–
 
 
 ## T2-09 Grosse Maschine {#t2-09}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg (Warm-up) · PL im Stehkreis · ≈ 5–10 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -2859,6 +3117,8 @@ Die Gruppe formt aus den eigenen Körpern eine Maschine. Die Spielleitung (auch 
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Stehkreis bilden.** Alle stellen sich in einem grossen Kreis auf.
 2. **Takt vergeben.** Die Spielleitung reicht einer Person ein Tamburin (Handtrommel mit Schellen) oder eine Klangschale mit Stab. Diese Person schlägt während der ganzen Übung einen gleichmässigen, nicht zu schnellen Takt.
 3. **Erste Bewegung.** Die Spielleitung holt eine erste Person in die Mitte. Sie denkt sich eine Hand-, Fuss- oder Kopfbewegung aus und wiederholt sie bis zum Ende zu jedem Taktschlag.
@@ -2867,6 +3127,8 @@ Die Gruppe formt aus den eigenen Körpern eine Maschine. Die Spielleitung (auch 
 6. **Im Takt bleiben.** Die Person mit dem Takt spielt weiter. Alle in der Mitte bewegen sich im Takt.
 7. **Maschine wächst.** Nach und nach kommen weitere Personen dazu, bis alle in der Mitte stehen. Sie bilden eine immer grössere Maschine aus vielen kleinen Teilen, zum Beispiel Zahnrädern, Pleuelstangen (Verbindungsstangen, wie sie in Motoren vorkommen) oder Schwungrädern.
 8. **Finale.** Zum Schluss gehen alle in die Knie, führen die Bewegung dabei fort, stehen wieder auf und steigern die Lautstärke ihrer Geräusche bis zum Orkan.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -2890,6 +3152,7 @@ Die Gruppe formt aus den eigenen Körpern eine Maschine. Die Spielleitung (auch 
 
 Passende Anlässe sind die Begrüssung einer Schülerin oder eines Schülers nach langer Krankheit, ein Geburtstagsgruss für die Schulleitung oder die lustbetonte Eröffnung eines arbeitsintensiven Tages.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Brenner und Brenner (2014).
@@ -2898,10 +3161,17 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 260–
 :::
 
 
+
+::: {custom-style="Zwischentitel"}
+
 **Kurzkarten**
+
+:::
+
 
 ## T2-10 Morgenkreis / Stuhlkreis {#t2-10}
 Der Morgenkreis beendet das Ankommen am Morgen: Die Klasse sitzt im Kreis und folgt fest vereinbarten Regeln. Er stammt aus der Grundschule und erfüllt dort vor allem eine sozial-emotionale Funktion, betrifft also das Miteinander und das Befinden der Gruppe. Die Lehrperson begrüsst alle, jede Person darf einen Satz zum Vortag sagen, und ein «Tageskind» leitet die zweite Hälfte der Runde. Zum Schluss erläutert die Lehrperson den Tagesablauf mit einem Piktogramm. In der Sekundarstufe (Kreisgespräch genannt) dient der Stuhlkreis als feste Sitzordnung für Arbeitsplanung, soziale Konflikte und Erfahrungsaustausch, etwa nach den Ferien oder als Klassenstunde.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2913,6 +3183,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 250.
 ## T2-11 Offener Unterrichtsbeginn {#t2-11}
 Beim offenen Unterrichtsbeginn sitzen die Lernenden früh an ihren Plätzen, reden miteinander oder arbeiten an ihrem Wochenplan, einer Liste von Aufgaben für die Woche. In den ersten 10 oder 15 Minuten führt die Lehrperson kleine Gespräche, fragt etwa nach erkrankten Geschwistern, schaut mitgebrachte Arbeitsergebnisse an und lobt. Das entlastet den späteren Unterricht, weil viele kleine Sozialkontakte schon erledigt sind. Danach folgt der Plenumsstart, etwa mit dem Morgenkreis (→ [T2-10](#t2-10)), oder die Gruppen- und Einzelarbeit geht weiter. Voraussetzung: Die Klasse arbeitet insgesamt schon auf hohem Niveau selbstständig, sonst kann sie die Offenheit nicht nutzen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 250.
@@ -2921,7 +3192,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 250.
 
 
 ## T2-12 Informierender Unterrichtseinstieg {#t2-12}
-Zu Beginn einer Stunde, Doppelstunde oder Unterrichtseinheit nennt die Lehrperson ohne Umschweife Ziel, Inhalte, Aufgabenstellung und Arbeitsschritte, aber ohne «Motivationsschnickschnack». So wissen die Lernenden, wohin die Reise geht, und das schafft Transparenz über die gesetzliche Informationspflicht hinaus. Diese Pflicht der Lehrperson steht in den meisten Schulgesetzen deutschsprachiger Länder und wird oft gebrochen. Einen Zeitpunkt schreibt das Gesetz nicht vor, Absichten zeitweise zurückzuhalten kann sinnvoll sein, in aller Regel wird aber zu Beginn einer Einheit informiert. Möglich ist ein Tafelanschrieb zu Aufgabe, Arbeitsschritten und angestrebten Ergebnissen, mit mündlich ergänztem Ziel, oder bei individualisierendem Unterricht eine selbst erstellte Lernlandkarte.
+Zu Beginn einer Stunde, Doppelstunde oder Unterrichtseinheit nennt die Lehrperson Ziel, Inhalte, Aufgabenstellung und Arbeitsschritte ohne «Motivationsschnickschnack». Diese Transparenz geht über die gesetzliche Informationspflicht hinaus, die in den meisten Schulgesetzen deutschsprachiger Länder steht und oft gebrochen wird. Einen Zeitpunkt schreibt das Gesetz nicht vor, es kann sinnvoll sein, Absichten zeitweise zurückzuhalten. Möglich ist ein Tafelanschrieb zu Aufgabe, Arbeitsschritten und angestrebten Ergebnissen mit mündlich ergänztem Ziel, bei individualisierendem Unterricht auch eine selbst erstellte Lernlandkarte.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2932,7 +3204,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 251.
 
 
 ## T2-13 Übende Wiederholung {#t2-13}
-Zu Beginn der Stunde wird das bereits Gelernte wieder ins Gedächtnis gerufen, wie bei einem Fortsetzungsroman mit einer kurzen Information über den bisherigen Verlauf. Die Lehrperson hält die Phase möglichst kurz und vermeidet stures Wiederholen des Vortags. Hin und wieder gibt sie ihr einen konstruktiven Dreh, damit auch leistungsstärkere Lernende nicht gelangweilt werden. Beim Aufrufen ist auf Gerechtigkeit zu achten, und wer durch die Frage überfordert wäre, wird bewusst nicht aufgerufen. Ähnlich wirken Kopfrechnen, Vokabelabfragen oder das Singen eines Lieds (→ [T2-01](#t2-01)): Sie stellen die Klasse mental auf das Fach um.
+Zu Beginn der Stunde wird das bereits Gelernte wieder ins Gedächtnis gerufen, möglichst kurz und ohne stures Wiederholen des Vortags. Hin und wieder gibt die Lehrperson der Phase einen konstruktiven Dreh, damit auch leistungsstärkere Lernende nicht gelangweilt werden. Beim Aufrufen achtet sie auf Gerechtigkeit und ruft bewusst niemanden auf, der durch die Frage überfordert wäre. Ähnlich stellen Kopfrechnen, Vokabelabfragen oder das Singen eines Lieds die Klasse mental auf das Fach um (→ [T2-01](#t2-01)).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2945,6 +3218,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 252; e
 ## T2-14 Hausaufgabenkontrolle {#t2-14}
 Bei der Hausaufgabenkontrolle prüft die Lehrperson im Unterricht, was die Lernenden zu Hause erledigt haben; für viele erfahrene Lehrpersonen gehört sie zum Standard des Einstiegs. Sie löst nicht nur Probleme, sondern schafft auch neue, etwa wenn nur Vollständigkeit und Korrektheit zählen oder viele Fehler längere Wiederholungen erzwingen. Im Plenum lohnt sie sich nur, wenn die Hausaufgaben ohne Umweg auf das neue Stundenziel hinführen. Hausaufgaben ohne Bezug zum neuen Thema kontrolliert man besser ausserhalb der Stunde, auch digital, was Mehraufwand bedeutet. Er lohnt sich laut Autorenschaft fast immer: Die Lehrperson prüft in Ruhe den Leistungsstand, die Lernenden erleben, dass Hausaufgaben ernst genommen werden.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 252.
@@ -2953,7 +3227,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 252.
 
 
 ## T2-15 Advance Organizer {#t2-15}
-Ein Advance Organizer (locker übersetzt *Vorwärts-Aufklärer*) ist eine allgemeine gedankliche Struktur, die die Lehrperson beim Start eines neuen Unterrichtsblocks vorgibt. Der Begriff stammt von David Ausubel, einem Kognitionspsychologen (Forscher, der untersucht, wie Menschen denken und lernen). Er schlägt eine Brücke zum Vorwissen: Die Lernenden verknüpfen die gebotenen Begriffe, Kategorien und Strukturen miteinander und mit dem Vorwissen, sodass «Ankerideen» entstehen. Es bietet sich an, den Organizer visuell darzustellen, z. B. als Conceptmap (Begriffsnetz; → [T3-02](#t3-02)). Nach Hattie (2013) hilft er leistungsstarken Lernenden beim Behalten; die Befunde gehen aber auseinander, und leistungsschwächere Lernende, denen abstrakte Kategorien schwerfallen, haben wenig davon.
+Ein Advance Organizer (locker übersetzt *Vorwärts-Aufklärer*) ist eine allgemeine gedankliche Struktur, die die Lehrperson beim Start eines neuen Unterrichtsblocks vorgibt. Das Konzept des Kognitionspsychologen David Ausubel schlägt eine Brücke zum Vorwissen, sodass beim Verknüpfen der neuen Begriffe und Strukturen «Ankerideen» entstehen. Es bietet sich an, den Organizer visuell darzustellen, etwa als Conceptmap (→ [T3-02](#t3-02)). Nach Hattie (2013) hilft er Leistungsstarken beim Behalten, doch die Befunde gehen auseinander, und Leistungsschwächere haben wenig davon.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2966,6 +3241,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 253.
 ## T2-16 Mündliches Abfragen {#t2-16}
 Die Lehrperson erfragt, was die Klasse schon zum neuen Thema weiss (Vorverständnis). Sie sortiert die Antworten inhaltlich, hält sie als Stichworte an der Tafel fest und versieht sie mit Überschriften; auch ohne Tafelanschrieb ist das möglich. In der Variante «Schüler-Lehrer» stellt eine vorbereitete Schülerin oder ein Schüler die Fragen und entscheidet, auch mit Hilfe der Lehrperson, ob eine Antwort stimmt. Die Lernenden dürfen nicht den Eindruck bekommen, nur das Erwünschte werde festgehalten, denn das Vorgehen verläuft meist stark lehrerzentriert. Vorher klären, warum die Erfahrungssicherung (das Festhalten der Schülererfahrungen) wichtig ist und wo sie später in Erarbeitung und Ergebnissicherung genutzt werden.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 254.
@@ -2975,6 +3251,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 254.
 
 ## T2-17 Sprechsteinrunde {#t2-17}
 Die Sprechsteinrunde ist eine ritualisierte (nach festen, immer gleichen Regeln ablaufende) Alternative zum mündlichen Abfragen (→ [T2-16](#t2-16)), das oft stark lehrerzentriert verläuft. Sie passt, wenn sich alle zu einer präzise ausformulierten Frage äussern sollen, auch als Reflexionsform (→ [T7-02](#t7-02)). Ein Sprechstein, z. B. ein Stein, der gravierte Zahn eines Wals oder eine Glaskugel, geht reihum, am besten im Stuhlkreis statt durch die Tischreihen. Nur wer ihn hält, spricht, und zwar in Ich-Form ohne pauschale Betrachtungen; wer nichts sagen möchte, reicht ihn ohne Kommentar weiter. Die Lehrperson klärt vorab, wie und wo sie die Schülererfahrungen später in Erarbeitung und Ergebnissicherung nutzt.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -2986,6 +3263,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 256; z
 ## T2-18 Themenbezogene Selbstdarstellung {#t2-18}
 Vor der Arbeit an einem Thema machen die Lernenden sichtbar, was sie dazu schon denken, und die Lehrperson greift das später wieder auf. Das passt zu sozialkundlichen, historischen, politischen, philosophischen und religiösen Themen, zu denen die Lernenden schon eine Einstellung haben. Mündlich geht das zu Impulsen wie dem eigenen Beruf im Jahr 2030 oder dem, was man vom Test am Ende der Einheit erhofft und befürchtet. Schriftlich entsteht ein Text für das Portfolio, bildnerisch ein Selbstdarstellungsbogen, der mit den anderen im Galeriegang an der Klassenwand betrachtet wird (→ [T3-05](#t3-05)). In neuen Gruppen zählt die Biografie, in vertrauten Klassen die Sicht auf das neue Thema; wichtig ist ein Klima ohne Angst vor Kritik.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 256–257.
@@ -2996,6 +3274,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 256–
 ## T2-19 Fantasiereise {#t2-19}
 Die Fantasiereise ist eine einfache Meditationstechnik (ein Verfahren zur inneren Sammlung und Entspannung): Die Lehrperson erzählt eine geschickt gestaltete Reisegeschichte. Lassen sich die Lernenden darauf ein, tauchen sie entspannt ins Thema ein und bauen innere Bilder auf, die danach behutsam einbezogen werden. Dabei werden bestimmte Regeln eingehalten, auf die Atemtechnik geachtet und der eigene Körper bewusst wahrgenommen; welche Regeln das sind, wird nicht ausgeführt. Die geschlossene Form hat genaue räumliche und zeitliche Vorgaben, die offene überlässt das Erleben stärker der Fantasie. Die Methode ist anspruchsvoll: Die Lehrperson sollte sie vorher mehrfach bei sich selbst und mit anderen ausprobieren.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 256–257.
@@ -3005,6 +3284,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 256–
 
 ## T2-20 Stadtspaziergang {#t2-20}
 Der Stadtspaziergang ist ein Warm-up, also eine körperbezogene Einstiegsübung: Die ganze Klasse «geht» gedanklich gemeinsam durch eine Stadt. Sie kann auf Dinge einstimmen, die in der neuen Einheit genauer angeschaut werden. Alle kommen auf eine Spielfläche von mindestens sechs mal sechs Metern, besser etwas grösser. Die Lehrperson steht in der Mitte und erzählt von erdachten Begegnungen, etwa Wochenmarkt, Strassenmusikant, Regen oder Schulleiterin. Auf jede Beschreibung hin nehmen die Lernenden eine eigene Haltung ein.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -3030,7 +3310,13 @@ Die Kriterien 2 und 3 ergeben sich nicht von selbst. Die Lehrperson soll die Ler
 
 Die Gruppe enthält acht ausführliche Karten und mehrere Kurzkarten. Zur Erarbeitung: Mindmapping (→ [T3-01](#t3-01)) und Conceptmapping (→ [T3-02](#t3-02)) ordnen Zusammenhänge zeichnerisch, das Placemat (→ [T3-03](#t3-03)) bündelt die Ideen einer Vierergruppe in einem gemeinsamen Ergebnis. Zur Ergebnissicherung: Die mündliche Zusammenfassung (→ [T3-04](#t3-04)) ist die Standardform, Arbeitsergebnisse vorzustellen und auszuwerten. Der Galeriegang (→ [T3-05](#t3-05)) zeigt Gruppenergebnisse auf Postern. Das Vier-Ecken-Gespräch (→ [T3-06](#t3-06)), die Fishbowl (→ [T3-07](#t3-07)) und das Stumme Schreibgespräch (→ [T3-08](#t3-08)) vertiefen. Kurzkarten behandeln ausserdem Arbeitstechniken, Lernstrategien, Querschnittaufgaben und das Üben.
 
+
+::: {custom-style="Zwischentitel"}
+
 **Auf einen Blick**
+
+:::
+
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
@@ -3044,7 +3330,12 @@ Die Gruppe enthält acht ausführliche Karten und mehrere Kurzkarten. Zur Erarbe
 | [T3-08](#t3-08) | Stummes Schreibgespräch | Sicherung, Reflexion, Einstieg · GA / PL schriftlich · 20 + 10 Min. · Vorbereitung gering · Selbstständigkeit hoch |
 
 ## T3-01 Mindmapping {#t3-01}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung (auch Einstieg, Sicherung) · EA / TA → PL · ≈ 15–20 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 Eine Mindmap ist eine «selbst hergestellte Gedankenlandkarte». In der Mitte eines Blattes steht das Thema. Von dort gehen Äste mit Unterpunkten nach aussen, ähnlich wie bei einem Baum. So wird auf einen Blick sichtbar, wie die Teile eines Themas zusammenhängen. Das Schema ist einfach und streng vorgegeben. Die meisten Lernenden kennen es aus der Sekundarstufe I oder der Grundschule.
@@ -3059,10 +3350,15 @@ Eine Mindmap ist eine «selbst hergestellte Gedankenlandkarte». In der Mitte ei
 Sozialform bei der Herstellung: Einzelarbeit oder Tandem (Zweiergruppe).
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 1. **Thema eintragen.** Das Thema steht im Mittelkreis des Blattes. Meist gibt die Lehrperson es vor.
 2. **Hauptäste setzen.** Vier, fünf oder höchstens sechs Unterpunkte werden als Hauptäste notiert. Sie folgen dem Uhrzeigersinn und beginnen bei 13 Uhr.
 3. **Äste ausbauen.** Bei Bedarf kommen weitere Unterpunkte dazu, als Nebenäste oder Zweige.
 4. **Präsentieren.** Ist es vorgesehen, stellen die Lernenden ihre Mindmap im Plenum vor.
+
+:::
 
 ### Material und Vorbereitung
 Nötig ist ein Blatt. Die Mindmap entsteht von Hand oder digital. Die Lehrperson legt fest, ob und welche Hauptäste vorgegeben werden.
@@ -3082,6 +3378,7 @@ Nötig ist ein Blatt. Die Mindmap entsteht von Hand oder digital. Die Lehrperson
 ### Beispiel
 Eine handgezeichnete Mindmap für Lehramtsstudierende in Oldenburg behandelt das Thema Direkte Instruktion. Von der Mitte gehen Hauptäste ab, unter anderem zu Definition, typischen Handlungsmustern (Text- und Tafelarbeit, gelenkte Unterrichtsgespräche, Lehrervortrag, Schülerreferat), Funktionen im Unterricht, Prozess, Verbesserungsmöglichkeiten, Forschungsergebnissen und Kritik. Die Beispiel-Mindmap hat etwa sieben Hauptäste, das Schema sieht vier bis höchstens sechs vor.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.2, S. 264–265.
@@ -3090,7 +3387,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.2, S. 264–
 
 
 ## T3-02 Conceptmapping {#t3-02}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung (auch Einstieg) · EA → TA → PL · 20 Min. bis zur Tandem-Vorstellung · Vorbereitung mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 Beim Conceptmapping erstellen die Lernenden eine Grafik mit zentralen, einander zugeordneten Begriffen (concepts). Das Ergebnis heisst Conceptmap. Die Lernenden schneiden vorgegebene Schlüsselbegriffe aus, legen sie auf einem Papierbogen aus und verbinden sie durch Über- und Unterordnungen, Pfeile oder Einkreisungen. Das Gehirn denkt so gut wie nie linear, sondern vernetzt, und bevorzugt Bilder statt langer Sätze.
@@ -3104,6 +3406,9 @@ Beim Conceptmapping erstellen die Lernenden eine Grafik mit zentralen, einander 
 Die Methode folgt dem Schema Think-Pair-Share (→ [T5-03](#t5-03)): zuerst Einzelarbeit, dann Tandem (Zweiergruppe), dann Plenum.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 1. **Begriffe erhalten.** Jede Person erhält vorbereitete Kästchen mit den Schlüsselbegriffen der neuen Einheit, in zufälliger Reihenfolge. Dazu gibt es eine Schere, einen Papierbogen und Klebstoff.
 2. **Zentrale Begriffe wählen.** Die Lernenden wählen zwei oder drei Begriffe, die ihnen zentral erscheinen, im Beispiel zum Klimawandel. Sie platzieren sie auf dem Blatt.
 3. **Zuordnen.** Die übrigen Begriffe werden den zentralen zugeordnet. Die Zettel werden so lange verschoben, bis die Person zufrieden ist.
@@ -3111,6 +3416,8 @@ Die Methode folgt dem Schema Think-Pair-Share (→ [T5-03](#t5-03)): zuerst Einz
 5. **Ergänzen und aufkleben.** Eigene Begriffe dürfen dazukommen, andere dürfen wegfallen. Zum Schluss wird das Ergebnis aufgeklebt.
 6. **Tandem (nach 20 Min.).** Die Lernenden stellen ihre Conceptmap der Partnerin oder dem Partner vor und kommentieren sie kritisch. Wenn nötig, ändern sie noch etwas.
 7. **Plenum.** Alle Conceptmaps werden präsentiert und diskutiert.
+
+:::
 
 ### Material und Vorbereitung
 Die Lehrperson erteilt den Arbeitsauftrag und bereitet die Liste mit den Schlüsselbegriffen vor. Benötigt werden die Begriffsliste in kleinen Kästchen, eine Schere, ein Bogen Papier und Klebstoff. Im Beispiel Klimawandel kommt ein komplexer Sachtext als Grundlage dazu. Conceptmapping ist sehr gut digital durchführbar.
@@ -3127,10 +3434,16 @@ Die Lehrperson erteilt den Arbeitsauftrag und bereitet die Liste mit den Schlüs
 - Verwandte Methoden: → [T3-01](#t3-01) Mindmapping und → [T3-03](#t3-03) Placemat. Das → [T3-06](#t3-06) Vier-Ecken-Gespräch nutzt das Conceptmapping-Muster, um Schlüsselbegriffe in Beziehung zu setzen.
 
 ### Was die Forschung sagt
+
+::: {custom-style="Forschung"}
+
 Nach Hattie und Zierer (2020) erreicht Conceptmapping eine Effektstärke von d = 0,61. Der Wert d misst, wie stark eine Massnahme den Lernerfolg steigert. Meyer/Junghans halten die Methode für gut erforscht und schreiben, ihre hohe Lernwirksamkeit sei nachgewiesen; in der Fussnote nennen sie dafür diesen Wert (S. 265). Für den Unterricht heisst das: Conceptmapping eignet sich, wenn die Lernenden komplexe Fachzusammenhänge durchdringen und verdichten sollen. (Zur Einordnung von Effektstärken → [B2](#b2).)
+
+:::
 
 ### Beispiel
 In der Sekundarstufe II soll die Klasse einen komplexen Sachtext zum Klimawandel durchdringen, um danach darüber ins Gespräch zu kommen. Nach dem Schema Think-Pair-Share visualisieren die Lernenden zuerst ihre eigenen Vorstellungen. Eine Beispiel-Conceptmap beginnt mit der Verbrennung von Kohle, Öl und Erdgas und der Freisetzung von CO2. Von dort führen Pfeile zu den Kästen Ozean (Versauerung, Auflösung von Kalkschalen, Absterben von Korallenriffen) und Atmosphäre (Treibhauseffekt, Zunahme von Stürmen und Starkregenereignissen). Der Treibhauseffekt führt zum hervorgehobenen Kasten Erwärmung. Von dort geht es weiter zur Gletscherschmelze (Meeresspiegelanstieg, Überflutung von Küstenregionen) und zum Auftauen von Permafrostböden (Freisetzung von Methan).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -3140,7 +3453,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.2, S. 265–
 
 
 ## T3-03 Placemat {#t3-03}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung, Sicherung · GA (vier) mit EA → PL · ≈ 20–30 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 Das Placemat ist eine kooperative Form des Arbeitens (ein Handlungsmuster, also eine wiederkehrende Form, Unterricht zu gestalten). Vierergruppen arbeiten an einem grossen Papierbogen mit fünf Feldern: vier Randfelder, eines pro Person, und ein Gemeinschaftsfeld in der Mitte. Zuerst notiert jede Person allein Stichwörter, Thesen oder Antworten. Dann stellen alle der Reihe nach vor, was sie geschrieben haben, und erarbeiten gemeinsam eine Antwort für das Mittelfeld. Die Methode verbindet Gruppengespräch, Textarbeit und Visualisierung (Sichtbarmachen durch Notieren und Zeichnen).
@@ -3153,12 +3471,17 @@ Das Placemat ist eine kooperative Form des Arbeitens (ein Handlungsmuster, also 
 Das Think-Pair-Share-Muster (→ [T5-03](#t5-03)) bildet die Grundlage. Sozialform: Vierergruppen mit Einzelarbeit und Gruppengespräch, danach Präsentation im Plenum.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 1. **Vorbereiten.** Es werden Vierergruppen gebildet. Sie sitzen um einen oder zwei zusammengeschobene Tische. Jede Gruppe bekommt ein DIN-A3-Blatt oder einen Flipchart-Bogen. Auf dem Bogen sind fünf Felder vorgezeichnet, in der Mitte liegt das Gemeinschaftsfeld.
 2. **Thema erläutern.** Die Lehrperson erklärt das Thema, zu dem das Placemat durchgeführt wird.
 3. **Einzelarbeit.** Die vier Lernenden beschriften je ein Feld mit ihrem Namen. Sie tragen Stichwörter, Thesen oder Antworten in ihr Feld ein.
 4. **Vorstellen.** Reihum berichtet jede Person der Gruppe, was in ihrem Feld steht.
 5. **Gemeinsame Antwort.** Auf Basis der vier Einzellösungen erarbeitet die Gruppe eine Antwort, die alle tragen. Sie kommt ins Gemeinschaftsfeld in der Mitte.
 6. **Präsentieren.** Die Gruppen stellen ihr Ergebnis im Plenum vor. Auch ein Galeriegang ist gut möglich (→ [T3-05](#t3-05)).
+
+:::
 
 ### Material und Vorbereitung
 Pro Gruppe braucht es einen Bogen DIN-A3-Papier oder ein Flipchart-Blatt mit fünf markierten Feldern. Die Gruppen sitzen um einen oder zwei zusammengeschobene Tische. Je nach Gruppengrösse sind auch drei, fünf oder sechs Felder möglich.
@@ -3179,6 +3502,7 @@ Pro Gruppe braucht es einen Bogen DIN-A3-Papier oder ein Flipchart-Blatt mit fü
 ### Beispiel
 In einem Geschichtskurs der Oberstufe vergleichen die Gruppen das eigene Geschichtsbuch mit Yuval Hararis Bestseller *Eine kurze Geschichte der Menschheit*. Sie suchen die wesentlichen Unterschiede in Schwerpunktsetzung und Quellennutzung. Die vier Einzelfelder tragen je einen Namen und Stichpunkte. Im Mittelfeld hält die Gruppe die gemeinsame Position fest, getrennt nach Schwerpunktsetzung und Quellennutzung. Ein Eintrag zur Quellennutzung beginnt etwa mit der Beobachtung, was auf den ersten 200 Seiten auffällt.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.2, S. 266–267.
@@ -3187,7 +3511,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.2, S. 266–
 
 
 ## T3-04 Mündliche Zusammenfassung {#t3-04}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Sicherung · PL · ≈ 5–10 Min. pro Gruppe · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 Die mündliche Zusammenfassung ist die Standardform, Arbeitsergebnisse zu präsentieren und auszuwerten. Nach einer Gruppen- oder Einzelarbeit berichten die Lernenden mündlich vor der Klasse. Pro Gruppe spricht eine Person, danach kommen die Sprecherinnen und Sprecher der anderen Gruppen an die Reihe. Die Lehrperson kommentiert, ergänzt, lobt und kritisiert. Am Schluss fasst sie das Gesamtergebnis zusammen. Die Form wird in vielen Fächern regelmässig eingesetzt, besonders nach Gruppenunterricht, aber auch nach Einzelarbeitsphasen.
@@ -3201,10 +3530,15 @@ Die mündliche Zusammenfassung ist die Standardform, Arbeitsergebnisse zu präse
 Voraussetzung ist eine vorangegangene Gruppen- oder Einzelarbeit, aus der die Ergebnisse stammen. Beispiele für Auswertungskriterien sind die Verständlichkeit des Vortrags und die fachliche Korrektheit.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 1. **Anforderungen in Erinnerung rufen.** Die Lehrperson beendet die Arbeitsphase. Sie ruft die Anforderungen an die Präsentation in Erinnerung: Die Gruppen berichten über neue Einsichten, bleiben verständlich und nennen Probleme und Hürden.
 2. **Erste Gruppe berichtet.** Eine Schülerin oder ein Schüler erzählt, was die eigene Gruppe erarbeitet hat. Die Lehrperson kommentiert, ergänzt, lobt und kritisiert.
 3. **Weitere Gruppen berichten.** Die Sprecherinnen und Sprecher der anderen Gruppen folgen nacheinander.
 4. **Gesamtergebnis zusammenfassen.** Die Lehrperson fasst zusammen und kommentiert. Sie erläutert, wie die Ergebnisse in den nächsten Stunden genutzt werden können.
+
+:::
 
 ### Darauf achten
 - **Kriterien vorher vereinbaren:** Ohne Kriterien bleibt die Auswertung beim allgemeinen Loben und Anschauen stehen. Die Kriterien sollten zur Aufgabenstellung passen. Am besten werden sie am Ende der Einstiegsphase gemeinsam mit dem Arbeitsauftrag formuliert.
@@ -3218,6 +3552,7 @@ Voraussetzung ist eine vorangegangene Gruppen- oder Einzelarbeit, aus der die Er
 - Die Auswertungskriterien werden in der Einstiegsphase zusammen mit dem Arbeitsauftrag formuliert.
 - Verwandte Methode mit Postern: → [T3-05](#t3-05) Galeriegang. Die Gruppen stellen ihre Ergebnisse auf Postern dar, die gemeinsam abgegangen werden.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 278.
@@ -3226,7 +3561,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 278.
 
 
 ## T3-05 Galeriegang {#t3-05}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Sicherung · PL (Ergebnisse aus GA) · 15–25 Min. · Vorbereitung mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -3241,6 +3581,8 @@ Jede Kleingruppe gestaltet ein Poster zu einem Teilaspekt des Rahmenthemas. Die 
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Erarbeitung in Kleingruppen.** Die Gruppen bilden sich und bearbeiten je einen Teilaspekt des Rahmenthemas.
 2. **Poster erstellen.** Jede Gruppe gestaltet ein Poster. Gegebenenfalls gibt es vorher formulierte Auflagen, also Vorgaben, was das Poster enthalten muss.
 3. **Poster aufhängen.** Die Poster werden an den Wänden oder an Stellwänden bzw. Flipcharts (grosse Papierbögen auf Ständern) angepinnt.
@@ -3253,6 +3595,8 @@ Jede Kleingruppe gestaltet ein Poster zu einem Teilaspekt des Rahmenthemas. Die 
    - Erst zuletzt sagen sie, was sich an den Ergebnissen der anderen und an den eigenen verbessern lässt.
 
 Grundregel: Meckern ist verboten, konstruktive Kritik ist erwünscht.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -3277,6 +3621,7 @@ Grundregel: Meckern ist verboten, konstruktive Kritik ist erwünscht.
 - **Vertiefung danach:** Als zweiter Schritt nach dem Präsentieren bietet sich das Vier-Ecken-Gespräch an (→ [T3-06](#t3-06)).
 - **Placemat:** Ergebnisse aus dem Placemat lassen sich als Galeriegang präsentieren (→ [T3-03](#t3-03)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 276–280.
@@ -3285,7 +3630,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 276–
 
 
 ## T3-06 Vier-Ecken-Gespräch {#t3-06}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Sicherung, Vertiefung · GA → PL · 10–15 Min. für Präsentation und Rückfragen · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -3300,6 +3650,8 @@ Die Lehrperson hängt zentrale Kategorien (Schlüsselbegriffe zum Thema) im Raum
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Vorbereitung vor der Stunde.** Die Lehrperson hält die zentralen Kategorien auf grossen Karteikarten oder Flipchart-Bögen fest.
 2. **Karten aufhängen.** Die Lehrperson befestigt sie an der Wand, an Stellwänden oder auf dem Flipchart.
 3. **Ecken zuteilen.** Die Lernenden werden den Ecken zugeteilt.
@@ -3307,6 +3659,8 @@ Die Lehrperson hängt zentrale Kategorien (Schlüsselbegriffe zum Thema) im Raum
 5. **Beziehungen sichtbar machen.** Die Gruppe zeigt sie durch die Anordnung und durch Visualisierung, zum Beispiel mit Pfeilen, Linien oder Einkreisungen.
 6. **Präsentation (zusammen mit Schritt 7 10–15 Min.).** Die Gruppen stellen ihr Diskussionsergebnis vor.
 7. **Rückfragen.** Die Gruppen gehen auf Fragen und Anmerkungen der übrigen Lernenden und der Lehrperson ein. Die Lehrperson stellt dabei ebenfalls Rückfragen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -3325,6 +3679,7 @@ Die Lehrperson hängt zentrale Kategorien (Schlüsselbegriffe zum Thema) im Raum
 - Kombination mit dem Präsentieren der Arbeitsergebnisse: Das Vier-Ecken-Gespräch folgt auf die Präsentation (→ [T3-05](#t3-05)).
 - Verbindung mit dem Metaunterricht, also der Verständigung über das Verstehen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 280.
@@ -3333,7 +3688,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 280.
 
 
 ## T3-07 Fishbowl {#t3-07}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Sicherung, Vertiefung (auch Einstieg) · PL (Innen- und Aussenkreis) · 15–20 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -3347,11 +3707,15 @@ Die Fishbowl ist ein geschickt inszeniertes Streitgespräch. Wenige Lernende dis
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Sitzordnung aufbauen.** Die Klasse bildet einen grossen Stuhlkreis. In dessen Mitte steht ein kleinerer Kreis mit fünf Stühlen, der zum Plenum hin halb offen ist.
 2. **Thema nennen.** Die Lehrperson gibt das Thema der Diskussion bekannt.
 3. **Debatte im Innenkreis.** Fünf Lernende setzen sich in die Fishbowl und debattieren. Nur sie dürfen sprechen.
 4. **Ablösen.** Aus dem Aussenkreis kann jederzeit jemand eine Person in der Fishbowl ablösen. Dazu tippt sie der Person auf die Schulter, nimmt deren freien Stuhl und bringt die eigene Sicht ein.
 5. **Weitere Perspektiven.** Wer mitdiskutieren will, geht zum Innenkreis, tippt jemandem auf die Schulter und versucht, eine neue Perspektive einzubringen. Im Innenkreis sitzen so stets höchstens fünf Personen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -3372,6 +3736,7 @@ Die Fishbowl ist ein geschickt inszeniertes Streitgespräch. Wenige Lernende dis
 - Als Vertiefung nach der Erarbeitungsphase.
 - Das stille Gegenstück ist das → [T3-08](#t3-08) Stummes Schreibgespräch, eine Alternative zum mündlichen Gespräch.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Brenner & Brenner (2014).
@@ -3381,7 +3746,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 280–
 
 
 ## T3-08 Stummes Schreibgespräch {#t3-08}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Sicherung, Reflexion, Einstieg · GA / PL schriftlich · 20 + 10 Min. · Vorbereitung gering · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -3397,6 +3767,8 @@ Die Klasse spricht nicht, sondern tauscht sich schriftlich aus. Auf Packpapierbo
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Tische aufstellen.** Je nach Klassengrösse stehen vier, fünf oder sechs Tische bereit.
 2. **Papier auslegen.** Auf jedem Tisch liegt ein Packpapierbogen. Zwei kleinere Bogen können bei Bedarf zusammengeklebt werden.
 3. **Thema notieren.** Die Lehrperson schreibt das Thema mit einem dicken Filzstift in einen Kreis in die Bogenmitte. Denkbar sind Fragen zu den Vor- und Nachteilen der deutschen Wiedervereinigung oder zum Schulschwänzen für Fridays for Future.
@@ -3404,6 +3776,8 @@ Die Klasse spricht nicht, sondern tauscht sich schriftlich aus. Auf Packpapierbo
 5. **Schreibphase (20 Min.).** Die Lernenden kommentieren das Thema schriftlich. Jede Person darf sich auf jeden Beitrag beziehen. Mit Pfeilen und Strichen entstehen Querverbindungen zwischen einzelnen Kommentaren.
 6. **Standort.** In der Regel bleiben die Gruppen am Tisch stehen oder sitzen. Älteren Lernenden kann freigestellt werden, zu allen Tischen zu gehen.
 7. **Auswertungsgespräch (10 Min.).** Die Lehrperson entscheidet, ob sie die Inhaltsebene, die Prozessebene oder beide einbezieht.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -3430,6 +3804,7 @@ Die Klasse spricht nicht, sondern tauscht sich schriftlich aus. Auf Packpapierbo
 
 Beispielthema: Welche Vor- und Nachteile hatte die deutsche Wiedervereinigung? Die Frage steht in einem Kreis in der Mitte des Bogens.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 281–282.
@@ -3437,10 +3812,17 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 281–
 :::
 
 
+
+::: {custom-style="Zwischentitel"}
+
 **Kurzkarten**
+
+:::
+
 
 ## T3-09 Überblick über die Handlungsmuster der Erarbeitung {#t3-09}
 In der Erarbeitung arbeiten die Lernenden nach festen Abläufen, den Handlungsmustern, an einem Inhalt. Es gibt drei Gruppen, wobei die Aufzählungen Beispiele («z. B.») und keine vollständigen Listen sind: Traditionell sind Tafelarbeit, Textarbeit (einzeln oder im Plenum), gelenktes Gespräch, Diskussion, Experimentieren und Facharbeiten. Populär geworden sind neuere Muster wie Stationenlernen, Werkstattarbeit, Gruppenpuzzle, Think-Pair-Share, Placemat, Mindmapping, Conceptmapping, Schreibkonferenz und Stummes Schreibgespräch. Die Arbeit mit Arbeitsblättern ist seit Langem weit verbreitet, aber problematisch. Ausgeführte Karten: → [T3-01](#t3-01) bis [T3-03](#t3-03), [T3-08](#t3-08), [T4-05](#t4-05), [T4-07](#t4-07), [T5-01](#t5-01), [T5-03](#t5-03), [T5-09](#t5-09), [T6-05](#t6-05), [T8-06](#t8-06), [T8-07](#t8-07), [T10-05](#t10-05), [T11-12](#t11-12).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -3452,6 +3834,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3, S. 262.
 ## T3-10 Internetrecherche {#t3-10}
 Bei der Internetrecherche suchen und beurteilen die Lernenden Informationen selbst. Als Erarbeitungsmethode ist sie grundsätzlich möglich, als Einstieg meist nicht geeignet. Vor dem Start werden Nutzungsregeln und Umfang der Nutzung abgesprochen. Ohne diese Absprache sollte die Recherche nicht beginnen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.2, S. 268.
@@ -3460,10 +3843,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.2, S. 268.
 
 
 ## T3-11 Arbeitstechniken {#t3-11}
-Arbeitstechniken sind die Fertigkeiten, mit denen Lernende in der Erarbeitung zu vorzeigbaren Ergebnissen kommen. Die folgende Sammlung dient zum Auswählen. Sie ist ein Überblick, kein Lehrplan, und unvollständig. Je nach Fach, Schulform und Schulstufe muss sie ergänzt werden, denn Kompetenzen sind immer an Fachgebiete gebunden.
+Arbeitstechniken sind die Fertigkeiten, mit denen Lernende in der Erarbeitung zu vorzeigbaren Ergebnissen kommen. Zum angeleiteten Arbeiten gehören etwa Lesen, Nachschlagen, Zusammenfassen, Schreiben, Protokollieren, Zeichnen, handwerkliches Arbeiten und Präsentieren. Beim selbstständigen Arbeiten planen Lernende ihre Arbeitsschritte, beschaffen und dokumentieren Informationen, führen Portfolios und üben eigenständig. Hinzu kommen der kritische Umgang mit digitalen Medien und die Heranführung an wissenschaftliches Arbeiten, etwa durch Hypothesenbildung. Die Sammlung ist ein unvollständiger Überblick zum Auswählen, der nach Fach, Schulform und Schulstufe ergänzt werden muss.
 
-- **Angeleitetes Arbeiten:** Lesen, Nachschlagen, Zusammenfassen, Schreiben, Niederschriften und Protokolle verfassen, Zeichnen, handwerklich Arbeiten, Präsentieren (allein, im Tandem oder in der Gruppe).
-- **Selbstständiges Arbeiten:** Arbeitsschritte planen und umsetzen; Aufgaben selbstständig erledigen (z. B. Referat, Arbeitsmappe, Experiment); Informationen beschaffen und dokumentieren (Befragungen, Interviews, Beobachtungen, Tabellen); Logbücher, Lernlandkarten und Portfolios führen; digital arbeiten (Daten verwalten, im Internet recherchieren, Glaubwürdigkeit von Informationen klären, mit sozialen Medien angemessen umgehen, also Privatsphäre schützen und Mobbing melden); selbstständig üben (Lernstrategien nutzen, eigene Übungsaufgaben ausdenken); wissenschaftspropädeutisch arbeiten, also an wissenschaftliches Arbeiten herangeführt (Hypothesen formulieren, begründen oder widerlegen).
 
 ::: {custom-style="Fundstelle"}
 
@@ -3473,13 +3854,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.3, S. 268–
 
 
 ## T3-12 Lernstrategien {#t3-12}
-Lernstrategien sind Vorgehensweisen, die Lernende bewusst einsetzen und steuern. Wer das tut, kann die nächste «Zone der Entwicklung» erreichen, also das, was als Nächstes erlernbar ist. Das Bewusstmachen heisst Metakognition (Nachdenken über das eigene Denken und Lernen). Fünf Bereiche gelten in der Literatur als die wichtigsten, die Liste ist nicht vollständig.
+Lernstrategien sind bewusst eingesetzte und gesteuerte Vorgehensweisen, mit denen Lernende die nächste «Zone der Entwicklung» (das als Nächstes Erlernbare) erreichen können. Das Bewusstmachen heisst Metakognition, also Nachdenken über das eigene Denken und Lernen. Von den fünf wichtigsten Bereichen dient die Elaboration dem Vertiefen und die Reduktion dem Verdichten, vor allem durch Oberbegriffe. Dazu kommen Wiederholung und Kontrolle, etwa das Korrigieren eigener Fehler, sowie Mutzuspruch an sich selbst (motivational-emotionale Stütze). Das Ressourcenmanagement umfasst den hergerichteten Arbeitsplatz, bereitgehaltenes Lernwerkzeug und die Zeiteinteilung.
 
-- **Elaboration (Vertiefen):** ein Beispiel ausdenken, ein Bild oder eine Metapher bilden, in eigenen Worten formulieren, durch das Gegenteil verdeutlichen, an altes Wissen anknüpfen.
-- **Reduktion (Verdichten):** Oberbegriffe oder Kategorien bilden (wichtigste Teilstrategie), Lernpensum in Portionen teilen, Text auf Schlüsselsätze oder Schlüsselfragen kürzen, Mindmap oder Conceptmap anlegen.
-- **Wiederholung und Kontrolle:** prüfen, ob die Verdichtung zu plausiblen Ergebnissen geführt hat, Kontrollfragen ausdenken, eigene Fehler finden und korrigieren, Arbeitsplanung überdenken.
-- **Motivational-emotionale Stütze:** sich selbst Mut zusprechen.
-- **Ressourcenmanagement:** Arbeitsplatz herrichten, Lernwerkzeug bereithalten, Zeit einteilen.
 
 ::: {custom-style="Fundstelle"}
 
@@ -3499,6 +3875,7 @@ Arbeitsergebnisse sind die sichtbaren Lernprodukte. Beim Herstellen erwerben die
 - **Künstlerisch arbeiten:** nach Musik zeichnen oder tanzen, Pantomime, Hörspiel. Zum Beispiel können die Lernenden den Künstler Banksy nachahmen (100 Siebdrucke von Ratten mit Schablonen herstellen und heimlich mit Klebeband in der Schule verteilen).
 - **Modellieren und produzieren:** Grundriss der Schule, Stadtteilmodell, Wassermühle, Marionetten, Klassenraum gestalten.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.5, S. 270–273.
@@ -3508,6 +3885,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.5, S. 270–
 
 ## T3-14 Funktionen und Qualitätskriterien der Ergebnissicherung {#t3-14}
 Ergebnissicherung ist ein Oberbegriff: Die Ergebnisse der Erarbeitung werden präsentiert, ausgewertet, dokumentiert, beurteilt, vertieft und geübt, damit die neuen Kompetenzen gesichert sind. Teilfunktionen sind unter anderem Lob, Protokollierung, Kritik, Rückmeldung, Ergänzung, Korrektur, Wiederholung, Verallgemeinerung sowie Anwendung und Transfer (Übertragung des Gelernten in neue Zusammenhänge), wobei der Transfer oft wegfällt, weil die Zeit fehlt, und das Üben in die Hausaufgaben wandert. Vier Qualitätskriterien: die Verbindlichkeit der Ergebnisse sichern, sie kritisch, aber solidarisch bewerten, eine individuelle Bilanz ziehen sowie wiederholen, vertiefen, anwenden und transferieren. Transferkompetenz entsteht nicht von selbst, die Lehrperson zeigt Transfer und übt ihn mit den Lernenden. Bewertete und nicht bewertete Ergebnissicherung sollten klar getrennt und den Lernenden mitgeteilt werden, denn Bewertung und Ergebnissicherung zu vermischen, ist immer ein Problem.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -3519,6 +3897,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.1 und 8.4.2,
 ## T3-15 Kritische Freunde {#t3-15}
 Kritische Freunde (ein Begriff aus der Aktionsforschung) ist eine Form, Ergebnisse von Mitlernenden und die eigenen konstruktiv zu besprechen. Die Grundregel lautet: «Meckern ist verboten, konstruktive Kritik ist erwünscht». Sie passt nach der Präsentation der Arbeitsergebnisse, wobei vorab geklärt wird, ob die Ergebnisse zuerst frei angeschaut werden oder ob sofort ein Analyseauftrag mit ein oder zwei genau definierten Kriterien gilt. Die Kriterien legt man möglichst schon am Ende des Einstiegs fest, dann folgen drei Schritte: erstens konkret benennen, was positiv auffällt und für die eigene Arbeit anregend ist; zweitens beantworten, was noch nicht ausreichend geklärt ist; drittens erst jetzt sagen, was an den fremden und den eigenen Ergebnissen verbessert werden kann. Im Galeriegang (→ [T3-05](#t3-05)) übernehmen die Lernenden diese Rolle.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.2, S. 276–277.
@@ -3528,6 +3907,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.2, S. 276–
 
 ## T3-16 Ergebnissicherung durch Tafelarbeit {#t3-16}
 Die Lehrperson hält das Arbeitsergebnis in verdichteter Form an der Tafel oder am Whiteboard fest. Ein klug strukturiertes Bild kann dabei helfen. Meist erstellt sie es selbst und geht vorher herum, um den Lernstand der Einzelnen oder der Gruppen zu sehen. Vorteil: Die inhaltliche Korrektheit ist gesichert und es spart Zeit. Nachteil: Die Form ist lehrerzentriert (zur Tafelarbeit in der Erarbeitung → [T8-06](#t8-06)).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -3539,6 +3919,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 279.
 ## T3-17 Ergebnissicherung durch Hausaufgaben {#t3-17}
 Hausaufgaben sichern die Ergebnisse durch Aufgaben, die die Lernenden nach dem Unterricht zu Hause erledigen, und sind in weiterführenden Schulformen wahrscheinlich die häufigste Form der Ergebnissicherung. Die Lernwirkung ist nicht eindeutig belegt: Regelmässige Hausaufgaben und hohe Leistungen hängen zusammen, die Ursache könnte aber auch umgekehrt sein. Gut belegt ist der Disziplinierungseffekt, bei sorgfältiger Heftführung fördern Hausaufgaben Gewissenhaftigkeit, Genauigkeit, Fleiss, Ordentlichkeit und Formgefühl. Leitsatz: «Wenn schon, denn schon», also phantasievoll und durchdacht, damit sie den folgenden Unterricht bereichern. Berufseinsteigende sollen sich zunächst an der Hausaufgabenpraxis der Schule orientieren und schrittweise ein eigenes Konzept entwickeln, für die Sekundarstufen I und II zum Weiterlesen: Brumsack (2014).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 282–283.
@@ -3548,6 +3929,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.4.3, S. 282–
 
 ## T3-18 Scharnierstellen der Einzelstunde beachten {#t3-18}
 Eine Scharnierstelle ist der Übergang von einer Phase zur nächsten, etwa von der Erarbeitung zur Ergebnissicherung, an dem oft die Sozialform wechselt oder ein neues Medium ins Spiel kommt. Knifflig ist sie, weil der vorangehende Schritt ein klares, einsichtiges Ergebnis haben muss und unterschiedliche Arbeitstempi regelmässig zu Problemen führen. Bei der Auswertung einer Stunde, allein oder im Team, zeigt sich meist sofort, ob die Scharnierstelle funktioniert hat. Die Fähigkeit, Scharnierstellen in der Planung durchzudenken, wächst schrittweise. Dass eine Stelle im Nachhinein hakelig wirkt, ist kein Grund zur Beunruhigung.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -3559,6 +3941,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 283.
 ## T3-19 Reflexionsphasen einschieben {#t3-19}
 Die Klasse hält an einer Scharnierstelle kurz inne und überlegt gemeinsam, wo sie steht. Drei Leitfragen führen die Runde: Was ist bisher geschafft, was können wir damit anfangen und was machen wir im nächsten Arbeitsschritt? Das stärkt die Metakognition (Nachdenken über das eigene Denken und Lernen); Reflexivität und Kritikbereitschaft sollen wachsen. Solche Runden sind ebenso zwischendurch möglich oder am Anfang der Folgestunde, und im Plenum kann man hin und wieder eine Tuschelrunde einschieben (→ [T8-09](#t8-09)). Die Runde lohnt sich oft, aber nicht immer, nicht jede Scharnierstelle braucht sie.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 284.
@@ -3568,6 +3951,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 284.
 
 ## T3-20 Die gesamte Unterrichtseinheit in den Blick nehmen {#t3-20}
 Jede Einzelstunde hat ihren Platz in der ganzen Unterrichtseinheit, jedes Stundenende ist zugleich eine Scharnierstelle zur nächsten Stunde. Kompetenzentwicklung braucht Zeit und gut abgestimmte Lernschritte. Vor- und Rückgriffe sowie Wiederholungsschleifen müssen den Lernenden verständlich gemacht werden. Dabei hilft es, das Konzept der Einheit zu visualisieren, die ganze Einheit damit zu begleiten und die Leitfrage der Einheit in Erinnerung zu rufen. So fällt es leichter, Bezüge zu den Einzelstunden herzustellen und mit der Klasse darüber zu sprechen.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -3579,6 +3963,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 284.
 ## T3-21 Verknüpfungen zu anderen Fächern herstellen {#t3-21}
 Passende Anschlussstellen zu anderen Fächern werden gesucht und eingebunden, damit ein Thema aus mehreren Fachperspektiven betrachtet wird. Das fördert fächerübergreifendes Denken und Handeln und stärkt Persönlichkeit, Urteilsvermögen, Fachkompetenz und Verantwortungsbewusstsein. Die Vernetzung muss inhaltlich sinnvoll sein und den Wissens- und Reflexionshorizont erweitern. Andere Fächer dürfen nicht nur als Mittel für das eigene Vorhaben dienen. Beispiel Jeans: Das Ziel eines mündigen Konsumenten ist kaum erreichbar, wenn nicht Politik, Wirtschaft und Ethik zusammenkommen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 284.
@@ -3587,7 +3972,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 284.
 
 
 ## T3-22 Das Kreuz mit dem Organisationskram {#t3-22}
-Organisatorische Aufgaben sind oft unvermeidbar. Sie kosten Unterrichtszeit und bringen keinen Lerngewinn, besonders Klassenlehrpersonen sind betroffen. Deshalb möglichst viele Organisationsaufgaben auslagern und den Rest so vorbereiten, dass er zügig erledigt ist. So kommt man schnell zur Erarbeitung des neuen Stoffs. Lehrpersonen, die während der Stunde viel Organisatorisches erledigen, haben nach empirischer Forschung (Rutter et al. 1980) deutlich mehr Disziplinschwierigkeiten als jene, die zügig zur Erarbeitung übergehen.
+Organisatorische Aufgaben sind oft unvermeidbar. Sie kosten Unterrichtszeit und bringen keinen Lerngewinn, besonders Klassenlehrpersonen sind betroffen. Deshalb möglichst viele Organisationsaufgaben auslagern und den Rest so vorbereiten, dass er zügig erledigt ist. Empirische Forschung (Rutter et al. 1980) spricht für einen zügigen Übergang zur Erarbeitung. Lehrpersonen, die in der Stunde viel Organisatorisches erledigen, haben deutlich mehr Disziplinschwierigkeiten.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -3598,6 +3984,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 285.
 
 ## T3-23 Vertretungsstunden {#t3-23}
 In Vertretungsstunden übernimmt eine andere Lehrperson den Unterricht, weil die eigentliche Lehrperson verhindert ist, und die Klasse möchte oft «richtig frei», die Vertretung oft auch lieber nach Hause. Die Stunden sinnvoll nutzen, besonders wenn von der abwesenden Lehrperson kein Vorschlag zur Fortsetzung der Facharbeit vorliegt. Möglich sind ein Gespräch über den Umfang der Hausaufgaben, ein Lernquiz oder eine vorgelesene Geschichte (ein geeignetes Buch sollte im Lehrerzimmer des eigenen Fachs liegen). Traut sich die Vertretung das fachlich zu, fragt sie die Klasse, ob sie ein Thema wiederholen oder eine Kompetenz üben möchte. Einen Film zu zeigen, wie es oft geschieht, sollte unbedingt vermieden werden, eine Fundgrube mit Ideen für alle Fächer bietet Gressmann (2009).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -3615,6 +4002,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 285.
 - **Anwenden** des neuen Wissens und Könnens für den vorgesehenen Zweck
 - **Transfer** in neue Wissens- und Könnensbereiche
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.6, S. 285–286.
@@ -3623,14 +4011,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.6, S. 285–28
 
 
 ## T3-25 Üben: Techniken {#t3-25}
-Je nach Zweck und Gegenstand braucht das Üben andere Techniken.
+Je nach Zweck und Gegenstand braucht das Üben andere Techniken. Die Automatisierung, etwa von Vokabeln, Noten oder Formeln, gleicht fast dem Wiederholen und muss trotz des Etiketts «stumpfes Üben» nicht langweilig sein. Vertiefendes Üben geht über blosse Wissensaneignung hinaus, auch individuell zu Hause oder in der Peergroup (Lerngruppe Gleichaltriger). Die Anwendung erprobt neues Wissen praktisch und verwandelt träges, also ungenutztes Wissen in belangreiches Können (→ [T3-11](#t3-11)). Am anspruchsvollsten ist das Üben durch Transfer, das selbst geübt werden muss.
 
-- **Automatisierung:** oft «stumpfes Üben» genannt, muss aber nicht stumpf und langweilig sein, etwa bei Vokabeln, Noten und Formeln. Üben und Wiederholen sind hier nahezu identisch.
-- **Vertiefendes Üben:** geht über blosse Wissensaneignung hinaus. Hinzu kommt individuelles Vertiefen zu Hause oder in der Peergroup (Lerngruppe Gleichaltriger).
-- **Anwendung:** neues Wissen praktisch erproben und träges Wissen (Wissen, das nicht genutzt wird) in belangreiches Wissen und Können verwandeln. Anregungen dazu → [T3-11](#t3-11).
-- **Üben durch Transfer:** die anspruchsvollste Form, sie muss selbst geübt werden.
-
-Das Auswendiglernen von Gedichten zeigt gut, dass sich der Lerngegenstand erst im Üben endgültig erschliesst.
 
 ::: {custom-style="Fundstelle"}
 
@@ -3651,6 +4033,7 @@ Damit Üben gelingt, brauchen die Lernenden Zeit, einen gewissen Eifer (er fehlt
 - **Übetechniken für zu Hause besprechen:** Die Lehrperson spricht mit der Klasse darüber, was besonders Lernenden aus bildungsfernen Elternhäusern hilft. Dazu gehört eine «übefreundliche Lernumgebung» (ruhiger Platz, wenig Ablenkung, Belohnungen).
 
 Übe-Strategien und Gesetzmässigkeiten werden zum Unterrichtsthema gemacht. Im Ganztagsunterricht ist das Standard, es sollte es auch in Halbtagsschulen sein.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -3676,7 +4059,13 @@ Jede Gesprächsform hat eigene Regeln. Die Lernenden müssen sie kennen, über s
 
 Die meisten Gespräche finden im Plenum statt, also mit der ganzen Klasse. Gesprächsphasen gibt es auch in Gruppen, im Tandem und im Hybridunterricht mit digitalen Tools. Alle sollten sich in die Augen sehen können. Am besten gelingt das im Stuhlkreis, eine U-Form ist möglich. Sitzreihen wie im Bus gelten als unglücklich. Aktuelle Daten zur Häufigkeit fehlen; ältere Studien aus den 1980er-Jahren fanden, dass 49 % des Unterrichts aus Unterrichtsgesprächen, 7 % aus Katechisieren und nur 2 % aus Schülerdiskussionen bestanden.
 
+
+::: {custom-style="Zwischentitel"}
+
 **Auf einen Blick**
+
+:::
+
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
@@ -3688,10 +4077,15 @@ Die meisten Gespräche finden im Plenum statt, also mit der ganzen Klasse. Gespr
 | [T4-06](#t4-06) | Fragend-entwickelndes Gespräch | Erarbeitung · PL · ≈ 10–20 Min. · Vorbereitung mittel · Selbstständigkeit gering |
 | [T4-07](#t4-07) | Schülerdiskussion | Einstieg, Abschluss oder Zwischenschritt · PL · ≈ 15–30 Min. · Vorbereitung gering · Selbstständigkeit hoch |
 | [T4-08](#t4-08) | Pro-und-Kontra-Debatte | Erarbeitung / Anwendung · GA → PL · 45–60 Min. · Vorbereitung mittel · Selbstständigkeit hoch |
-| [T4-09](#t4-09) | Sprechmühle | Erfahrungen aktivieren oder Abschluss einer Sequenz · PL in Bewegung, wechselnde Paare · 15 bis max. 20 Min. · Vorbereitung gering · Selbstständigkeit mittel |
+| [T4-09](#t4-09) | Sprechmühle | Erfahrungen aktivieren oder Abschluss einer Sequenz · PL in Bewegung, wechselnde Paare · 15 bis max. 20 Min. · Vorbereitung mittel · Selbstständigkeit mittel |
 
 ## T4-01 Lehrervortrag {#t4-01}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg, Sicherung, Arbeitsauftrag · PL · 5 bis max. 10 Min. in der Sek. I · Vorbereitung mittel · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -3703,6 +4097,8 @@ Der Vortrag legt einen Zusammenhang kompakt und klar strukturiert dar. Er hat dr
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Das Vorgehen ergibt sich aus den Ratschlägen:
 
 1. **Funktion klären.** Die Lehrperson entscheidet, ob der Vortrag einstimmen, zusammenfassen oder beim Arbeitsauftrag helfen soll.
@@ -3713,6 +4109,8 @@ Das Vorgehen ergibt sich aus den Ratschlägen:
 6. **Vortragen.** Die Lehrperson trägt kurz und lebendig vor, mit Blickkontakt und passender Körpersprache. Zwischen- und Verständnisfragen sind nicht zugelassen.
 7. **Auswerten.** Im Auswertungsgespräch stellen die Lernenden ihre Fragen.
 8. **Verknüpfen.** Die Lehrperson leitet zum nächsten Schritt über, z. B. mit dem Satz: «So, jetzt wisst Ihr, worum es im neuen Thema gehen wird.» Danach wird gemeinsam überlegt, wie am Thema weitergearbeitet wird.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -3741,7 +4139,12 @@ Raum ist der Klassenraum. Je nach Vorbereitung braucht es einen Spickzettel oder
 
 ### Was die Forschung sagt
 
+::: {custom-style="Forschung"}
+
 In einer Studie an Studierenden konnten nach einer 60-minütigen Vorlesung nur 25 Prozent der Inhalte aktiv wiedergegeben werden (Recall). Beim Wiedererkennen mit Auswahlantworten (Recognition) waren es rund 60 Prozent (S. 294). Für den Unterricht heisst das: Nach einmaligem Hören bleibt nur ein Teil haften, daher die Ergebnissicherung vorher planen.
+
+:::
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -3751,7 +4154,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.2.1, S. 292–
 
 
 ## T4-02 Zettelreferat {#t4-02}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg, Erarbeitung · PL im Stuhlhalbkreis · 10–15 Min. · Vorbereitung mittel · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -3763,10 +4171,14 @@ Die Klasse kann die Karten mitverschieben, ergänzen und das Referat vertiefen. 
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Vorbereitung.** Die Lehrperson bringt 10, höchstens 20 Karteikarten mit. Darauf stehen die Hauptbotschaften des Vortrags, mit dickem Filzstift geschrieben.
 2. **Vortrag mit Ablegen.** Die Lehrperson trägt die Botschaften anhand der Karten vor und legt sie dabei auf dem Boden ab. Sie ordnet und gruppiert sie und versieht sie mit Teilüberschriften. Fotos, Formeln oder Grafiken können die Karten veranschaulichen. Einfache Relationen, also Verbindungen zwischen Inhalten (Pfeile, Summenzeichen, Klammern), kommen auf längliche Zettel.
 3. **Weiterarbeit.** Nach dem Referat wird mit den Zetteln weitergearbeitet. Die Lernenden können die Karten neu anordnen oder zu Pro- und Kontrathesen (Behauptungen dafür und dagegen) weiterverarbeiten.
 4. **Sicherung.** Die Karten werden in ihrer endgültigen Anordnung an die Wandtafel gepinnt und abfotografiert. In der nächsten Stunde dient das Foto der Weiterarbeit.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -3786,6 +4198,7 @@ Gebraucht werden 10, höchstens 20 Karteikarten, einfarbig oder farblich variier
 - Ein Whiteboard (weisse Schreibtafel) bietet ähnliche technische Möglichkeiten zum Überarbeiten. Das unmittelbare Verschieben und Ergänzen der Karten von Hand bringt aber deutliche Vorteile.
 - → [T4-01](#t4-01) Lehrervortrag.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.2.2, S. 294–295.
@@ -3794,7 +4207,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.2.2, S. 294–
 
 
 ## T4-03 Schülerreferat {#t4-03}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg, Sicherung, Arbeitsauftrag (wie beim Lehrervortrag, → [T4-01](#t4-01)) · EA-Vorbereitung → PL · ≈ Vorbereitung über Tage, Vortrag kurz · Vorbereitung mittel (zwei Vorbesprechungen) · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -3805,6 +4223,8 @@ Beim Schülerreferat stellt eine Schülerin oder ein Schüler einen Lehrinhalt k
 Die referierende Person steigert ihre Sach- und Methodenkompetenzen, also Fachwissen und Können im Umgang mit Arbeitsweisen. Das geschieht durch Lernen durch Lehren: Man lernt, indem man den Stoff anderen erklärt. Referieren zu können, ist ein wichtiges Ausbildungsziel, unabhängig vom Inhalt. Es wird später im Berufsleben von Absolventinnen und Absolventen aller Schulformen erwartet. Das Referat kann dieselbe Phase füllen wie der Lehrervortrag: Einstieg, Ergebnissicherung oder Klärung eines Arbeitsauftrags.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
 
 Das Vorgehen ergibt sich aus den Ratschlägen:
 
@@ -3817,6 +4237,8 @@ Das Vorgehen ergibt sich aus den Ratschlägen:
 7. **Rahmen mitteilen.** Vor dem Referat steht fest, ob und nach welchen Kriterien benotet wird. Die Hilfe durch Eltern wird offen geregelt, z. B. mit einer Erklärung der Schülerin oder des Schülers über deren Umfang, ähnlich wie bei einer Bachelor- oder Masterarbeit.
 8. **Referat halten.** Bei einem geteilten Referat folgt dazwischen die Tuschelrunde.
 9. **Feedback geben.** Die Lehrperson gibt ein differenziertes mündliches, gegebenenfalls auch schriftliches Feedback.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -3840,7 +4262,12 @@ Zum Vergleich dauert ein Lehrervortrag in der Sekundarstufe I 5 bis max. 10 Minu
 
 ### Was die Forschung sagt
 
+::: {custom-style="Forschung"}
+
 Nach Hage et al. (1985) lag der Anteil des Schülerreferats am gesamten Unterricht der Sekundarstufe I bei 5,55 Prozent (S. 296). Meyer und Junghans halten das für viel und vermuten, der heutige Wert liege noch etwas höher. Für den Unterricht heisst das: Das Schülerreferat nimmt einen spürbaren Teil der Unterrichtszeit ein.
+
+:::
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -3850,7 +4277,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.2.3, S. 296–
 
 
 ## T4-04 Geschichtenerzählen {#t4-04}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg (auch Tages- und Wochenschluss) · PL · ≈ 10–15 Min. · Vorbereitung mittel · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -3871,11 +4303,15 @@ Eine Geschichte eignet sich auch am Ende eines arbeitsreichen Tages oder einer W
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Das Vorgehen ergibt sich aus den Ratschlägen:
 
 1. **Geschichte ankündigen.** Die Lehrperson kündigt an, dass sie eine Geschichte erzählt. So entsteht eine Erwartungshaltung.
 2. **Erzählen oder vorlesen.** Dabei achtet die Lehrperson auf Anschaulichkeit, Körpersprache, Pausen und auf das Lokalisieren, Personalisieren und Dramatisieren.
 3. **Gespräch anschliessen.** Gefühle, Fantasien und Ängste der Lernenden können im Gespräch reflektiert werden.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -3906,6 +4342,7 @@ Beim ersten Mal hilft ein Spickzettel. Als Halt eignen sich eine Marionette, ein
 
 Reihum-Geschichte: Die Lehrperson beginnt mit einem Fünf-Mark-Stück. Es kommt frisch aus der Münze und wird gleich bei einem Banküberfall zum Opfer. Die Lernenden spinnen die Geschichte reihum weiter. Im Fachunterricht der Oberstufe erzählen die Lernenden die Geschichte einer Entdeckung nach. Beispiele sind die Suche nach dem Quellfluss des Nils oder Marie Curies Entdeckung der Radioaktivität.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.2.4, S. 297–301.
@@ -3914,7 +4351,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.2.4, S. 297–
 
 
 ## T4-05 Gelenktes Unterrichtsgespräch {#t4-05}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg, Erarbeitung, Sicherung · PL · ≈ 10–20 Min. · Vorbereitung gering · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -3933,6 +4375,8 @@ Einsetzen lässt es sich beim Einstieg in ein neues Thema, bei der Auswertung ei
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Eine feste Schrittfolge gibt es nicht. Die Planung ist eher einfach, die Durchführung deutlich schwieriger, weil unerwartete Äusserungen auftauchen. Aus den Ratschlägen ergibt sich dieser Weg:
 
 1. **Vorab die Funktion klären.** Soll das Gespräch ein Thema eröffnen, Ergebnisse auswerten oder festigen?
@@ -3940,6 +4384,8 @@ Eine feste Schrittfolge gibt es nicht. Die Planung ist eher einfach, die Durchf�
 3. **Die Gesprächsform ansagen.** Die Lernenden erfahren, was sie im Gespräch lernen sollen.
 4. **Mit Fragen und Impulsen führen.** Kommt die Klasse nicht weiter, hilft ein kurzer Input, etwa eine Begriffsklärung, eine Wiederholung oder ein Medium (Bild, Text, Demonstration).
 5. **Zwischenergebnisse festhalten.** Oft entsteht dabei ein Tafelbild (→ [T8-06](#t8-06)).
+
+:::
 
 ### Material und Vorbereitung
 
@@ -3965,6 +4411,7 @@ Gebraucht werden die Tafel für Zwischenergebnisse und bei Bedarf Medien wie Bil
 
 Bei jüngeren Kindern zeigt sich die Einklinkfunktion deutlich. In Grundschulklassen melden sich immer wieder Kinder laut schnipsend, obwohl sie die gewünschte Antwort beim bisherigen Stand des Gesprächs noch gar nicht geben können. Sie tun es, weil es einfach schön ist, an die Reihe zu kommen. Ältere Lernende bleiben dezenter und zeigen oft selbst bei voller Konzentration ein Pokerface.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.2, S. 305–308.
@@ -3973,7 +4420,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.2, S. 305–
 
 
 ## T4-06 Fragend-entwickelndes Gespräch {#t4-06}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung · PL · ≈ 10–20 Min. · Vorbereitung mittel · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -3985,12 +4437,16 @@ Die Lernenden sollen ihre Denkschritte aus eigener Kraft entwickeln und dabei Vo
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Ein nummeriertes Ablaufschema gibt es nicht, wohl aber eine Vorgehenslogik:
 
 1. **Anknüpfen.** Die Lehrperson greift Vorkenntnisse und das Argumentationsvermögen der Klasse auf. Auch ein stummer Impuls (eine Demonstration ohne Worte, wie im Beispiel Wagenschein unten) kann den Anfang machen.
 2. **Fragend entwickeln.** Der Zusammenhang wächst aus dem Blickwinkel und der Ausdrucksweise der Lernenden. Die Lehrperson folgt ihren Denkbewegungen.
 3. **Umwege nutzen.** Missverständnisse werden aufgegriffen, Um- und Irrwege zugelassen und gezielt für die Lösung genutzt.
 4. **Sparsam lenken.** Wenige, aber absolut treffsichere Fragen und Impulse führen dazu, dass die Klasse die Lösung selbst findet.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4014,6 +4470,7 @@ Verwandt sind die anderen Gesprächsformen mit hoher Lenkung: gelenktes Gespräc
 - **Copei:** Ein Junge bringt auf einem Wandertag eine Blechbüchse mit Kaffeesahne mit. Sie lässt sich nicht öffnen, weil sie nur ein Loch hat. Ein Kind schlägt ein zweites Loch vor. Am nächsten Tag rekonstruiert die Klasse das Problem und löst es durch die Fragen des Lehrers.
 - **Wagenschein:** Am Vorabend hängt er einen Felsbrocken an einem langen Seil im Klassenraum auf. Am nächsten Tag lässt er ihn stumm gleichmässig pendeln. Die Klasse rätselt zunächst in Umgangssprache über den höchsten Punkt, an dem der Felsbrocken umkehrt. Daraus entstehen Folgefragen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.3, S. 308–309.
@@ -4022,7 +4479,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.3, S. 308–
 
 
 ## T4-07 Schülerdiskussion {#t4-07}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg, Abschluss oder Zwischenschritt · PL · ≈ 15–30 Min. · Vorbereitung gering · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -4041,6 +4503,8 @@ Die Diskussion kann eröffnen, abschliessen oder als Zwischenschritt den Kompete
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Die Diskussion braucht gute Vorbereitung. Geeignet sind stille Lektüre eines Textes (gedruckt oder auf dem Schulserver), ein Partnerinterview (→ [T5-07](#t5-07)), ein Brainstorming oder ein Placemat (→ [T3-03](#t3-03)). Der Ablauf sollte immer ähnlich sein, gern mit Einstiegs- und Schlussritualen.
 
 1. **Thema festlegen.** Es steht unübersehbar an Tafel oder Whiteboard.
@@ -4051,6 +4515,8 @@ Die Diskussion braucht gute Vorbereitung. Geeignet sind stille Lektüre eines Te
 6. **Mit Dank beenden.** Die Leitung dankt den Diskutierenden.
 
 Die Lehrperson verzichtet auf die Bewertung der Positionen. Versandet das Gespräch, belebt sie es mit sparsamen Impulsen. Sie sichert Ergebnisse, etwa durch Notieren von Konsens (Einigkeit) und Dissens (Uneinigkeit) oder durch eine Zusammenfassung an der Tafel. In ungeübten Klassen hilft sie bei Bedarf leistungsschwächeren Lernenden, ihre Position verständlich zu machen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4068,6 +4534,7 @@ Gebraucht werden Tafel oder Whiteboard und für die Vorbereitung ein Text. Die Z
 
 Stärker geregelte Formen sind Pro-und-Kontra-Debatte (→ [T4-08](#t4-08)), Fishbowl (→ [T3-07](#t3-07)) und Stummes Schreibgespräch (→ [T3-08](#t3-08)). Zu den offenen Gesprächsformen zählen auch Morgenkreis oder Stuhlkreis (→ [T2-10](#t2-10)) und Tandemgespräche (→ [T5-06](#t5-06), → [T5-07](#t5-07), → [T5-08](#t5-08)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.4, S. 309–311.
@@ -4076,7 +4543,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.4, S. 309–
 
 
 ## T4-08 Pro-und-Kontra-Debatte {#t4-08}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung / Anwendung · GA → PL · 45–60 Min. · Vorbereitung mittel · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -4095,6 +4567,8 @@ Die Lernenden
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Vorbereitung.** Das Thema wird verbindlich abgesprochen und an Tafel oder Whiteboard festgehalten. Pro- und Kontra-Position werden benannt. Die Klasse teilt sich in zwei gleich starke Vorbereitungsgruppen. Kriterien für die Auswertung werden besprochen.
 2. **Argumente sammeln (10–15 Min., bei komplexen Themen mehr).** Jede Gruppe formuliert Argumente und überlegt mögliche Gegenargumente. Sie benennt zwei oder drei Gruppensprecher\*innen.
 3. **Erste Abstimmung.** Die ganze Klasse stimmt ab. Die Lehrperson hält das Ergebnis fest, erinnert an die Spielregeln und nennt ein oder zwei Auswertungskriterien.
@@ -4107,6 +4581,8 @@ Die Lernenden
 
 Während der Debatte sprechen nur die Rollenträger\*innen. Die übrigen beobachten, wenn nötig mit vorher vereinbarten Beobachtungsaufträgen. Eine Person kann das Protokoll führen. Die Moderation übernimmt eine Schülerin oder ein Schüler. Sie erteilt und entzieht das Wort und achtet auf gleich viel Zeit für beide Seiten.
 
+:::
+
 ### Material und Vorbereitung
 
 Gebraucht werden Tafel oder Whiteboard für Thema und Abstimmungen. Optional kommen vorbereitete Karteikarten und ein Smartphone für Aufnahmen dazu. Pro- und Kontra-Seite sitzen sich gegenüber, und die Beobachtenden müssen alle Rollenträger\*innen sehen.
@@ -4117,7 +4593,7 @@ Gebraucht werden Tafel oder Whiteboard für Thema und Abstimmungen. Optional kom
 - **Rolle klarmachen:** Die Lernenden spielen nur eine Rolle. Dazu gehört, auch Argumente zu vertreten, die sie nicht teilen.
 - **Ungeübte stützen:** Karteikarten skizzieren die einzunehmende Position.
 - **Zweite Runde gut vorbereiten:** Die Sprecher\*innen der zweiten Runde müssen spontan auf die Gegenseite eingehen. Das ist neben der Moderation die schwierigste Aufgabe.
-- **Einflüsterer vorab vereinbaren:** Eine Mitschülerin, ein Mitschüler oder die Lehrperson tritt hinter eine Person in Argumentationsnot (Einflüsterer, englisch *ghost speaker*) und übernimmt das Argumentieren für einen Moment. Die helfende Person steht wirklich hinter der Debattierenden und ruft nicht nur von irgendwoher dazwischen.
+- **Einflüsterer vorab vereinbaren:** Ein Gruppenmitglied oder die Lehrperson tritt hinter eine Person in Argumentationsnot (Einflüsterer, englisch *ghost speaker*) und übernimmt das Argumentieren für einen Moment. Die helfende Person steht wirklich hinter der Debattierenden und ruft nicht nur von irgendwoher dazwischen.
 
 ### Varianten und Kombinationen
 
@@ -4129,6 +4605,7 @@ Gebraucht werden Tafel oder Whiteboard für Thema und Abstimmungen. Optional kom
 
 Gruppenvorbereitung und Auswertung im Englischunterricht, 11. Jahrgangsstufe, Ma'Anshan High School No. 2 (China): Thema *Should students wear school uniforms?* Sechzig Lernende sitzen im Raum. Nach einer Tuschelrunde klären Dreier- und Vierergruppen ihre Antwort und halten sie in drei Punkten fest. Nach 30 Minuten tragen Sprecher\*innen die Gruppenmeinung auf Englisch vor. Acht Gruppen kommen zu Wort, sechs dafür und zwei dagegen. Die Lehrerin schliesst ohne Parteinahme ab. Das Beispiel zeigt die Vorbereitung in Gruppen und die Auswertung, nicht die Debatte selbst.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Hielscher u. a. (2010); Wagner und Kemmann (2010); Achour u. a. (2020).
@@ -4138,7 +4615,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.5, S. 312–
 
 
 ## T4-09 Sprechmühle {#t4-09}
-**Kurzprofil:** Erfahrungen aktivieren oder Abschluss einer Sequenz · PL in Bewegung, wechselnde Paare · 15 bis max. 20 Min. · Vorbereitung gering · Selbstständigkeit mittel
+::: {custom-style="Kurzprofil"}
+
+**Kurzprofil:** Erfahrungen aktivieren oder Abschluss einer Sequenz · PL in Bewegung, wechselnde Paare · 15 bis max. 20 Min. · Vorbereitung mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -4159,6 +4641,8 @@ Im Zweiergespräch hat jede Person gleich viel Redezeit. Die Übung passt an den
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Regeln erläutern.** Die Lehrperson als Moderation nennt Ziel, Thema und Spielregeln. Solange Musik läuft, wird geschlendert und nicht gesprochen. Nach dem Stopp wird die Person gegenüber zum Tandempartner. Es spricht immer nur eine Person.
 2. **Starten und schlendern.** Alle versammeln sich auf der freien Fläche. Zur Musik gehen alle im Takt durcheinander.
 3. **Tandem bilden (nach 3–4 Min.).** Die Moderation (die Lehrperson) blendet die Musik aus. Alle suchen Blickkontakt mit der Person vor sich. Wer übrig bleibt, bildet ein Tandem mit der Moderation.
@@ -4168,6 +4652,8 @@ Im Zweiergespräch hat jede Person gleich viel Redezeit. Die Übung passt an den
 7. **Trennen (nach weiteren 2–3 Min.).** Die Musik startet erneut, alle schlendern wieder.
 8. **Wiederholen.** Eine zweite und eine dritte, letzte Runde folgen nach demselben Schema.
 9. **Auswerten (optional).** Die Klasse sitzt wieder an den Plätzen und führt eine Auswertungsrunde, etwa mit Karteikarten (Varianten unten).
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4192,6 +4678,7 @@ Die Lehrperson bereitet einen Spickzettel mit drei Steckbrief-Fragen und drei di
 
 Ein Kunstlehrer setzt die Sprechmühle in einem Oberstufen-Leistungskurs zum Thema Plastiken der Gegenwart ein, wenige Tage vor Einheitsbeginn. Thema ist der Gegensatz von Naturalismus (naturgetreue Darstellung) und Abstraktion (Darstellung ohne getreue Abbildung). Die drei Fragen betreffen Michelangelos David, eine abstrakte Darstellung samt Gegensatz zum Naturalismus und die Funktion von Plastiken im öffentlichen Raum.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Brenner und Brenner (2014).
@@ -4200,16 +4687,17 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.6, S. 316–
 :::
 
 
+
+::: {custom-style="Zwischentitel"}
+
 **Kurzkarten**
 
+:::
+
+
 ## T4-10 Interview {#t4-10}
-Beim Interview werden Fragen an eine fachkundige Person gestellt, statt dass die Lehrperson nur vorträgt, und so wird die Klasse aktiviert; möglich sind drei Wege:
+Beim Interview wird eine fachkundige Person befragt, statt dass die Lehrperson nur vorträgt, und so wird die Klasse aktiviert. Die Lernenden interviewen mit vorbereiteten Fragen die Lehrperson, eine eingearbeitete Mitschülerin, einen eingearbeiteten Mitschüler oder eine eingeladene Fachperson. Verwandt sind das Partnerinterview (→ [T5-07](#t5-07)), das Drei-Schritt-Interview als Erweiterung auf drei Lernende und das Kreuzverhör. Beim Kreuzverhör fragen drei oder vier Lernende oder die ganze Klasse eine gut vorbereitete Person auf dem Stuhl in der Mitte aus. Die Interviewtechnik muss mit kleineren Trainings erst erlernt werden.
 
-- Die Lernenden bereiten Fragen für die nächste Stunde vor und interviewen die Lehrperson.
-- Eine Schülerin bzw. ein Schüler arbeitet sich in ein Gebiet ein und wird von den anderen befragt.
-- Eine Expertin bzw. ein Experte wird eingeladen.
-
-Wer als Lehrperson offen zugibt, nicht alles zu wissen, und klug damit umgeht, schafft mehr Akzeptanz als eine halbkompetente Unterrichtsführung. Verwandt sind das Partnerinterview (→ [T5-07](#t5-07)), das Drei-Schritt-Interview als Erweiterung auf drei Lernende und das Kreuzverhör. Beim Kreuzverhör sitzt eine gut vorbereitete Person auf dem Stuhl in der Mitte und wird von drei oder vier Lernenden oder der ganzen Klasse ausgefragt. Die Interviewtechnik muss mit kleineren Trainings erst erlernt werden.
 
 ::: {custom-style="Fundstelle"}
 
@@ -4219,7 +4707,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.2.5, S. 301–
 
 
 ## T4-11 Erklärvideo und Podcast {#t4-11}
-Digitale Formate wie Erklärvideos oder Podcasts können den herkömmlichen Lehrervortrag ersetzen, die Aneignung von Inhalten unterstützen und individuelles Üben erlauben. Ein Erklärvideo ist mit passenden Apps schnell hergestellt; didaktisch gut wird es durch klare Struktur, Visualisierung, lebendige Stimme, angemessenes Sprechtempo und fachliche Korrektheit. Lernende können Podcasts oder Videos selbst herstellen und so die Rolle der Lehrperson übernehmen, was Anlass bietet, im Unterricht über didaktische Kriterien zu sprechen. Gelungene Vorträge, Referate, Podcasts und Videos lassen sich auf der Lernplattform nach Themen sortiert ablegen. Weil die Herstellung «minutenschnell» geht, sollten die didaktischen Ansprüche umso gezielter thematisiert und eingeübt werden. Als Idee bietet sich ein schulweites Erklärvideo-Festival an: Eine Jury aus je zur Hälfte Lehrkräften und Lernenden prämiert die drei besten Videos.
+Erklärvideos oder Podcasts können den herkömmlichen Lehrervortrag ersetzen, die Aneignung von Inhalten unterstützen und individuelles Üben erlauben. Didaktisch gut wird ein Erklärvideo durch klare Struktur, Visualisierung, lebendige Stimme, angemessenes Sprechtempo und fachliche Korrektheit. Stellen Lernende solche Beiträge selbst her, bietet das Anlass, über didaktische Kriterien zu sprechen. Weil die Herstellung «minutenschnell» geht, sollten die didaktischen Ansprüche umso gezielter eingeübt werden. Als Idee bietet sich ein schulweites Erklärvideo-Festival an, bei dem eine Jury aus je zur Hälfte Lehrkräften und Lernenden die drei besten Videos prämiert.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -4229,7 +4718,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.2.6, S. 302.
 
 
 ## T4-12 Katechisieren {#t4-12}
-Die Lehrperson stellt kurzschrittige Fragen, und die Lernenden antworten. So werden Wissen und Können geübt, wiederholt und abgeprüft. Als Vorbild gilt Martin Luthers *Kleiner Katechismus*, in dem das Verfahren festgehalten ist. Es gehört zu den Gesprächsformen mit hoher Lehrerlenkung. Zum gemeinsamen Memorieren (Einprägen) wichtiger Aussagen taugt es auch heute nur, wenn es eng begrenzt bleibt. Es gilt im internationalen Vergleich als aus der Mode gekommen; ältere Erhebungen aus den 1980er-Jahren fanden es noch in sieben Prozent des gesamten Unterrichts.
+Die Lehrperson stellt kurzschrittige Fragen, um Wissen und Können zu üben, zu wiederholen und abzuprüfen. Als Vorbild gilt Martin Luthers *Kleiner Katechismus*, in dem das Verfahren festgehalten ist. Diese Gesprächsform mit hoher Lehrerlenkung taugt zum gemeinsamen Memorieren wichtiger Aussagen auch heute nur eng begrenzt. Im internationalen Vergleich gilt sie als aus der Mode gekommen. Ältere Erhebungen aus den 1980er-Jahren fanden sie noch in sieben Prozent des gesamten Unterrichts.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -4241,6 +4731,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 303 un
 ## T4-13 Planungsgespräch {#t4-13}
 Einige Tage vor Beginn einer neuen Unterrichtseinheit findet eine Planungsstunde statt. Die Lehrperson gibt einen ersten Überblick über das Thema, die Lernenden können Wünsche und Anregungen äussern. Dabei erfasst die Lehrperson die Vorkenntnisse und vergibt erste Arbeitsaufträge, mit denen das neue Thema schüleraktiv angegangen wird. Das Gespräch zählt zu den Formen mit hoher Lehrerlenkung.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 303.
@@ -4249,7 +4740,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 303.
 
 
 ## T4-14 Prüfungsgespräch {#t4-14}
-Im Prüfungsgespräch zeigen Lernende, was sie wissen. Die Lehrperson führt es mit dem Ehrgeiz, den Lernenden zu helfen, ihr Bestes zu zeigen. Dazu gehört eine angenehme, stressreduzierende Atmosphäre zu Beginn. Zum Schluss wird gefragt, ob die Person noch noch etwas Wichtiges zum Thema weiss, das nicht abgefragt wurde. Gute Gesprächsführung ist hier besonders wichtig; «Killer-Fragen» sind absolut tabu. Zum kompetenzorientierten Prüfen mit Schwerpunkt Sekundarstufe II: Städeli und Pfiffner (2018).
+Die Lehrperson führt das Prüfungsgespräch mit dem Ehrgeiz, den Lernenden zu helfen, ihr Bestes zu zeigen. Zu Beginn sorgt sie für eine angenehme, stressreduzierende Atmosphäre. Zum Schluss fragt sie, ob die Person noch etwas Wichtiges zum Thema weiss, das nicht abgefragt wurde. Gute Gesprächsführung ist hier besonders wichtig; «Killer-Fragen» sind absolut tabu. Zum kompetenzorientierten Prüfen mit Schwerpunkt Sekundarstufe II: Städeli und Pfiffner (2018).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -4261,6 +4753,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 303.
 ## T4-15 Hearing {#t4-15}
 Beim Hearing wird die Anhörung aus der Politik nachgespielt. Einige Lernende vertreten Interessen, etwa als Lobbyisten oder als Mitglieder einer Bürgerinitiative. Andere spielen Entscheidungsträger wie Abgeordnete, Gemeinderatsmitglieder, Gewerkschaftler oder Arbeitgeber und befragen sie. Die Form gehört zu den Gesprächen mit festen Regeln, in denen die Lehrperson nicht direkt inhaltlich eingreift.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 303–304.
@@ -4269,7 +4762,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 303–
 
 
 ## T4-16 Talkshow {#t4-16}
-Die Talkshow ahmt das Fernsehformat nach (auch Thementalk genannt). Eine Moderation leitet das Gespräch, drei bis fünf Expertinnen und Experten aus der Klasse streiten um die Sache. Mit interessanten Kontroversen halten sie den Unterhaltungswert hoch. Die Form gehört zu den Gesprächen mit festen Regeln, in denen die Lehrperson nicht direkt inhaltlich eingreift. Ausführlicher dargestellt ist sie bei Achour et al. (2020).
+Die Talkshow, auch Thementalk genannt, ahmt das Fernsehformat nach. Eine Moderation leitet das Gespräch, in dem drei bis fünf Expertinnen und Experten aus der Klasse mit interessanten Kontroversen um die Sache streiten. Die Form gehört zu den Gesprächen mit festen Regeln, in denen die Lehrperson nicht direkt inhaltlich eingreift. Ausführlicher dargestellt ist sie bei Achour et al. (2020).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -4279,7 +4773,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 304.
 
 
 ## T4-17 World Café {#t4-17}
-Im Raum stehen mehrere Gesprächstische, an jedem wird ein Teilaspekt eines Rahmenthemas besprochen. Je eine Gastgeberin oder ein Gastgeber bereitet einen Kurzvortrag vor und hält ihn an jedem Tisch mehrmals. Die übrigen Lernenden wandern nach Lust und Laune von Tisch zu Tisch. Nach Einschätzung von Meyer und Junghans ist die Methode modisch, aber problematisch: Sie führt nur mit sehr disziplinierten Lernenden tatsächlich zu lehrreichen Gesprächen (vgl. Mattes 2011). Sie gehört zu den Gesprächen mit festen Regeln, in denen die Lehrperson nicht direkt inhaltlich eingreift.
+Das World Café ist ein Gespräch mit festen Regeln, bei dem an mehreren Tischen je ein Teilaspekt eines Rahmenthemas besprochen wird. Je eine Gastgeberin oder ein Gastgeber bereitet einen Kurzvortrag vor und hält ihn an jedem Tisch mehrmals. Die übrigen Lernenden wandern nach Lust und Laune von Tisch zu Tisch. Meyer und Junghans halten die Methode für modisch, aber problematisch, weil sie nur mit sehr disziplinierten Lernenden tatsächlich zu lehrreichen Gesprächen führt (vgl. Mattes 2011).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -4290,6 +4785,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 304.
 
 ## T4-18 Unterhaltung {#t4-18}
 Die Unterhaltung ist die lockerste Form des Unterrichtsgesprächs und verläuft weder ausgesprochen zielstrebig noch planmässig. Sie soll eine «gepflegte Unterhaltung» sein, die von gegenseitigem Respekt und Empathie (Einfühlung in andere) getragen ist. Alle dürfen sich beteiligen oder nicht und das Thema wechseln. Sie dient der Pflege des Unterrichtsklimas. Sie eignet sich als Lückenbüsser, wenn man schneller fertig ist als gedacht oder sich für fünf Minuten kein neuer Unterrichtsschritt lohnt.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -4303,7 +4799,13 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 304.
 
 Dieses Kapitel versammelt Methoden, bei denen Lernende allein, zu zweit oder in Kleingruppen an Aufträgen arbeiten. Karte [T5-01](#t5-01) behandelt das Arbeitsblatt als Träger schriftlicher Arbeitsaufträge. Karte [T5-02](#t5-02) beschreibt den gemeinsamen Rahmen des kooperativen Lernens, in dem sich die Lernenden gegenseitig etwas beibringen. Die Karten [T5-03](#t5-03) bis [T5-10](#t5-10) stellen einzelne Formen mit festem Ablauf vor, darunter den Freiflug als Teamübung. Sie reichen von kurzen Partnerformen bis zum Gruppenpuzzle, dessen Phasen zusammen 50 bis 65 Minuten oder mehr dauern. Für kurze Zeiten bieten sich Think-Pair-Share (≈ 10–20 Min.), Partnerinterview (≈ 15–20 Min.) und Partnerpuzzle (≈ 20–30 Min.) an. Gruppenpuzzle und Gruppenrallye brauchen hohe Vorbereitung und mehr Zeit.
 
+
+::: {custom-style="Zwischentitel"}
+
 **Auf einen Blick**
+
+:::
+
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
@@ -4316,10 +4818,15 @@ Dieses Kapitel versammelt Methoden, bei denen Lernende allein, zu zweit oder in 
 | [T5-07](#t5-07) | Partnerinterview | Vertiefung nach Plenum · EA → TA · ≈ 15–20 Min. · Vorbereitung gering · Selbstständigkeit mittel |
 | [T5-08](#t5-08) | Lerntempoduett | Erarbeitung, Übung · EA → TA · mind. 25 Min., bis 1 Lektion · Vorbereitung mittel · Selbstständigkeit hoch |
 | [T5-09](#t5-09) | Gruppenpuzzle | Erarbeitung, Sicherung durch Test oder Produkt · EA → GA (Experten- und Stammgruppen) → PL; Test in EA · 50–65 Min. ohne Eröffnung und Auswertung · Vorbereitung hoch · Selbstständigkeit hoch |
-| [T5-10](#t5-10) | Gruppenrallye | Erarbeitung, Übung mit Quiz · GA (Teams) + EA (Test) · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit mittel |
+| [T5-10](#t5-10) | Gruppenrallye | Erarbeitung, Übung mit Quiz · GA (Teams), dann Quiz · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit mittel |
 
 ## T5-01 Arbeitsblätter {#t5-01}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung, Übung, Vertiefung · EA, TA · ≈ 10–30 Min. · Vorbereitung mittel bis hoch · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -4339,11 +4846,15 @@ Verbreitet sind Arbeitsblätter, weil sie einfach herzustellen und zu vervielfä
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Blatttyp und Funktion bestimmen.** Die Lehrperson wählt zwischen Erarbeitung, Übung, Vertiefung, Methodenanleitung und Beobachtung/Protokoll. Vor Übungsblättern führt sie eine auf den Lerninhalt abgestimmte Lernstandsanalyse durch.
 2. **Inhalt aufbereiten und Auftrag formulieren.** Bei Erarbeitungsblättern überlegt die Lehrperson, was die einzelne Person als Nächstes lernen kann (Zone der nächsten Entwicklung). Sie strukturiert den Inhalt klar und formuliert ihn gut verständlich, mit digitaler Software gelingt das leichter als auf einem Einzelblatt. Der Auftrag folgt den Kriterien guter Aufgabenstellungen: Er kann offen oder geschlossen sein, soll aber kognitiv aktivieren, statt nur stumpfes Abarbeiten zu verlangen.
 3. **Blatt gestalten.** Das Blatt führt z. B. Datum, Fach, Lehrperson und Unterrichtseinheit als Vorbild für die Dokumentation an. Abgebildete Quellen, Dokumente und Texte erhalten einen Quellenverweis. Die Gestaltung soll ästhetisch ansprechen.
 4. **Blatt erläutern.** Die Lehrperson erklärt das Blatt, damit für die Lernenden Ziel-, Inhalts- und Prozesstransparenz entsteht.
 5. **Bearbeiten und weiterführen.** Erarbeitungsblätter bearbeiten die Lernenden einzeln oder im Tandem. Vertiefungsblätter schliessen an Plenum oder Gruppenarbeit an. Beobachtungs- und Protokollblätter dienen im Auswertungsgespräch als Fundament. Die Lernenden dokumentieren ihre Aufgaben selbstständig in Heften, Portfolios oder Mappen, das Blatt gilt dabei als Vorbild.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4369,6 +4880,7 @@ Nötig sind Papier und Kopiermaschine oder Drucker, digital geht es ebenfalls. D
 
 Der Lehrersatz «Und jetzt macht ihr das Arbeitsblatt!» ist eine schwache Formulierung. Besser benennt der Auftrag, wozu die Aufgabe dient: Die Lernenden vertiefen Wissen und Können, indem sie die notierte Aufgabe üben.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.4, S. 320–322.
@@ -4377,7 +4889,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.4, S. 320–32
 
 
 ## T5-02 Kooperatives Lernen {#t5-02}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** alle · Mix EA / TA / GA / PL
+
+:::
+
 
 ### Worum geht es?
 
@@ -4397,6 +4914,8 @@ Wer einer Partnerin oder einer Gruppe etwas erklären muss, unterstützt damit d
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Es gibt keinen festen Ablauf. Jede Umsetzung erfüllt fünf Merkmale:
 
 1. Die Lernenden bilden ein Tandem oder eine kleine Gruppe von zwei, höchstens vier bis fünf Personen.
@@ -4404,6 +4923,8 @@ Es gibt keinen festen Ablauf. Jede Umsetzung erfüllt fünf Merkmale:
 3. Präzise abgesprochene Spielregeln gelten.
 4. Die Lernenden arbeiten selbstständig. Die Lehrperson beaufsichtigt Tandems und Gruppen in der Arbeitsphase nicht direkt.
 5. Jedes Mitglied übernimmt Lehraufgaben und wirkt gleichberechtigt und kompetent mit.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4426,7 +4947,12 @@ Gebraucht werden vorbereitete Lernmaterialien. Die Gruppengrösse liegt bei zwei
 
 ### Was die Forschung sagt
 
+::: {custom-style="Forschung"}
+
 Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61. Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Für reziprokes Lernen liegt der Wert mit d = 0,74 höher (S. 323). Nach Huber (2004) unterstützt Erklären den eigenen Lern- und Behaltensprozess, und Krause (2007) hat positive Effekte von Feedback auf kooperatives Lernen untersucht (S. 323). Für den Unterricht heisst das: Lehraufgaben für alle Mitglieder einplanen, denn reziprokes Lernen, bei dem jede Person lehrt, schneidet besser ab als kooperatives Lernen insgesamt. (Zur Einordnung von Effektstärken → [B2](#b2).)
+
+:::
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -4437,7 +4963,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5, S. 322–32
 
 
 ## T5-03 Think-Pair-Share {#t5-03}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einführung in ein Sachgebiet, vielseitig · EA → TA → PL · ≈ 10–20 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -4453,10 +4984,14 @@ Think-Pair-Share («Denken – Austauschen – Vorstellen») ist das Grundmuster
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Plenum, Aufgabenstellung.** Die Lehrperson nennt ein Problem oder stellt eine Aufgabe und ruft die früher erarbeiteten Vorkenntnisse in Erinnerung.
 2. **Einzelarbeit, Nachdenkphase.** Jede Person notiert getrennt von den anderen alles, was ihr zur Aufgabe einfällt. Der Auftrag lässt sich erweitern, etwa durch Recherche im Fachbuch oder im Internet.
 3. **Kleingruppenarbeit, Austauschphase.** Zwei oder drei, höchstens fünf Lernende tauschen aus, was sie gedacht oder notiert haben. Sie formulieren einen Lösungsvorschlag oder eine knappe Zusammenfassung ihres Gesprächs.
 4. **Plenum, Vorstellungsphase.** Tandems bzw. Kleingruppen tragen ihre Ergebnisse vor.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4481,7 +5016,12 @@ Bei einem neuen Sachgebiet stellt die Lehrperson im ersten Schritt passende Mate
 
 ### Was die Forschung sagt
 
+::: {custom-style="Forschung"}
+
 Nach Hattie und Zierer (2020) erreichen kooperative Lernformen insgesamt eine Effektstärke von d = 0,61, reziprokes Lernen d = 0,74 (S. 323). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Feedback wirkt sich positiv auf kooperatives Lernen aus (→ [T5-02](#t5-02)). Für den Unterricht heisst das: In der Austauschphase soll jede Person erklären, nicht nur eine, denn dort ist reziprokes Lernen gefragt. (Zur Einordnung von Effektstärken → [B2](#b2).)
+
+:::
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -4492,7 +5032,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.1, S. 324.
 
 
 ## T5-04 Freiflug {#t5-04}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** neu zusammengesetzte Klassen · EA → Kleingruppen → PL · 45–75 Min. · Vorbereitung mittel · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -4509,6 +5054,8 @@ Nicht geeignet ist die Übung, um Sachinformationen zu vermitteln.
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Gesamtzeit: 45–75 Min., je nach Anzahl der Teilnehmenden (an anderer Stelle: 45–60 Min.). Die Moderationsleitung (die Person, die die Übung leitet) gibt allen ein weisses Blatt im Format DIN A4 und einen Stift, der nicht zu dünn und nicht zu blass ist. Sie erklärt kurz, dass die Übung mit Einzelarbeit beginnt und mit Gruppenarbeit endet. Sie erwähnt, dass keine Vorkenntnisse nötig sind. Während der Übung beobachtet sie die Gruppen.
 
 1. **Zeichnen mit geschlossenen Augen (1 Min.).** Die Teilnehmenden zeichnen mit geschlossenen Augen eine Figur, eine Linie oder einen «Krakel» (ungelenke Kritzelei). Ähnliche Figuren sollen nicht verhindert werden.
@@ -4518,6 +5065,8 @@ Gesamtzeit: 45–75 Min., je nach Anzahl der Teilnehmenden (an anderer Stelle: 4
 5. **Einen Text schreiben (12 Min., Dreiergruppe).** Das Team schreibt eine witzige Geschichte von 10 bis 12 Zeilen in vollständigen Sätzen. Alle neun Wörter des Teams kommen vor. Die Reihenfolge ist egal. Verben dürfen zu Nomen werden und umgekehrt. Ein Exemplar genügt.
 6. **Den Text inszenieren (10–15 Min., Dreiergruppe).** Das Team führt den Text als Szene auf. Zur Form gibt es keine Auflagen: Alles ist möglich. Bei Schwierigkeiten kann die Moderationsleitung Impulse geben.
 7. **Vorführung im Plenum.** Die Teams spielen einander ihre Inszenierungen vor. Danach kann eine kurze Auswertungsrunde folgen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4541,6 +5090,7 @@ Gesamtzeit: 45–75 Min., je nach Anzahl der Teilnehmenden (an anderer Stelle: 4
 - Inszenierungsideen: Der Text wird vorgelesen, während zwei Personen eine Pantomime andeuten. Oder er wird wie ein gregorianischer Kirchengesang intoniert, wozu ein Chor gebildet wird. Oder er wird in zwei oder drei Szenen geteilt, und ein Mitglied kommentiert das Spiel.
 - Der methodische Gang des Freiflugs folgt vier Linien. Die Sozialform wechselt von der Einzel- zur Gruppenarbeit und zum Plenum. Die Aufgaben werden anspruchsvoller. Die Ausdrucksformen führen vom Tasten und stummen Zeichnen über Sprechen und Schreiben zum Inszenieren. Die Gefühle reichen vom ruhigen Nachdenken über den vergnügten Austausch zur grossen Herausforderung der Inszenierung.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.2, S. 324–327.
@@ -4549,7 +5099,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.2, S. 324–
 
 
 ## T5-05 Learn-Present-Share {#t5-05}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg in ein Thema, Erarbeitung, Reflexion · EA / TA · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -4567,12 +5122,16 @@ Den Rahmen bildet der Ansatz Universal Design for Learning (universelle Gestaltu
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Vorlage anpassen.** Die Lehrperson kopiert die offen verfügbare Vorlage und passt sie an. Sie verknüpft die Symbole als Hyperlinks mit Online-Materialien oder Dokumenten.
 2. **Folie 1 öffnen.** Die Lernenden öffnen die Folie *Wie möchtest Du lernen?* und wählen aus jeder Spalte (auf der Folie sind es drei Zeilen: Lesen, Hören, Sehen) eine Aufgabe.
 3. **Material aufrufen.** Per Klick auf das Symbol gelangen die Lernenden zum passenden Material.
 4. **Aufgabe bearbeiten.** Die Lernenden bearbeiten die gewählte Aufgabe.
 5. **Folie 2 beantworten.** Die Lernenden beantworten die Leitfragen der zweiten Folie: Was haben sie gelernt oder entdeckt? Welche Information war überraschend oder neu? Wie lässt sie sich mit dem Vorwissen verbinden? Was ist noch unklar oder verwirrend? Was interessiert sie noch? Gibt es neue Fragen?
 6. **Vertiefung wählen.** Zur Wahl stehen Schreiben (Stiftsymbol), Malen (Bildsymbol) und Diskutieren (Sprechblasen), jeweils mit einem Feld «Aufträge».
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4603,6 +5162,7 @@ Den Rahmen bildet der Ansatz Universal Design for Learning (universelle Gestaltu
 
 Die Folie *Wie möchtest Du lernen?* führt über einen START-Button zu drei Zeilen. Lesen (Zeitungssymbol) steht neben *Ein Interview führen*, Hören (Kopfhörer) neben *Ein Thema untersuchen*, Sehen (Videosymbol) neben *Experimentieren & tüfteln*. Die zweite Folie stellt die Leitfragen aus Schritt 5. Zur Vertiefung dienen Schreiben, Malen oder Diskutieren. Quelle der Folien: Hauke Pölert, unterrichten.digital.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.3, S. 327–329.
@@ -4611,7 +5171,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.3, S. 327–
 
 
 ## T5-06 Partnerpuzzle {#t5-06}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung · EA → TA (→ PL) · ≈ 20–30 Min. · Vorbereitung mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -4625,12 +5190,16 @@ Die Lehrperson teilt ein Thema in zwei gleich schwere Hälften. Jede Person erar
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Vorbereitung durch die Lehrperson.** Sie analysiert den Stoff didaktisch (überlegt, wie er sich für das Lernen aufbereiten lässt). Dann teilt sie das Thema in zwei gleichwertige Hälften und erstellt je ein Textblatt.
 2. **Texte verteilen.** Partner\*in A erhält den einen Text, Partner\*in B den anderen.
 3. **Aneignungsphase (Einzelarbeit).** Jede Person liest ihren Text allein. Sie nutzt Lernstrategien wie Unterstreichen oder Exzerpieren (Auszüge herausschreiben) und wird so zur Expertin oder zum Experten.
 4. **Austauschphase im Tandem, erster Teil.** Partner\*in A vermittelt Partner\*in B das frisch Gelernte.
 5. **Austauschphase im Tandem, zweiter Teil.** Partner\*in B vermittelt den eigenen Inhalt an Partner\*in A.
 6. **Reflexionsrunde.** Zum Schluss bietet sich eine kurze Reflexion an, entweder zu zweit oder mit der ganzen Klasse.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4651,6 +5220,7 @@ Die Lehrperson teilt ein Thema in zwei gleich schwere Hälften. Jede Person erar
 - **Partnerinterview:** Sehr ähnliches Verfahren (→ [T5-07](#t5-07)).
 - **Vorbereitung auf das Gruppenpuzzle:** Die Tandemformen bereiten gut auf das deutlich komplexere Gruppenpuzzle vor (→ [T5-09](#t5-09)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Huber (2004).
@@ -4660,7 +5230,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.4, S. 329–
 
 
 ## T5-07 Partnerinterview {#t5-07}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Vertiefung nach Plenum · EA → TA · ≈ 15–20 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -4675,11 +5250,15 @@ Ein Thema wurde im Plenum erarbeitet. Nun vertiefen es zwei Lernende im Tandem (
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Thema aufteilen.** Die Lehrperson teilt das Thema in zwei unterschiedliche Aspekte, Schwerpunkte oder Probleme.
 2. **Arbeitsblätter erstellen und verteilen.** Jeder Aspekt erhält ein eigenes Blatt.
 3. **Einzelarbeit.** Die Tandempartner\*innen arbeiten sich einzeln in ihren Aspekt ein.
 4. **Erstes Interview.** Auf ein Zeitzeichen der Lehrperson interviewt Partner\*in A die Partner\*in B zum neu Angeeigneten.
 5. **Zweites Interview.** Auf ein weiteres Zeitzeichen interviewt Partner\*in B danach Partner\*in A.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4703,6 +5282,7 @@ Ein Thema wurde im Plenum erarbeitet. Nun vertiefen es zwei Lernende im Tandem (
 
 Beim Vorstellungs-Interview fragen die vorformulierten Fragen nach Name, Wohnung, Hobbies, Lieblingsbüchern, Lieblingstieren und Lieblingssportarten. Die Lernenden beantworten sie zuerst allein im Selbstporträt. Dann stellen sie sich gegenseitig vor. Die zuhörende Person berichtet anschliessend im Plenum.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.4, S. 330–331.
@@ -4711,7 +5291,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.4, S. 330–
 
 
 ## T5-08 Lerntempoduett {#t5-08}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung, Übung · EA → TA · mind. 25 Min., bis 1 Lektion · Vorbereitung mittel · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -4726,6 +5311,8 @@ Das Lerntempoduett mischt Einzel- und Partnerarbeit. Jede Person eignet sich zue
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Aufgabe stellen.** Die Lehrperson gibt die Aufgabe vor und teilt die Texte aus.
 2. **Einzelarbeit.** Eine Klassenhälfte bearbeitet Text A, die andere Text B.
 3. **Warten und Tandem bilden.** Wer fertig ist, wartet am eigenen Tisch oder in einer vorgesehenen Ecke. Sobald jemand mit dem anderen Text dazukommt, bilden beide ein Tandem.
@@ -4733,6 +5320,8 @@ Das Lerntempoduett mischt Einzel- und Partnerarbeit. Jede Person eignet sich zue
 5. **Zweiter Austausch.** Danach erklärt Partner\*in B.
 6. **Zweiter Text.** Jede Person liest allein den jeweils anderen Text.
 7. **Neue Paare.** Nach demselben Muster bilden die Lernenden neue Paare: Sie stehen auf, gehen zum Standort und arbeiten weiter am Text.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4753,6 +5342,7 @@ Das Lerntempoduett mischt Einzel- und Partnerarbeit. Jede Person eignet sich zue
 - **Verwandte Tandemformen:** Partnerpuzzle (→ [T5-06](#t5-06)) und Partnerinterview (→ [T5-07](#t5-07)).
 - **Vorbereitung auf das Gruppenpuzzle:** Das Lerntempoduett bereitet gut auf das deutlich komplexere Gruppenpuzzle vor (→ [T5-09](#t5-09)). Dort arbeiten die Lernenden in Stammgruppen, dann in Expertengruppen und wieder in Stammgruppen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.4, S. 331–332.
@@ -4761,7 +5351,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.4, S. 331–
 
 
 ## T5-09 Gruppenpuzzle {#t5-09}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung, Sicherung durch Test oder Produkt · EA → GA (Experten- und Stammgruppen) → PL; Test in EA · 50–65 Min. ohne Eröffnung und Auswertung · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -4771,19 +5366,23 @@ Ein Lehrtext wird in immer neuen Kleingruppen bearbeitet (englisch: jigsaw, Puzz
 
 - Ein eingegrenzter, in sich strukturierter Inhalt soll mit hoher Selbstregulation (eigenständiges Steuern des Lernens) erarbeitet werden.
 - Alle tragen Verantwortung für den Erfolg der Stammgruppe und schulen ihre didaktische Kompetenz (verständlich vermitteln).
-- Lehren beim Lernen und Lernen beim Lehren macht den meisten Spass, und wer Spass hat, lernt mehr.
+- Beim Lernen zu lehren macht den meisten Lernenden Spass, und wer Spass hat, lernt mehr.
 - Einsetzbar ab der 5. Klasse und in nahezu jedem Fach. Mit vereinfachten Texten (Elementarisierung, Reduktion auf das Wesentliche) geht es schon in der Grundschule.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
 
 Eröffnung: Die Lehrperson erläutert Ziel und Spielregeln, ordnet das Thema ein und aktiviert das Vorwissen.
 
 1. **Einzelarbeit in der Stammgruppe (10–15 Min.).** Die Klasse bildet Vierergruppen (auch Dreier- oder Fünfergruppen). Jede Person erhält eines der Expertenblätter A bis D. Sie markiert, notiert Stichworte, zieht Definitionen heraus und hält offene Fragen fest, die sie in die Expertengruppe mitnimmt.
 2. **Expertengruppe (10–20 Min., bei komplexen Inhalten eine ganze Stunde).** Alle mit demselben Blatt treffen sich an den Expertentischen A bis D und arbeiten befristet zusammen. Sie vertiefen das Teilthema, diskutieren und machen sich Notizen für ihre Stammgruppe. Fragen an die Lehrperson, Internet und Lexika sind erlaubt. Zusatzauftrag: Sie überlegen, wie sich der Inhalt verständlich weitergeben lässt. Möglich sind Definitionen, Mindmap (→ [T3-01](#t3-01)), Conceptmap (→ [T3-02](#t3-02)) oder Eselsbrücken (Merkhilfen).
-3. **Lehren und Lernen in der Stammgruppe (ca. 30 Min.).** Die Expert\*innen geben der Reihe nach ihr Wissen weiter, etwa 7 Min. je Blatt. Eine Klangschale (kleine Metallschale, die beim Anschlagen klingt) gibt das Signal zum Wechsel.
+3. **Lehren und Lernen in der Stammgruppe (ca. 30 Min.).** Die Expert\*innen geben der Reihe nach ihr Wissen weiter, etwa 7 Min. je Blatt. Eine Klangschale gibt das Signal zum Wechsel.
 4. **Auswertung im Plenum.** Erfahrungsaustausch über die Gruppenarbeit. Alternativ: Test oder Arbeitsprodukt (→ Varianten).
 
 Ohne Eröffnung und Auswertung dauern die Phasen 50 bis 65 Minuten, mit einer Stunde Expertenarbeit 1 Std. 40 bis 45 Minuten.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4794,8 +5393,9 @@ Ohne Eröffnung und Auswertung dauern die Phasen 50 bis 65 Minuten, mit einer St
 
 - **Verstandenes Expertenwissen:** Verstehen die Expert\*innen ihren Teil nicht, lernt die Stammgruppe zu wenig. Zeit zur Vertiefung geben, Nachfragen erlauben.
 - **Sinnerfassendes Lesen:** Die Lernenden müssen einen Text von einer bis anderthalb Seiten verstehen und wiedergeben können. Zur Einführung dürfen die Texte kürzer sein, auch Tandems (Zweiergruppen) sind möglich.
-- **Test:** Höchstens 10 Min. dauern lassen; das begrenzt auch den Auswertungsaufwand. Die Gruppen leistungsheterogen (stärkere und schwächere gemischt) zusammensetzen, damit jedes Team gewinnen kann.
+- **Test:** Höchstens 10 Min. dauern lassen. Die Gruppen leistungsheterogen (stärkere und schwächere gemischt) zusammensetzen, damit jedes Team gewinnen kann.
 - **Gruppensieger:** Beim Test konkurrieren Teams, nicht Einzelne: Die Stammgruppen im Kollektiv bewerten. Die Testauswertung dürfen auch Lernende übernehmen.
+- **Gegenseitigkeit:** Die Methode lebt davon, dass alle bereit sind, einander zu lehren und zuzuhören.
 - **Rückgabe:** Die Gruppenleistung würdigen und Anregungen zu den didaktischen Kompetenzen geben. Dazu beobachtet die Lehrperson während der Gruppenarbeit, in welcher Stammgruppe die besten Vermittlungsideen entstehen.
 
 ### Varianten und Kombinationen
@@ -4807,7 +5407,11 @@ Ohne Eröffnung und Auswertung dauern die Phasen 50 bis 65 Minuten, mit einer St
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreicht das Gruppenpuzzle in Hatties Meta-Metaanalyse (Auswertung vieler Metaanalysen) eine Effektstärke von d = 1,20 (S. 332). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Unter knapp 200 Variablen gibt es nur drei höhere Werte. Für den Unterricht heisst das: Der Aufwand lohnt sich, wenn die Expert\*innen ihren Teil wirklich verstehen. (Zur Einordnung von Effektstärken → [B2](#b2).)
+::: {custom-style="Forschung"}
+
+Nach Hattie und Zierer (2020) erreicht das Gruppenpuzzle in Hatties Meta-Metaanalyse (Auswertung vieler Metaanalysen) eine Effektstärke von d = 1,20 (S. 332). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Unter knapp 200 Variablen gibt es nur drei höhere Werte. Für den Unterricht heisst das: Nur wer seinen Teil verstanden hat, kann ihn gut weitergeben. (Zur Einordnung von Effektstärken → [B2](#b2).)
+
+:::
 
 ### Beispiel
 
@@ -4815,6 +5419,7 @@ Claudia Lüchtenborg setzte in einer 8. Klasse (Wirtschaft, Oldenburger Gesamtsc
 
 - **«Geschichte des Geldes»** (Einübung): Ware gegen Ware; Vorteile des Naturalgeldes (Waren als Geld); Metallgeld erobert die Welt; Papiergeld. Abschluss: Arbeitsblatt mit Lösungswort.
 - **Verkaufsstrategien und Warenkennzeichnung:** Mogelpackungen; Verkaufsstrategien; Produktauszeichnungen; Angaben auf den Etiketten. Abschluss: Selbsttest am Ende der Stunde mit Selbsteinschätzung.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -4825,7 +5430,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.5, S. 332–
 
 
 ## T5-10 Gruppenrallye {#t5-10}
-**Kurzprofil:** Erarbeitung, Übung mit Quiz · GA (Teams) + EA (Test) · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit mittel
+::: {custom-style="Kurzprofil"}
+
+**Kurzprofil:** Erarbeitung, Übung mit Quiz · GA (Teams), dann Quiz · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -4839,6 +5449,8 @@ Die Gruppenrallye ist eine Variante des Gruppenpuzzles (→ [T5-09](#t5-09)), ei
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Vorwissenstest.** Die Lehrperson führt einen auf das Thema abgestimmten Test durch.
 2. **Überblick.** Die Lehrperson gibt einen inhaltlichen Überblick im Vortrag. Alternativ arbeiten die Lernenden einen Sachtext in Einzelarbeit durch.
 3. **Arbeitsauftrag.** Die Lehrperson formuliert den Auftrag für die Gruppenarbeit.
@@ -4847,6 +5459,8 @@ Die Gruppenrallye ist eine Variante des Gruppenpuzzles (→ [T5-09](#t5-09)), ei
 6. **Quiz.** Die Lernenden weisen im Quiz ihren Lernerfolg nach.
 7. **Auswertung.** Bei der Auswertung der Quizantworten erhalten die Teams Kreditpunkte (Punkte für die Teams) nach ihrem Leistungsfortschritt im Vergleich zum Vorwissenstest.
 8. **Siegerteam.** Gewonnen hat das Team mit den insgesamt grössten Lernfortschritten.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4864,6 +5478,7 @@ Die Gruppenrallye ist eine Variante des Gruppenpuzzles (→ [T5-09](#t5-09)), ei
 - **Gruppenturnier:** Eine zweite Variante des Gruppenpuzzles. Nachlesen: Borsch (2015).
 - **Einstieg:** Per Lehrervortrag oder per Einzelarbeit an einem Sachtext.
 - **Gruppenpuzzle:** Die Rallye ist eine Variante davon (→ [T5-09](#t5-09)).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -4884,7 +5499,13 @@ Die Komplexmethoden brauchen viel Zeit und Vorbereitung. Das Stationenlernen (�
 
 Zur Wahl: Für kurze, wenig aufwendige Deutungen von Texten, Situationen und Beziehungen passen Standbild und Statuentheater. Soll ein Text gestaltet und präsentiert werden, bietet sich das Texttheater an. Geht es um eigenes und fremdes Handeln, kommt das Rollenspiel in Frage. Für Übung und Anwendung über längere Zeit sind Stationenlernen und Planspiel geeignet. Für Zukunftsentwürfe oder einen Anstoss zur Veränderung sind es Szenariotechnik und Zukunftswerkstatt.
 
+
+::: {custom-style="Zwischentitel"}
+
 **Auf einen Blick**
+
+:::
+
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
@@ -4898,7 +5519,12 @@ Zur Wahl: Für kurze, wenig aufwendige Deutungen von Texten, Situationen und Bez
 | [T6-08](#t6-08) | Zukunftswerkstatt | besondere Anlässe · GA / PL · mind. 9 Zeitstunden · Vorbereitung hoch · Selbstständigkeit hoch |
 
 ## T6-01 Standbildbauen {#t6-01}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung (Inhalte erschliessen) · GA / PL · Aufbau ca. 15 Min., Auswertung 15–45 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -4910,10 +5536,14 @@ Standbilder helfen, Schlüsselszenen aus Texten und erlebte Situationen zu deute
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Vorbereitung.** Die Spielfläche wird hergerichtet, meist durch Zusammenschieben einiger Tische. Die Lehrperson nennt das Thema. Es kann auch geheim bleiben: Die bauende Person erfährt es vertraulich, die Klasse errät es. Die Lehrperson erinnert an die Regeln, vor allem an das Schweigen beim Bauen. Bei der ersten Einführung baut sie selbst.
 2. **Bildaufbau (ca. 15 Min.).** Die bauende Person sucht eine erste Mitspielperson, die äusserlich zum Bild passt, etwa nach Grösse oder Statur. Sie formt deren Haltung mit den Händen, die Mitspielperson bleibt passiv. Weitere kommen hinzu. Gesichtsausdruck und Kopfhaltung zeigt die bauende Person vor, die anderen ahmen sie nach.
 3. **Bildauswertung (15–45 Min.).** Alle Mitspielenden erstarren zuerst 60–120 Sekunden, danach möglichst lange. Die Beobachtenden betrachten das Bild schweigend und dürfen es umrunden. Dann beschreiben und deuten sie es: Beziehungen, Vorerfahrungen, Gefühle und Gedanken. Die Spieltechniken unter «Varianten und Kombinationen» vertiefen die Deutung. Ohne genanntes Thema suchen sie eine Überschrift. Zuletzt wird die bauende Person nach ihren Absichten gefragt.
 4. **Auftauen und Ausfühlen.** Die bauende Person gibt das Signal zum Bewegen. Die Lehrperson fragt bauende Person und Mitspielende, wie es ihnen im Bild erging. So distanzieren sie sich von der zugemuteten Haltung.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4941,6 +5571,7 @@ Requisiten braucht es grundsätzlich nicht. Nötig ist eine Spielfläche, die di
 
 Eine Sekundarstufe-I-Klasse wählt nach der Lektüre von Kellers Novelle *Kleider machen Leute* eine Schlüsselszene. Der Schneidergeselle Strapinski wird von Nettchen, der Tochter des Amtsrats, für einen Grafen gehalten. Die bauende Person (Regie) legt Strapinski einen langen Schal um, als Zeichen seiner vermeintlich herrschaftlichen Stellung. Sie formt Kopf- und Handhaltung, holt Nettchen dazu und friert das Bild ein. Eine beobachtende Person spricht als Hilfs-Ich Nettchens Begeisterung über den Grafen aus. Weitere Anwendung: der Gang nach Canossa (Geschichte).
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Boal (1979); Scheller (2004); Kündiger (2019).
@@ -4950,7 +5581,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.6.2, S. 341–
 
 
 ## T6-02 Statuentheater {#t6-02}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung, mit Standbild kombinierbar · GA / PL · ≈ 15–30 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -4962,12 +5598,16 @@ Die Lernenden deuten Beziehungen und Machtverhältnisse, indem sie diese körper
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Eine feste Abfolge ist nicht vorgegeben. Ein möglicher Ablauf:
 
 1. **Auftrag geben.** Der Arbeitsauftrag zielt auf Beziehungen, etwa: Die Protagonisten (Hauptfiguren) sollen in einer Statue zeigen, wie sie zueinander stehen.
 2. **Beziehungen im Raum darstellen.** Die Statuenbauenden nutzen Nähe und Distanz, um Abstand oder Konflikt zu zeigen. Eine aufrechte, dominante Haltung zeigt einen höheren Status als ein unsicherer Stand oder eine gebeugte Haltung.
 3. **Deutungen zeigen.** Einzelne Statuenbauende führen ihre jeweilige Deutung vor.
 4. **Verständigen.** Aus den verschiedenen Deutungen entsteht ein Verständigungsprozess.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -4983,6 +5623,7 @@ Der Raum dient als Gestaltungsmittel, nämlich als Nähe und Distanz zwischen de
 
 Statuentheater und Standbild lassen sich gut kombinieren (→ [T6-01](#t6-01)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Spinner (2015); Scheller (2004); Kündiger (2019).
@@ -4992,7 +5633,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.6.2, S. 347.
 
 
 ## T6-03 Texttheater {#t6-03}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung → Präsentation, Auswertung · PL → GA → PL · 60–90 Min. · Vorbereitung mittel · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -5003,6 +5649,8 @@ Beim Texttheater wird ein Text zu einer kleinen Revue, einer unterhaltsamen Büh
 Das Texttheater eignet sich, um einen Text szenisch zu interpretieren, also spielend zu deuten, und um gemeinsam eine Deutung zu entwickeln. Scheinbar selbstverständliche Aussagen lassen sich hinterfragen. Die Lernenden spielen mit Sprache: Wie wirkt ein Satz bei wechselnder Betonung, Tempo oder Tonfall? Es geht um vertieftes Verstehen. Ebenso wichtig sind Kreativität und ästhetische Bildung (Umgang mit Gestaltung und Wirkung von Sprache und Bühne).
 
 ### So geht's
+
+::: {custom-style="Schritte"}
 
 Zwei Spielregeln gelten. **Veränderungsverbot:** Die gewählten Zitate (Wörter, Satzteile, Fragmente) bleiben im Wortlaut unverändert. Nur der Vortrag darf wechseln und die Aussage bekräftigen, verfremden oder karikieren. **Wiederholungsgebot:** Zitate erklingen immer wieder, auch 50-mal oder öfter, etwa als leiser werdendes Hintergrundrauschen eines Chors. Anfängerinnen und Anfänger scheuen das, doch davon lebt die Revue.
 
@@ -5015,6 +5663,8 @@ Zwei Spielregeln gelten. **Veränderungsverbot:** Die gewählten Zitate (Wörter
 7. **Präsentation und Auswertung (Plenum).** Beide Texttheater werden aufgeführt. Im Gespräch geht es um Unterschiede in der Deutung und neue Perspektiven auf den Text.
 
 Zeitbedarf insgesamt: 60–90 Minuten.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5045,6 +5695,7 @@ Als Spieltechniken eignen sich:
 
 Im November 1989 wurde in einem Universitätsseminar mit Oldenburger Studierenden ein rund zehnminütiges Texttheater aufgeführt. Es bestand nur aus dem Satz «Wir sind ein Volk». Er wurde stolz, naiv, trotzig und als Frage gespielt, mit Betonung mal auf Volk, mal auf ein, mal auf wir. Zunächst richtete sich der Satz gegen die Obrigkeit. Sie stand als Figur erhöht auf einem Tisch neben zwei Chören. Dann stieg sie herab und sprach im Chor mit.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Boal (1979).
@@ -5054,7 +5705,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.6.3, S. 347–
 
 
 ## T6-04 Rollenspiel {#t6-04}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg, Erarbeitung, Auswertung · GA / PL · «zeitintensiv» · Vorbereitung mittel · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -5076,6 +5732,8 @@ Ein Kompetenzstufenmodell zeigt, wie weit eine Klasse ist. Es unterscheidet Hand
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Thema und Spielidee besprechen.** Die Spielleitung (die Lehrperson) bespricht mit der Klasse Thema, Situation und Spielidee. Tische und Stühle werden beiseitegerückt.
 2. **Spielregeln einführen.** Die Rolle wird möglichst realistisch gespielt, nicht karikiert. Angesprochen werden die Mitspielenden, nicht die Lehrperson. Die Spielenden überlegen, ob sie einen Kompromiss suchen oder den Konflikt eskalieren lassen.
 3. **Rollen verteilen, Beobachtungsauftrag festlegen.** Bewertet wird nicht die schauspielerische Leistung. Der Auftrag wird vor dem Spiel wiederholt. Die Beobachtenden sehen die Spielfläche gut.
@@ -5084,6 +5742,8 @@ Ein Kompetenzstufenmodell zeigt, wie weit eine Klasse ist. Es unterscheidet Hand
 6. **Erste Auswertungsrunde.** Die Beobachtenden beschreiben und deuten den Ablauf. Leitfragen: Wurde eine Lösung gefunden? Wurde angemessen und realistisch gespielt? Wie haben sich die Beziehungen verändert?
 7. **Zweiter Durchlauf (fakultativ).** Variante A: dieselben Spielenden, dieselbe Situation. B: neue Spielende, dieselbe Situation. C: dieselben Spielenden, veränderte Spielidee. Es folgt eine zweite Auswertungsrunde.
 8. **Ausfühlen aus der Rolle.** Ein kurzes Gespräch zur Frage, wie es den Spielenden in der Rolle erging, hilft, sich von ihr zu distanzieren. Das ist hier wichtiger als beim Standbildbauen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5110,6 +5770,7 @@ Die Spieltechniken ähneln denen des Standbilds (→ [T6-01](#t6-01)). In geübt
 
 Gesellschaftskunde, 9. Klasse in Ostfriesland: Familienstreit um einen Discobesuch. Rollen: Vater Fiedi, Tochter Fenna, Sohn Okko, Mutter Ettje, später Oma Meta. Fenna kommt erst um 24 statt um 21 Uhr heim; der Streit wächst zur Familienkrise. Die Klasse lernt neben dem Konfliktfeld die neue Methode kennen (Metaunterricht, also Unterricht über den Unterricht). Okkos Rollenkarte legt fest, dass er die Schwester unterstützt. Fenna könnte protestierend den Tisch verlassen und einen WG-Umzug ankündigen, oder die Oma vermittelt einen Kompromiss. Wie sich die Mutter verhält, bleibt offen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.6.4, S. 350–355.
@@ -5118,7 +5779,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.6.4, S. 350–
 
 
 ## T6-05 Stationenlernen {#t6-05}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Übung, Anwendung (auch offener Einstieg) · EA / TA / GA · 60–120 Min. · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -5132,6 +5798,8 @@ Stationenlernen ist eine geplante Lernumgebung. Im Klassenzimmer liegen an mehre
 - Lernen mit allen Sinnen, besonders in der Grundschule, etwa mit Tast-, Bewegungs-, Hör-, Konstruktions- oder Musizier-Stationen. Das Bewegungs- und Gemeinschaftsbedürfnis wird aufgenommen.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
 
 Vorbereitung, am besten im Lehrerteam:
 
@@ -5149,6 +5817,8 @@ Durchführung:
 2. **Spielregeln.** Sie nennt die Regeln: Allein oder in selbst gewählter Zweier- oder Dreiergruppe arbeiten, die Verweildauer an einer Station selbst bestimmen. Sie erklärt auch die Selbstkontrolle.
 3. **Arbeitsphase.** Die Lernenden bearbeiten die Stationen und tragen auf dem Laufzettel ein, was sie erledigt haben.
 4. **Reflexionsrunde** (gemeinsames Nachdenken über den Lernprozess), am Schluss oder auf halber Strecke. Die Klasse bespricht, ob die Lernarbeit wie erwünscht funktioniert. Danach kann der thematische Zusammenhang der Stationen nochmals erläutert werden.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5179,6 +5849,7 @@ Thema *Tourismus* am Ende der Sekundarstufe I, fünf Stationen:
 4. Eine Einkaufsliste für den Markt einer fremden Stadt erstellen, mit dem eigenen Markt vergleichen, ein Rezept aus dem Urlaubsland suchen.
 5. Interessenkonflikte in der Familie: Spielregeln für den gemeinsamen Urlaub entwickeln, an der Wandtafel festhalten, am Ende vergleichen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.7.1, S. 355–358.
@@ -5187,7 +5858,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.7.1, S. 355–
 
 
 ## T6-06 Planspiel {#t6-06}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Anwendung nach lehrgangsmässiger Erarbeitung · GA (Fraktionen) · bis tage- und wochenlang · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -5203,6 +5879,8 @@ Ein Planspiel ist ein Rollenspiel mit sehr genauen Spielregeln, klaren Interesse
 - Taktieren, sich verstellen und paktieren gelten augenzwinkernd auch als Lernerfahrung.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
 
 Vorbereitung:
 
@@ -5226,6 +5904,8 @@ Auswertung:
 1. Den Spielverlauf nacherzählen und neue Erfahrungen überlegen.
 2. Das Ergebnis deuten: Wie realistisch war es, lässt es sich übertragen, welche Folgerungen ergeben sich?
 3. Stärken und Schwächen besprechen: Was wurde gelernt? Reichten Vorbereitung und Vorkenntnisse?
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5259,6 +5939,7 @@ Auswertung:
 
 Weltweit gibt es auch Planspiele zur UNO-Vollversammlung.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.7.2, S. 358–362.
@@ -5267,7 +5948,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.7.2, S. 358–
 
 
 ## T6-07 Szenariotechnik {#t6-07}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Abschluss einer Einheit · GA arbeitsteilig → PL · ≈ mehrere Lektionen · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -5279,6 +5965,8 @@ Ziel ist, empirisch abgesicherte Leitbilder für die Zukunft zu entwickeln. Die 
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Die Arbeit erfolgt in arbeitsteiliger Gruppenarbeit in Kleingruppen. Die Ergebnisse kommen ins Plenum (die ganze Klasse).
 
 1. **Gegenstand und Zeitraum festlegen.** Im Beispiel: die Klimasituation der Erde im Jahr 2050.
@@ -5287,6 +5975,8 @@ Die Arbeit erfolgt in arbeitsteiliger Gruppenarbeit in Kleingruppen. Die Ergebni
 4. **Hochrechnungen erstellen.** Die Kleingruppen entwickeln zu den Deskriptoren positive und negative Hochrechnungen.
 5. **Zusammenführen.** Die Hochrechnungen im Plenum vorstellen und zu einer Gesamteinschätzung verbinden.
 6. **Konsequenzen diskutieren.** Besprechen, welche Konsequenzen oder Massnahmen die vorhergesagte Entwicklung positiv beeinflussen könnten.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5311,6 +6001,7 @@ Im Beispiel entsteht je Gruppe ein positives Extremszenario (günstigste Entwick
 
 Ein Lehrer an einer Berufsbildenden Schule in Oldenburg arbeitet mit einer Berufsschulklasse (Industriekaufleute, 2. Ausbildungsjahr) im Politikunterricht zum Klimawandel (Leitfrage: Ist die Erde noch zu retten?). Zum Abschluss der Einheit entwickeln die Lernenden arbeitsteilig in Gruppen ein Szenario für die Klimasituation im Jahr 2050. Es ist ein positives Extremszenario, ein negatives Extremszenario oder ein Trendszenario. Die Deskriptoren Meeresspiegel, Erderwärmung, Bevölkerung und Tierwelt sowie die Materialien auf dem Schulserver geben die Arbeit vor. Die Gruppen stellen ihr Szenario als Zeitungsartikel, Strukturbild oder Erklärvideo dar.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.7.3, S. 362–363.
@@ -5319,7 +6010,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.7.3, S. 362–
 
 
 ## T6-08 Zukunftswerkstatt {#t6-08}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** besondere Anlässe · GA / PL · mind. 9 Zeitstunden · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -5334,6 +6030,8 @@ Die Zukunftswerkstatt (auch Zukunftswerkstätten) ist weniger ein Raum als ein g
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Vorbereitung: Die Werkstattmitglieder einigen sich auf Thema, Interessenkonflikte dahinter und Entwicklungsperspektiven.
 
 1. **Kritikphase.** Alles, was am heutigen Zustand der Schule stört, darf stressfrei und ungebremst kritisiert werden. So werden Ärger und Enttäuschung losgeworden, und danach ist kreatives, konstruktives Arbeiten möglich. Die Kritik wird visualisiert, etwa als Wandzeitung, Dialog, Inszenierung oder Internetauftritt. Es bietet sich an, die Phase nach dem Think-Pair-Share-Muster zu gliedern (→ [T5-03](#t5-03)): erst allein nachdenken, dann zu zweit oder in kleiner Gruppe austauschen, dann im Plenum vorstellen.
@@ -5341,6 +6039,8 @@ Vorbereitung: Die Werkstattmitglieder einigen sich auf Thema, Interessenkonflikt
 3. **Verwirklichungsphase.** Die Gruppe sucht Wege, die als utopisch geltenden Tagträume doch umzusetzen. Sie prüft gemeinsam eine attraktive Idee aus der Utopiephase auf Realisierbarkeit, etwa mit der Frage, was passieren muss, damit die Schule vom 45-Minuten-Stundenrhythmus wegkommt. In den Teams darf die Arbeit beginnen. Die Ergebnisse sollten danach im Plenum der Werkstatt präsentiert werden.
 4. **Implementationsphase (Umsetzungsphase).** Gemeinsam wird eine Strategie entwickelt. Leitfragen: Was ist der erste Schritt? Wo finden sich Vorbilder und Bündnisgenossen? Was gehört in die nächste Fassung des Schulprogramms?
 5. **Dokumentation und Veröffentlichung.** Die Ergebnisse werden dokumentiert und veröffentlicht, zum Beispiel in der nächsten Gesamtkonferenz, auf dem Schulserver oder in der Lokalzeitung.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5371,6 +6071,7 @@ Anlass ist ein Schulentwicklungstag mit Kollegium und Schülervertretung oder ga
 - **Leitfragen der Verwirklichungsphase:** Was muss passieren, damit die Schule vom 45-Minuten-Stundenrhythmus wegkommt? Was ist zu klären und vorzubereiten, um in einer Projektklasse inklusiv zu arbeiten?
 - **Idee für vielfältige Medien:** Ein Schulgarten-Modell mit Pappmaschee-Baum, an dem die Bausteine der neuen Schulhofarchitektur als Bilder hängen, oder ein Texttheater zum Thema.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.7.4, S. 363–365.
@@ -5393,7 +6094,13 @@ Alle schriftlichen Verfahren sind auch digital möglich. Dabei sind die Datensch
 
 Nicht zu diesem Kapitel gehören zwei verwandte Verfahren, die an anderer Stelle des Handbuchs stehen. Das strukturierte Kreisgespräch ist ein Gesprächsverfahren für den «Reflektierenden Dialog», also das gemeinsame, strukturierte Nachdenken über Unterricht unter Lehrpersonen. Es eignet sich etwa bei Unterrichtshospitationen (Besuch im Unterricht einer Kollegin oder eines Kollegen) und betrifft die Rückmeldung unter Erwachsenen, nicht das Schülerfeedback. Metaunterricht ist Unterricht, in dem Lehrperson und Klasse gemeinsam über das Lernen nachdenken. Eine seiner Formen, die Reflexionsschleife, kann sich an die Mitteilung von Feedbackergebnissen anschliessen.
 
+
+::: {custom-style="Zwischentitel"}
+
 **Auf einen Blick**
+
+:::
+
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
@@ -5411,7 +6118,12 @@ Nicht zu diesem Kapitel gehören zwei verwandte Verfahren, die an anderer Stelle
 | [T7-12](#t7-12) | Stärken-Schwächen-Analyse mit dem Zehnerkatalog | Reflexion (ältere Lernende) · EA → GA → PL · ≈ 30–45 Min. · Vorbereitung mittel · Selbstständigkeit hoch |
 
 ## T7-01 Schülerfeedback (Grundverfahren) {#t7-01}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion, regelmässig · PL / EA · kostet anfangs Lernzeit, rentiert sich später · Vorbereitung mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -5426,6 +6138,8 @@ Beim Schülerfeedback gibt die Klasse regelmässig Rückmeldungen zur Qualität 
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Das Feedback soll eine regelmässige, systematische Praxis sein, kein gelegentliches Gespräch.
 
 1. **Ziel klären.** Die Lehrperson legt fest, was sie erreichen will, z. B. eine bessere Atmosphäre, das Erkennen von Lernschwierigkeiten oder die Vorbereitung innerer Differenzierung.
@@ -5437,6 +6151,8 @@ Das Feedback soll eine regelmässige, systematische Praxis sein, kein gelegentli
 
 Kritik muss ernst genommen werden. Änderungswünsche lassen sich aber in der Regel nicht eins zu eins umsetzen. Die Lehrperson bewertet sie zuerst didaktisch und verhandelt sie dann mit der Klasse.
 
+:::
+
 ### Material und Vorbereitung
 
 Das Einholen des Feedbacks und die Verhandlungen kosten Zeit, die zunächst der Fachlernzeit fehlt. Nach einiger Zeit rentiert sich das, weil die Verständigung zügiger und konfliktärmer verläuft. Im Klassenzimmer wird meist eine Vollerhebung gemacht: Alle werden befragt.
@@ -5447,7 +6163,7 @@ Das Einholen des Feedbacks und die Verhandlungen kosten Zeit, die zunächst der 
 - **Nicht zensieren:** Feedback dient nicht der Bewertung von Schülerleistungen.
 - **Verständlich und konkret fragen:** Der Auftrag ist gut durchdacht und für die Altersstufe verständlich, damit die Lernenden beantworten, wonach gefragt wird. Eine pauschale Frage nach Änderungswünschen ist zu allgemein. Besser sind Fragen zu Punkten, bei denen die Lehrperson Handlungsspielraum hat.
 - **Mit Prozessfragen beginnen:** Fragen zur eigenen Person sind am Anfang riskant.
-- **Nachvollziehbar auswerten:** Andere Auswertende sollen zu denselben Ergebnissen kämen, z. B. durch Auszählen, ein Tortendiagramm oder die Auswahl einzelner Schülerstatements oder eine Positionslinie daraus.
+- **Nachvollziehbar auswerten:** Andere Auswertende sollen zu denselben Ergebnissen kommen können, z. B. durch Auszählen, ein Tortendiagramm oder die Auswahl einzelner Schülerstatements oder eine Positionslinie daraus.
 - **Hinweise einordnen:** Wünsche und Problemformulierungen werden didaktisch gedeutet, Hintergründe auffälliger Aussagen ausgeleuchtet und die Konsequenzen der Klasse mitgeteilt.
 - **Genug Zeit für die Erhebung einplanen:** Sonst bilden langsamere und nachdenklichere Lernende kein fundiertes Urteil.
 - **Bei unehrlichen Antworten abbrechen:** Die Lehrperson bespricht die Gründe mit der Klasse. Störungen haben Vorfahrt.
@@ -5456,11 +6172,16 @@ Das Einholen des Feedbacks und die Verhandlungen kosten Zeit, die zunächst der 
 
 ### Varianten und Kombinationen
 
-Es gibt mündliche, bildlich-metaphorische und rein schriftliche Verfahren (→ [T7-02](#t7-02) bis [T7-12](#t7-12)). Sie haben eigene Spielregeln, folgen aber alle einer klaren Schrittfolge nach den sechs Schritten. Schriftliche Verfahren sind auch digital möglich, dann gelten die Datenschutzregeln. Die Daten können in die schulinterne Evaluation einfliessen. Dort lässt sich Feedback auch als Praxisforschung (*collaborative action research*) betreiben: Lehrpersonen erforschen ihren eigenen Unterricht, Schülerforscherinnen und Schülerforscher können beteiligt sein.
+Es gibt mündliche, bildlich-metaphorische und rein schriftliche Verfahren (→ [T7-02](#t7-02) bis [T7-12](#t7-12)). Sie haben eigene Spielregeln, folgen aber alle einer klaren Schrittfolge, die sich an das Grundverfahren anlehnt und eingehalten werden sollte. Schriftliche Verfahren sind auch digital möglich, dann gelten die Datenschutzregeln. Die Daten können in die schulinterne Evaluation einfliessen. Dort lässt sich Feedback auch als Praxisforschung (*collaborative action research*) betreiben: Lehrpersonen erforschen ihren eigenen Unterricht, Schülerforscherinnen und Schülerforscher können beteiligt sein.
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreicht regelmässiges Feedback in Hatties Meta-Metaanalyse (Auswertung vieler Metaanalysen) eine durchschnittliche Effektstärke von d = 0,51 (S. 368). Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg steigert. Einschränkend gilt: Der Nutzen tritt nur ein, wenn die Lehrperson klug mit dem Feedback umgeht und die richtigen Konsequenzen zieht. Für den Unterricht heisst das: Rückmeldungen auswerten und Konsequenzen ziehen, sonst bleibt der Nutzen aus. (Zur Einordnung von Effektstärken → [B2](#b2).)
+::: {custom-style="Forschung"}
+
+Nach Hattie erreicht regelmässiges Feedback in seiner Meta-Metaanalyse (Auswertung vieler Metaanalysen) eine durchschnittliche Effektstärke von d = 0,51 (S. 368). Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg steigert. Einschränkend gilt: Der Nutzen tritt nur ein, wenn die Lehrperson klug mit dem Feedback umgeht und die richtigen Konsequenzen zieht. Für den Unterricht heisst das: Rückmeldungen auswerten und Konsequenzen ziehen, sonst bleibt der Nutzen aus. (Zur Einordnung von Effektstärken → [B2](#b2).)
+
+:::
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -5471,7 +6192,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.1, S. 365–
 
 
 ## T7-02 Sprechsteinrunde (Blitzlicht) {#t7-02}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion (Tag, Einheit), auch Einstieg · PL · ≈ 5–10 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -5483,10 +6209,14 @@ Die Runde passt, wenn sich alle zu einer präzise ausformulierten Frage äussern
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Frage formulieren.** Die Frage, zu der sich alle äussern sollen, wird präzise ausformuliert.
 2. **Stein weitergeben.** Der Stein wird im Stuhlkreis reihum gereicht.
 3. **Sprechen.** Nur wer den Stein hält, spricht. Jede Person antwortet kurz oder reicht den Stein ohne Kommentar weiter.
 4. **Rückmeldung aufnehmen.** Die Lehrperson erhält die Beiträge und vielleicht einen kurzfristig umsetzbaren Tipp.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5508,6 +6238,7 @@ Die Runde lässt sich als Einstieg oder als Abschluss eines Tages oder einer Unt
 
 Zwei Beispielfragen: Was hat in den letzten Tagen gefallen? Wie soll es morgen weitergehen?
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 368.
@@ -5516,7 +6247,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 368.
 
 
 ## T7-03 Ampelfeedback {#t7-03}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion · PL · ≈ wenige Min. · Vorbereitung gering · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -5528,10 +6264,14 @@ Schon mit wenig Technik entsteht ein sehr schneller Überblick. Alle beteiligen 
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Schilder verteilen.** Jede Schülerin und jeder Schüler erhält drei Pappschilder in Grün, Gelb und Rot.
 2. **Aussage formulieren.** Die Lehrperson nennt einen Aussagesatz mit Werturteil zum Unterricht.
 3. **Farbe zeigen.** Grün steht für Zustimmung, Gelb für unentschieden oder weiss nicht, Rot für trifft nicht zu.
 4. **Überblick gewinnen.** Die Lehrperson sieht auf einen Blick, wie die Klasse urteilt. Anschliessend kann über die Gründe der Farbwahl gesprochen werden.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5551,6 +6291,7 @@ Nach dem Zeigen der Karten wird gemeinsam über die Gründe gesprochen. So ergä
 
 Zwei Beispielsätze: «Ich habe in dieser Stunde viel gelernt.» sowie die Aussage, noch viel mehr üben zu müssen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 369.
@@ -5559,7 +6300,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 369.
 
 
 ## T7-04 Feedbackscheibe {#t7-04}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion · EA → PL · ≈ 5–10 Min. · Vorbereitung mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -5571,10 +6317,14 @@ Die Dimensionen können inhaltliche Kompetenzen oder prozessbezogene Aspekte wie
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Scheibe vorbereiten.** Die Zielscheibe erhält fünf oder sechs Felder, im äusseren Ring die Dimensionen und eine Skala von der Mitte (Null) nach aussen.
 2. **Punkte verteilen.** Jede Schülerin und jeder Schüler bekommt so viele selbstklebende Punkte, wie Dimensionen abgefragt werden.
 3. **Einschätzen und kleben.** Jede Person klebt ihre Punkte auf die Stelle der Skala, die ihrer Einschätzung entspricht.
 4. **Auswerten.** Die Lehrperson sichtet die Ergebnisse genau und zieht unmittelbar Schlüsse für die weitere Planung.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5589,6 +6339,7 @@ Gebraucht werden ein laminiertes Plakat oder eine Pinnwand mit der Zielscheibe u
 
 Beispieldimensionen sind Lesestrategien oder Üben im Matheunterricht sowie Teamarbeit.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 369.
@@ -5597,7 +6348,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 369.
 
 
 ## T7-05 Karteikartenabfrage {#t7-05}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion (ab 5. Klasse) · EA · ≈ 5–10 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -5609,10 +6365,14 @@ Die Methode holt Rückmeldungen zum Unterricht ein. Die Doppelfrage (je eine Fra
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Karten verteilen.** Jede Person erhält eine Karteikarte oder einen Zettel.
 2. **Seiten markieren.** Die Vorderseite wird mit A, die Rückseite mit B markiert.
 3. **Aufträge geben.** Die Lehrperson stellt je nach Zielstellung einen Reflexionsauftrag für Seite A und einen für Seite B.
 4. **Antworten.** Die Lernenden beantworten beide Fragen. Den eigenen Namen dürfen sie ergänzen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5631,6 +6391,7 @@ Die Reflexionsaufträge lassen sich je nach Zielstellung wählen. Als einfachere
 
 Die Doppelfrage fragt auf Seite A, was im Unterricht beibehalten werden soll, und auf Seite B, was geändert werden sollte. Die einfache Gegenüberstellung fragt dagegen auf Seite A, was in der Unterrichtseinheit am meisten Spass gemacht hat, und auf Seite B, was nicht gefallen hat.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 369.
@@ -5639,7 +6400,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 369.
 
 
 ## T7-06 Fragebögen {#t7-06}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion · EA (ganze Klasse) · ≈ 10–15 Min. plus Auswertung · Vorbereitung hoch · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -5651,12 +6417,16 @@ Fragebögen sind ein effizientes Instrument für Vollerhebungen, also Befragunge
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Ziel festlegen und Bogen erstellen.** Der Fragebogen mischt geschlossene und wenige offene Fragen.
 2. **Mit der Klasse verständigen.** Ziel und Verfahren werden besprochen.
 3. **Ausfüllen lassen.** Die Klasse füllt den Bogen im Unterricht aus, oder die Lehrperson diktiert die Fragen. Die Lernenden antworten mit Ja/Nein, durch Ankreuzen auf einer Skala oder in ein bis zwei Sätzen.
 4. **Auswerten.** Die Auswertung erfolgt allein oder gemeinsam mit der Klasse, z. B. als Tortendiagramm.
 5. **Zurückmelden.** Die Ergebnisse gehen an die Klasse zurück.
 6. **Konsequenzen vereinbaren.** Sie werden mit der Klasse besprochen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5683,6 +6453,7 @@ Gebraucht wird ein gedruckter oder diktierter Fragebogen. Die Auswertung ist ein
 
 Als Gegenbeispiel zur Aussage mit Viererskala dient die Suggestivfrage, ob die Klasse der Meinung sei, dass das Klima gut ist.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Burkard & Eikenbusch (2000).
@@ -5692,7 +6463,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 370.
 
 
 ## T7-07 Fünf-Finger-Feedback {#t7-07}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion (jüngere Lernende) · EA · ≈ 10 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -5705,10 +6481,14 @@ Das Fünf-Finger-Feedback ist eine Form des Fragebogens, also einer schriftliche
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Fragen vorgeben.** Die Lehrperson legt fünf Fragen fest: Was wurde heute gelernt? Wer oder was hat dabei geholfen? Was ist noch nicht richtig verstanden? Was hat beim Lernen gestört? Was hat beim Lernen Spass gemacht?
 2. **Hand umreissen.** Jedes Kind zeichnet die Aussenlinie der eigenen Hand auf ein Blatt Papier.
 3. **Antworten eintragen.** In jedem Finger steht die Antwort auf eine der fünf Fragen.
 4. **Auswerten und zurückmelden.** Dafür gilt der allgemeine Ablauf für Schülerfeedback (→ [T7-01](#t7-01)).
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5729,6 +6509,7 @@ Das Verfahren ist eine Variante des Fragebogens (→ [T7-06](#t7-06)).
 
 In den ersten Finger schrieb ein Kind, man habe nur wiederholt. In den fünften Finger schrieb es «Alles (malen)».
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 370.
@@ -5737,7 +6518,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 370.
 
 
 ## T7-08 Kopfstandmethode {#t7-08}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion, auch Beginn einer Einheit · PL / EA · ≈ 10–15 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -5751,9 +6537,13 @@ Die Kopfstandmethode stellt eine Frage zunächst auf den Kopf: Gefragt wird iron
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Ironische Frage stellen.** Die ironische Frage zu stellen, ist im Unterricht in der Regel Sache der Lehrperson, in der Fortbildung Sache der Fortbildungsleitung. Sie lautet: «Was müssen wir tun, damit unser Unterricht für die Tonne ist?»
 2. **Beantworten.** Alle Lernenden beziehungsweise Teilnehmenden antworten mündlich oder schriftlich.
 3. **Zurück in den aufrechten Gang.** Die Frage wird umgekehrt: Was muss getan werden, damit das gar nicht erst passiert? Auch sie beantworten alle konstruktiv.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5768,6 +6558,7 @@ Die Antworten können mündlich oder schriftlich erfolgen. Schriftliche Verfahre
 
 Die Antwort kann mündlich oder schriftlich erfolgen. Neben dem Unterricht lässt sich die Methode auch bei Lehrerinnen und Lehrern auf einer schulinternen Lehrerfortbildung einsetzen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 370–371.
@@ -5776,7 +6567,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 370–
 
 
 ## T7-09 Lerntagebuch / Lernjournal {#t7-09}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion, laufend · EA · Besprechung zwei Tage nach dem Einsammeln · Vorbereitung mittel · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -5790,12 +6586,16 @@ Die Lernenden führen ein Tagebuch, auch Lernjournal genannt. Darin halten sie i
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Tagebuch führen.** Die Lernenden schreiben fortlaufend über ihre Arbeitsleistungen und Lernfortschritte.
 2. **Einsammeln.** Die Lehrperson holt die Tagebücher von Zeit zu Zeit ein. Die Abgabe ist freiwillig.
 3. **Auswerten.** Die Lehrperson liest die Einträge und wertet sie aus.
 4. **Besprechen (zwei Tage später).** Mit einzelnen Lernenden klärt sie, welche Konsequenzen sich für das persönliche Weiterarbeiten ergeben.
 
 Optional kann die Lehrperson schriftliche Anmerkungen ins Heft schreiben oder hineinlegen, mit Ideen zur Weiterarbeit und Unterstützung. Das setzt eine vorherige Verabredung voraus.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5813,6 +6613,7 @@ Gebraucht wird ein Tagebuch oder Heft je Person. Zwischen dem Einsammeln und der
 
 Die Lehrperson kann schriftliche Anmerkungen ins Heft schreiben oder als Zettel einlegen, wenn das vorher verabredet ist.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 371.
@@ -5821,7 +6622,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 371.
 
 
 ## T7-10 Werkzeugfeedback {#t7-10}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion am Ende einer Einheit mit festen Teams · GA → PL · ≈ 15–20 Min. · Vorbereitung mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -5835,10 +6641,14 @@ Jedes Team sucht sich zum Abschluss einer Einheit ein Werkzeug aus. Es soll zu d
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Werkzeuge besorgen.** Sie können z. B. von der Hausmeisterin oder dem Hausmeister der Schule oder aus eigenen Beständen stammen.
 2. **Auftrag geben.** Am Ende der Einheit kommt die Lehrperson mit den Werkzeugen in die Klasse. Jedes Team sucht sich eines aus, das die Stärken und Schwächen der eigenen Teamarbeit abbildet.
 3. **Teams wählen.** Wollen zwei oder drei Teams dasselbe Werkzeug, ist das kein Problem.
 4. **Im Plenum begründen.** Haben sich alle entschieden, stellen die Teams ihre Wahl vor und begründen sie.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5853,6 +6663,7 @@ Gebraucht werden Werkzeuge mit Symbolcharakter, z. B. Kneifzange, Holzhammer, S�
 
 Ein Team begründet z. B.: «Wir haben die Kneifzange gewählt, weil …» Ein anderes sagt sinngemäss, bei ihm müsse noch viel geschmirgelt werden, bis alles glänze.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 371.
@@ -5861,7 +6672,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 371.
 
 
 ## T7-11 SOFT-Analyse {#t7-11}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion (ältere Lernende) · EA · ≈ 15–20 Min. · Vorbereitung gering · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -5876,10 +6692,14 @@ SOFT steht für die englischen Begriffe satisfactions, opportunities, faults und
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Blatt austeilen.** Alle Lernenden erhalten eine Kopie des Arbeitsblattes mit den vier Feldern und einer vorgegebenen Frage.
 2. **Felder ausfüllen.** Die Lernenden tragen ihre Urteile und Ideen ein. In den Feldern 1 und 3 halten sie den Ist-Zustand fest, in den Feldern 2 und 4 überlegen sie Potenzial und Risiken.
 3. **Querfrage beantworten (optional).** Unter den vier Feldern kann eine zusätzliche Frage stehen, die Feld 1 (Stärken) mit Feld 4 (Risiken) verbindet.
 4. **Auswerten und Konsequenzen vereinbaren.** Dafür gilt der allgemeine Ablauf für Schülerfeedback (→ [T7-01](#t7-01)).
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5906,6 +6726,7 @@ Arbeitsblatt zum Thema Klassengemeinschaft, je Feld mit drei Schreiblinien:
 | **Feld 3: Die Probleme in unserer Klassengemeinschaft** | **Feld 4: Daraus erwachsende Risiken** |
 | *(drei Schreiblinien)* | *(drei Schreiblinien)* |
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 371–372.
@@ -5914,7 +6735,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 371–
 
 
 ## T7-12 Stärken-Schwächen-Analyse mit dem Zehnerkatalog {#t7-12}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Reflexion (ältere Lernende) · EA → GA → PL · ≈ 30–45 Min. · Vorbereitung mittel · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -5928,13 +6754,17 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.2, S. 371–
 
 ### So geht's
 
-1. **Zettel vorbereiten.** Die Lehrperson stellt kleine Zettel mit den zehn Merkmalen her, und zwar in Klassenstärke (also so viele, wie die Klasse gross ist).
+::: {custom-style="Schritte"}
+
+1. **Zettel vorbereiten.** Die Lehrperson stellt kleine Zettel mit den zehn Merkmalen her, und zwar in Klassenstärke.
 2. **Merkmale klären.** Sie bespricht mit der Klasse, was die zehn Merkmale bedeuten.
 3. **Karten wählen (EA).** Jede Person wählt zum eigenen Unterricht je zwei Stärke- und zwei Schwächekarten aus.
 4. **Wahl begründen (GA, Vierergruppen).** Alle erläutern, welche Karten sie gewählt haben und warum.
 5. **Einigen.** Die Vierergruppe einigt sich auf eine Stärken- und eine Schwächekarte.
 6. **Präsentieren (PL).** Die Gruppen stellen ihre Ergebnisse im Plenum vor.
 7. **Konsequenzen ziehen.** Die Klasse überlegt gemeinsam mit der Lehrperson, welche Konsequenzen zu ziehen sind.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -5960,6 +6790,7 @@ Die zehn Merkmale auf den Zettelchen lauten:
 Klare Strukturierung, Inhaltliche Klarheit, Sinnstiftendes Kommunizieren, Transparente Leistungserwartungen, Vorbereitete Umgebung, Lernförderliches Klima, Gemeinsames und individuelles Fördern, Intelligentes Üben, Methodentiefe, Echte Lernzeit.
 
 Ein Beispiel aus einem Abiturkurs (Abitur: in der Schweiz Matura): Die Lernenden geben ihrer Lehrerin kurz vor dem Abitur Rückmeldungen. Sie einigen sich im Plenum auf zwei Stärke- und zwei Schwäche-Karten, formulieren und protokollieren ihre Urteile, während die Lehrerin nicht im Raum ist. Danach holen sie sie zurück und präsentieren die Ergebnisse. Die Stärke-Karten decken ein breites Spektrum ab. Eine Schwäche-Karte zu den Leistungserwartungen sorgt für Klärungsbedarf: Die Mehrheit wünscht sich mehr Tests und engere Hausaufgabenkontrolle. Die Lehrerin hält selbstverantwortliches Arbeiten und wenig Kontrolle in der Oberstufe für wichtig. Das Gespräch endet mit ihrem Kompromissangebot, alle zwei Wochen zwischen genau vorgegebenen und offenen Aufgaben zu wechseln. Abweichend vom oben beschriebenen Ablauf verhandelte hier das Plenum statt der Vierergruppen, und die Lehrerin verliess den Raum.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -5989,6 +6820,7 @@ Das Kapitel enthält zehn Karten:
 
 Wer gerade vor einer konkreten Frage steht, findet hier einen Einstieg: Soll die Klasse ruhiger und verlässlicher arbeiten, helfen [T8-04](#t8-04) und [T8-05](#t8-05). Geht es um das Anschreiben und Festhalten, passen [T8-06](#t8-06) bis [T8-08](#t8-08). Soll das Plenum lebendiger werden, bietet [T8-10](#t8-10) Anregungen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1, S. 374–392.
@@ -5996,7 +6828,13 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1, S. 374–3
 :::
 
 
+
+::: {custom-style="Zwischentitel"}
+
 **Auf einen Blick**
+
+:::
+
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
@@ -6012,7 +6850,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1, S. 374–3
 | [T8-10](#t8-10) | Sechs Vorschläge zur Belebung des Plenums | laufend |
 
 ## T8-01 Plenumsunterricht {#t8-01}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** alle · PL · nur so viel Plenum wie nötig · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -6033,6 +6876,8 @@ In der Sekundarstufe I besteht das Plenum zu zwei Dritteln aus dem gelenkten Ges
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Das Strickmuster ist ein Ablaufmodell in sechs Stufen:
 
 1. **Stundeneröffnungsritual.** Ein fester Einstieg, zum Beispiel ein wiederkehrendes Ritual, eröffnet die Stunde (→ [T8-05](#t8-05)).
@@ -6043,6 +6888,8 @@ Das Strickmuster ist ein Ablaufmodell in sechs Stufen:
 6. **Stundenbeschliessungsritual.** Ein fester Abschluss beendet die Stunde.
 
 Die Lehrperson steuert, kontrolliert und bewertet, bemüht sich aber, die Lernenden zu beteiligen. Sie stellt Fragen, trägt vor, visualisiert und arbeitet an der Tafel und mit Texten. Die Lernenden antworten, hören den anderen beim Antworten zu und präsentieren Arbeitsergebnisse.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -6064,6 +6911,7 @@ Tafel oder Whiteboard, Schulbuch, Bilder und Skizzen zur Veranschaulichung. Die 
 - Stellvertretungen der Lehrperson zählen ebenfalls zum Plenum: Schülerreferat (→ [T4-03](#t4-03)), Unterrichtsfilm oder Morgenkreis (→ [T2-10](#t2-10)).
 - Digitaler Sozialformen-Mix: Plenum, Gruppe, Tandem und Einzelarbeit können in virtuellen Lernräumen gleichzeitig oder zeitversetzt stattfinden. Das gilt als fünfte Sozialform.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1, S. 374–380.
@@ -6072,7 +6920,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1, S. 374–3
 
 
 ## T8-02 Verlangsamung von Lernprozessen {#t8-02}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** alle Phasen («an vielen Stellen») · alle · ≈ Nischen im Unterricht · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -6087,7 +6940,11 @@ Das Lerntempo immer weiter zu erhöhen, wird immer unvernünftiger. Verlangsamun
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Es gibt keinen festen Ablauf. Die Lehrperson verlangsamt an ausgewählten Stellen und gesteht den Lernenden zu, was sie für eine Aufgabe brauchen, nämlich die Zeit, die sie dafür mindestens brauchen. Je nach Verfahren wiederholen die Lernenden übend, lernen mit allen Sinnen, bauen Standbilder oder kommen zur Ruhe. Die fünf Verfahren stehen unter «Varianten und Kombinationen».
+
+:::
 
 ### Darauf achten
 
@@ -6106,6 +6963,7 @@ Es gibt keinen festen Ablauf. Die Lehrperson verlangsamt an ausgewählten Stelle
 
 Verwandt ist die Inszenierungstechnik des Beschleunigens und Verlangsamens (→ [T1-03](#t1-03)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.1, S. 375–376.
@@ -6114,7 +6972,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.1, S. 375�
 
 
 ## T8-03 Umgangsformen im Plenumsunterricht {#t8-03}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** laufend
+
+:::
+
 
 ### Worum geht es?
 
@@ -6127,6 +6990,8 @@ Umgangsformen sind die vielen kleinen Alltagskontakte zwischen Lehrperson und Kl
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Umgangsformen haben keinen festen Ablauf. Sie beschreiben eine Haltung und Regeln für den Umgang miteinander. Die Lehrperson nennt die Lernenden beim Namen und zeigt ihre Gefühle bewusst. Sie lobt sachlich begründet, benennt Regelverstösse klar und sagt, was sie erwartet. Bei der Anrede (Duzen oder Siezen) hält sie sich an die Konventionen der Schule.
 
 Vier Tipps helfen, die Namen einer neuen Klasse schnell zu lernen:
@@ -6135,6 +7000,8 @@ Vier Tipps helfen, die Namen einer neuen Klasse schnell zu lernen:
 2. In der ersten Stunde von Mitstudierenden oder Mitreferendar\*innen (anderen angehenden Lehrpersonen) einen Klassenspiegel (eine Übersicht der Klasse mit den Namen) anfertigen lassen.
 3. Namensschilder aufstellen lassen.
 4. In Phasen der Einzelarbeit herumgehen und Lernende, deren Namen noch unbekannt sind, leise nach dem Namen fragen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -6153,6 +7020,7 @@ Für das Namenlernen braucht es Namensschilder und einen Klassenspiegel.
 
 Die Anrede hängt von der Schule ab: Gibt es dort das gegenseitige Du, sollte man diese Praxis übernehmen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Montessori (1991); Jackson (1975).
@@ -6162,7 +7030,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.3, S. 381�
 
 
 ## T8-04 Klassenführung {#t8-04}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** laufend
+
+:::
+
 
 ### Worum geht es?
 
@@ -6176,6 +7049,8 @@ Klassenführung heisst, den Unterricht klar zu strukturieren und flüssig zu hal
 - Die Lernenden gehen pfleglich mit Material um, räumen ohne Aufforderung auf und identifizieren sich durch Mitgestaltung des Raums mit der Klasse.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
 
 Klassenführung hat keinen festen Ablauf. Sie besteht aus vier Bausteinen, die sich ergänzen.
 
@@ -6203,6 +7078,8 @@ Die Lernenden:
 - bringen in der Gruppenarbeit ihre Stärken ein, zeigen Teamkompetenz, helfen Mitlernenden und nehmen deren Hilfe an.
 - erarbeiten in der Einrichtungsarbeit Regeln, halten Pflichten fest, schliessen Arbeitsbündnisse und regeln Konflikte.
 
+:::
+
 ### Darauf achten
 
 - **Selbstzweck vermeiden:** Klare Führung darf nicht zum Selbstzweck werden.
@@ -6225,6 +7102,7 @@ Die Lernenden:
 
 Rituale können die Rollenklarheit unterstützen (→ [T8-05](#t8-05)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Eichhorn (2008); Klaffke (2013); Städeli et al. (2013).
@@ -6234,7 +7112,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.4, S. 383�
 
 
 ## T8-05 Unterrichtsrituale {#t8-05}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Stundenbeginn und -schluss, Anlässe · PL · ≈ wenige Min., wiederkehrend · Vorbereitung gering · Selbstständigkeit gering bis mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -6250,7 +7133,11 @@ Ein Ritual ist eine Handlung, die immer gleich abläuft und durch die Wiederholu
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Rituale haben keinen festen Ablauf. Statt Macht unmittelbar auszuüben, lenkt die Lehrperson sie durch ritualisierte Handlungen auf einen Gegenstand oder ein Verfahren um. Sie setzt etwa beim Stundeneröffnungsritual (→ [T2-02](#t2-02)) die Chef-Stimme (→ [T8-04](#t8-04)) ein. Zugleich macht sie die wechselnden Rollen bewusst und hält sie präzise ein. Den Lernenden fällt es teils leichter, sich einem Ritual zu fügen als einer direkten Anweisung. Demokratische Rituale sichern ihnen Beteiligungs-, Abgrenzungs- und Einspruchsrechte, etwa beim Sprechstein oder bei der Stopp-Regel.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -6286,6 +7173,7 @@ Rituale haben keinen festen Ablauf. Statt Macht unmittelbar auszuüben, lenkt di
 - zeremonielle Präsentation der Ergebnisse einer Projektwoche
 - Stopp-Regel als ritualisierte Form des Einspruchs und der Mitsprache
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Cohn (2013).
@@ -6295,7 +7183,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.4, S. 384�
 
 
 ## T8-06 Tafelarbeit {#t8-06}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einstieg, Erarbeitung, Sicherung · PL · ≈ laufend · Vorbereitung mittel · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -6312,11 +7205,15 @@ Die Tafel hat mehrere Einsatzstellen. Zu Beginn der Stunde kann sie den geplante
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Einstieg.** Der geplante Stundenverlauf steht an der Tafel, bei zwei Tafeln auf der Seitentafel (zweite Tafel im Raum).
 2. **Während der Stunde.** Stichworte, schwierige Wörter und Hausaufgaben werden laufend notiert.
 3. **Tafelbild entwickeln.** Das grosse dramaturgische Tafelbild (planvoll aufgebautes Bild, das die Stunde dokumentiert) entsteht Schritt für Schritt. Die Lehrperson gliedert es logisch, teilt den Raum ausgewogen auf und gestaltet es ansprechend. Zeichnungen, Skizzen und Tabellen führt sie sehr genau aus.
 4. **Beim Reden pausieren.** Beim Reden unterbricht die Lehrperson das Schreiben und schaut die Klasse an. Die Schrift ist lesbar. Beiträge der Klasse werden konstruktiv aufgenommen.
 5. **Ergebnis sichern.** Die Lernenden übertragen das Gesamtergebnis in ihr Heft, durch Abschreiben oder Abfotografieren. Die Lehrperson gibt genug Zeit, damit alle fertig werden.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -6347,6 +7244,7 @@ Die Tafel hat mehrere Einsatzstellen. Zu Beginn der Stunde kann sie den geplante
 
 Ein junger Lehrer ging am Nachmittag in den leeren Klassenraum und übte Schreiben und Zeichnen. Oft liess er Skizzen oder Grafiken gleich an der Tafel stehen. Seine Zeichnungen waren nach eigener Einschätzung unbeholfen, aber liebevoll gemacht. Die Klasse betrachtete den Fuchs und die Fuchshöhle in Ruhe und sprach mit ihm darüber.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.5, S. 386–388.
@@ -6355,7 +7253,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.5, S. 386�
 
 
 ## T8-07 Textarbeit {#t8-07}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung, Sicherung · EA / TA / PL · ≈ 15–45 Min. · Vorbereitung mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -6373,11 +7276,15 @@ Gefördert werden:
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 1. **Text lesen.** Die Lernenden lesen den Text allein, zu zweit oder im Plenum.
 2. **Text bearbeiten.** Sie bearbeiten ihn, analog oder mit digitalen Medien.
 3. **Ergebnis festhalten.** Sie halten das Ergebnis schriftlich fest.
 
 Dazu gehört das Fragenstellen: Die Lernenden erhalten Zeit und Raum, eigene Fragen an den Text zu stellen und möglichst selbsttätig zu beantworten. Das ist in allen Sozialformen möglich. Das gemeinsame Gespräch kann die Ergebnisse anschliessend sichern, also festhalten und besprechen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -6404,6 +7311,7 @@ Texte in verschiedenen Formen (etwa Schulbuchseiten, Filme, Grafiken, Atlanten, 
   - kombinierte Text-Bild-Produktionen: PowerPoint-Präsentation, Poster oder Wandzeitung, Comic, kommentierte Fotoserie
 - Überarbeitung und Kritik der Textprodukte laufen in vier Formaten: gemeinsames Gespräch in der Ergebnissicherung, Lerntagebuch (→ [T7-09](#t7-09)), Schreibkonferenz und Portfolioarbeit (→ [T8-08](#t8-08)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.6, S. 388–389.
@@ -6412,7 +7320,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.6, S. 388�
 
 
 ## T8-08 Heft- und Mappenführung {#t8-08}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Sicherung, laufend · im PL besprochen, in EA geübt · Extrazeiten zum Ordnen · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -6426,6 +7339,8 @@ Die Lernenden halten Unterrichtsergebnisse in Heften und Mappen fest und ordnen 
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Eine feste Schrittfolge gibt es nicht. Die Anregungen lassen sich so ordnen:
 
 1. **Besprechen.** Die Lehrperson bespricht die Heft- und Mappenführung im Plenum gründlich.
@@ -6433,6 +7348,8 @@ Eine feste Schrittfolge gibt es nicht. Die Anregungen lassen sich so ordnen:
 3. **Extrazeiten einplanen.** In diesen Zeiten bringen die Lernenden ihre Mappen in Ordnung.
 4. **Auf Älteres zurückgreifen.** Im weiteren Unterricht verweist die Lehrperson immer wieder auf ältere Seiten in den Mappen. So erfahren die Lernenden, dass sie von einer ordentlichen Mappe profitieren.
 5. **Regelmässig kontrollieren.** Die Lehrperson prüft die Heftführung ausserhalb der Unterrichtszeit, auch bei digitaler Führung. Das ist viel Arbeit. Es zeigt aber genau, ob auch die schwächeren Lernenden dem Unterricht folgen konnten.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -6452,6 +7369,7 @@ Eine feste Schrittfolge gibt es nicht. Die Anregungen lassen sich so ordnen:
 - Analog (Papierhefte und Papiermappen) oder digital. Die regelmässige Prüfung gilt für beide Formen.
 - Portfolioarbeit gehört zu den Formaten, mit denen Textproduktionen überarbeitet und kritisiert werden, neben Lerntagebuch (→ [T7-09](#t7-09)), Schreibkonferenz und gemeinsamem Gespräch (→ [T8-07](#t8-07)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.6, S. 389–390.
@@ -6460,7 +7378,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.6, S. 389�
 
 
 ## T8-09 Lerngerüste für den Plenumsunterricht {#t8-09}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** in längeren Plenumsphasen; Rückmeldung auch während EA / GA · TA im PL; EA / GA · Tuschelrunde 3–4 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -6477,6 +7400,8 @@ Die Tuschelrunde passt in längere Plenumsphasen und wird nach einiger Zeit eing
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Ablauf der Tuschelrunde (3–4 Min.):
 
 1. **Einbauen.** In einer längeren Plenumsphase wird nach einiger Zeit eine kurze Tuschelrunde eingeschoben.
@@ -6485,6 +7410,8 @@ Ablauf der Tuschelrunde (3–4 Min.):
 4. **Diskutieren.** Danach folgt die Plenumsdiskussion mit der ganzen Klasse.
 
 Rückmeldung im Arbeitsprozess: Die Lehrperson geht bei Einzel- oder Gruppenarbeit herum, sieht, wo es hakt, hilft und trifft darauf aufbauend erste Entscheidungen für die Ergebnissicherung. Bei Fehlern versetzt sie sich in das fehlerhafte Denken, rekonstruiert, wie der Fehler entstand, und schafft darauf eine anregende Lernsituation.
+
+:::
 
 ### Darauf achten
 
@@ -6501,7 +7428,9 @@ Vier Lerngerüste ergänzen den Plenumsunterricht:
 - Tandem- oder Tuschelgespräche einbauen.
 - Konstruktiv mit Fehlern umgehen und fehlerfreundlichen Unterricht gestalten.
 - Rückmeldungen schon im Arbeitsprozess geben.
-- Eine Feedbackkultur aufbauen (hier nicht weiter ausgeführt).
+- Eine Feedbackkultur aufbauen (→ [T7-01](#t7-01)).
+- Weitere Lerngerüste: → [B6](#b6).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -6512,7 +7441,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.7, S. 390�
 
 
 ## T8-10 Sechs Vorschläge zur Belebung des Plenums {#t8-10}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** laufend
+
+:::
+
 
 ### Worum geht es?
 
@@ -6529,6 +7463,8 @@ Die Vorschläge zielen auf ein lernförderliches Plenum.
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Die sechs Vorschläge im Überblick:
 
 1. **Raum und Auftreten bewusst gestalten.** Raum, Zeitabläufe, Körpersprache, Kleidung, Sprache, Umgangsformen, Tafelschrift und Rituale gehören dazu, auch Feste und Feiern. Im Klassenraum stehen nur Dinge mit Wert, kein Sperrmüll. Eine kleine Klangschale (Taktgeber und Signalgeber) kann den Takt vorgeben, etwa bei der Sprechmühle (→ [T4-09](#t4-09)) oder beim Galeriegang (→ [T3-05](#t3-05)).
@@ -6537,6 +7473,8 @@ Die sechs Vorschläge im Überblick:
 4. **Geschichten erzählen** (→ [T4-04](#t4-04)). Erzählen gehört nicht nur in die Grundschule oder den Religionsunterricht.
 5. **Als Person sichtbar bleiben.** Die mitgebrachten analogen oder digitalen Medien stehen nicht im Vordergrund.
 6. **Organisatorisches aus dem Plenum herauslösen.** Gute Vorbereitung hilft dabei. In einer 45-Minuten-Stunde gehen 10 bis 17 Prozent der Zeit für Organisatorisches drauf. Das ist viel zu viel.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -6564,6 +7502,7 @@ Die sechs Vorschläge im Überblick:
 - **Marionettenpuppe:** Das Alter Ego der Lehrperson. Sie wird hervorgeholt und zum Sprechen gebracht, wenn Schönes oder leicht Peinliches zur Sprache kommen soll.
 - **Klangschale:** Eine kleine Schale aus Messing, ohne jeden esoterischen Anklang eingesetzt. Sie läutet das Ende einer Arbeitsphase und der Pausen ein. Vor dem Ende von Gruppen- oder Einzelarbeit genügt ein Anschlag und der Hinweis, dass noch fünf Minuten bleiben.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Grell & Grell (1980); Gudjons (2003); Brüning & Saum (2019). Zur Klassenführung: Eichhorn (2008); Klaffke (2013); Städeli et al. (2013).
@@ -6585,7 +7524,13 @@ Die Karte [T9-09](#t9-09) betrachtet schliesslich Lehren und Lernen im hybriden 
 
 Zur Wahl der Methode: Gruppenarbeit lohnt sich nur, wenn die Qualität der Lösung davon abhängt, dass mehrere Perspektiven zusammenkommen. Passt Einzel- oder Tandemarbeit besser zum Thema, sind diese Formen vorzuziehen. Wer neu mit Gruppenarbeit beginnt, gibt zuerst geschlossene Aufträge (→ [T9-05](#t9-05)).
 
+
+::: {custom-style="Zwischentitel"}
+
 **Auf einen Blick**
+
+:::
+
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
@@ -6600,7 +7545,12 @@ Zur Wahl der Methode: Gruppenarbeit lohnt sich nur, wenn die Qualität der Lösu
 | [T9-09](#t9-09) | Hybrider Sozialformen-Mix | Erarbeitung · Mix: digitales PL + GA / TA + EA · ≈ 1 Lektion oder mehr, synchron oder asynchron · Vorbereitung hoch · Selbstständigkeit hoch |
 
 ## T9-01 Konventioneller Gruppenunterricht {#t9-01}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung · PL → GA → PL · ≈ 1 Lektion oder mehr · Vorbereitung mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 Die Klasse teilt sich für eine begrenzte Zeit in arbeitsfähige Kleingruppen, die gemeinsam an einer Aufgabe arbeiten. Die Lehrperson gibt die Aufgabe vor oder vereinbart sie mit der Klasse. Die Ergebnisse nützen später der ganzen Klasse. Diese erste von vier Grundformen, auch Gruppenarbeit genannt, vertieft die Plenumsarbeit. Meist stösst die Lehrperson sie an und kontrolliert sie.
@@ -6609,12 +7559,17 @@ Die Klasse teilt sich für eine begrenzte Zeit in arbeitsfähige Kleingruppen, d
 Die Form wird besonders in Erarbeitungsphasen eingesetzt, nachdem der Einstieg die Inhalte vorgestellt hat. Sie entfaltet diese und schult Kompetenzen: Die Lernenden arbeiten intensiv an einem Thema, stimmen Interessen ab und gestalten den Prozess zunehmend selbstreguliert. Das fördert Teamfähigkeit und solidarisches Handeln. Nach Befunden von 1985 sind in der Sekundarstufe I nur sieben bis acht Prozent des Unterrichts Gruppenunterricht.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 1. **Thema vorstellen (PL).** Meist stellt die Lehrperson es vor (Vortrag, gelenktes Gespräch, Demonstration), selten die Klasse (Brainstorming, Referat).
 2. **Arbeitsauftrag festlegen (PL).** Meist bestimmt ihn die Lehrperson, seltener erarbeitet ihn die Klasse gemeinsam, noch seltener in Eigenregie. Er ist oft für alle Gruppen gleich, manchmal themendifferenziert oder auf verschiedenen Leistungsniveaus (→ [T9-05](#t9-05)).
 3. **Gruppen bilden.** → [T9-04](#t9-04). Schwächere nicht ausgrenzen oder blossstellen.
 4. **Gruppenarbeit.** Die Gruppen arbeiten nebeneinander, kennen das gewünschte Ergebnis und bereiten die Präsentation vor. Die Lehrperson tritt in den Hintergrund, beobachtet und greift nur ein, wenn der Lernprozess stockt oder die Zeit knapp wird. Nach fünf oder sechs Minuten geht sie durch alle Gruppen und prüft, ob die Arbeit planmässig läuft. Leitfragen: Wo steht die Gruppe, wo braucht sie Hilfe? Gibt es Spannungen oder Dominanz, wird jemand nicht akzeptiert? Wer organisiert, wer identifiziert sich nicht mit der Gruppe?
 5. **Ergebnisse zusammentragen (PL).** Die Gruppen berichten oft mündlich oder lesen vor, seltener präsentieren sie Poster. Manchmal gibt es Streitgespräch, Fishbowl (→ [T3-07](#t3-07)) oder stummes Schreibgespräch.
 6. **Auswerten (PL).** Die Lehrperson prüft das Erarbeitete, moderiert die Auswertung, bespricht die Weiterarbeit.
+
+:::
 
 ### Material und Vorbereitung
 - **Material:** inhalts- und methodendifferenzierend aufbereitet. Spielregeln (→ [T9-07](#t9-07)) als Poster, auf dem Schulserver oder im Portfolio.
@@ -6639,6 +7594,7 @@ Von vier Grundformen beschreibt diese Karte die erste. Die zweite ist Gruppenunt
 ### Beispiel
 Andernorts erhalten am Ende einer Gruppenarbeitsphase die Gruppen Lila, Rosa und Ocka weitere sieben Minuten. Panta und Rhei üben, ihr Ergebnis als Dialog oder simuliertes Streitgespräch zu präsentieren.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2, S. 392–405.
@@ -6647,7 +7603,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2, S. 392–4
 
 
 ## T9-02 Themengleicher Gruppenunterricht {#t9-02}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung · GA, Plenum zum Vorstellen · ≈ 1 Lektion · Vorbereitung mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 Alle Gruppen bearbeiten dasselbe Thema. Das bietet sich an, wenn die Zusammenhänge aus dem Einstieg für die ganze Unterrichtseinheit so wichtig sind, dass alle sie sich aneignen müssen. Im Austausch mit gemeinsamen oder abweichenden Positionen lassen sie sich in der Gruppe besser erarbeiten als im Plenum.
@@ -6656,6 +7617,9 @@ Alle Gruppen bearbeiten dasselbe Thema. Das bietet sich an, wenn die Zusammenhä
 Die Form eignet sich, um Inhalte, die alle brauchen, gemeinsam zu durchdringen und eigene Positionen mit anderen abzugleichen. Sie folgt in der Erarbeitungsphase auf den Einstieg. Gruppenarbeit kann einen Plenumsvortrag vorbereiten, ein Thema vertiefen oder etwas üben. Als Lernchancen des Gruppenunterrichts allgemein gelten Teamfähigkeit, bei gemischten Gruppen das sozial-emotionale Lernen und Methodenkompetenzen wie Protokollieren, Gesprächsführen, Abstimmen und Präsentieren. Diese lassen sich vorab üben.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 Der Ablauf folgt dem allgemeinen Muster des Gruppenunterrichts (→ [T9-01](#t9-01)).
 
 1. **Thema vorstellen (PL).** Meist stellt die Lehrperson das Thema vor.
@@ -6663,6 +7627,8 @@ Der Ablauf folgt dem allgemeinen Muster des Gruppenunterrichts (→ [T9-01](#t9-
 3. **Gruppenarbeit.** Die Gruppen wissen, welches Ergebnis herauskommen soll, und bereiten die Präsentation vor. Die Lehrperson tritt in den Hintergrund, beobachtet und hilft nur, wenn eine Gruppe eine Hürde nicht selbst überwindet. Gesprächsleitung, Protokoll, Zeitwache und Präsentation können als Rollen verteilt werden.
 4. **Ergebnisse zusammentragen (PL).** Oft berichten die Gruppen mündlich.
 5. **Auswerten (PL).** Die Ergebnisse werden ausgewertet, die Weiterarbeit wird besprochen.
+
+:::
 
 ### Material und Vorbereitung
 Bei Bedarf dient ein Basistext oder ein Advance Organizer (Übersicht der Hauptkategorien) im Plenum zur Vorentlastung. Die Materialien sind inhalts- und methodendifferenzierend aufbereitet. Der Klassenraum mit Tischgruppen oder u-förmiger Sitzordnung wird für Gruppenarbeit hergerichtet. Die Gruppengrösse richtet sich nach der Aufgabe, in zu grossen Gruppen sitzen oft Mitglieder untätig daneben. Mehr Gruppen brauchen mehr Zeit für die Vorstellung im Plenum.
@@ -6679,6 +7645,7 @@ Bei Bedarf dient ein Basistext oder ein Advance Organizer (Übersicht der Hauptk
 ### Varianten und Kombinationen
 Die Gruppenarbeit lässt sich auf drei Arten ausgestalten: Leistungsgruppen auf unterschiedlichem Anspruchsniveau, Neigungsgruppen mit unterschiedlichen thematischen Interessen und methodische Differenzierung. Bei methodischer Differenzierung wird die Arbeitsweise (das Handlungsmuster) vorgegeben oder von den Lernenden gewählt. Als Präsentationsform kommen Bericht, Poster, Streitgespräch, Fishbowl oder stummes Schreibgespräch in Frage. Zur Abgrenzung: Beim thematisch differenzierenden Gruppenunterricht wird das Rahmenthema in Teilthemen zerlegt, die sich zu einem Ganzen ergänzen (→ [T9-03](#t9-03)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2.2, S. 396–399.
@@ -6687,7 +7654,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2.2, S. 396�
 
 
 ## T9-03 Thematisch differenzierender Gruppenunterricht {#t9-03}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung · GA arbeitsteilig, Plenum am Anfang und Schluss · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 Jede Gruppe bearbeitet einen anderen Teil eines gemeinsamen Rahmenthemas, daher auch themendifferenziert. Die Teile ergänzen sich und ergeben beim Zusammenführen der Ergebnisse wieder ein Ganzes. Als Bild dient die didaktische Wäscheleine, die gemeinsame Grundentscheidung. Die didaktischen Wäscheklammern sind Verbindungselemente, die die Teilthemen zusammenhalten und beim Zusammenführen wieder verbinden.
@@ -6696,6 +7668,9 @@ Jede Gruppe bearbeitet einen anderen Teil eines gemeinsamen Rahmenthemas, daher 
 Die Form passt, wenn ein Thema nur im Zusammenspiel mehrerer Teile vollständig verstanden wird. Im Mathematikbeispiel (siehe unten) sind Sachaufgaben sprachlich und inhaltlich so anspruchsvoll, dass sich viele Kinder allein nicht daran wagen. Im Team fällt es leichter, etwas beizutragen und alternative Lösungswege zu finden. Gruppenunterricht eignet sich besonders für eine stärker handlungsorientierte Gestaltung. Die Gruppenarbeit bildet die Erarbeitungsphase, eingebettet in Plenumsphasen am Anfang und Schluss. Die Gruppenphase kann einen Plenumsvortrag vorbereiten, ein Thema vertiefen oder etwas üben.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 Der Ablauf verbindet die Vorbereitung mit dem allgemeinen Muster des Gruppenunterrichts (→ [T9-01](#t9-01)).
 
 1. **Sachanalyse (Vorbereitung).** Die Sachanalyse zerlegt das Rahmenthema in sich ergänzende Teilthemen.
@@ -6704,6 +7679,8 @@ Der Ablauf verbindet die Vorbereitung mit dem allgemeinen Muster des Gruppenunte
 4. **Auftrag und Gruppenbildung (PL).** Der Arbeitsauftrag wird festgelegt, die Gruppen werden gebildet. Die Lehrperson bespricht die Rollenverteilung.
 5. **Gruppenarbeit.** Jede Gruppe bearbeitet ihr Teilthema, kennt das erwartete Ergebnis und bereitet die Präsentation vor. Die Lehrperson tritt in den Hintergrund, beobachtet und hilft nur, wenn eine Gruppe eine Hürde nicht selbst überwindet. Wechselnde Rollen sind Gruppensprecher\*in, Protokollant\*in, Zeitwächter\*in und Präsentierende.
 6. **Zusammenführung und Auswertung (PL).** Die Ergebnisse werden mithilfe der Wäscheklammern zum Ganzen zusammengeführt. Meist berichten die Gruppen, danach werden die Ergebnisse ausgewertet und die Weiterarbeit besprochen.
+
+:::
 
 ### Material und Vorbereitung
 Je nach Vorhaben dient ein Basistext zur Vorentlastung im Plenum. Dazu kommen komplexe Sachaufgaben und Diagramme sowie inhalts- und methodendifferenzierend aufbereitete Materialien. Der Klassenraum hat Tischgruppen oder u-förmige Sitzordnung. Die Gruppengrösse richtet sich nach der Aufgabe: Manche Aufgaben gelingen zu sechst, bei anderen schauen Kinder nur zu.
@@ -6716,7 +7693,7 @@ Je nach Vorhaben dient ein Basistext zur Vorentlastung im Plenum. Dazu kommen ko
 - **Rollen im Plenum besprechen:** Nicht jedes Mal neu verhandeln. Die Sprecherrolle wechselt, damit möglichst viele sie üben.
 - **Regie durch ein Kind vermeiden:** In gemischten Gruppen löst sonst eine Person die Aufgabe, die anderen schreiben ab.
 - **Gruppengrösse zur Aufgabe wählen:** Sonst sitzen einige herum und schauen zu. Viele Gruppen verlängern die Präsentation, das bei der Planung bedenken.
-- **Schlechte Vorerfahrungen klären:** Im Gespräch herausfinden, woran es lag.
+- **Schlechte Vorerfahrungen klären:** Im Gespräch herausfinden, woran es lag und wie man es diesmal besser macht.
 - **Ausgrenzung verhindern:** In heterogenen Gruppen dürfen schwächere Kinder nicht vom Verständnis wichtiger Schritte ausgeschlossen oder ausgelacht werden. In homogenen Gruppen darf niemand stigmatisiert werden.
 
 ### Varianten und Kombinationen
@@ -6734,6 +7711,7 @@ Mathematik, 4. Klasse (Grundschule), erprobt von Melanie Fuchs (Oldenburg): them
 
 Die Kompetenzstufen 1 bis 3 werden nicht näher erklärt.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2.2, S. 396–399.
@@ -6742,7 +7720,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2.2, S. 396�
 
 
 ## T9-04 Gruppenbildung {#t9-04}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Beginn der Gruppenarbeit · nicht zu viel Arbeitszeit
+
+:::
+
 
 ### Worum geht es?
 Bevor eine Gruppe arbeiten kann, muss klar sein, wer mit wem arbeitet. Die Gruppen lassen sich nach dem Können der Lernenden zusammensetzen oder durch einfache Techniken bilden. Die Bildung soll nicht zu viel kostbare Arbeitszeit kosten. Auch Gruppeneinteilung genannt. Möglich sind leistungshomogene Gruppen (ähnlicher Leistungsstand), leistungsheterogene Gruppen (gemischter Leistungsstand), Abzählen, Sitzplatz, selbst Zuteilen oder das Zufallsverfahren des Postkartenpuzzles.
@@ -6755,6 +7738,9 @@ Bevor eine Gruppe arbeiten kann, muss klar sein, wer mit wem arbeitet. Die Grupp
 Die Bildung gehört an den Beginn der Gruppenarbeitsphase, im Klassenverband. Der Anfang ist eine Scharnierstelle: Alle müssen den Auftrag verstanden haben, um zu starten.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 Die Reihenfolge ist eine Entscheidungsfolge.
 
 1. **Zweck klären.** Was sollen die Lernenden lernen, und ist Gruppenarbeit dafür das richtige Mittel? Lässt sich das Thema besser in Einzel- oder Tandemarbeit erschliessen, so unterrichten.
@@ -6766,6 +7752,8 @@ Die Reihenfolge ist eine Entscheidungsfolge.
 7. **Zeit mitteilen** und zusätzliche Zeit für das Vergeben der Rollen einplanen.
 
 Die Lehrperson überlegt vorab die Zusammensetzung und bestimmt die Gruppen selbst, wenn homogen oder heterogen gewünscht ist. Die Lernenden finden sich über die gewählte Technik zusammen, wählen gegebenenfalls den Namen und verteilen die Rollen (z. B. Gruppensprecher\*in, Protokollant\*in, Zeitwächter\*in). Diese müssen nicht bei jeder Gruppenarbeit neu verhandelt werden.
+
+:::
 
 ### Material und Vorbereitung
 - **Material:** Für das Postkartenpuzzle braucht es sechs Bildkarten, unregelmässig zerschnitten. Dort bestimmt die Zahl der Schnipsel (drei, vier oder fünf) die Gruppengrösse.
@@ -6790,6 +7778,7 @@ Die Lehrperson überlegt vorab die Zusammensetzung und bestimmt die Gruppen selb
 ### Beispiel
 Mit Namen lassen sich Gruppen einzeln ansprechen, zum Beispiel: Lila, Rosa und Ocka haben weitere sieben Minuten Zeit, während Panta und Rhei üben, ihr Ergebnis als Dialog oder simuliertes Streitgespräch zu präsentieren.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2, S. 398–405.
@@ -6798,7 +7787,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2, S. 398–4
 
 
 ## T9-05 Arbeitsauftrag für die Gruppenarbeit {#t9-05}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Beginn der Gruppenarbeit
+
+:::
+
 
 ### Worum geht es?
 Der Arbeitsauftrag ist die Aufgabe, mit der die Lehrperson die Gruppen losschickt. Er sagt den Lernenden, welche Ziele sie erreichen, was sie inhaltlich erarbeiten, wie sie vorgehen und woran ihre Ergebnisse später beurteilt werden. Empfohlen wird, ihn in der Regel aus fünf Sätzen aufzubauen.
@@ -6807,6 +7801,9 @@ Der Arbeitsauftrag ist die Aufgabe, mit der die Lehrperson die Gruppen losschick
 Der Auftrag entscheidet, ob Ziele und Kompetenzen in der Gruppe ankommen. Er wird zu Beginn einer Gruppenarbeitsphase gegeben. Davor kann das Plenum den Stoff vorentlasten, etwa durch einen Advance Organizer (Überblick über die Hauptkategorien des Themas) oder eine kurze Einzelarbeit mit Basisinformationen. Danach folgt das Plenum, in dem die Ergebnisse anhand der im Auftrag genannten Kriterien besprochen werden. Offene Aufträge sind sinnvoll, wenn die Klasse schon selbstreguliert arbeiten gelernt hat.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 Der Auftrag besteht aus fünf Sätzen in dieser Reihenfolge:
 
 1. **Ziele formulieren:** Welche Ziele sollen erreicht, welche Kompetenzen erworben werden?
@@ -6816,6 +7813,8 @@ Der Auftrag besteht aus fünf Sätzen in dieser Reihenfolge:
 5. **Zeit mitteilen:** Wie viel Zeit ist für die Gruppenarbeit vorgesehen?
 
 Die Lehrperson formuliert den Auftrag klar und verständlich und teilt die Zeit zu Beginn mit. Danach lässt sie den Lernenden Zeit, sich hineinzudenken, und greift nicht sofort ein. Nach fünf oder sechs Minuten geht sie herum und prüft, ob die Arbeit planmässig läuft. Die Lernenden übernehmen Verantwortung für den selbstregulierten Arbeitsprozess und laufen nicht für jede Kleinigkeit zur Lehrperson. Sie verteilen Rollen wie Gruppensprecher\*in, Protokollant\*in, Zeitwächter\*in und Präsentierende.
+
+:::
 
 ### Material und Vorbereitung
 - **Vorbereitung:** Berufsanfänger\*innen (Studierende, Referendar\*innen) formulieren den Auftrag schriftlich vor. Die Materialien sind inhalts- und methodendifferenzierend aufbereitet.
@@ -6838,10 +7837,16 @@ Die Lehrperson formuliert den Auftrag klar und verständlich und teilt die Zeit 
 - Anschlussaufgaben für früh fertige Gruppen.
 
 ### Was die Forschung sagt
+
+::: {custom-style="Forschung"}
+
 Nach Hattie und Zierer (2020) erreicht Lehrklarheit (eine verständlich gestellte Aufgabe) eine Effektstärke von d = 0,79 (S. 401). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Für den Unterricht heisst das: Es lohnt sich, die Aufgabenstellung klar und verständlich zu formulieren. (Zur Einordnung von Effektstärken → [B2](#b2).)
+
+:::
 
 ### Beispiel
 Mathematik, 4. Klasse (Grundschule): Vier Gruppen vergleichen vier Tiere. Gruppe 1 erstellt Diagramme zu Geschwindigkeit, Grösse und Gewicht. Gruppe 2 berechnet Futtermengen und Kosten. Gruppe 3 ermittelt Pflegeaufwand und Pflegekosten. Gruppe 4 berechnet ein Wettrennen über 1 000 Meter. Die vier Aufträge sind nach Kompetenzstufen 1 bis 3 gestuft (→ [T9-03](#t9-03)).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -6851,7 +7856,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2, S. 396–4
 
 
 ## T9-06 Postkartenpuzzle {#t9-06}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Beginn der Gruppenarbeit · PL → GA · ≈ wenige Min. · Vorbereitung gering · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 Das Postkartenpuzzle teilt eine Klasse spielerisch in Gruppen ein. Bildkarten werden unregelmässig zerschnitten, die Schnipsel zufällig verteilt. Wer gemeinsam ein Bild zusammenlegt, bildet eine Gruppe.
@@ -6860,11 +7870,16 @@ Das Postkartenpuzzle teilt eine Klasse spielerisch in Gruppen ein. Bildkarten we
 Die Technik dient nur der Gruppenbildung, nicht dem Lernen selbst. Sie passt, wenn die Zusammensetzung dem Zufall überlassen bleiben darf und die Einteilung nicht viel kostbare Arbeitszeit kosten soll. Zuerst versammelt sich die ganze Klasse, danach arbeiten die Lernenden in den neuen Gruppen.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 1. **Karten besorgen.** Für sechs Gruppen werden sechs Bildkarten gebraucht.
 2. **Karten zerschneiden.** Jede Karte wird unregelmässig in drei, vier oder fünf Teile geschnitten, je nach gewünschter Gruppengrösse.
 3. **Schnipsel verteilen.** Die Lehrperson ruft alle Lernenden auf eine freie Fläche und verteilt die Schnipsel nach dem Zufallsprinzip.
 4. **Bilder legen.** Die Lernenden setzen die Schnipsel wieder zu Bildern zusammen.
 5. **Gruppen bilden.** Wer gemeinsam ein Bild zusammengesetzt hat, bildet eine Gruppe.
+
+:::
 
 ### Material und Vorbereitung
 Nötig sind sechs Bildkarten, die sich zerschneiden lassen, und eine freie Fläche, auf der alle Platz finden. Es entstehen sechs Gruppen. Ihre Grösse bestimmt die Zahl der Teile pro Bild: drei, vier oder fünf.
@@ -6878,6 +7893,7 @@ Nötig sind sechs Bildkarten, die sich zerschneiden lassen, und eine freie Fläc
 - Gruppen von Hand nach Lernausgangslage einteilen statt nach Zufall (→ [T9-04](#t9-04)).
 - Den Gruppen anschliessend einen Namen wählen lassen. Das stärkt das Gruppengefühl.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2, S. 401–402.
@@ -6886,7 +7902,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2, S. 401–4
 
 
 ## T9-07 Spielregeln und Rollenverteilung {#t9-07}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung in Gruppen · GA · ≈ laufend · Vorbereitung gering · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 Gruppenarbeit gelingt nur, wenn klar ist, wer welche Aufgabe übernimmt und welche Regeln gelten. Dafür gibt es zwei Bausteine. Feste Rollen: Gruppensprecher\*in, Protokollant\*in, Zeitwächter\*in und ein oder mehrere Präsentierende. Dazu neun Spielregeln, die an die Verantwortung für sich und für die Gruppe erinnern. Die Rollen werden nicht jedes Mal neu ausgehandelt, aber hin und wieder in Erinnerung gerufen.
@@ -6897,6 +7918,9 @@ Rollen und Regeln fördern vor allem Teamfähigkeit und solidarisches Handeln. G
 Rollen und Regeln sollen vorab im Plenum besprochen werden; die Ergebnisse werden später dort gezeigt.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 Eine feste Schrittfolge gibt es nicht. Die Schritte stellen zusammen, was für Rollen und Regeln empfohlen wird.
 
 1. **Rollen im Plenum besprechen.** Die Lehrperson bespricht die sinnvolle Rollenverteilung, bevor die Gruppenarbeit beginnt.
@@ -6906,6 +7930,8 @@ Eine feste Schrittfolge gibt es nicht. Die Schritte stellen zusammen, was für R
 5. **Rollen auffrischen und wechseln.** Die Lehrperson erinnert hin und wieder an die Rollen. Sie wechseln, damit nicht immer dieselbe Person ihre Rolle behält.
 6. **Konflikte selbst lösen.** Die Lernenden halten sich an die Regeln und melden rechtzeitig, wenn die Zeit nicht reicht. Bei einem Konflikt wird auf die vereinbarten Regeln Bezug genommen. Die Lehrperson hilft erst, wenn die Gruppe den Konflikt nicht lösen kann.
 7. **Ergebnisse zeigen.** Die Gruppe hält ihre Ergebnisse selbst fest und zeigt sie in der Klasse.
+
+:::
 
 ### Material und Vorbereitung
 - **Material:** Poster, Schulserver oder Portfolio für die Spielregeln.
@@ -6940,6 +7966,7 @@ Neun Spielregeln für die Sekundarstufe I, von Ruth Cohn (2013) inspiriert, in K
 8. Die Zeit wird im Auge behalten; wer merkt, dass sie nicht reicht, meldet es rechtzeitig.
 9. Die Gruppe hält nach der Gruppenarbeit ihre Ergebnisse selbst fest und zeigt oder liest sie vor.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2, S. 398–405.
@@ -6948,7 +7975,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2, S. 398–4
 
 
 ## T9-08 SOFT-Analyse Gruppenunterricht {#t9-08}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Planung
+
+:::
+
 
 ### Worum geht es?
 Die SOFT-Analyse fasst Chancen und Risiken einer Sache zusammen. Die Buchstaben stehen für Stärken, Möglichkeiten, Probleme und Gefahren. Hier wird sie auf den Gruppenunterricht angewandt und in Stärken und Risiken gegliedert. Die Methode selbst ist als Feedback-Verfahren beschrieben (→ [T7-11](#t7-11)).
@@ -6966,7 +7998,12 @@ Die Liste hilft, Gruppenunterricht bewusst einzusetzen. Gruppenunterricht eignet
 8. Der Lehrperson erlauben, die Lernenden genauer, in mehr Ruhe und in anderen Rollen zu beobachten als im Plenum.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 Eine feste Schrittfolge gibt es nicht. Die Liste der Stärken zeigt, wofür sich Gruppenunterricht eignet. Die sieben Risiken zeigen, woran er scheitern kann. Beide können bei der Planung als Hilfe dienen.
+
+:::
 
 ### Darauf achten
 Sieben Risiken können Gruppenunterricht scheitern lassen:
@@ -6981,6 +8018,7 @@ Sieben Risiken können Gruppenunterricht scheitern lassen:
 
 Ein Nachteil, der keine Schwäche der Methode ist: Gruppenunterricht braucht mehr Vorbereitung als Plenums- oder Einzelarbeit, besonders wenn die Gruppen verschiedene Themen bearbeiten.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Klippert (1998); Bönsch (2000); Mattes (2011); mit Inklusionsschwerpunkt Becker und Ewering (2021).
@@ -6990,7 +8028,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.2.4, S. 404�
 
 
 ## T9-09 Hybrider Sozialformen-Mix {#t9-09}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung · Mix: digitales PL + GA / TA + EA · ≈ 1 Lektion oder mehr, synchron oder asynchron · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 Der hybride Sozialformen-Mix verbindet digitalen Plenumsunterricht, Gruppen- oder Tandemarbeit und Einzelarbeit. Das digitale Plenum moderiert den Arbeitsprozess. Verschiedene Teilgruppen führen gleichzeitig oder zeitversetzt unterschiedliche Arbeitsschritte aus und können dabei in ihrem eigenen Tempo arbeiten. So entsteht das gemeinsame Ergebnis aus den Teilleistungen, sichtbar für alle Gruppen und zeitgleich wie zeitversetzt. Auch genannt: digitaler Sozialformen-Mix oder «fünfte Sozialform». Für diese Sozialform gibt es noch keinen etablierten Fachbegriff, deshalb die Umschreibung.
@@ -6999,6 +8042,9 @@ Der hybride Sozialformen-Mix verbindet digitalen Plenumsunterricht, Gruppen- ode
 Der Mix macht den Arbeitsprozess für Lehrperson und Lernende sehr transparent. Für Gruppenunterricht allgemein gilt als Lernpotenzial: konkret und intensiv an einem Thema arbeiten, zielbezogen und solidarisch zusammenarbeiten und den Gruppenprozess zunehmend selbstreguliert gestalten.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 Die Struktur zeigt sich an einer gemeinsamen Textarbeit im Fernunterricht. Die Elemente 1 bis 7 laufen weitgehend zeitgleich bzw. parallel ab.
 
 - **Vorab planen.** Die Lehrperson benennt Aufgabenstellung und strukturgebende Arbeitsschritte klar. Sie steuern den individuellen und den kooperativen Arbeitsprozess.
@@ -7010,6 +8056,8 @@ Die Struktur zeigt sich an einer gemeinsamen Textarbeit im Fernunterricht. Die E
 - **6. Zusätzliche Einzelarbeit (optional).** Weitere Schritte laufen in Einzelarbeit, z. B. ein eigenes Glossar zur Sicherung neuer Begriffe.
 - **7. Klärung im Gruppenchat.** Verständnisfragen werden gegebenenfalls in der eigenen und mit anderen Gruppen über den Gruppenchat geklärt.
 
+:::
+
 ### Material und Vorbereitung
 - **Material:** PC oder Smartphone, ein gemeinsames Textdokument, an dem alle gleichzeitig schreiben, ein Chat sowie Gruppenchats.
 - **Raum:** virtuelle Lernräume bzw. Fernunterricht am Gerät der Lernenden.
@@ -7020,7 +8068,7 @@ Die Struktur zeigt sich an einer gemeinsamen Textarbeit im Fernunterricht. Die E
 - **Arbeitsverdichtung steuern:** Das Zusammenspiel der Sozialformen verdichtet den Prozess stark. Die Steuerung ist sehr anspruchsvoll.
 - **Aufgabe und Schritte vorher klären:** Sie müssen klar benannt sein, denn sie steuern den zeitgleichen Prozess.
 - **Ziel im Blick behalten:** Lehrperson und Lernende sollen das angestrebte Ergebnis stets vor Augen haben und aufmerksam, konzentriert mitarbeiten.
-- **Nicht gleichmässig mischen:** Es geht nicht um eine Gleichverteilung der Sozialformen. Entscheidend ist eine geschickte Kombination, bei der die Stärken der Formen zum Tragen kommen und ihre Schwächen abgeschwächt werden. Das betrifft die Einsatzdauer der Formen.
+- **Nicht gleichmässig mischen:** Es geht nicht um eine Gleichverteilung der Sozialformen. Entscheidend ist eine geschickte Kombination, bei der die Stärken der Formen zum Tragen kommen und ihre Schwächen abgeschwächt werden. Das betrifft die Einsatzdauer, den Aufbau von Lerngerüsten und die Pflege des Arbeitsbündnisses.
 
 ### Varianten und Kombinationen
 - Davon zu unterscheiden ist der Gruppenunterricht in digitalen Settings (→ [T9-01](#t9-01)). Er kann als zweiter Schritt eines Think-Pair-Share dienen (→ [T5-03](#t5-03)).
@@ -7028,6 +8076,7 @@ Die Struktur zeigt sich an einer gemeinsamen Textarbeit im Fernunterricht. Die E
 - Digitaler Plenumsunterricht lässt sich statt oder neben Gruppenarbeit mit Tandem- und Einzelarbeit kombinieren.
 - Schriftlichkeit und Mündlichkeit laufen parallel. Gesprochen wird auch schriftlich im Chat. Hören, Schreiben, Lesen, Antworten und Fragen werden so parallelisiert.
 - Zusätzliche Einzelarbeit, z. B. ein persönliches Glossar, lässt sich in den Ablauf einfügen.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -7048,7 +8097,13 @@ Bei der herkömmlichen Tandem- und Einzelarbeit lassen sich zwei Stufen der Selb
 
 Welche Form passt, hängt vom Zweck der Phase ab. Tandemarbeit eignet sich, wenn zwei Perspektiven oder Zugänge das Ziel besser erreichen lassen: zum Vertiefen, Üben und Vorbereiten einer Gruppen- oder Plenumsphase, durchschnittlich 5 bis 15 Minuten. Einzelarbeit passt, wenn sich jede Person ein Thema selbst erschliessen, üben oder vertiefen soll. Sie fördert Konzentration und Selbstwirksamkeit (das Erleben, durch eigenes Tun etwas zu bewirken), aber nicht die Sozialkompetenz (die Fähigkeit, gut mit anderen umzugehen). Im Fern- und Hybridunterricht wird sie zur Hauptarbeitsform. Lerntheke und Facharbeit sind Varianten der Einzelarbeit, bei denen nicht mehr zu einem gemeinsamen Lerngegenstand zurückgeführt wird. Die Facharbeit entsteht über einen längeren Zeitraum.
 
+
+::: {custom-style="Zwischentitel"}
+
 **Auf einen Blick**
+
+:::
+
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
@@ -7059,7 +8114,12 @@ Welche Form passt, hängt vom Zweck der Phase ab. Tandemarbeit eignet sich, wenn
 | [T10-05](#t10-05) | Facharbeit | über längeren Zeitraum · EA (manchmal TA) · ≈ Wochen · Vorbereitung mittel · Selbstständigkeit hoch |
 
 ## T10-01 Tandemarbeit {#t10-01}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung, Vertiefung, Übung · TA · durchschnittlich 5–15 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 Bei der Tandemarbeit arbeiten zwei Lernende für eine eher kurze Zeit gemeinsam. Sie bearbeiten eine im Plenum (ganze Klasse) vorbereitete Aufgabe oder erwerben Wissen und Können für die anschliessende Gruppen- oder Plenumsphase und schärfen dabei die eigene Position. So vertiefen sie Inhalte oder erzielen Zwischenergebnisse. Früher hiess die Form «Partnerarbeit». Sie kam nach dem Zweiten Weltkrieg aus den USA, als demokratische Alternative zu Drill und blindem Gehorsam der HJ-Zeit (Hitlerjugend). Der weniger belastete Begriff «Tandemarbeit» wird hier bevorzugt.
@@ -7074,15 +8134,20 @@ Bei der Tandemarbeit arbeiten zwei Lernende für eine eher kurze Zeit gemeinsam.
 Der Dialog macht den Kern aus: Es entsteht mehr als die Summe zweier Einzelbeiträge. Ruf und Gallin (2014) sprechen von einem Weg, der vom Ich über das Du zum Wir führt.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 1. **Vorab klären.** Die Lehrperson prüft die Eignung des Themas und legt den Zweck der Phase fest.
 2. **Auftrag formulieren.** Angeleitete Tandemarbeit erhält einen detailliert ausformulierten Auftrag. Bei selbstständiger Tandemarbeit ist die Aufgabe offen, sodass die Lernenden ihren Lernweg selbst planen und kontrollieren.
 3. **Tandems bilden.** Die Lehrperson legt die Kriterien fest und sagt die Zeit an.
 4. **Zu zweit bearbeiten (durchschnittlich 5–15 Min.).** Die beiden bearbeiten die Aufgabe zu zweit, bei angeleiteter Tandemarbeit mündlich, schriftlich, bildlich oder rechnerisch. Die Lehrperson gibt ein paar Minuten vor Ende ein Signal mit der Klangschale.
 5. **Ergebnisse einbinden.** Ergebnisse oder neues Wissen fliessen in den folgenden Plenums- oder Gruppenunterricht ein.
 
+:::
+
 ### Material und Vorbereitung
 - **Zeit:** Im Ganztagsschulbetrieb sind manchmal bis zu 30 oder 45 Minuten üblich.
-- **Material:** Typisch sind die Materialien der Tätigkeiten (siehe Varianten). Der Aufwand ist bei angeleiteter Tandemarbeit meist gering, bei neu hergestelltem Material (etwa Partnerpuzzle) höher.
+- **Material:** Typisch sind Arbeitsblätter, Texte, Tabellen, Karten oder eine selbst erstellte Mindmap bzw. Conceptmap. Der Aufwand ist bei angeleiteter Tandemarbeit meist gering, bei neu hergestelltem Material (etwa Partnerpuzzle) höher.
 - **Raum und Gruppengrösse:** Zwei Lernende sitzen dicht nebeneinander.
 
 ### Darauf achten
@@ -7101,10 +8166,16 @@ Der Dialog macht den Kern aus: Es entsteht mehr als die Summe zweier Einzelbeitr
 - **Kooperative Lernform:** z. B. Partnerpuzzle, Lerntempoduett oder dritter Schritt von Think-Pair-Share (allein nachdenken, zu zweit besprechen, der Klasse mitteilen; → [T10-06](#t10-06), [T5-06](#t5-06), [T5-08](#t5-08), [T5-03](#t5-03)).
 
 ### Was die Forschung sagt
-Nach Hage et al. (1985) kommt Tandemarbeit mit knapp drei Prozent selten vor (S. 408). Meyer/Junghans halten sie für viel seltener eingesetzt, als es die Wertschätzung in der Fachliteratur erwarten lässt. Wegen kooperativer Handlungsmuster (Tätigkeitsformen) dürften die Anteile heute höher sein; aktuelle Zahlen fehlen. Für den Unterricht heisst das: Tandemarbeit kommt selten vor und wird bewusst eingeplant.
+
+::: {custom-style="Forschung"}
+
+Nach Hage et al. (1985) kommt Tandemarbeit mit knapp drei Prozent selten vor (S. 408). Meyer/Junghans halten sie für viel seltener eingesetzt, als es die Wertschätzung in der Fachliteratur erwarten lässt. Wegen kooperativer Handlungsmuster (Tätigkeitsformen) dürften die Anteile heute höher sein; aktuelle Zahlen fehlen.
+
+:::
 
 ### Beispiel
 Zum Üben dienen gegenseitiges Abfragen von Vokabeln oder Geschichtszahlen, gestellte Rechenaufgaben, ein gemeinsames Experiment.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -7115,7 +8186,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3, S. 406–4
 
 
 ## T10-02 Einzelarbeit {#t10-02}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** vor GA / PL, Vertiefung, Sicherung · EA · vorab vereinbart · Vorbereitung gering bis mittel · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 Bei der Einzelarbeit bearbeitet jede Schülerin und jeder Schüler allein eine Aufgabe, die die Lehrperson vorgibt oder die gemeinsam vereinbart wurde. Sie kann den gemeinsamen Lerngegenstand betreffen oder einen, den sonst niemand in der Klasse bearbeitet. Gemeint ist die herkömmliche Form im Plenumsunterricht (ganze Klasse) und Präsenzunterricht (vor Ort). Auch genannt: Einzelunterricht, Einzellernen, Allein- oder Stillarbeit (bei manchen bis heute, wegen der oft entspannten Atmosphäre).
@@ -7129,10 +8205,15 @@ Bei der Einzelarbeit bearbeitet jede Schülerin und jeder Schüler allein eine A
 - **Grenze:** Sozialkompetenz entwickelt die Einzelarbeit nicht.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 1. **Auftrag und Zeit klären.** Vorab entscheiden, ob der Auftrag geschlossen, halb offen oder offen ist. Er nennt Ziele bzw. Kompetenzen, Inhalt, Methoden und die vorgesehene Zeit. Pflicht (verbindlich) und Kür (freiwillig) lassen sich oft trennen.
 2. **Allein arbeiten.** Bei Fragen helfen die Expertinnen und Experten des Helfersystems (feste Ansprechpersonen für Lernfelder).
 3. **Begleiten.** Die Lehrperson wird zum Coach (beobachtet und berät, statt zu leiten). Sie hält sich zurück, bleibt aufmerksam, korrigiert Fehler in der Aufgabenstellung, hilft beim Umgang mit Fehlern und achtet auf die vorgesehenen Lernkontrollen (Überprüfungen des Lernstands).
 4. **Dokumentieren.** Die Lernenden halten die geprüfte Arbeit im Portfolio (Mappe mit gesammelten Arbeiten) fest; die Lehrperson zeigt, wie.
+
+:::
 
 ### Material und Vorbereitung
 - **Material:** Bücher, digitale Medien, Schreibmaterial, Lexika und Internetmaterial. Lernsoftware oder selbst hergestelltes Material kommt vor allem im Fern- und Hybridunterricht vor (→ [T10-03](#t10-03)).
@@ -7157,7 +8238,13 @@ Bei der Einzelarbeit bearbeitet jede Schülerin und jeder Schüler allein eine A
 - **Ganztagsbetrieb, Fernunterricht, Projektarbeit:** → [T10-12](#t10-12), [T10-03](#t10-03); Teilaufträge der Projektarbeit lassen sich einzeln erledigen (→ [T11-10](#t11-10)).
 
 ### Was die Forschung sagt
+
+::: {custom-style="Forschung"}
+
 Meyer/Junghans berichten, die Einzelarbeit sei insgesamt die zweitstärkste der fünf Sozialformen, mit gut 10 Prozent (S. 410). Für den Unterricht heisst das: Die Zahl nennt nur die Häufigkeit, nicht die Wirkung.
+
+:::
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -7168,7 +8255,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4, S. 410–4
 
 
 ## T10-03 Zwangsweise Einzelarbeit im Fern- und Hybridunterricht {#t10-03}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung, Übung · EA (digital) · ≈ variabel · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 Im Fern- und Hybridunterricht arbeiten die Lernenden ganz oder teilweise nicht gemeinsam im Klassenraum. Die Einzelarbeit wird dort zur dominanten Sozialform, prägt den Unterricht also hauptsächlich. Jede Schülerin und jeder Schüler bearbeitet allein eine Aufgabe, die die Lehrperson vorgibt oder die gemeinsam vereinbart wurde. Eingesetzt werden kann vorgefertigte Lernsoftware oder selbst erstelltes Material der Lehrperson oder der Lernenden. Auch genannt: Einzelunterricht, Einzellernen, Allein- oder Stillarbeit.
@@ -7185,12 +8277,17 @@ Hier gilt, was für Einzelarbeit allgemein gilt (→ [T10-02](#t10-02)):
 Einzelarbeit kann eine Plenums- oder Gruppenphase vorbereiten, vertiefen oder in der Ergebnissicherung (Phase, in der das Gelernte gefestigt wird) zum Üben dienen.
 
 ### So geht's
+
+::: {custom-style="Schritte"}
+
 Einen festen Ablauf gibt es nicht. Als Handlungsrahmen dient, was für Einzelarbeit allgemein gilt:
 
 1. **Auftrag vorab klären.** Vorab entscheiden, ob der Auftrag geschlossen, halb offen oder offen formuliert wird.
 2. **Auftrag fassen.** Er soll möglichst knapp und verständlich sein.
 3. **Allein arbeiten.** Die Lernenden berichten der Lehrperson regelmässig über ihren Fortschritt und denken über ihre Lernwege nach. Bei einem festen Helfersystem (Mitschülerinnen und Mitschüler als Expertinnen oder Experten für Lernfelder) können sie jederzeit um Rat fragen (→ [T10-13](#t10-13)).
 4. **Begleiten.** Die Lehrperson wird zum Coach (beobachtet und hilft, statt direkt zu führen). Sie hält sich zurück, bleibt aber aufmerksam, hilft beim konstruktiven Umgang mit Fehlern und achtet auf die vorgesehenen Lernkontrollen. Sie zeigt, wie geprüfte Arbeit im Portfolio (Sammelmappe) dokumentiert werden kann.
+
+:::
 
 ### Material und Vorbereitung
 - **Material:** Vorgefertigte Lernsoftware oder selbst hergestelltes Material der Lehrperson oder der Lernenden. Auch Lexika, Lehrbücher und Internetmaterial stehen zur Verfügung.
@@ -7223,6 +8320,7 @@ Angeleitet heisst, die Lernenden erhalten präzise Vorgaben. Selbstständig heis
 ### Beispiel
 Ein Beispiel gibt es nur für eine andere Variante der Einzelarbeit, die Lerntheke (→ [T10-04](#t10-04)): Im Sachunterricht der Grundschule gehört ein «Forschertisch» mit Forschungsfragen dazu. Die Lernenden wählen nach Interesse und Leistungsvermögen und bearbeiten sie einzeln oder zu zweit.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4, S. 410–414.
@@ -7231,7 +8329,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4, S. 410–4
 
 
 ## T10-04 Lerntheke oder «Käse-Igel» {#t10-04}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung, Vertiefung · EA (TA) · ≈ 1 Lektion oder mehr · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -7250,6 +8353,8 @@ Die Lerntheke steht als Form der Einzelarbeit für sich: Sie führt nicht zu ein
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Die Schritte 1 bis 3 ergeben sich aus dem Beispiel des Forschertischs. Die Schritte 4 bis 7 gelten für Einzelarbeit allgemein und damit auch für die Lerntheke.
 
 1. **Angebot aufbauen.** Auf einem Tisch werden viele verschiedene Forschungsfragen präsentiert.
@@ -7259,6 +8364,8 @@ Die Schritte 1 bis 3 ergeben sich aus dem Beispiel des Forschertischs. Die Schri
 5. **Rechenschaft geben.** Die Lernenden berichten in regelmässigen Abständen über ihren Lernfortschritt und denken über ihre Lernwege nach. Bei Fragen können sie Expertinnen und Experten für einzelne Lernfelder um Rat fragen.
 6. **Dokumentieren.** Die Lehrperson zeigt, wie sich die fertige, auf Fehler durchgesehene Arbeit in einem Portfolio (Sammelmappe mit den eigenen Arbeiten) ablegen lässt.
 7. **Präsentieren.** Die Präsentation soll nicht alle auf denselben Stand bringen. Die Einzelleistung wird anerkannt, gelobt und kritisiert. Gegebenenfalls werden auch die genutzten Methoden verglichen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -7284,6 +8391,7 @@ Die Schritte 1 bis 3 ergeben sich aus dem Beispiel des Forschertischs. Die Schri
 
 Forschertisch (Sachunterricht der Grundschule, Naturwissenschaft und Technik): Auf einem Tisch liegen viele verschiedene Forschungsfragen. Die Lernenden wählen nach Interesse und Leistungsvermögen aus. Sie bearbeiten die Fragen allein oder zu zweit.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4, S. 410–414.
@@ -7292,7 +8400,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4, S. 410–4
 
 
 ## T10-05 Facharbeit {#t10-05}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** über längeren Zeitraum · EA (manchmal TA) · ≈ Wochen · Vorbereitung mittel · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -7308,12 +8421,16 @@ Hier gilt, was für Einzelarbeit allgemein gilt (→ [T10-02](#t10-02)):
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Als Handlungsrahmen dient Folgendes:
 
 1. **Arbeitsauftrag klären.** Der Auftrag ist knapp und verständlich. Geklärt werden die Ziele, der Inhalt, Hinweise zur Methode und die Zeit.
 2. **Facharbeit erstellen (über einen längeren Zeitraum).** Die Lernenden schreiben die Arbeit allein oder manchmal im Tandem. In regelmässigen Abständen geben sie der Lehrperson Rechenschaft über ihren Lernfortschritt und denken über ihre Lernwege nach.
-3. **Begleiten und dokumentieren.** Die Lehrperson ist Coach, also Begleitperson, die anleitet und unterstützt. Sie spricht weniger direkt mit den Lernenden, beobachtet aber aufmerksam. Sie hilft beim konstruktiven Umgang mit Fehlern und achtet darauf, dass die vorgesehenen Lernkontrollen gemacht werden. Daneben zeigt sie, wie sich die fertige, auf Fehler durchgesehene Arbeit in einem Portfolio (Mappe, in der Arbeiten gesammelt und dokumentiert werden) ablegen lässt. Die Lernenden dokumentieren sie dort. Einen festen Zeitpunkt dafür gibt es nicht.
+3. **Begleiten und dokumentieren.** Die Lehrperson ist Coach, also Begleitperson, die anleitet und unterstützt. Sie spricht weniger direkt mit den Lernenden, beobachtet aber aufmerksam. Sie hilft beim konstruktiven Umgang mit Fehlern und achtet darauf, dass die vorgesehenen Lernkontrollen gemacht werden. Daneben zeigt sie, wie sich die fertige, auf Fehler durchgesehene Arbeit in einem Portfolio (Mappe, in der Arbeiten gesammelt und dokumentiert werden) ablegen lässt. Die Lernenden dokumentieren sie dort.
 4. **Ergebnisse präsentieren.** Die Präsentation bildet den Abschluss. Alle auf denselben Stand zu bringen, ist nicht das Ziel. Die Einzelleistung wird anerkannt, gelobt und kritisiert. Gegebenenfalls werden auch die genutzten Methoden verglichen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -7336,6 +8453,7 @@ Als Handlungsrahmen dient Folgendes:
 - **Selbstständige Einzelarbeit:** Die Lernenden bestimmen Lerntempo, Reihenfolge und Schwierigkeitsgrad in wachsendem Umfang selbst.
 - **Verwandte Form:** Neben der Facharbeit steht die Lerntheke (→ [T10-04](#t10-04)) als weitere Einzelarbeit, die nicht zum gemeinsamen Lerngegenstand zurückgeführt wird.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4, S. 410–414.
@@ -7343,10 +8461,17 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4, S. 410–4
 :::
 
 
+
+::: {custom-style="Zwischentitel"}
+
 **Kurzkarten**
+
+:::
+
 
 ## T10-06 Tandemarbeit als kooperative Lernform {#t10-06}
 Zu dieser Form zählen Partnerpuzzle, Lerntempoduett und weitere Varianten. Auch der dritte Schritt von Think-Pair-Share (erst allein nachdenken, dann zu zweit besprechen, dann der Klasse mitteilen) gehört dazu. Müssen für ein Partnerpuzzle Medien neu hergestellt werden, ist der Arbeitsaufwand höher. Die Hinweise zur Tandemarbeit in → [T10-01](#t10-01) gelten auch für diese Form. Ausgeführt: → [T5-06](#t5-06), [T5-08](#t5-08), [T5-03](#t5-03).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -7358,6 +8483,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3.1, S. 406.
 ## T10-07 Tandemarbeit beim gemeinsamen Präsentieren {#t10-07}
 Bei dieser Form arbeiten zwei Lernende während des Plenumsunterrichts (Unterricht mit der ganzen Klasse) zusammen, wenn Arbeitsergebnisse gemeinsam präsentiert werden.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3.1, S. 406.
@@ -7367,6 +8493,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3.1, S. 406.
 
 ## T10-08 Tandemarbeit in digitalen Settings {#t10-08}
 Hier lösen zwei Lernende die gestellten Aufgaben zusammen, mit einem Smartphone.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -7378,6 +8505,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3.1, S. 406.
 ## T10-09 Tandemarbeit im Helfersystem {#t10-09}
 Diese Form ist klassengebunden oder jahrgangsübergreifend möglich. Zum Helfersystem allgemein → [T10-13](#t10-13), [T11-07](#t11-07).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3.1, S. 406.
@@ -7388,6 +8516,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3.1, S. 406.
 ## T10-10 Einzelarbeit im offenen Unterricht {#t10-10}
 Wo Planarbeit und Projekte die Individualisierung des Lernens fördern, erhält die Einzelarbeit Vorrang vor den anderen Sozialformen. Diese haben dann nur noch eine dienende Funktion. Ausführlicher: → [T11-05](#t11-05), [T11-06](#t11-06).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4.1, S. 410 und S. 412.
@@ -7396,7 +8525,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4.1, S. 410 u
 
 
 ## T10-11 Einzelarbeit als erster Schritt kooperativer Lernformen {#t10-11}
-Die Einzelarbeit bildet hier den Auftakt kooperativer Lernformen, die dem Think-Pair-Share-Schema folgen. Ausführlicher: → [T5-03](#t5-03).
+Die Einzelarbeit bildet hier den Auftakt kooperativer Lernformen, die dem Think-Pair-Share-Schema folgen. Dieses Schema bedeutet: erst allein nachdenken, dann zu zweit besprechen, dann der Klasse mitteilen. Ausführlicher: → [T5-03](#t5-03).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -7408,6 +8538,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4.1, S. 410.
 ## T10-12 Einzelarbeit in Arbeits- und Übungsstunden {#t10-12}
 Diese Form findet in den Arbeits- und Übungsstunden des Ganztagsschulbetriebs statt. Beispiele sind Silentium und Wochenplanschiene. Ausführlicher: → [T11-27](#t11-27), [T11-26](#t11-26).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4.1, S. 410.
@@ -7418,6 +8549,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4.1, S. 410.
 ## T10-13 Helfersystem {#t10-13}
 Das Helfersystem kann in der Einzelarbeit das individualisierte Arbeiten erleichtern, sofern es fest etabliert ist. Zu den Hilfen, die das Arbeiten erleichtern (Lerngerüste), gehört, für einzelne Lernfelder Expertinnen und Experten aus der Klasse zu benennen. Sie können während der Einzelarbeit jederzeit um Rat gefragt werden. Bei der Tandemarbeit erscheint das Helfersystem als eigene Form (→ [T10-09](#t10-09)). Ausführlich: → [T11-07](#t11-07).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3.1, S. 406; 10.4.1, S. 411; 10.4.2, S. 414.
@@ -7427,6 +8559,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.3.1, S. 406; 
 
 ## T10-14 Steckkarten {#t10-14}
 Steckkarten sind Karten, mit denen man signalisiert, dass man Hilfe braucht. Sie sind ein Beispiel für eine Spielregel, wie Hilfe eingeholt werden kann. Die Lehrperson führt solche Regeln ein. Sie gehören zu den Lerngerüsten, also zu den Hilfen, die das Arbeiten erleichtern und für eine ruhige, lernförderliche Atmosphäre sorgen sollen.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -7454,7 +8587,13 @@ Welche Karte passt, hängt vom Anliegen ab:
 
 Die Werkstattarbeit ist nicht einheitlich einer Grundform zugeordnet. Eine Darstellung rechnet sie zum Individualisierenden Unterricht, eine andere zum Kooperativen Unterricht (→ [T11-12](#t11-12)).
 
+
+::: {custom-style="Zwischentitel"}
+
 **Auf einen Blick**
+
+:::
+
 
 | Nr. | Methode | Kurzprofil |
 |---|---|---|
@@ -7478,7 +8617,12 @@ Die Werkstattarbeit ist nicht einheitlich einer Grundform zugeordnet. Eine Darst
 | [T11-18](#t11-18) | Herausforderungen | GA · 1–2 Wochen · Vorbereitung hoch · Selbstständigkeit hoch |
 
 ## T11-01 Grundformen und Drei-Säulen-Modell {#t11-01}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** keine Phase
+
+:::
+
 
 ### Worum geht es?
 
@@ -7503,6 +8647,8 @@ Das Modell ordnet nach Sozialform und Selbstregulation, nicht nach Unterrichtsph
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Die folgenden Schritte ordnen den Gedankengang, der zu den Grundformen führt; sie sind keine Vorgabe für den Unterricht:
 
 1. In der Vielfalt bestehender Arrangements Gruppen mit gemeinsamen Merkmalen suchen.
@@ -7511,6 +8657,8 @@ Die folgenden Schritte ordnen den Gedankengang, der zu den Grundformen führt; s
 4. Die Zweiteilung in Direkte Instruktion und «offenen» Unterricht gilt als zu grob, weil «offen» zu vieles offenlässt. Deshalb sind es mindestens fünf Grundformen.
 5. Die fünf Grundformen bilden zusammen einen Arbeitsbogen über alle Felder der Unterrichtsarbeit: Die drei Säulen bilden die Mitte, die Einrichtungsarbeit steht davor, die Marktplatzarbeit danach.
 6. Eine Arbeitsform wird über drei Kriterien einer Grundform zugeordnet: bevorzugte Sozialform, Niveau der Selbstregulation sowie Lehrer- und Schülerrollen. Die Rollen unterscheiden sich je Grundform. Bei der Direkten Instruktion ist die Lehrerlenkung hoch, beim Individualisierenden Unterricht wächst der Anteil des selbstregulierten Lernens.
+
+:::
 
 ### Darauf achten
 
@@ -7534,6 +8682,7 @@ Die folgenden Schritte ordnen den Gedankengang, der zu den Grundformen führt; s
 
 Als Moden wurden nacheinander angeboten: Projektunterricht und handlungsorientierter Unterricht (vor etwa 40 Jahren), Wochenplan- und Freiarbeit (vor etwa 30 Jahren), kooperative Lernformen (kurz danach), kompetenzorientierter Unterricht (vor etwa 20 Jahren) und heute digitale Lernformate.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2, S. 417–421.
@@ -7542,7 +8691,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2, S. 417–4
 
 
 ## T11-02 Einrichtungsarbeit {#t11-02}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** ausserfachlich, laufend · PL · 5–20 % des Gesamtunterrichts · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -7564,6 +8718,8 @@ Sozialform ist der ganze Lernverband. Typische Anlässe sind Klassenstunde, Ad-h
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Einrichtungsarbeit hat keinen festen Ablauf. Sie umfasst folgende Aufgaben und Bausteine:
 
 1. Das Arbeitsbündnis schliessen und pflegen.
@@ -7574,6 +8730,8 @@ Einrichtungsarbeit hat keinen festen Ablauf. Sie umfasst folgende Aufgaben und B
 6. Den Klassenraum herrichten, in Ordnung halten und pflegen.
 
 Meist leitet die Klassenlehrperson. Sie handelt in erster Linie als Erzieherin und ist mit ihrer ganzen Person gefordert. Bildhaft ist sie «Chefin im Ring» und Trösterin. Hin und wieder wird sie zur Sozialarbeiterin, manchmal zur Richterin. Die Lernenden respektieren Lehrpersonen und Mitlernende, lassen sich auf soziale Lernprozesse ein und entwickeln Klassengeist.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -7601,11 +8759,16 @@ Kombination: Die Einrichtungsarbeit bereitet den Individualisierenden Unterricht
 
 ### Was die Forschung sagt
 
+::: {custom-style="Forschung"}
+
 Zur Lernwirksamkeit von Demokratieerziehung gibt es nur wenige empirische Studien. Eine Ausnahme ist Ekholm (2012). In Hatties Metaanalysen (zusammenfassende Auswertungen vieler Studien) taucht sie nicht auf, weil er nichts gefunden hat (S. 423). Effektstärken zu dieser Methode liegen nicht vor. Für den Unterricht heisst das: Die Wirkung der Demokratieerziehung ist empirisch kaum abgesichert, und Effektstärken können sie nicht begründen.
+
+:::
 
 ### Beispiel
 
 Ein Schüler antwortet falsch und wird ausgelacht. Die Lehrperson stoppt den Fachunterricht. Im Runden Tisch erklärt sie, warum das nicht sein soll. Dann klärt sie mit der Klasse, wie der Vorfall zu beurteilen ist und welche Regeln künftig gelten.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -7616,7 +8779,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.1, S. 421�
 
 
 ## T11-03 Direkte Instruktion {#t11-03}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** v. a. Einstieg, Erarbeitung, Sicherung · PL · ≈ variabel (Vortrag im Vorlesungs-Mix 45 Min.) · Vorbereitung mittel · Selbstständigkeit gering
+
+:::
+
 
 ### Worum geht es?
 
@@ -7633,6 +8801,8 @@ Die Selbstregulation, also das selbstständige Steuern des eigenen Lernens, ist 
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Einen allgemeinen Ablauf gibt es nicht. Die Lehrperson übernimmt diese Bausteine: Sie informiert über die Aufgabenstellung und strukturiert, erläutert und problematisiert den Gegenstand. Sie führt Zwischenreflexionen und Auswertungen durch. Den Lehrinhalt vermittelt sie selbst oder ersetzt ihn durch Schülerpräsentationen und Medien. Typisch sind Text- und Tafelarbeit, Vortragen, Zeigen, Erläutern, Fragen stellen, Diskutieren und Zusammenfassen. Die Lehrperson erläutert auch Tests, Zensurengebung und Zeugnisse. Sie soll fordern, fördern und ihre Begeisterung weitergeben.
 
 Die Lernenden hören zu und antworten, melden sich, stellen Fragen, machen Vorschläge, präsentieren, diskutieren und schreiben den Tafeltext ab oder fotografieren ihn. Sie sollen aufmerksam und motiviert sein und den Anweisungen folgen. Zwischen Lehrperson und Klasse besteht ein Macht- und Kompetenzgefälle.
@@ -7644,6 +8814,8 @@ Eine konkrete Schrittfolge gibt es für den Mix aus Vorlesung und anschliessende
 3. **Einzelarbeit.** Die Lernenden bearbeiten das Thema zuerst einzeln, nach dem Muster Think-Pair-Share (→ [T5-03](#t5-03)).
 4. **Kleingruppenarbeit.** Danach geht es nach demselben Muster in Kleingruppen weiter.
 5. **Letzte Stunde im Plenum.** Die Ergebnisse werden vor der Klasse präsentiert.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -7667,11 +8839,16 @@ Gebraucht werden Texte, Tafel und Medien. Im Vorlesungs-Mix dauert der Vortrag 4
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreicht die Direkte Instruktion eine Effektstärke von d = 0,45 (S. 441). Dabei misst d, wie stark eine Massnahme den Lernerfolg im Schnitt steigert. Meyer/Junghans stufen den Wert als «leidlich gut» ein. Für den Unterricht heisst das: Der Wert spricht weder gegen noch für die Direkte Instruktion. Sie bleibt eine von fünf Grundformen, die in ausgewogener Mischung angeboten werden sollen. (Zur Einordnung von Effektstärken → [B2](#b2).)
+::: {custom-style="Forschung"}
+
+Nach Hattie und Zierer (2020) erreicht die Direkte Instruktion eine Effektstärke von d = 0,45 (S. 441). Dabei misst d, wie stark eine Massnahme den Lernerfolg im Schnitt steigert. Meyer/Junghans stufen den Wert als «leidlich gut» ein. Für den Unterricht heisst das: Die Direkte Instruktion bleibt eine von fünf Grundformen, die in ausgewogener Mischung angeboten werden sollen. (Zur Einordnung von Effektstärken → [B2](#b2).)
+
+:::
 
 ### Beispiel
 
 Bei einigen Gymnasien läuft der Vorlesungs-Mix so, wie oben unter «So geht's» beschrieben. Beispiele für Lehrgänge sind der Schreib-Leselehrgang in der Grundschule und der Schweisser-Lehrgang in einer beruflichen Ausbildung.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -7682,7 +8859,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.2, S. 424�
 
 
 ## T11-04 Individualisierender Unterricht {#t11-04}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung, Übung · EA, TA · ≈ feste Zeitbänder · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -7696,6 +8878,8 @@ Sozialform ist vor allem Einzelarbeit, hin und wieder Tandemarbeit. Kurze Plenum
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Einen festen Ablauf gibt es nicht. Die Bausteine haben keine verbindliche Reihenfolge:
 
 1. **Individuelles Curriculum.** Alle erhalten ein zugeschnittenes Curriculum aus Pflichtpensum, ergänzt durch freiwillige oder Wahlpflichtaufgaben.
@@ -7705,6 +8889,8 @@ Einen festen Ablauf gibt es nicht. Die Bausteine haben keine verbindliche Reihen
 5. **Metaunterricht.** Reflexionsschleifen und Metaunterricht helfen, über den eigenen Lernweg nachzudenken.
 
 Die Lehrperson wird zur Lernprozessberaterin, also zum Coach. Sie hilft bei der Planung und hält sich während der Arbeit zurück. Sie beobachtet und berät einzelne Lernende. Sie achtet auf die vorgesehenen Lernkontrollen und hilft beim konstruktiven Umgang mit Fehlern. Für jede Person ermittelt sie die «nächste Zone der Entwicklung» und unterstützt auf dem Weg dorthin. Die Lernenden sind, frei nach Maria Montessori, Baumeister\*innen ihrer selbst.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -7733,11 +8919,16 @@ Je nach Arbeitsform gilt:
 
 ### Was die Forschung sagt
 
+::: {custom-style="Forschung"}
+
 Nach Hattie und Zierer (2020) erreicht der Individualisierende Unterricht eine Effektstärke von d = 0,23 (S. 441). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Zum Vergleich: Direkte Instruktion erreicht d = 0,45, Kooperatives Lernen d = 0,47. Meyer/Junghans bewerten den Wert von 0,23 als «überraschend schlecht». Sie verneinen, dass man auf den Ausbau verzichten sollte: Was bildungstheoretisch sinnvoll ist, wird durch mangelhafte Umsetzung nicht ungültig. Für den Unterricht heisst das: Der tiefe Wert ist eher ein Warnhinweis, dass die Form sehr anspruchsvoll ist. (Zur Einordnung von Effektstärken → [B2](#b2).)
+
+:::
 
 ### Beispiel
 
 In einer deutschsprachigen mennonitischen Kolonie in Paraguay liegt die Lesezeit nach der grossen Pause. Je nach Klassenstufe lesen die Kinder 5 bis 15 Minuten, ein- bis fünfmal pro Woche, aus einem Angebot in drei Sprachen. Bei Lesepatenschaften lasen Zwölfjährige den Kindergartenkindern vor, die denselben Schulhof teilten.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -7747,7 +8938,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 426�
 
 
 ## T11-05 Planarbeit {#t11-05}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung, Übung · EA / TA an Lernecken · abgesteckter Zeitrahmen · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -7759,6 +8955,8 @@ Planarbeit ist die dominierende Arbeitsform des Individualisierenden Unterrichts
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Einen festen Ablauf gibt es nicht. Die folgenden Schritte ordnen die genannten Elemente; die Reihenfolge ist eine Ordnung, keine Vorgabe.
 
 1. **Pensum und Zeitrahmen vereinbaren.** Lehrperson und Lernende legen ein im Curriculum verankertes Pensum fest.
@@ -7768,6 +8966,8 @@ Einen festen Ablauf gibt es nicht. Die folgenden Schritte ordnen die genannten E
 5. **Kontrollieren, reflektieren, Rechenschaft geben.** Die vorgesehenen Lernkontrollen finden statt, Fehler werden konstruktiv besprochen. Reflexionsschleifen und Metaunterricht (gemeinsames Nachdenken über das Lernen) helfen, den Lernweg zu überdenken. Die Lernenden berichten der Lehrperson regelmässig über ihren Fortschritt.
 
 Planungssitzungen und Rechenschaft finden regelmässig statt. Zwischendurch hält die Lehrperson kurze Plenumsphasen für Fachwissen oder Metaunterricht.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -7795,6 +8995,7 @@ Planungssitzungen und Rechenschaft finden regelmässig statt. Zwischendurch häl
 - **Eigenständiges Lernen am gemeinsamen Gegenstand (Muster 3, → [T11-14](#t11-14)):** Ein übergreifender Inhalt wird in allen Grundformen bearbeitet, mit offenen Aufgaben auf verschiedenen Anspruchsniveaus. Das gilt als die anspruchsvollste Strategie.
 - **Präsentation:** Im Schulmodell (→ [T11-15](#t11-15); Leitbild, keine erprobte Praxis) zeigen die Lernenden alle vier Wochen auf einem Wochenmarkt, was sie in der Planarbeit erarbeitet haben.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Jürgens (2006) für die Grundschule; Vaupel (2013) für die Sekundarstufe.
@@ -7804,7 +9005,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 427�
 
 
 ## T11-06 Freiarbeit {#t11-06}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** EA · bestimmen die Lernenden · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -7818,6 +9024,8 @@ Nicht alle Lernenden profitieren gleich. Robuste und leistungsmotivierte Lernend
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Ein fester Ablauf ist nicht vorgegeben. Folgende Bausteine gehören dazu:
 
 1. **Lernumgebung aufbauen.** Die Lehrperson richtet Medien, ein Helfersystem (→ [T11-07](#t11-07)) und weitere Bausteine ein.
@@ -7827,6 +9035,8 @@ Ein fester Ablauf ist nicht vorgegeben. Folgende Bausteine gehören dazu:
 5. **Lernen dokumentieren.** Portfolioarbeit hält den Fortschritt fest.
 
 Die Lehrperson wird zum Coach, der bei der Lernplanung hilft. Sie hält sich zurück, beobachtet und unterstützt einzelne Lernende. Dass die vorgesehenen Lernkontrollen stattfinden, liegt ebenfalls bei ihr, ebenso die Hilfe beim konstruktiven Umgang mit Fehlern. Zwischendurch setzt sie kurze Plenumsphasen für Fachwissen und Metaunterricht ein. Diese Rollenbeschreibung gilt für den Individualisierenden Unterricht insgesamt.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -7850,6 +9060,7 @@ Die Lehrperson wird zum Coach, der bei der Lernplanung hilft. Sie hält sich zur
 - **Tages- oder Wochenrhythmen:** Individualisierendes Lernen lässt sich in Themenplanarbeit, Freiarbeit und Werkstattarbeit organisieren.
 - **Präsentation:** In einer entworfenen Wunschschule können Lernende auf dem Wochenmarkt zeigen, was sie unter anderem in der Freiarbeit erarbeitet haben.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Bartnitzky und Christiani (1998) für die Grundschule; Bauer (2003) sowie Klein-Landeck et al. (2010) für die Sekundarstufe I.
@@ -7859,7 +9070,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 427�
 
 
 ## T11-07 Helfersystem {#t11-07}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Erarbeitung, Übung · TA · Patenschaft z. B. ein Schuljahr · Vorbereitung mittel · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -7876,6 +9092,8 @@ Das Helfersystem gehört zum Individualisierenden Unterricht (→ [T11-04](#t11-
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Ein fester Ablauf ist nicht vorgegeben. Folgende Bausteine gehören dazu:
 
 1. **Aufbauen.** Die Lehrperson richtet das Helfersystem als Teil der vorbereiteten Lernumgebung im Klassenraum ein.
@@ -7883,6 +9101,8 @@ Ein fester Ablauf ist nicht vorgegeben. Folgende Bausteine gehören dazu:
 3. **Helfende schulen.** Die Helfenden entwickeln dabei didaktische Kompetenzen.
 4. **Helfen.** Eine Schülerin oder ein Schüler erklärt einer anderen Person den Stoff und lernt dabei selbst.
 5. **Patenschaft (Variante).** Eine ältere Person übernimmt über längere Zeit die Begleitung einer jüngeren.
+
+:::
 
 ### Darauf achten
 
@@ -7900,11 +9120,16 @@ Ein fester Ablauf ist nicht vorgegeben. Folgende Bausteine gehören dazu:
 
 ### Was die Forschung sagt
 
+::: {custom-style="Forschung"}
+
 Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg steigert. Nach Hattie (2013) erreicht peer tutoring (Lernen durch Helfen unter Gleichaltrigen) eine relativ hohe Effektstärke von d = 0,55 (S. 429). Für den Unterricht heisst das: Das Helfen unter Lernenden zeigt eine relativ hohe Wirkung und ist eine sinnvolle Ergänzung zur Lehrerarbeit. (Zur Einordnung von Effektstärken → [B2](#b2).)
+
+:::
 
 ### Beispiel
 
 Eine Schule in Paraguay führte für ein Schulhalbjahr Lesepatenschaften ein. Zwölfjährige lasen den fünf- und sechsjährigen Kindergartenkindern vor, die denselben Schulhof nutzten. Das Beispiel stammt aus der Lesezeit und kommt einer Patenschaft nahe, es zeigt nicht das Helfersystem im engeren Sinn.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -7915,7 +9140,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 427�
 
 
 ## T11-08 Lesezeit {#t11-08}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** feste Zeit im Tagesablauf · EA (Vorlesen im PL) · 10–15 Min. · Vorbereitung gering · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -7929,6 +9159,8 @@ Die Lesezeit ist ein fest eingeplanter Zeitraum von 10 bis 15 Minuten, in dem di
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Der Ablauf folgt einem Praxisbeispiel (siehe unten):
 
 1. **Feste Lesezeit einplanen.** Sie liegt in der Regel nach der grossen Pause. Ebenso möglich ist die Zeit vor oder nach der Morgenpause.
@@ -7936,6 +9168,8 @@ Der Ablauf folgt einem Praxisbeispiel (siehe unten):
 3. **Lesen (5–15 Min.).** Die Dauer richtet sich nach der Klassenstufe, ein- bis fünfmal pro Woche.
 4. **Vorlesen.** Die Lehrperson liest vor, etwa aus einem Klassiker. Oder eine Schülerin oder ein Schüler liest am nächsten Tag weiter. Der Text wurde dafür zu Hause nach Vorlesekriterien geübt, und das Vorlesen ist freiwillig.
 5. **Gespräch.** Über das Gelesene wird häufig anschliessend gesprochen.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -7958,6 +9192,7 @@ Die Lehrperson plant die Lesezeit ein, stellt das Material bereit und liest selb
 
 Domenika Eitzen ist Lehrerin und Dozentin in Fernheim, einer mennonitischen deutschsprachigen Kolonie im Norden von Paraguay. Sie plant die Lesezeit nach der grossen Pause. Draussen spielen die Kinder bei 34 °C, danach beruhigt sie das Lesen. Die Kinder lesen je nach Klassenstufe 5 bis 15 Minuten, ein- bis fünfmal pro Woche. Es stehen Bücher, Comics, Zeitschriften und Lexika in drei Sprachen bereit. Zusätzlich liest die Lehrperson vor, gelegentlich auch ein Kind, das am nächsten Tag weiterliest. Für ein Schulhalbjahr führte sie Lesepatenschaften ein: Zwölfjährige lasen den fünf- und sechsjährigen Kindergartenkindern des gemeinsamen Schulhofs vor. Es ist das Vorgehen einer einzelnen Lehrerin, keine allgemeine Vorgabe.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Leisen (2020b).
@@ -7967,7 +9202,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 427�
 
 
 ## T11-09 Kooperativer Unterricht {#t11-09}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** GA · z. B. 1–2 Wochen bei Herausforderungen · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -7984,6 +9224,8 @@ Der Kooperative Unterricht mischt selbst- und fremdgesteuertes Lernen in Kleingr
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Der idealtypische Ablauf hat fünf Stationen:
 
 1. **Zielvereinbarung im Plenum.** Die Klasse klärt, welches Arbeitsergebnis sie anstrebt.
@@ -7993,6 +9235,8 @@ Der idealtypische Ablauf hat fünf Stationen:
 5. **Präsentation in der Schulöffentlichkeit.**
 
 Die Lehrperson trägt in den Stationen 1 bis 4 die Verantwortung. Ergebnisse werden in der Klasse, im Jahrgang oder in der Marktplatzarbeit (→ [T11-13](#t11-13)) vorgestellt, gelobt und diskutiert.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -8024,12 +9268,17 @@ Die Werkstattarbeit wird uneinheitlich zugeordnet, teils dem Kooperativen, teils
 
 ### Was die Forschung sagt
 
+::: {custom-style="Forschung"}
+
 Nach Hattie und Zierer (2020) erreicht kooperatives Lernen eine Effektstärke von d = 0,47 (S. 441). Dabei misst d, wie stark eine Methode den Lernerfolg im Schnitt steigert. Meyer/Junghans berichten, dass sie Direkte Instruktion und Kooperativen Unterricht als «leidlich gut» einstufen. In derselben Tabelle stehen «Kooperatives statt individualisiertem Lernen» mit d = 0,62 und «Lernen in Kleingruppen» mit d = 0,49 (nur bei Hattie 2013), beide nicht erläutert (S. 441). Für den Unterricht heisst das: Der Wert ist mittelmässig (leidlich gut). Ob er genau den Kooperativen Unterricht im weiteren Sinn trifft, ist unsicher. (Zur Einordnung von Effektstärken → [B2](#b2).)
+
+:::
 
 ### Beispiel
 
 - **Schülerfirma:** Die Honigfirma, in der Lernende selbst hergestellten Honig gewinnbringend verkaufen, ist heute sehr beliebt.
 - **Herausforderung:** Eine oder zwei Wochen lang fahren die Lernenden mit dem Fahrrad durch alle 16 Bundesländer. Sie planen die Route so, dass die Strecke in den Herbstferien machbar ist.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -8040,7 +9289,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 431�
 
 
 ## T11-10 Projektarbeit {#t11-10}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** ganzer Arbeitsprozess: Erarbeitung bis Präsentation · GA · Projekttag, Projektwoche, Mehrtagesprojekt · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -8063,6 +9317,8 @@ Gearbeitet wird in Kleingruppen und Teams, als Mischung aus selbst- und fremdges
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Für die Projektarbeit gibt es keinen eigenen Ablauf. Orientierung bietet der idealtypische Ablauf des kooperativen Unterrichts im weiteren Sinn, zu dem sie gehört:
 
 1. **Zielvereinbarung im Plenum.** Die Klasse klärt, welches Arbeitsergebnis sie anstrebt.
@@ -8074,6 +9330,8 @@ Für die Projektarbeit gibt es keinen eigenen Ablauf. Orientierung bietet der id
 Ergänzend gelten die Bausteine Projektidee, Themenwahl durch die Lernenden, Produkt als Organisationsrahmen, regelmässige Reflexionsphasen und Abschlusspräsentation, ohne feste Reihenfolge.
 
 Rollen: Die Lehrperson vereinbart die Handlungsprodukte mit den Lernenden und bringt ihre eigenen Interessen ins Thema ein. Sie trägt Verantwortung bei Zielvereinbarung, Arbeitsplanung, Zwischenreflexion sowie Präsentation und Auswertung. Als Coach begleitet sie die Verständigung über das Produkt. Sie lässt die Lernenden hin und wieder über Arbeitsfortschritt und Kompetenzerwerb nachdenken (Metaunterricht, → [T11-43](#t11-43)).
+
+:::
 
 ### Material und Vorbereitung
 
@@ -8093,8 +9351,7 @@ Gute Projekte lassen sich an sechs Massstäben messen. Viele Projekttage und -wo
 Weitere Hinweise:
 
 - **Produkt mit Wert planen:** Das Produkt hat Gebrauchs- und Tauschwert und kann auch Dritte ausserhalb der Schule ansprechen. Regelmässige Reflexionsphasen einplanen.
-- **Anspruch und Vorbereitung prüfen:** Projekte sind oft anspruchslos und schlecht vorbereitet.
-- **Schülerpräferenz nicht überschätzen:** Vermutet wird, dass Lernende Projekte dem verkopften Regelunterricht vorziehen, weil sie endlich etwas Praktisches tun können. Belegt ist das nicht.
+- **Anspruch und Vorbereitung prüfen:** Projekte sind oft anspruchslos und schlecht vorbereitet. Vermutlich ziehen Lernende sie auch deshalb dem verkopften Regelunterricht vor. Belegt ist das nicht.
 - **Image-Problem ernst nehmen:** Projekte gelten bei Lernenden und Kollegium oft erst nach der Zeugniskonferenz vor den Ferien als sinnvoll.
 - **Mehr Raum geben:** An vielen Schulen ist der Anteil der Projektarbeit bescheiden. Feste Zeitkontingente helfen.
 
@@ -8122,6 +9379,7 @@ Mögliche Themen und Produkte:
 - Fridays-for-Future-Aktionen
 - Pausenhalle und Schulhof gestalten
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Hänsel (1997); Frey (2010).
@@ -8131,7 +9389,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 431�
 
 
 ## T11-11 Erkundungen {#t11-11}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Einführung, Vertiefung oder Sicherung · GA / PL ausserhalb der Schule · ≈ halber Tag oder mehr · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -8151,6 +9414,8 @@ Die Erkundung gehört im Drei-Säulen-Modell zum kooperativen Unterricht (→ [T
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Es gibt keine feste Reihenfolge. Folgende Bausteine bieten sich an:
 
 - Eine der drei Aufgaben wählen: Einführung, Vertiefung oder Ergebnissicherung.
@@ -8158,6 +9423,8 @@ Es gibt keine feste Reihenfolge. Folgende Bausteine bieten sich an:
 - Sich informieren, mit Expertinnen und Experten sprechen und sie interviewen, beobachten und dokumentieren.
 
 Die Gespräche zeigen den Lernenden, dass es ausserhalb der Schule andere Perspektiven gibt.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -8174,6 +9441,7 @@ Der Raum liegt ausserhalb des Klassenzimmers. Mögliche Orte sind Natur- und Bau
 - Zeitpunkt: Einführung, Vertiefung oder Abschluss.
 - Zum Kooperativen Unterricht zählen auch Projektarbeit (→ [T11-10](#t11-10)), kooperatives Lernen (→ [T5-02](#t5-02)), Werkstattarbeit (→ [T11-12](#t11-12)) und Exkursionen (→ [T11-17](#t11-17)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Gropengießer et al. (2020) für Biologie; Achour et al. (2020) für Politik; Mayer et al. (2016) für Geschichte.
@@ -8183,7 +9451,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 435.
 
 
 ## T11-12 Werkstattarbeit {#t11-12}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** EA bis GA · ≈ Wochen · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -8203,12 +9476,16 @@ Die Zuordnung zu den Grundformen ist uneinheitlich, eine eindeutige Zuordnung ni
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Es gibt keine feste Reihenfolge. Folgende Bausteine bieten sich an:
 
 - Den Klassenraum oder grössere Teile als Werkstatt einrichten.
 - Die Lehrperson übernimmt die Rolle der Werkstattmeisterin oder des Werkstattmeisters.
 - Eine Fachfrau oder ein Fachmann, falls vorhanden, zeigt den Umgang mit dem Werkzeug und die Ansprüche an das fertige Werkstück. Sie oder er erklärt auch, wie die Lernenden selbst prüfen, ob ihr Werkstück diese Ansprüche erfüllt.
 - Die Lernenden stellen ihre «Werke» her. Im individualisierenden Unterricht geben sie zudem regelmässig Rechenschaft über ihren Lernfortschritt und denken über ihren Lernweg nach. Die Lehrperson unterstützt sie dabei individuell.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -8235,6 +9512,7 @@ Gebraucht werden Werkzeug und Material für das jeweilige Handwerk. Als klassisc
 
 In der Winterhuder Reformschule in Hamburg beginnt der Schultag mit dem Morgenkreis (Einrichtungsarbeit). Danach folgt *Kuba* (kulturelle Basis) mit Direkter Instruktion und individualisierendem Unterricht, mit kleineren Plenumsanteilen. Der dritte Block ist Projektarbeit mit Anteilen Direkter Instruktion. Zum Abschluss steht Werkstattarbeit, dem individualisierenden Unterricht zugeordnet. Weitere Beispiele sind die Freinet-Druckerei und die Honig-Firma.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Pallasch & Reimers (1990); Dieckhoff & Eikenbusch (2020) zur Druckereiwerkstatt.
@@ -8244,7 +9522,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 436.
 
 
 ## T11-13 Marktplatzarbeit {#t11-13}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Präsentation am Ende von Arbeitsprozessen · PL, Schulöffentlichkeit · Profilmarkt 1× jährlich, Talentshow 1–2× · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -8266,6 +9549,8 @@ Standbesitzende sind einzelne Lernende, Kleingruppen oder ganze Klassen bzw. Ler
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Ein fester Ablauf ist nicht beschrieben. Folgende Bausteine bieten sich an:
 
 1. **Ergebnisse erarbeiten.** Die Arbeitsergebnisse entstehen in den drei Säulen.
@@ -8281,6 +9566,8 @@ Möglich sind verschiedene Stufen der Öffentlichkeit (Reihenfolge nicht festgel
 - Präsentationen im Internet.
 
 Die Lehrperson organisiert im Hintergrund und ist zugleich Kritische Freundin oder Kritischer Freund. Die Lernenden sind kritisches Publikum und zugleich Stars. Besser noch ist ein Team von Stars, das Können und Wissen unter Beweis stellt.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -8309,6 +9596,7 @@ Profilmarkt: Einmal im Jahr stellen einzelne Lernende oder Kleingruppen ihre Pro
 
 Wochenmarkt im Schulmodell: Alle vier Wochen präsentieren die Lernenden auf dem Marktplatz, was sie in Planarbeit, Freiarbeit und Projekten erarbeitet haben. Das ist nur ein Hinweis auf das Modell, keine beschriebene Durchführung.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.5, S. 437–438.
@@ -8317,7 +9605,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.5, S. 437�
 
 
 ## T11-14 Unterrichtsentwicklung mit dem Drei-Säulen-Modell {#t11-14}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Planungsebene
+
+:::
+
 
 ### Worum geht es?
 
@@ -8336,6 +9629,8 @@ Es gehört auf die Ebene von Unterricht und Schule, nicht in eine Unterrichtspha
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Drei Entwicklungsstrategien stehen zur Wahl:
 
 1. **Muster 1: Ergänzungsmodell.** Die Direkte Instruktion organisiert das gesamte Angebot. Schrittweise kommen Bausteine hinzu, etwa AGs, Stationenlernen (→ [T6-05](#t6-05)), Helfersystem (→ [T11-07](#t11-07)) und Werkstattarbeit (→ [T11-12](#t11-12)). Sie war über Jahrhunderte die einzig verfügbare Strategie, und die meisten Schulen folgen ihr bis heute.
@@ -8343,6 +9638,8 @@ Drei Entwicklungsstrategien stehen zur Wahl:
 3. **Muster 3: eigenständig am gemeinsamen Gegenstand lernen.** Ein übergreifender Inhalt wird in allen Grundformen bearbeitet. Eine gründliche didaktische Analyse (genaue Untersuchung des Inhalts) klärt den gemeinsamen Kern. Sie klärt auch, wie er auf verschiedenen Niveaus in sich ergänzenden Sozialformen zu bearbeiten ist. Dies ist die anspruchsvollste Strategie.
 
 Bei offenen Aufgabenstellungen zuerst den Aufgabenkern bestimmen, dann klären, wie er auf verschiedenen Niveaus und in verschiedenen Sozialformen bearbeitet werden kann. Das Schulangebot lässt sich prüfen, indem man fragt, ob eine Grundform unterrepräsentiert ist.
+
+:::
 
 ### Darauf achten
 
@@ -8359,7 +9656,11 @@ Bei offenen Aufgabenstellungen zuerst den Aufgabenkern bestimmen, dann klären, 
 
 ### Was die Forschung sagt
 
+::: {custom-style="Forschung"}
+
 Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg im Schnitt steigert. Nach Hattie und Zierer (2020) erreicht kooperatives statt individualisiertem Lernen d = 0,62, kooperatives Lernen d = 0,47 und Direkte Instruktion d = 0,45. Individualisierender Unterricht kommt auf d = 0,23 (S. 441). Lernen in Kleingruppen erreicht d = 0,49, dieser Wert steht nur bei Hattie (2013) (S. 441). Meyer/Junghans werten die Direkte Instruktion und das kooperative Lernen als «leidlich gut», den individualisierenden Unterricht als «überraschend schlecht» (S. 441). Für den Unterricht heisst das: Der tiefe Wert spricht nicht dafür, den individualisierenden Unterricht aufzugeben, denn mangelhafte Umsetzung nimmt einer sinnvollen Form nicht ihre Gültigkeit. Offen bleibt, in welchem Verhältnis beide Formen angeboten werden sollen. (Zur Einordnung von Effektstärken → [B2](#b2).)
+
+:::
 
 ### Beispiel
 
@@ -8370,6 +9671,7 @@ Die Winterhuder Reformschule hat die Stundenplanung nach Fächern weitgehend auf
 3. Kooperativer Unterricht: Der dritte Block ist Projektarbeit mit Anteilen Direkter Instruktion.
 4. Individualisierender Unterricht: Der Tag endet mit Werkstattarbeit, hier dem individualisierenden Unterricht zugeordnet (→ [T11-12](#t11-12)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Maier et al. (2012) zu Rückmeldungen.
@@ -8379,7 +9681,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.3, S. 438–4
 
 
 ## T11-15 T.E.A.M.-Schule {#t11-15}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** Leitbild der ganzen Schule
+
+:::
+
 
 ### Worum geht es?
 
@@ -8398,6 +9705,8 @@ Im Zentrum stehen Stammgruppen aus je 15 Lernenden und einer Lehrperson. Aus ihn
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Das Modell hat keinen Ablauf. Es besteht aus zehn Bausteinen:
 
 1. **Organisationsstruktur.** Die Schule ist klein, inklusiv (sie nimmt alle Kinder ihres Einzugsbezirks auf) und ganztägig. Sie führt die Jahrgänge 1 bis 10 mit 500 Lernenden. Tage, Wochen und Jahre sind rhythmisiert, mit ruhigen Phasen, Pausen und Bewegung. Werkstätten unterstützen Lehrgänge, Themenplanarbeit und Projekte. Ein Digitallabor ist dazugekommen.
@@ -8412,6 +9721,8 @@ Das Modell hat keinen Ablauf. Es besteht aus zehn Bausteinen:
 10. **Rat der jungen Wilden und alten Weisen.** Der Beirat aus allen Generationen soll acht Mitglieder haben und gilt als kritischer Freund der Schule. Er äussert sich zu allen Schulfragen, hat aber kein Weisungsrecht.
 
 Die Lehrpersonen lassen die Lernenden lange an der langen Leine arbeiten, sind aber zur Stelle, wenn jemand aufgeben will. Sie bieten stammgruppenübergreifende Lehrgänge für Basiswissen und individuelle Profilbildung an.
+
+:::
 
 ### Darauf achten
 
@@ -8431,6 +9742,7 @@ Die Lehrpersonen lassen die Lernenden lange an der langen Leine arbeiten, sind a
 
 Am Wochenmarkt alle vier Wochen zeigen die Lernenden, was sie in Planarbeit, Freiarbeit und Projekten erarbeitet haben. In der Ökostation stellen sie auf kommerzieller Basis Apfelsaft her und vertreiben ihn erfolgreich. Der Mitmach-Zirkus, ein Standardprojekt, ist jedes Halbjahr mehr als doppelt ausgebucht.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.2, S. 447–451.
@@ -8439,7 +9751,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.2, S. 447–4
 
 
 ## T11-16 Praktika und Berufsfelderkundungen {#t11-16}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** EA · ≈ Wochen · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -8451,6 +9768,8 @@ Praktika passen in der Sekundarstufe I und II. Aus den fünf Kriterien ergibt si
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Einen festen Ablauf gibt es nicht. Fünf Kriterien eines anspruchsvollen, empirisch gestützten Konzepts zur Gestaltung von Praktika in der Lehrerbildung (Arnold et al. 2011) sollen auch für Praktika von Lernenden gelten. Sie lassen sich als Bausteine lesen, nicht als zeitliche Abfolge:
 
 1. **Rollen klären.** Praktikumseinrichtungen und Lehrpersonen sprechen die Rollen klar ab.
@@ -8458,6 +9777,8 @@ Einen festen Ablauf gibt es nicht. Fünf Kriterien eines anspruchsvollen, empiri
 3. **Gefühle begleiten.** Die Gefühle, die erste Praxiserfahrungen auslösen, werden begleitet und im Auswertungsgespräch durchdacht.
 4. **Rückmeldung einplanen.** Lehrerbesuche, Feedbackschleifen und Auswertungsgespräche sind vorgesehen.
 5. **Berichte lesen.** Praktikumsberichte werden gelesen und kommentiert.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -8474,6 +9795,7 @@ Das Praktikum findet in einer Praktikumseinrichtung statt. Vorbereitet werden di
 - Praktika stehen neben Planarbeit, Freiarbeit, Werkstattarbeit, Facharbeiten und Lesezeit als Arbeitsformen des individualisierenden Unterrichts (→ [T11-05](#t11-05), [T11-06](#t11-06), [T11-12](#t11-12), [T10-05](#t10-05), [T11-08](#t11-08)).
 - Praktikumsberichte gehören zu den Produkten, die ein Profilmarkt der Marktplatzarbeit zeigen kann (→ [T11-38](#t11-38)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Arnold et al. (2011).
@@ -8483,7 +9805,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 429.
 
 
 ## T11-17 Exkursionen und Klassenfahrten {#t11-17}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** PL / GA · ≈ ein Tag bis eine Woche · Vorbereitung hoch · Selbstständigkeit mittel
+
+:::
+
 
 ### Worum geht es?
 
@@ -8499,7 +9826,11 @@ Exkursionen gehören zum kooperativen Unterricht (→ [T11-09](#t11-09)). Weil d
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Einen Ablauf gibt es nicht. Klassenfahrten sollen selbst geplant, die Lernenden aktiv an allen Entscheidungen und an der Vorbereitung beteiligt werden.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -8514,6 +9845,7 @@ Der Ort liegt ausserhalb des Klassenzimmers, an einem ausserschulischen Lernort.
 
 - Erkundungen sind eine eigene Form (→ [T11-11](#t11-11)).
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen über Erkundungen und Exkursionen: Biologie Gropengießer et al. (2020); Politik Achour et al. (2020); Geschichte U. Mayer et al. (2016).
@@ -8523,7 +9855,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 435.
 
 
 ## T11-18 Herausforderungen {#t11-18}
+::: {custom-style="Kurzprofil"}
+
 **Kurzprofil:** GA · 1–2 Wochen · Vorbereitung hoch · Selbstständigkeit hoch
+
+:::
+
 
 ### Worum geht es?
 
@@ -8535,7 +9872,11 @@ Die Beispiele zeigen, was die Lernenden tun. Sie planen eine Route, die in den F
 
 ### So geht's
 
+::: {custom-style="Schritte"}
+
 Einen festen Ablauf gibt es nicht. Die Beispiele zeigen drei Bausteine: eine Herausforderung wählen, die Strecke oder Route planen und die Herausforderung in ein bis zwei Wochen bewältigen. Die Lernenden planen und meistern die Aufgabe selbst.
+
+:::
 
 ### Material und Vorbereitung
 
@@ -8556,6 +9897,7 @@ Aufwendiger ist das Projekt *High Seas High School* der Hermann-Lietz-Schule Spi
 - Wanderung auf Hannibals Spuren zu Fuss über die Alpen in einer Sechsergruppe, ganz ohne Geld. Zwischendurch arbeiten die Lernenden bei Bauern auf dem Hof oder auf den Feldern für Kost und Logis.
 - Das Atlantikprojekt *High Seas High School*: mehrere Wochen auf einem Grosssegler quer über den Atlantik.
 
+
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Butt (2011).
@@ -8564,16 +9906,24 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 436.
 :::
 
 
+
+::: {custom-style="Zwischentitel"}
+
 **Kurzkarten**
 
+:::
+
+
 ## T11-19 Runder Tisch {#t11-19}
-Der Runde Tisch ist ein Konzept des Schweizer Psychologen Fritz Oser (1937–2019). Konflikte sollen in ethischen Diskursen gelöst werden. Ein realistischer Diskurs ist ein Gespräch, in dem alle Sichtweisen einbezogen werden. Dafür unterbricht die Lehrperson die Sacharbeit und klärt den Vorfall mit der Klasse; wird etwa jemand für eine falsche Antwort ausgelacht, bleibt es nicht beim eigenen Urteil. Gemeinsam wird besprochen, wie der Vorfall aus verschiedenen Perspektiven zu beurteilen ist und welche Regeln künftig gelten; der Runde Tisch dient als Lerngerüst der Einrichtungsarbeit (→ [T11-02](#t11-02)).
+Der Runde Tisch, ein Konzept des Schweizer Psychologen Fritz Oser (1937–2019), dient als Lerngerüst der Einrichtungsarbeit (→ [T11-02](#t11-02)). Konflikte sollen in ethischen Diskursen gelöst werden, die alle Sichtweisen einbeziehen. Wird etwa jemand für eine falsche Antwort ausgelacht, unterbricht die Lehrperson die Sacharbeit und belässt es nicht beim eigenen Urteil. Gemeinsam wird dann geklärt, wie der Vorfall zu beurteilen ist und welche Regeln künftig gelten.
+
 
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Oser (1998).
 
 :::
+
 
 
 ::: {custom-style="Fundstelle"}
@@ -8584,13 +9934,15 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.1, S. 423.
 
 
 ## T11-20 Klassenstunden, Klassenrat und Klassenämter {#t11-20}
-Klassenstunden sind regelmässige Sitzungen für Klassenangelegenheiten, Klassenämter wie die Wahl der Klassensprecherin lassen Lernende Verantwortung übernehmen. Weitere Beispiele sind Verantwortliche für den Blumenschmuck oder die Frühstückspause. Das gehört zur Einrichtungsarbeit (→ [T11-02](#t11-02)), die 5 bis 20 Prozent des Gesamtunterrichts ausmacht. Wer sie ernsthaft betreibt, stärkt im Kleinen die Demokratie im Unterricht.
+Klassenstunden sind regelmässige Sitzungen für Klassenangelegenheiten. Klassenämter wie die Wahl der Klassensprecherin oder die Verantwortung für den Blumenschmuck lassen Lernende Verantwortung übernehmen. Diese Einrichtungsarbeit (→ [T11-02](#t11-02)), die 5 bis 20 Prozent des Gesamtunterrichts ausmacht, stärkt bei ernsthafter Umsetzung im Kleinen die Demokratie im Unterricht.
+
 
 ::: {custom-style="Fundstelle"}
 
 Zum Weiterlesen: Brügelmann et al. (2021).
 
 :::
+
 
 
 ::: {custom-style="Fundstelle"}
@@ -8603,6 +9955,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.1, S. 423.
 ## T11-21 Sozialtrainingsprogramme, Morgenkreis, Stopp-Regeln, Einzelgespräche {#t11-21}
 Diese altbekannten Instrumente stärken die Erziehungsfunktion des Unterrichts und gehören zur Einrichtungsarbeit (→ [T11-02](#t11-02), → [T2-10](#t2-10)). Dazu zählen der Morgenkreis, Stopp-Regeln und Einzelgespräche mit Schülerinnen, Schülern und Eltern. Als Sozialtrainingsprogramme sind beispielhaft *Fit for life*, Anti-Mobbing-Training, Präventionsprogramme zur Internet-Nutzung und die Trainingsraum-Methode genannt.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.1, S. 423.
@@ -8612,6 +9965,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.1, S. 423.
 
 ## T11-22 Demokratieerziehung {#t11-22}
 Demokratieerziehung baut demokratische Handlungskompetenz auf, eine wichtige schulische Aufgabe. Sie findet vor allem, aber nicht nur, in der Einrichtungsarbeit statt (→ [T11-02](#t11-02)). Lernende bauen demokratisches Orientierungs- und Deutungswissen auf, entwickeln Urteilsfähigkeit und erfahren, wie sie die Schule mitgestalten können; dafür braucht es ein vom ganzen Kollegium getragenes Erziehungskonzept und offenes Sprechen über Disziplinprobleme. Zur Lernwirksamkeit gibt es nur wenige empirische Studien, eine Ausnahme ist Ekholm (2012). In Hatties Metaanalysen (zusammenfassende Auswertungen vieler Studien) kommt das Thema nicht vor, weil er nichts gefunden hat.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -8623,6 +9977,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.1, S. 422�
 ## T11-23 Lehrgang {#t11-23}
 Ein Lehrgang vermittelt einen klar abgegrenzten Wissens- oder Kompetenzbereich Schritt für Schritt, etwa als Schreib-Leselehrgang in der Grundschule oder als Schweisserlehrgang in der Berufsausbildung. Er gehört zur Direkten Instruktion, einem systematisch aufgebauten, lehreraktiven Unterricht (→ [T11-03](#t11-03)). Lehrgänge können Teil des Fachunterrichts sein oder fächerübergreifend angeboten werden. Typisch ist ein deutliches Kompetenzgefälle zwischen Lehrperson und Lernenden.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.2, S. 425.
@@ -8633,6 +9988,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.2, S. 425.
 ## T11-24 Wahlkurse, Wahlpflichtkurse und AGs {#t11-24}
 Diese Kurse verteilen die Lernenden nach Leistung oder Interesse auf verschiedene Angebote. Das ist eine äussere Differenzierung, also eine Trennung in Kurse statt innerhalb der Klasse. Auch wenn «AG» anderes nahelegt, besteht ein Grossteil dieser Kurse aus Direkter Instruktion im Plenum (→ [T11-03](#t11-03)). Im Modulsystem sind die Kurse curricular geordnet, und die Wahlmöglichkeiten werden offen ausgewiesen. Differenziert wird nach Leistung oder Interesse.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.2, S. 425.
@@ -8641,7 +9997,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.2, S. 425.
 
 
 ## T11-25 Vorlesungs-Mix {#t11-25}
-Dieses Modell ist eine Vorlesung mit nachfolgendem individualisierendem und kooperativem Lernen. An einigen Gymnasien wird es erprobt; zur Wirkung wird nichts berichtet. Mehrere Jahrgänge werden zusammengefasst, ein Wochentag wird ausgegliedert, und eine Lehrperson hält eine 45-minütige Vorlesung. Danach arbeiten die Lernenden nach dem Schema Think-Pair-Share erst allein, dann in Kleingruppen (→ [T5-03](#t5-03)). In der letzten Stunde stellen sie die Ergebnisse im Plenum vor.
+Dieses an einigen Gymnasien erprobte Modell, zu dessen Wirkung nichts berichtet wird, verbindet eine Vorlesung mit individualisierendem und kooperativem Lernen. Mehrere Jahrgänge werden zusammengefasst, ein Wochentag wird ausgegliedert, und eine Lehrperson hält eine 45-minütige Vorlesung. Danach arbeiten die Lernenden nach dem Schema Think-Pair-Share erst allein, dann in Kleingruppen (→ [T5-03](#t5-03)). In der letzten Stunde stellen sie die Ergebnisse im Plenum vor.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -8654,6 +10011,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.2, S. 425.
 ## T11-26 Wochenplan-Schienen {#t11-26}
 Wochenplan-Schienen sind feste Stundenplan-Zeiten für Planarbeit (→ [T11-05](#t11-05)), in denen die Lernenden ein vereinbartes Pensum im eigenen Tempo bearbeiten, etwa in einer täglichen Wochenplanstunde oder einer Doppelstunde alle zwei Tage. Manche Schulen sprechen von EVA-Zeiten (eigenverantwortliches Arbeiten). Nötig sind umfangreiche Arbeitsanleitungen und Materialsammlungen, am besten im Lehrerteam erstellt. Im individualisierenden Unterricht allgemein hält sich die Lehrperson als Lernprozessberaterin (Coach) zurück und unterstützt einzelne Lernende. Es gilt als Fehlform, nur Arbeitsblätter ausfüllen zu lassen und zu Hause Druck zu machen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 428–429.
@@ -8663,6 +10021,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 428�
 
 ## T11-27 Silentium, Studienzeit, Arbeits- und Übungsstunden {#t11-27}
 Dies ist ein geregelter Rahmen für individuelles Üben und Vertiefen, den immer mehr Ganztagsschulen einführen. Es gehört zum individualisierenden Unterricht (→ [T11-04](#t11-04)), dessen Sozialform vor allem die Einzelarbeit ist. Die Spielregeln müssen genau definiert sein, und eine fachkompetente Betreuung muss gesichert werden.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -8674,6 +10033,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 428.
 ## T11-28 Patenschaften {#t11-28}
 Eine Patenschaft ist eine Variante des Helfersystems (→ [T11-07](#t11-07)). Eine meist ältere Schülerin oder ein älterer Schüler betreut über längere Zeit, etwa ein ganzes Schuljahr, eine jüngere Person. Helfersysteme ergänzen die Lehrerarbeit, ersetzen sie aber nicht. Die Helfenden müssen geschult werden, weil Lernende unter Helfen oft das Vorsagen der Lösung verstehen. Beispiel: Zwölfjährige lasen ein Schulhalbjahr lang Kindergartenkindern vor.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 429–430.
@@ -8683,6 +10043,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.3, S. 429�
 
 ## T11-29 Sozialformen im Drei-Säulen-Modell {#t11-29}
 Das Drei-Säulen-Modell ordnet den Säulen Sozialformen zu (→ [T11-01](#t11-01)). Die Direkte Instruktion arbeitet überwiegend im Plenum, mit kurzen Einzel- oder Tandemphasen dazwischen. Der individualisierende Unterricht setzt auf Einzel- und hin und wieder auf Tandemarbeit, der kooperative Unterricht auf Teamarbeit und Kleingruppen. Den Plenumsanteil von durchschnittlich 75 auf 50 Prozent zu senken, käme in vielen Schulen «einer kleinen Palastrevolte gleich». Grundformen kommen nirgends in reiner Gestalt vor.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -8694,6 +10055,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2, S. 421–4
 ## T11-30 Schülerfirma und Lernbüro {#t11-30}
 Schülerfirma und Lernbüro sind Varianten der Werkstattarbeit (→ [T11-12](#t11-12)), also des Lernens durch Herstellen nach handwerklichen Regeln. Gearbeitet wird allein oder mit anderen. Die Varianten gehen auf Wirtschaftsschulen vor 130 Jahren zurück. Als Beispiel gilt die heute sehr beliebte Honig-Firma: Sie verkauft selbst hergestellten Honig gewinnbringend.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 436.
@@ -8703,6 +10065,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 436.
 
 ## T11-31 Tagesprojekte {#t11-31}
 Tagesprojekte sind Projekte, die dem Namen nach an einem einzigen Tag stattfinden. Sie zählen zu den Formen der Projektarbeit (→ [T11-10](#t11-10)), die im Schulalltag mehr oder weniger fest verankert sind. Am Anfang steht eine Projektidee, ein zündender Funke für etwas, das dringend angepackt werden sollte. Ein vereinbartes Projektprodukt organisiert den Arbeitsprozess, regelmässige Reflexionsphasen begleiten ihn, am Ende steht eine Präsentation. Das Produkt soll Gebrauchs- und Tauschwert haben und auch Dritte ausserhalb der Schule ansprechen; diese Merkmale beschreiben die Projektarbeit allgemein (→ [T11-10](#t11-10)), für die einzelnen Formen werden sie nicht gesondert genannt.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -8714,6 +10077,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
 ## T11-32 Mehrtages- und Wochenprojekte {#t11-32}
 Mehrtages- oder Wochenprojekte dauern mehrere Tage oder eine Woche und sind mit Projektwochen gemeint (→ [T11-10](#t11-10)). Während Projekttagen oder -wochen fällt der Unterricht nach Stundenplan aus. Allgemeine Merkmale der Projektarbeit: → [T11-10](#t11-10).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
@@ -8723,6 +10087,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
 
 ## T11-33 Projektorientierter Fachunterricht {#t11-33}
 Projektorientierter Fachunterricht ist eine im Schulalltag verankerte Form der Projektarbeit (→ [T11-10](#t11-10)). Zu Arbeitsgemeinschaften gibt es fliessende Übergänge. Allgemeine Merkmale der Projektarbeit: → [T11-10](#t11-10).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -8734,6 +10099,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
 ## T11-34 Fächerübergreifende Projektarbeit {#t11-34}
 Fächerübergreifende Projektarbeit verbindet mehrere Fächer (→ [T11-10](#t11-10)). Die Themenstellung fordert zum vernetzten Denken und zum interdisziplinären Arbeiten heraus. Allgemeine Merkmale der Projektarbeit: → [T11-10](#t11-10).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
@@ -8743,6 +10109,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
 
 ## T11-35 Projektarbeit als festes «Fach» im Stundenplan {#t11-35}
 Hier führt der Stundenplan die Projektarbeit als eigenes Fach (→ [T11-10](#t11-10)). Dafür ist jede Woche derselbe Zeitumfang vorgesehen. Allgemeine Merkmale der Projektarbeit: → [T11-10](#t11-10).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -8754,6 +10121,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
 ## T11-36 Grossprojekte {#t11-36}
 Zu den Grossprojekten zählen Ausstellungen, Musikaufführungen und Theaterprojekte. Sie sind eine im Schulalltag verankerte Form der Projektarbeit (→ [T11-10](#t11-10)). Allgemeine Merkmale der Projektarbeit: → [T11-10](#t11-10).
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
@@ -8763,6 +10131,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 433.
 
 ## T11-37 Präsentationen nach dem Konzept der gestuften Öffentlichkeit {#t11-37}
 Die Ergebnisse werden vor wechselnden Publikumskreisen gezeigt, nämlich zwischen Klassen, am Präsentationstag der Schule (mit Klassen, Eltern, Fachleuten und Gemeindevertretungen), in der Kommune (kommunale Projekte, Bürgerinitiativen, Demonstrationen) und im Internet. Das gehört zur Marktplatzarbeit (→ [T11-13](#t11-13)). Präsentiert wird einzeln, in Kleingruppen oder als ganze Klasse, real oder virtuell. Lob ermutigt zum Weiterarbeiten, Rückfragen Dritter fördern die Selbstkritik, und die Motivation kann schon im Vorfeld steigen. Die Teilöffentlichkeit lässt sich begrenzen, etwa auf eine Jahrgangsstufe oder auf eine Veranstaltung mit oder ohne Eltern.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -8774,6 +10143,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.5, S. 437�
 ## T11-38 Profilmarkt {#t11-38}
 Beim Profilmarkt stellen einzelne Lernende oder Kleingruppen einmal im Jahr ihre Produkte aus. Er gehört zur Marktplatzarbeit (→ [T11-13](#t11-13)). Genannt werden Portfolios, Praktikumsberichte, gemeinsam verfasste Bücher, Scrapbooks (gestaltete Erinnerungsalben, auf Englisch) von Austauschfahrten, Klassenfahrtenbücher, Kunst- und Technikwerkstücke sowie Videos von Theater- und Tanzaufführungen.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.5, S. 438.
@@ -8783,6 +10153,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.5, S. 438.
 
 ## T11-39 Talentshow {#t11-39}
 Bei der Talentshow zeigen Lernende der Schulöffentlichkeit ihre Stärken, Hobbys und Talente. Sie findet ein- oder zweimal im Jahr statt und gehört zur Marktplatzarbeit (→ [T11-13](#t11-13)). Die Klassenlehrperson oder die Fachlehrperson coacht die Lernenden. Die Vorbereitung läuft innerhalb und ausserhalb des Unterrichts und braucht genügend Zeit.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -8794,6 +10165,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.5, S. 438.
 ## T11-40 Wochenmarkt {#t11-40}
 Im Modell der T.E.A.M.-Schule (→ [T11-15](#t11-15)) gibt es alle vier Wochen einen Wochenmarkt auf dem Forum, dem Marktplatz. Die Lernenden zeigen dort, was sie in Planarbeit, Freiarbeit und Projekten erarbeitet haben. Am selben Ort tritt der Mitmach-Zirkus auf, ein Standardprojekt mit mehr als doppelt so vielen Anmeldungen wie Plätzen in jedem Halbjahr. Der Wochenmarkt ist Teil eines Leitbild-Modells, keine beschriebene Praxis.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.2, S. 449.
@@ -8803,6 +10175,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.2, S. 449.
 
 ## T11-41 Kritische Freunde {#t11-41}
 Das Publikum der Marktplatzarbeit (→ [T11-13](#t11-13)) hört zu, schaut an, applaudiert und diskutiert. So übt es die Rolle der Kritischen Freunde, fragt das Gelernte kritisch nach und fördert die Bereitschaft zur Selbstkritik. Die Lehrpersonen organisieren im Hintergrund und sind selbst Kritische Freunde. Sie achten darauf, dass die Stars, also die Präsentierenden, nicht übermütig werden und alle ihre Stärken zeigen können. Die Lernenden sind kritische Beobachter und Stars zugleich, am besten als Team von Stars.
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -8814,6 +10187,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.5, S. 437�
 ## T11-42 Zukunftswerkstatt {#t11-42}
 Die Zukunftswerkstatt besteht aus einer Kritik-, einer Utopie- und einer Umsetzungsphase (→ [T6-08](#t6-08)). Empfohlen wird sie auf Schulebene: Die eigene Schule organisiert eine Zukunftswerkstatt und schneidet die drei Phasen auf die lokale Situation zu. So lässt sich das Modell der T.E.A.M.-Schule (→ [T11-15](#t11-15)) anpassen, weil es sich nicht eins zu eins übertragen lässt.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.2, S. 451.
@@ -8823,6 +10197,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.2, S. 451.
 
 ## T11-43 Metaunterricht {#t11-43}
 Beim Metaunterricht sorgt die Lehrperson dafür, dass die Lernenden hin und wieder innehalten und über ihren Arbeitsfortschritt und ihren Kompetenzerwerb nachdenken. Das geschieht während der Arbeit. Metaunterricht ist ein Baustein des kooperativen Unterrichts im weiteren Sinn (→ [T11-09](#t11-09)) und zählt zu den Lerngerüsten (Unterstützungen, die das Lernen stützen).
+
 
 ::: {custom-style="Fundstelle"}
 
@@ -8834,6 +10209,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 431.
 ## T11-44 Nächste Zone der Entwicklung auf Systemebene und Bestandsaufnahme {#t11-44}
 Die Denkfiguren *Bestandsaufnahme* (Analyse des aktuellen Zustands entsprechend der Lernausgangslage) und *nächste Zone der Entwicklung* (aus dem Individualisierenden Unterricht, → [T11-04](#t11-04)) werden auf die Systemebene der ganzen Schule übertragen, an jeder Schule, auch an einer kleinen. Unterschieden wird zwischen Pflicht, etwa Heterogenität, Individualisierung, Inklusion und Digitalisierung, und Kür, also selbst gesetzten Aufgaben wie dem Aufbau einer Wochenplan-Schiene, dem Ausbau der Projektarbeit oder einem Helfersystem. Weil an jeder Schule mehrere Entwicklungsaufgaben zugleich laufen, wird es schnell kompliziert. Darum sollten neue Projekte nach Zahl und Umfang begrenzt und alte, nicht lebensfähige Projekte gesichtswahrend beendet werden.
 
+
 ::: {custom-style="Fundstelle"}
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.1, S. 445–446.
@@ -8844,16 +10220,16 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.1, S. 445–4
 
 ## Situationsregister: Ich will …
 
-**Welche Methode passt zu meiner Situation?** Suchen Sie unten die Zeile, die Ihrer Lage am nächsten kommt. Jede Situation nennt zwei bis sechs Karten, vom schnellsten und einfachsten zum aufwendigsten Vorgehen. Kurzkarten (knappe Beschreibung ohne ausführliche Schrittfolge) stehen am Ende der Liste und sind gekennzeichnet. Die Klammer nennt die Sozialform und den Zeitbedarf. «≈» bedeutet: Der Wert ist eine Einschätzung aus dem Ablauf der Karte. Abkürzungen: PL = Plenum (ganze Klasse), GA = Gruppenarbeit, TA = Tandem (zu zweit), EA = Einzelarbeit. Wenn die Zeit knapp ist, hilft die Tabelle «Schnellwahl nach Zeit» am Schluss.
+**Welche Methode passt zu meiner Situation?** Massgebend ist die Zeile, die der eigenen Lage am nächsten kommt. Jede Situation nennt zwei bis sechs Karten, vom schnellsten und einfachsten zum aufwendigsten Vorgehen. Kurzkarten (knappe Beschreibung ohne ausführliche Schrittfolge) sind gekennzeichnet und stehen meist am Ende der Liste. Die Klammer nennt die Sozialform und den Zeitbedarf. «≈» bedeutet: Der Wert ist eine Einschätzung aus dem Ablauf der Karte. Abkürzungen: PL = Plenum (ganze Klasse), GA = Gruppenarbeit, TA = Tandem (zu zweit), EA = Einzelarbeit. Wenn die Zeit knapp ist, hilft die Tabelle «Schnellwahl nach Zeit» am Schluss.
 
 ### Einstieg
 
 #### Ich will ein neues Thema einführen und Ziel und Ablauf offenlegen
-- → [T4-01](#t4-01) Lehrervortrag (PL, 5–10 Min.)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t4-01 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
+- → [T2-12](#t2-12) Informierender Unterrichtseinstieg (PL, ≈ wenige Min.; Kurzkarte)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t2-12 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
+- → [T4-01](#t4-01) Lehrervortrag (PL, 5–10 Min.; Auswertung zusätzlich)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t4-01 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T4-04](#t4-04) Geschichtenerzählen (PL, ≈ 10–15 Min.)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t4-04 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T5-03](#t5-03) Think-Pair-Share (EA → TA → PL, ≈ 10–20 Min.)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-03 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T4-05](#t4-05) Gelenktes Unterrichtsgespräch (PL, ≈ 10–20 Min.)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t4-05 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
-- → [T2-12](#t2-12) Informierender Unterrichtseinstieg (PL, ≈ wenige Min.; Kurzkarte)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t2-12 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T2-15](#t2-15) Advance Organizer (PL, ≈ 10–15 Min.; Kurzkarte)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t2-15 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 
 #### Ich will Vorwissen erheben
@@ -8946,7 +10322,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.1, S. 445–4
 - → [T9-01](#t9-01) Konventioneller Gruppenunterricht (PL → GA → PL, ≈ 1 Lektion oder mehr)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t9-01 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T5-09](#t5-09) Gruppenpuzzle (EA → GA → PL, 50–65 Min.; jede Person wird Expert\*in für einen Teil und lehrt ihn)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-09 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T9-03](#t9-03) Thematisch differenzierender Gruppenunterricht (GA arbeitsteilig, ≈ 1–2 Lektionen)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t9-03 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
-- → [T5-10](#t5-10) Gruppenrallye (und Gruppenturnier) (GA + EA, ≈ 1–2 Lektionen)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-10 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
+- → [T5-10](#t5-10) Gruppenrallye (und Gruppenturnier) (GA, dann Quiz, ≈ 1–2 Lektionen)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-10 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 
 #### Ich will, dass alle Expert\*in für einen Teil werden
 - → [T5-06](#t5-06) Partnerpuzzle (EA → TA, ≈ 20–30 Min.; zwei Hälften eines Themas)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-06 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
@@ -8958,6 +10334,13 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.1, S. 445–4
 - → [T9-05](#t9-05) Arbeitsauftrag für die Gruppenarbeit (Beginn der Gruppenarbeit)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t9-05 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T9-07](#t9-07) Spielregeln und Rollenverteilung (GA, ≈ laufend)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t9-07 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T2-15](#t2-15) Advance Organizer (PL, ≈ 10–15 Min.; zur Vorentlastung vor dem Start; Kurzkarte)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t2-15 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
+
+#### Ich will eine unruhige Klasse in Gruppen arbeiten lassen
+- → [T5-03](#t5-03) Think-Pair-Share (EA → TA → PL, ≈ 10–20 Min.; feste Schrittfolge)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-03 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
+- → [T9-05](#t9-05) Arbeitsauftrag für die Gruppenarbeit (Beginn der Gruppenarbeit; Auftrag klar formulieren)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t9-05 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
+- → [T9-07](#t9-07) Spielregeln und Rollenverteilung (GA, ≈ laufend; Rollen und Regeln festlegen)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t9-07 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
+- → [T8-04](#t8-04) Klassenführung (laufend)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t8-04 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
+- → [T1-42](#t1-42) Handeln in der Störungssituation (Kurzkarte)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t1-42 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 
 #### Ich will ein Thema szenisch deuten lassen
 - → [T6-02](#t6-02) Statuentheater (GA / PL, ≈ 15–30 Min.)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t6-02 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
@@ -8980,8 +10363,8 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.1, S. 445–4
 
 #### Ich will die Ergebnisse einer Gruppenarbeit sichern
 - → [T3-04](#t3-04) Mündliche Zusammenfassung (PL, ≈ 5–10 Min. pro Gruppe)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t3-04 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
-- → [T3-06](#t3-06) Vier-Ecken-Gespräch (GA → PL, 10–15 Min. für Präsentation und Rückfragen)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t3-06 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
-- → [T3-05](#t3-05) Galeriegang (PL, 15–25 Min.)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t3-05 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
+- → [T3-05](#t3-05) Galeriegang (PL, 15–25 Min.; Poster müssen fertig sein)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t3-05 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
+- → [T3-06](#t3-06) Vier-Ecken-Gespräch (GA → PL, 10–15 Min. für Präsentation und Rückfragen; als zweiter Schritt)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t3-06 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T3-15](#t3-15) Kritische Freunde (nach der Präsentation; Kurzkarte)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t3-15 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 
 #### Ich will Ergebnisse vertiefen und diskutieren lassen
@@ -9010,7 +10393,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.1, S. 445–4
 - → [T10-01](#t10-01) Tandemarbeit (TA, durchschnittlich 5–15 Min.)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t10-01 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T5-01](#t5-01) Arbeitsblätter (und Arbeitshefte) (EA / TA, ≈ 10–30 Min.; Übungsblätter nach Lernstandsanalyse)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-01 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T10-02](#t10-02) Einzelarbeit (EA, Dauer vorab vereinbart)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t10-02 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
-- → [T5-10](#t5-10) Gruppenrallye (und Gruppenturnier) (GA + EA, ≈ 1–2 Lektionen)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-10 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
+- → [T5-10](#t5-10) Gruppenrallye (und Gruppenturnier) (GA, dann Quiz, ≈ 1–2 Lektionen)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-10 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T6-05](#t6-05) Stationenlernen (EA / TA / GA, 60–120 Min.)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t6-05 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T11-05](#t11-05) Planarbeit (EA / TA, abgesteckter Zeitrahmen)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t11-05 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 
@@ -9024,7 +10407,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 12.1, S. 445–4
 #### Ich will die Lernenden einander erklären lassen
 - → [T5-06](#t5-06) Partnerpuzzle (EA → TA, ≈ 20–30 Min.)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-06 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T5-09](#t5-09) Gruppenpuzzle (EA → GA → PL, 50–65 Min.)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-09 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
-- → [T5-10](#t5-10) Gruppenrallye (und Gruppenturnier) (GA + EA, ≈ 1–2 Lektionen)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-10 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
+- → [T5-10](#t5-10) Gruppenrallye (und Gruppenturnier) (GA, dann Quiz, ≈ 1–2 Lektionen)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t5-10 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 - → [T11-07](#t11-07) Helfersystem (TA, Patenschaft z. B. ein Schuljahr)`<w:r><w:t xml:space="preserve"> · S. </w:t></w:r><w:r><w:fldChar w:fldCharType="begin"/></w:r><w:r><w:instrText xml:space="preserve"> PAGEREF t11-07 \h </w:instrText></w:r><w:r><w:fldChar w:fldCharType="separate"/></w:r><w:r><w:t>–</w:t></w:r><w:r><w:fldChar w:fldCharType="end"/></w:r>`{=openxml}
 
 ### Reflexion und Feedback

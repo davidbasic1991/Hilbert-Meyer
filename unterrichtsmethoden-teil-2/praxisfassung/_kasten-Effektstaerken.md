@@ -6,7 +6,7 @@ Diese Zahlen haben Grenzen. Wecker, Vogel und Hetmanek (2017) legen dar, welche 
 
 Kraft (2020) zeigt: Cohens bekannte Richtwerte passen schlecht zur Bildungsforschung. Sie berücksichtigen Merkmale der Studien, Kosten und Skalierbarkeit nicht. Simpson (2017) hält fest, dass standardisierte Effektstärken von Entscheidungen im Forschungsdesign abhängen. Ranglisten aus gebündelten Effektstärken können deshalb in die Irre führen.
 
-**Für den Unterricht heisst das:** Verstehen Sie die Werte als Orientierung, nicht als Rangliste. Ein tiefer Wert ist kein Grund, eine Form aufzugeben. Beim individualisierenden Unterricht (d = 0,23) verweisen Meyer und Junghans auf die anspruchsvolle Umsetzung. Sie braucht noch viel Entwicklungsarbeit.
+**Für den Unterricht heisst das:** Die Werte dienen als Orientierung, nicht als Rangliste. Ein tiefer Wert ist kein Grund, eine Form aufzugeben. Beim individualisierenden Unterricht (d = 0,23) verweisen Meyer und Junghans auf die anspruchsvolle Umsetzung. Sie braucht noch viel Entwicklungsarbeit.
 
 **Zwei Werte für kooperatives Lernen.** In diesem Handbuch stehen d = 0,61 für kooperative Lernformen (→ T5-02) und d = 0,47 für kooperatives Lernen (→ T11-09). Beide Werte gibt das Grundlagenwerk nach Hattie und Zierer (2020) wieder, ohne den Unterschied zu erklären. Beide liegen über dem Umschlagpunkt von 0,40. Ein genauer Vergleich zwischen Methoden lässt sich daraus nicht ableiten.
 

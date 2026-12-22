@@ -419,7 +419,15 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.4, S. 269–
 
 ### T3-13 Ideenkiste für Arbeitsergebnisse
 
-Arbeitsergebnisse sind die sichtbaren Lernprodukte, bei deren Herstellung die Lernenden Fach-, Methoden-, Sozial- und Selbstkompetenzen erwerben. Sie entstehen als Gegenstände (z. B. Experiment), durch verbales Handeln (z. B. Streitgespräch) oder durch Inszenierung (z. B. Standbild). Ideen sind zum Beispiel Flugblatt, Reportage, selbst gebundenes Buch, Wandzeitung, Video, Comic, Ausstellung, Elternabend, Basar, Schulwebsite, Schulversammlung, Eingabe an politische Vertretungen, Hörspiel, Pantomime, Stadtteilmodell oder Marionetten. Über das angestrebte Ergebnis, wichtig für die Motivation, wird möglichst gemeinsam mit den Lernenden entschieden. Die Ergebnisse sollten präsentiert (→ T11-13) und kritisch bewertet werden.
+Arbeitsergebnisse sind die sichtbaren Lernprodukte. Beim Herstellen erwerben die Lernenden zugleich Fach-, Methoden-, Sozial- und Selbstkompetenzen. Die Ideenkiste sammelt Anregungen für handlungsorientierten Unterricht. Die für die Motivation wichtige Entscheidung über das angestrebte Ergebnis sollte, wenn möglich, mit den Lernenden gemeinsam fallen. Ergebnisse entstehen als Gegenstände (z. B. Arbeitsblatt, Aufsatz, Experiment), durch verbales Handeln (z. B. Gedicht aufsagen, Streitgespräch) oder durch Inszenierung (z. B. Debatte, Standbild). Die Ergebnisse sollten präsentiert (vor der Kleingruppe, der ganzen Klasse oder der Schulöffentlichkeit, → T11-13) und kritisch bewertet werden.
+
+- **Publikationen:** Aufsatzsammlung der Klasse, Flugblatt, Reportagen, selbst gedrucktes und gebundenes Buch.
+- **Bildliche Darstellungen:** Wandzeitung, Fotomontage, Video, Comic, Karikatur, Fries.
+- **Veranstaltungen:** Ausstellung, Elternabend, Basar für einen guten Zweck, Schatzsuche.
+- **Internetauftritte:** Schulwebsite mitgestalten, digitale Wettbewerbe.
+- **Demokratisches Handeln:** Schulversammlung, Eingabe an politische Vertretungen, Kooperation mit einem Naturschutzverein.
+- **Künstlerisch arbeiten:** nach Musik zeichnen oder tanzen, Pantomime, Hörspiel. Zum Beispiel können die Lernenden den Künstler Banksy nachahmen (100 Siebdrucke von Ratten mit Schablonen herstellen und heimlich mit Klebeband in der Schule verteilen).
+- **Modellieren und produzieren:** Grundriss der Schule, Stadtteilmodell, Wassermühle, Marionetten, Klassenraum gestalten.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.5, S. 270–273.
 
@@ -503,6 +511,16 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.6, S. 286.
 
 ### T3-26 Üben: Ratschläge
 
-Üben braucht Zeit, Eifer (der manchmal erst mit ersten Erfolgen kommt) und Übe-Kompetenz, also basale Lernstrategien und Nachdenken über das eigene Üben. Empirisch abgesichert sind Ratschläge wie positive Haltung fördern, differenzieren, massvoll loben, feste Übe-Rhythmen entwickeln und Ablenkung reduzieren. Hattie (2013) nennt für rhythmisiertes gegenüber geballtem Üben d = 0,71, ein Mass dafür, wie stark der Lernerfolg steigt. (Zur Einordnung von Effektstärken → B2.) Für zu Hause hilft eine mit der Klasse besprochene «übefreundliche Lernumgebung», besonders Lernenden aus bildungsfernen Elternhäusern.
+Damit Üben gelingt, brauchen die Lernenden Zeit, einen gewissen Eifer (er fehlt oft, kommt aber nach ersten Erfolgen manchmal beim Üben) und Übe-Kompetenz, also basale Lernstrategien und die Fähigkeit, über das eigene Üben nachzudenken. Die Ratschläge für das Üben im Unterricht und zu Hause gelten als empirisch abgesichert.
+
+- **Positive Haltung fördern:** Die Lernenden erleben den Erfolg selbst und überlegen, warum sie erfolgreich waren.
+- **Lernausgangslage beachten und differenzieren:** Nicht alle brauchen dieselben Übungsaufgaben.
+- **Loben, aber nicht übertreiben:** Sonst sinkt die intrinsische Motivation (Freude an der Sache selbst).
+- **Übe-Rhythmen entwickeln:** Eine feste Zeit einführen, denn Regelmässigkeit ist wichtig. Kurze Phasen eignen sich für Vokabeln, Kopfrechnen und Aufwärmen im Sport, längere für komplexe MINT-Aufgaben (Mathematik, Informatik, Naturwissenschaften, Technik) sowie ästhetische und handwerklich-technische Fächer. Für rhythmisiertes gegenüber geballtem Üben nennt Hattie (2013) eine Effektstärke von d = 0,71; d misst, wie stark eine Massnahme den Lernerfolg steigert. (Zur Einordnung von Effektstärken → B2.)
+- **Internet und Lernplattformen nutzen:** Erklärvideos, Vokabelchecks, Chats, Blogs, Messenger und Lernspiele für genau definierte Inhalte erlauben individuelle Lernpfade und Rhythmen.
+- **Ablenkung im Unterricht und vor allem zu Hause reduzieren:** Neue, aufregende Inhalte direkt nach dem Lernen überlagern das Eingeprägte und senken den Lernerfolg.
+- **Übetechniken für zu Hause besprechen:** Die Lehrperson spricht mit der Klasse darüber, was besonders Lernenden aus bildungsfernen Elternhäusern hilft. Dazu gehört eine «übefreundliche Lernumgebung» (ruhiger Platz, wenig Ablenkung, Belohnungen).
+
+Übe-Strategien und Gesetzmässigkeiten werden zum Unterrichtsthema gemacht. Im Ganztagsunterricht ist das Standard, es sollte es auch in Halbtagsschulen sein.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.6, S. 286–288.

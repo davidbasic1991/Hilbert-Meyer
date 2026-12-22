@@ -1,6 +1,6 @@
 # Situationsregister: Ich will …
 
-**Welche Methode passt zu meiner Situation?** Suchen Sie unten die Zeile, die Ihrer Lage am nächsten kommt. Jede Situation nennt zwei bis sechs Karten, vom schnellsten und einfachsten zum aufwendigsten Vorgehen. Kurzkarten (knappe Beschreibung ohne ausführliche Schrittfolge) sind gekennzeichnet und stehen meist am Ende der Liste. Die Klammer nennt die Sozialform und den Zeitbedarf. «≈» bedeutet: Der Wert ist eine Einschätzung aus dem Ablauf der Karte. Abkürzungen: PL = Plenum (ganze Klasse), GA = Gruppenarbeit, TA = Tandem (zu zweit), EA = Einzelarbeit. Wenn die Zeit knapp ist, hilft die Tabelle «Schnellwahl nach Zeit» am Schluss.
+**Welche Methode passt zu meiner Situation?** Massgebend ist die Zeile, die der eigenen Lage am nächsten kommt. Jede Situation nennt zwei bis sechs Karten, vom schnellsten und einfachsten zum aufwendigsten Vorgehen. Kurzkarten (knappe Beschreibung ohne ausführliche Schrittfolge) sind gekennzeichnet und stehen meist am Ende der Liste. Die Klammer nennt die Sozialform und den Zeitbedarf. «≈» bedeutet: Der Wert ist eine Einschätzung aus dem Ablauf der Karte. Abkürzungen: PL = Plenum (ganze Klasse), GA = Gruppenarbeit, TA = Tandem (zu zweit), EA = Einzelarbeit. Wenn die Zeit knapp ist, hilft die Tabelle «Schnellwahl nach Zeit» am Schluss.
 
 ## Einstieg
 

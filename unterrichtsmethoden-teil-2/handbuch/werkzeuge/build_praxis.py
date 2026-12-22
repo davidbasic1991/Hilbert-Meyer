@@ -33,8 +33,9 @@ Das Inhaltsverzeichnis zeigt H1 und H2 (anklickbar). Beim Zusammensetzen gilt:
   - In der H1 von T11 wird die Klammer «(Meyer/Junghans, …)» entfernt.
   - Gender-Stern («Lerner*innen») wird für Pandoc maskiert; vor Listen ohne
     vorangehende Leerzeile wird eine Leerzeile gesetzt (sonst erscheinen sie als Fliesstext).
-  - Die Zeilen «Zum Weiterlesen:» und «Fundstelle:» erhalten die Formatvorlage
-    «Fundstelle», «Kurzprofil:» wird fett gesetzt.
+  - Gestaltung (gestaltung.py): «Zum Weiterlesen:»/«Fundstelle:», «Kurzprofil:», «So geht's»
+    und «Was die Forschung sagt» erhalten eigene Formatvorlagen; Tabellen, Situationsregister
+    und Kopf-/Fusszeilen je Kapitel werden in der fertigen docx gesetzt.
   - Der Hinweiskasten zu den Effektstärken wird (als umrahmter Kasten) im Teil-B-
     Abschnitt eingefügt, in dem erstmals Effektstärken vorkommen («Effektstärke» oder
     «d = »; derzeit B2), vor dessen «Fundstelle:»-Zeile.
@@ -64,6 +65,8 @@ import sys
 import tempfile
 import time
 import zipfile
+
+import gestaltung  # Aussehen: handbuch/werkzeuge/gestaltung.py
 
 BASIS = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 PRAXIS = os.path.join(BASIS, 'praxisfassung')
@@ -214,27 +217,6 @@ def schreibe(pfad, text):
 def maskiere_gender(text):
     """Gender-Stern vor «in/innen» schützen, damit Pandoc ihn nicht als Hervorhebung liest."""
     return re.sub(r'(?<=[A-Za-zÄÖÜäöüß])\*(?=(?:in|innen|In|Innen)\b)', r'\\*', text)
-
-
-def formatiere_zeilen(text):
-    """«Kurzprofil:» fett; Zeilen «Zum Weiterlesen:»/«Fundstelle:» in eigene Formatvorlage."""
-    aus, block = [], []
-
-    def leere():
-        if block:
-            aus.extend(['::: {custom-style="Fundstelle"}', '', '\n'.join(block), '', ':::', ''])
-            block.clear()
-
-    for zeile in text.split('\n'):
-        if zeile.startswith(('Zum Weiterlesen', 'Fundstelle:')):
-            block.append(zeile)
-            continue
-        leere()
-        if zeile.startswith('Kurzprofil:'):
-            zeile = '**Kurzprofil:**' + zeile[len('Kurzprofil:'):]
-        aus.append(zeile)
-    leere()
-    return '\n'.join(aus)
 
 
 def liste_absetzen(text):
@@ -450,7 +432,7 @@ def setze_zusammen():
     teile['anhang_kopf'] = '\n'.join(anhang)
     teile['literatur'] = lies('Anhang-Literatur.md')
     for k in ('register', 'landkarte', 'grundlagen', 'karten'):
-        teile[k] = formatiere_zeilen(teile[k])
+        teile[k] = gestaltung.absetzen(teile[k])
     for k in teile:
         teile[k] = liste_absetzen(maskiere_gender(teile[k]))
     ids = set()
@@ -652,23 +634,13 @@ def erzeuge_referenz(pfad):
         hl.font.underline = False
     except KeyError:
         pass
-    # Tabellenstil mit Rahmen und hervorgehobener Kopfzeile
-    tab = st['Table']
-    for alt in tab.element.findall(qn('w:tblPr')) + tab.element.findall(qn('w:tblStylePr')):
-        tab.element.remove(alt)
-    ram = ''.join(f'<w:{k} w:val="single" w:sz="4" w:space="0" w:color="808080"/>'
-                  for k in ('top', 'left', 'bottom', 'right', 'insideH', 'insideV'))
-    tab.element.append(parse_xml(
-        f'<w:tblPr {nsdecls("w")}><w:tblBorders>{ram}</w:tblBorders>'
-        '<w:tblCellMar><w:top w:w="30" w:type="dxa"/><w:left w:w="70" w:type="dxa"/>'
-        '<w:bottom w:w="30" w:type="dxa"/><w:right w:w="70" w:type="dxa"/></w:tblCellMar></w:tblPr>'))
-    tab.element.append(parse_xml(
-        f'<w:tblStylePr {nsdecls("w")} w:type="firstRow"><w:rPr><w:b/></w:rPr>'
-        '<w:tcPr><w:shd w:val="clear" w:color="auto" w:fill="DCE6F1"/></w:tcPr></w:tblStylePr>'))
+    gestaltung.tabellenstil(st['Table'])
+    gestaltung.stile(st, hole, schrift, abstand)
     # Seite: A4, Fusszeile mit Seitenzahl, Kopfzeile (beide nicht auf der Titelseite)
     sec = doc.sections[0]
     sec.page_width, sec.page_height = Cm(21), Cm(29.7)
-    sec.left_margin = sec.right_margin = Cm(2.0)
+    sec.left_margin = Cm(gestaltung.RAND_LINKS_CM)
+    sec.right_margin = Cm(gestaltung.RAND_RECHTS_CM)
     sec.top_margin, sec.bottom_margin = Cm(2.0), Cm(1.8)
     sec.different_first_page_header_footer = True
     p = sec.footer.paragraphs[0]
@@ -739,6 +711,7 @@ def nachbearbeite_docx(pfad):
     hoch = m.group(0)
     quer = re.sub(r'<w:titlePg ?/>', '', hoch)
     quer = re.sub(r'<w:pgSz[^>]*/>', '<w:pgSz w:w="16838" w:h="11906" w:orient="landscape"/>', quer)
+    quer = re.sub(r'w:right="\d+"', 'w:right="1134"', quer)
     ende = re.sub(r'<w:titlePg ?/>', '', hoch)
     doc = doc[:m.start()] + ende + doc[m.end():]
     for marke, sect in ((MARKE_HOCH, hoch), (MARKE_QUER, quer)):
@@ -792,6 +765,7 @@ def erzeuge_pdf(docx, pdf, arbeit):
             d.getTextFields().refresh()
             indizes = d.getDocumentIndexes()
             for i in range(indizes.getCount()):
+                gestaltung.ohne_fuellpunkte(indizes.getByIndex(i))
                 indizes.getByIndex(i).update()
         d.getTextFields().refresh()
         seiten = {}
@@ -859,7 +833,7 @@ def finde_seite(pdf, anfang):
         t = subprocess.run(['pdftotext', '-f', str(s), '-l', str(s), '-layout', pdf, '-'],
                            capture_output=True, text=True).stdout
         zeilen = [z.strip() for z in t.splitlines()
-                  if z.strip() and not z.strip().startswith('Unterrichtsmethoden in der Praxis – Methodenhandbuch')]
+                  if z.strip() and not z.strip().endswith('Methodenhandbuch')]
         if zeilen and zeilen[0].startswith(anfang) and not re.search(r'\.{4,}|\s\d+$', zeilen[0]):
             return s
     return None
@@ -898,6 +872,7 @@ def main():
                         '--reference-doc', ref, '--lua-filter', lua, '--wrap=none',
                         '--metadata', 'lang=de-CH', '-o', docx], check=True)
         n_toc = nachbearbeite_docx(docx)
+        gestaltung.gestalte_docx(docx)
         pdf = None
         if args.pdf:
             pdf = AUSGABE + '.pdf'

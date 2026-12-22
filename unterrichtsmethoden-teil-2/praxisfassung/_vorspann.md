@@ -14,15 +14,15 @@ Nur für den eigenen Gebrauch
 Stand: Dezember 2026
 :::
 
-# Gebrauchsanleitung: So finden Sie die passende Methode
+# Gebrauchsanleitung: So findet man die passende Methode
 
-Dieses Handbuch beantwortet eine Frage: Welche Methode passt zu meiner Situation, und wie setze ich sie um? Jede Methode ist auf einer Karte beschrieben, die Sie in etwa zwei Minuten überfliegen können.
+Dieses Handbuch beantwortet eine Frage: Welche Methode passt zu meiner Situation, und wie setze ich sie um? Jede Methode ist auf einer Karte beschrieben, die sich in etwa zwei Minuten überfliegen lässt.
 
 ### Drei Zugänge
 
-1. **Situationsregister «Ich will …»** (im Anhang). Suchen Sie die Zeile, die Ihrer Lage am nächsten kommt, zum Beispiel «Ich will ein neues Thema einführen». Sie finden zwei bis sechs Karten, vom einfachsten zum aufwendigsten Vorgehen. Das ist der schnellste Weg.
-2. **Methodenlandkarte (Teil A).** Alle Karten stehen in Tabellen, geordnet nach Unterrichtsphase, Sozialform, Ziel und Zeitbedarf. Sie eignet sich, wenn Sie Methoden vergleichen oder eine bestimmte Sozialform suchen.
-3. **Kapitel T1 bis T11 (Teil C).** Die Karten sind nach Themenbereichen geordnet, zum Beispiel T5 für kooperatives Lernen. Das Kapitel eignet sich, wenn Sie den Namen der Methode schon kennen.
+1. **Situationsregister «Ich will …»** (im Anhang). Jede Zeile beschreibt eine Lage aus dem Unterricht, zum Beispiel «Ich will ein neues Thema einführen». Darunter stehen zwei bis sechs Karten, vom einfachsten zum aufwendigsten Vorgehen. Das ist der schnellste Weg.
+2. **Methodenlandkarte (Teil A).** Alle Karten stehen in Tabellen, geordnet nach Unterrichtsphase, Sozialform, Ziel und Zeitbedarf. Sie eignet sich, um Methoden zu vergleichen oder eine bestimmte Sozialform zu suchen.
+3. **Kapitel T1 bis T11 (Teil C).** Die Karten sind nach Themenbereichen geordnet, zum Beispiel T5 für kooperatives Lernen. Das Kapitel eignet sich, wenn der Name der Methode schon bekannt ist.
 
 ### So ist eine Karte aufgebaut
 
@@ -38,4 +38,4 @@ Werte wie «d = 0,61» sind Effektstärken. Sie geben Orientierung, aber keine R
 
 ### Weitere Teile
 
-Teil B erläutert die Grundlagen der Methodenwahl. Im Anhang finden Sie das Situationsregister, ein Register, ein Glossar und das Literaturverzeichnis.
+Teil B erläutert die Grundlagen der Methodenwahl. Im Anhang stehen das Situationsregister, ein Register, ein Glossar und das Literaturverzeichnis.
