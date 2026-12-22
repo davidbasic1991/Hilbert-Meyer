@@ -45,7 +45,7 @@ Der Dialog macht den Kern aus: Es entsteht mehr als die Summe zweier Einzelbeitr
 
 ### Material und Vorbereitung
 - **Zeit:** Im Ganztagsschulbetrieb sind manchmal bis zu 30 oder 45 Minuten üblich.
-- **Material:** Typisch sind die Materialien der Tätigkeiten (siehe Varianten). Der Aufwand ist bei angeleiteter Tandemarbeit meist gering, bei neu hergestelltem Material (etwa Partnerpuzzle) höher.
+- **Material:** Typisch sind Arbeitsblätter, Texte, Tabellen, Karten oder eine selbst erstellte Mindmap bzw. Conceptmap. Der Aufwand ist bei angeleiteter Tandemarbeit meist gering, bei neu hergestelltem Material (etwa Partnerpuzzle) höher.
 - **Raum und Gruppengrösse:** Zwei Lernende sitzen dicht nebeneinander.
 
 ### Darauf achten
@@ -64,7 +64,7 @@ Der Dialog macht den Kern aus: Es entsteht mehr als die Summe zweier Einzelbeitr
 - **Kooperative Lernform:** z. B. Partnerpuzzle, Lerntempoduett oder dritter Schritt von Think-Pair-Share (allein nachdenken, zu zweit besprechen, der Klasse mitteilen; → T10-06, T5-06, T5-08, T5-03).
 
 ### Was die Forschung sagt
-Nach Hage et al. (1985) kommt Tandemarbeit mit knapp drei Prozent selten vor (S. 408). Meyer/Junghans halten sie für viel seltener eingesetzt, als es die Wertschätzung in der Fachliteratur erwarten lässt. Wegen kooperativer Handlungsmuster (Tätigkeitsformen) dürften die Anteile heute höher sein; aktuelle Zahlen fehlen. Für den Unterricht heisst das: Tandemarbeit kommt selten vor und wird bewusst eingeplant.
+Nach Hage et al. (1985) kommt Tandemarbeit mit knapp drei Prozent selten vor (S. 408). Meyer/Junghans halten sie für viel seltener eingesetzt, als es die Wertschätzung in der Fachliteratur erwarten lässt. Wegen kooperativer Handlungsmuster (Tätigkeitsformen) dürften die Anteile heute höher sein; aktuelle Zahlen fehlen.
 
 ### Beispiel
 Zum Üben dienen gegenseitiges Abfragen von Vokabeln oder Geschichtszahlen, gestellte Rechenaufgaben, ein gemeinsames Experiment.
@@ -255,7 +255,7 @@ Als Handlungsrahmen dient Folgendes:
 
 1. **Arbeitsauftrag klären.** Der Auftrag ist knapp und verständlich. Geklärt werden die Ziele, der Inhalt, Hinweise zur Methode und die Zeit.
 2. **Facharbeit erstellen (über einen längeren Zeitraum).** Die Lernenden schreiben die Arbeit allein oder manchmal im Tandem. In regelmässigen Abständen geben sie der Lehrperson Rechenschaft über ihren Lernfortschritt und denken über ihre Lernwege nach.
-3. **Begleiten und dokumentieren.** Die Lehrperson ist Coach, also Begleitperson, die anleitet und unterstützt. Sie spricht weniger direkt mit den Lernenden, beobachtet aber aufmerksam. Sie hilft beim konstruktiven Umgang mit Fehlern und achtet darauf, dass die vorgesehenen Lernkontrollen gemacht werden. Daneben zeigt sie, wie sich die fertige, auf Fehler durchgesehene Arbeit in einem Portfolio (Mappe, in der Arbeiten gesammelt und dokumentiert werden) ablegen lässt. Die Lernenden dokumentieren sie dort. Einen festen Zeitpunkt dafür gibt es nicht.
+3. **Begleiten und dokumentieren.** Die Lehrperson ist Coach, also Begleitperson, die anleitet und unterstützt. Sie spricht weniger direkt mit den Lernenden, beobachtet aber aufmerksam. Sie hilft beim konstruktiven Umgang mit Fehlern und achtet darauf, dass die vorgesehenen Lernkontrollen gemacht werden. Daneben zeigt sie, wie sich die fertige, auf Fehler durchgesehene Arbeit in einem Portfolio (Mappe, in der Arbeiten gesammelt und dokumentiert werden) ablegen lässt. Die Lernenden dokumentieren sie dort.
 4. **Ergebnisse präsentieren.** Die Präsentation bildet den Abschluss. Alle auf denselben Stand zu bringen, ist nicht das Ziel. Die Einzelleistung wird anerkannt, gelobt und kritisiert. Gegebenenfalls werden auch die genutzten Methoden verglichen.
 
 ### Material und Vorbereitung
@@ -315,7 +315,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4.1, S. 410 u
 
 ### T10-11 Einzelarbeit als erster Schritt kooperativer Lernformen
 
-Die Einzelarbeit bildet hier den Auftakt kooperativer Lernformen, die dem Think-Pair-Share-Schema folgen. Ausführlicher: → T5-03.
+Die Einzelarbeit bildet hier den Auftakt kooperativer Lernformen, die dem Think-Pair-Share-Schema folgen. Dieses Schema bedeutet: erst allein nachdenken, dann zu zweit besprechen, dann der Klasse mitteilen. Ausführlicher: → T5-03.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.4.1, S. 410.
 

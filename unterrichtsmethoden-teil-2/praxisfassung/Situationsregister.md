@@ -1,15 +1,15 @@
 # Situationsregister: Ich will …
 
-**Welche Methode passt zu meiner Situation?** Suchen Sie unten die Zeile, die Ihrer Lage am nächsten kommt. Jede Situation nennt zwei bis sechs Karten, vom schnellsten und einfachsten zum aufwendigsten Vorgehen. Kurzkarten (knappe Beschreibung ohne ausführliche Schrittfolge) stehen am Ende der Liste und sind gekennzeichnet. Die Klammer nennt die Sozialform und den Zeitbedarf. «≈» bedeutet: Der Wert ist eine Einschätzung aus dem Ablauf der Karte. Abkürzungen: PL = Plenum (ganze Klasse), GA = Gruppenarbeit, TA = Tandem (zu zweit), EA = Einzelarbeit. Wenn die Zeit knapp ist, hilft die Tabelle «Schnellwahl nach Zeit» am Schluss.
+**Welche Methode passt zu meiner Situation?** Suchen Sie unten die Zeile, die Ihrer Lage am nächsten kommt. Jede Situation nennt zwei bis sechs Karten, vom schnellsten und einfachsten zum aufwendigsten Vorgehen. Kurzkarten (knappe Beschreibung ohne ausführliche Schrittfolge) sind gekennzeichnet und stehen meist am Ende der Liste. Die Klammer nennt die Sozialform und den Zeitbedarf. «≈» bedeutet: Der Wert ist eine Einschätzung aus dem Ablauf der Karte. Abkürzungen: PL = Plenum (ganze Klasse), GA = Gruppenarbeit, TA = Tandem (zu zweit), EA = Einzelarbeit. Wenn die Zeit knapp ist, hilft die Tabelle «Schnellwahl nach Zeit» am Schluss.
 
 ## Einstieg
 
 ### Ich will ein neues Thema einführen und Ziel und Ablauf offenlegen
-- → T4-01 Lehrervortrag (PL, 5–10 Min.)
+- → T2-12 Informierender Unterrichtseinstieg (PL, ≈ wenige Min.; Kurzkarte)
+- → T4-01 Lehrervortrag (PL, 5–10 Min.; Auswertung zusätzlich)
 - → T4-04 Geschichtenerzählen (PL, ≈ 10–15 Min.)
 - → T5-03 Think-Pair-Share (EA → TA → PL, ≈ 10–20 Min.)
 - → T4-05 Gelenktes Unterrichtsgespräch (PL, ≈ 10–20 Min.)
-- → T2-12 Informierender Unterrichtseinstieg (PL, ≈ wenige Min.; Kurzkarte)
 - → T2-15 Advance Organizer (PL, ≈ 10–15 Min.; Kurzkarte)
 
 ### Ich will Vorwissen erheben
@@ -102,7 +102,7 @@
 - → T9-01 Konventioneller Gruppenunterricht (PL → GA → PL, ≈ 1 Lektion oder mehr)
 - → T5-09 Gruppenpuzzle (EA → GA → PL, 50–65 Min.; jede Person wird Expert*in für einen Teil und lehrt ihn)
 - → T9-03 Thematisch differenzierender Gruppenunterricht (GA arbeitsteilig, ≈ 1–2 Lektionen)
-- → T5-10 Gruppenrallye (und Gruppenturnier) (GA + EA, ≈ 1–2 Lektionen)
+- → T5-10 Gruppenrallye (und Gruppenturnier) (GA, dann Quiz, ≈ 1–2 Lektionen)
 
 ### Ich will, dass alle Expert*in für einen Teil werden
 - → T5-06 Partnerpuzzle (EA → TA, ≈ 20–30 Min.; zwei Hälften eines Themas)
@@ -114,6 +114,13 @@
 - → T9-05 Arbeitsauftrag für die Gruppenarbeit (Beginn der Gruppenarbeit)
 - → T9-07 Spielregeln und Rollenverteilung (GA, ≈ laufend)
 - → T2-15 Advance Organizer (PL, ≈ 10–15 Min.; zur Vorentlastung vor dem Start; Kurzkarte)
+
+### Ich will eine unruhige Klasse in Gruppen arbeiten lassen
+- → T5-03 Think-Pair-Share (EA → TA → PL, ≈ 10–20 Min.; feste Schrittfolge)
+- → T9-05 Arbeitsauftrag für die Gruppenarbeit (Beginn der Gruppenarbeit; Auftrag klar formulieren)
+- → T9-07 Spielregeln und Rollenverteilung (GA, ≈ laufend; Rollen und Regeln festlegen)
+- → T8-04 Klassenführung (laufend)
+- → T1-42 Handeln in der Störungssituation (Kurzkarte)
 
 ### Ich will ein Thema szenisch deuten lassen
 - → T6-02 Statuentheater (GA / PL, ≈ 15–30 Min.)
@@ -136,8 +143,8 @@
 
 ### Ich will die Ergebnisse einer Gruppenarbeit sichern
 - → T3-04 Mündliche Zusammenfassung (PL, ≈ 5–10 Min. pro Gruppe)
-- → T3-06 Vier-Ecken-Gespräch (GA → PL, 10–15 Min. für Präsentation und Rückfragen)
-- → T3-05 Galeriegang (PL, 15–25 Min.)
+- → T3-05 Galeriegang (PL, 15–25 Min.; Poster müssen fertig sein)
+- → T3-06 Vier-Ecken-Gespräch (GA → PL, 10–15 Min. für Präsentation und Rückfragen; als zweiter Schritt)
 - → T3-15 Kritische Freunde (nach der Präsentation; Kurzkarte)
 
 ### Ich will Ergebnisse vertiefen und diskutieren lassen
@@ -166,7 +173,7 @@
 - → T10-01 Tandemarbeit (TA, durchschnittlich 5–15 Min.)
 - → T5-01 Arbeitsblätter (und Arbeitshefte) (EA / TA, ≈ 10–30 Min.; Übungsblätter nach Lernstandsanalyse)
 - → T10-02 Einzelarbeit (EA, Dauer vorab vereinbart)
-- → T5-10 Gruppenrallye (und Gruppenturnier) (GA + EA, ≈ 1–2 Lektionen)
+- → T5-10 Gruppenrallye (und Gruppenturnier) (GA, dann Quiz, ≈ 1–2 Lektionen)
 - → T6-05 Stationenlernen (EA / TA / GA, 60–120 Min.)
 - → T11-05 Planarbeit (EA / TA, abgesteckter Zeitrahmen)
 
@@ -180,7 +187,7 @@
 ### Ich will die Lernenden einander erklären lassen
 - → T5-06 Partnerpuzzle (EA → TA, ≈ 20–30 Min.)
 - → T5-09 Gruppenpuzzle (EA → GA → PL, 50–65 Min.)
-- → T5-10 Gruppenrallye (und Gruppenturnier) (GA + EA, ≈ 1–2 Lektionen)
+- → T5-10 Gruppenrallye (und Gruppenturnier) (GA, dann Quiz, ≈ 1–2 Lektionen)
 - → T11-07 Helfersystem (TA, Patenschaft z. B. ein Schuljahr)
 
 ## Reflexion und Feedback

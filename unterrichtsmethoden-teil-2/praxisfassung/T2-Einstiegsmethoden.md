@@ -499,14 +499,14 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 250.
 
 ### T2-12 Informierender Unterrichtseinstieg
 
-Zu Beginn einer Stunde, Doppelstunde oder Unterrichtseinheit nennt die Lehrperson ohne Umschweife Ziel, Inhalte, Aufgabenstellung und Arbeitsschritte, aber ohne «Motivationsschnickschnack». So wissen die Lernenden, wohin die Reise geht, und das schafft Transparenz über die gesetzliche Informationspflicht hinaus. Diese Pflicht der Lehrperson steht in den meisten Schulgesetzen deutschsprachiger Länder und wird oft gebrochen. Einen Zeitpunkt schreibt das Gesetz nicht vor, Absichten zeitweise zurückzuhalten kann sinnvoll sein, in aller Regel wird aber zu Beginn einer Einheit informiert. Möglich ist ein Tafelanschrieb zu Aufgabe, Arbeitsschritten und angestrebten Ergebnissen, mit mündlich ergänztem Ziel, oder bei individualisierendem Unterricht eine selbst erstellte Lernlandkarte.
+Zu Beginn einer Stunde, Doppelstunde oder Unterrichtseinheit nennt die Lehrperson Ziel, Inhalte, Aufgabenstellung und Arbeitsschritte ohne «Motivationsschnickschnack». Diese Transparenz geht über die gesetzliche Informationspflicht hinaus, die in den meisten Schulgesetzen deutschsprachiger Länder steht und oft gebrochen wird. Einen Zeitpunkt schreibt das Gesetz nicht vor, es kann sinnvoll sein, Absichten zeitweise zurückzuhalten. Möglich ist ein Tafelanschrieb zu Aufgabe, Arbeitsschritten und angestrebten Ergebnissen mit mündlich ergänztem Ziel, bei individualisierendem Unterricht auch eine selbst erstellte Lernlandkarte.
 
 Zum Weiterlesen: Grell und Grell (1980); Meyer et al. (2018).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 251.
 
 ### T2-13 Übende Wiederholung
 
-Zu Beginn der Stunde wird das bereits Gelernte wieder ins Gedächtnis gerufen, wie bei einem Fortsetzungsroman mit einer kurzen Information über den bisherigen Verlauf. Die Lehrperson hält die Phase möglichst kurz und vermeidet stures Wiederholen des Vortags. Hin und wieder gibt sie ihr einen konstruktiven Dreh, damit auch leistungsstärkere Lernende nicht gelangweilt werden. Beim Aufrufen ist auf Gerechtigkeit zu achten, und wer durch die Frage überfordert wäre, wird bewusst nicht aufgerufen. Ähnlich wirken Kopfrechnen, Vokabelabfragen oder das Singen eines Lieds (→ T2-01): Sie stellen die Klasse mental auf das Fach um.
+Zu Beginn der Stunde wird das bereits Gelernte wieder ins Gedächtnis gerufen, möglichst kurz und ohne stures Wiederholen des Vortags. Hin und wieder gibt die Lehrperson der Phase einen konstruktiven Dreh, damit auch leistungsstärkere Lernende nicht gelangweilt werden. Beim Aufrufen achtet sie auf Gerechtigkeit und ruft bewusst niemanden auf, der durch die Frage überfordert wäre. Ähnlich stellen Kopfrechnen, Vokabelabfragen oder das Singen eines Lieds die Klasse mental auf das Fach um (→ T2-01).
 
 Zum Weiterlesen: Brüning und Saum (2019).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 252; ergänzend S. 245.
@@ -519,7 +519,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 252.
 
 ### T2-15 Advance Organizer
 
-Ein Advance Organizer (locker übersetzt *Vorwärts-Aufklärer*) ist eine allgemeine gedankliche Struktur, die die Lehrperson beim Start eines neuen Unterrichtsblocks vorgibt. Der Begriff stammt von David Ausubel, einem Kognitionspsychologen (Forscher, der untersucht, wie Menschen denken und lernen). Er schlägt eine Brücke zum Vorwissen: Die Lernenden verknüpfen die gebotenen Begriffe, Kategorien und Strukturen miteinander und mit dem Vorwissen, sodass «Ankerideen» entstehen. Es bietet sich an, den Organizer visuell darzustellen, z. B. als Conceptmap (Begriffsnetz; → T3-02). Nach Hattie (2013) hilft er leistungsstarken Lernenden beim Behalten; die Befunde gehen aber auseinander, und leistungsschwächere Lernende, denen abstrakte Kategorien schwerfallen, haben wenig davon.
+Ein Advance Organizer (locker übersetzt *Vorwärts-Aufklärer*) ist eine allgemeine gedankliche Struktur, die die Lehrperson beim Start eines neuen Unterrichtsblocks vorgibt. Das Konzept des Kognitionspsychologen David Ausubel schlägt eine Brücke zum Vorwissen, sodass beim Verknüpfen der neuen Begriffe und Strukturen «Ankerideen» entstehen. Es bietet sich an, den Organizer visuell darzustellen, etwa als Conceptmap (→ T3-02). Nach Hattie (2013) hilft er Leistungsstarken beim Behalten, doch die Befunde gehen auseinander, und Leistungsschwächere haben wenig davon.
 
 Zum Weiterlesen: Hattie (2013).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.2.3, S. 253.

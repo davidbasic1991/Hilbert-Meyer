@@ -28,7 +28,7 @@ Die meisten Gespräche finden im Plenum statt, also mit der ganzen Klasse. Gespr
 | T4-06 | Fragend-entwickelndes Gespräch | Erarbeitung · PL · ≈ 10–20 Min. · Vorbereitung mittel · Selbstständigkeit gering |
 | T4-07 | Schülerdiskussion | Einstieg, Abschluss oder Zwischenschritt · PL · ≈ 15–30 Min. · Vorbereitung gering · Selbstständigkeit hoch |
 | T4-08 | Pro-und-Kontra-Debatte | Erarbeitung / Anwendung · GA → PL · 45–60 Min. · Vorbereitung mittel · Selbstständigkeit hoch |
-| T4-09 | Sprechmühle | Erfahrungen aktivieren oder Abschluss einer Sequenz · PL in Bewegung, wechselnde Paare · 15 bis max. 20 Min. · Vorbereitung gering · Selbstständigkeit mittel |
+| T4-09 | Sprechmühle | Erfahrungen aktivieren oder Abschluss einer Sequenz · PL in Bewegung, wechselnde Paare · 15 bis max. 20 Min. · Vorbereitung mittel · Selbstständigkeit mittel |
 
 ## T4-01 Lehrervortrag
 
@@ -430,7 +430,7 @@ Gebraucht werden Tafel oder Whiteboard für Thema und Abstimmungen. Optional kom
 - **Rolle klarmachen:** Die Lernenden spielen nur eine Rolle. Dazu gehört, auch Argumente zu vertreten, die sie nicht teilen.
 - **Ungeübte stützen:** Karteikarten skizzieren die einzunehmende Position.
 - **Zweite Runde gut vorbereiten:** Die Sprecher*innen der zweiten Runde müssen spontan auf die Gegenseite eingehen. Das ist neben der Moderation die schwierigste Aufgabe.
-- **Einflüsterer vorab vereinbaren:** Eine Mitschülerin, ein Mitschüler oder die Lehrperson tritt hinter eine Person in Argumentationsnot (Einflüsterer, englisch *ghost speaker*) und übernimmt das Argumentieren für einen Moment. Die helfende Person steht wirklich hinter der Debattierenden und ruft nicht nur von irgendwoher dazwischen.
+- **Einflüsterer vorab vereinbaren:** Ein Gruppenmitglied oder die Lehrperson tritt hinter eine Person in Argumentationsnot (Einflüsterer, englisch *ghost speaker*) und übernimmt das Argumentieren für einen Moment. Die helfende Person steht wirklich hinter der Debattierenden und ruft nicht nur von irgendwoher dazwischen.
 
 ### Varianten und Kombinationen
 
@@ -447,7 +447,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.5, S. 312–
 
 ## T4-09 Sprechmühle
 
-Kurzprofil: Erfahrungen aktivieren oder Abschluss einer Sequenz · PL in Bewegung, wechselnde Paare · 15 bis max. 20 Min. · Vorbereitung gering · Selbstständigkeit mittel
+Kurzprofil: Erfahrungen aktivieren oder Abschluss einer Sequenz · PL in Bewegung, wechselnde Paare · 15 bis max. 20 Min. · Vorbereitung mittel · Selbstständigkeit mittel
 
 ### Worum geht es?
 
@@ -508,25 +508,19 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.6, S. 316–
 
 ### T4-10 Interview
 
-Beim Interview werden Fragen an eine fachkundige Person gestellt, statt dass die Lehrperson nur vorträgt, und so wird die Klasse aktiviert; möglich sind drei Wege:
-
-- Die Lernenden bereiten Fragen für die nächste Stunde vor und interviewen die Lehrperson.
-- Eine Schülerin bzw. ein Schüler arbeitet sich in ein Gebiet ein und wird von den anderen befragt.
-- Eine Expertin bzw. ein Experte wird eingeladen.
-
-Wer als Lehrperson offen zugibt, nicht alles zu wissen, und klug damit umgeht, schafft mehr Akzeptanz als eine halbkompetente Unterrichtsführung. Verwandt sind das Partnerinterview (→ T5-07), das Drei-Schritt-Interview als Erweiterung auf drei Lernende und das Kreuzverhör. Beim Kreuzverhör sitzt eine gut vorbereitete Person auf dem Stuhl in der Mitte und wird von drei oder vier Lernenden oder der ganzen Klasse ausgefragt. Die Interviewtechnik muss mit kleineren Trainings erst erlernt werden.
+Beim Interview wird eine fachkundige Person befragt, statt dass die Lehrperson nur vorträgt, und so wird die Klasse aktiviert. Die Lernenden interviewen mit vorbereiteten Fragen die Lehrperson, eine eingearbeitete Mitschülerin, einen eingearbeiteten Mitschüler oder eine eingeladene Fachperson. Verwandt sind das Partnerinterview (→ T5-07), das Drei-Schritt-Interview als Erweiterung auf drei Lernende und das Kreuzverhör. Beim Kreuzverhör fragen drei oder vier Lernende oder die ganze Klasse eine gut vorbereitete Person auf dem Stuhl in der Mitte aus. Die Interviewtechnik muss mit kleineren Trainings erst erlernt werden.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.2.5, S. 301–302.
 
 ### T4-11 Erklärvideo und Podcast
 
-Digitale Formate wie Erklärvideos oder Podcasts können den herkömmlichen Lehrervortrag ersetzen, die Aneignung von Inhalten unterstützen und individuelles Üben erlauben. Ein Erklärvideo ist mit passenden Apps schnell hergestellt; didaktisch gut wird es durch klare Struktur, Visualisierung, lebendige Stimme, angemessenes Sprechtempo und fachliche Korrektheit. Lernende können Podcasts oder Videos selbst herstellen und so die Rolle der Lehrperson übernehmen, was Anlass bietet, im Unterricht über didaktische Kriterien zu sprechen. Gelungene Vorträge, Referate, Podcasts und Videos lassen sich auf der Lernplattform nach Themen sortiert ablegen. Weil die Herstellung «minutenschnell» geht, sollten die didaktischen Ansprüche umso gezielter thematisiert und eingeübt werden. Als Idee bietet sich ein schulweites Erklärvideo-Festival an: Eine Jury aus je zur Hälfte Lehrkräften und Lernenden prämiert die drei besten Videos.
+Erklärvideos oder Podcasts können den herkömmlichen Lehrervortrag ersetzen, die Aneignung von Inhalten unterstützen und individuelles Üben erlauben. Didaktisch gut wird ein Erklärvideo durch klare Struktur, Visualisierung, lebendige Stimme, angemessenes Sprechtempo und fachliche Korrektheit. Stellen Lernende solche Beiträge selbst her, bietet das Anlass, über didaktische Kriterien zu sprechen. Weil die Herstellung «minutenschnell» geht, sollten die didaktischen Ansprüche umso gezielter eingeübt werden. Als Idee bietet sich ein schulweites Erklärvideo-Festival an, bei dem eine Jury aus je zur Hälfte Lehrkräften und Lernenden die drei besten Videos prämiert.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.2.6, S. 302.
 
 ### T4-12 Katechisieren
 
-Die Lehrperson stellt kurzschrittige Fragen, und die Lernenden antworten. So werden Wissen und Können geübt, wiederholt und abgeprüft. Als Vorbild gilt Martin Luthers *Kleiner Katechismus*, in dem das Verfahren festgehalten ist. Es gehört zu den Gesprächsformen mit hoher Lehrerlenkung. Zum gemeinsamen Memorieren (Einprägen) wichtiger Aussagen taugt es auch heute nur, wenn es eng begrenzt bleibt. Es gilt im internationalen Vergleich als aus der Mode gekommen; ältere Erhebungen aus den 1980er-Jahren fanden es noch in sieben Prozent des gesamten Unterrichts.
+Die Lehrperson stellt kurzschrittige Fragen, um Wissen und Können zu üben, zu wiederholen und abzuprüfen. Als Vorbild gilt Martin Luthers *Kleiner Katechismus*, in dem das Verfahren festgehalten ist. Diese Gesprächsform mit hoher Lehrerlenkung taugt zum gemeinsamen Memorieren wichtiger Aussagen auch heute nur eng begrenzt. Im internationalen Vergleich gilt sie als aus der Mode gekommen. Ältere Erhebungen aus den 1980er-Jahren fanden sie noch in sieben Prozent des gesamten Unterrichts.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 303 und 305.
 
@@ -538,7 +532,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 303.
 
 ### T4-14 Prüfungsgespräch
 
-Im Prüfungsgespräch zeigen Lernende, was sie wissen. Die Lehrperson führt es mit dem Ehrgeiz, den Lernenden zu helfen, ihr Bestes zu zeigen. Dazu gehört eine angenehme, stressreduzierende Atmosphäre zu Beginn. Zum Schluss wird gefragt, ob die Person noch noch etwas Wichtiges zum Thema weiss, das nicht abgefragt wurde. Gute Gesprächsführung ist hier besonders wichtig; «Killer-Fragen» sind absolut tabu. Zum kompetenzorientierten Prüfen mit Schwerpunkt Sekundarstufe II: Städeli und Pfiffner (2018).
+Die Lehrperson führt das Prüfungsgespräch mit dem Ehrgeiz, den Lernenden zu helfen, ihr Bestes zu zeigen. Zu Beginn sorgt sie für eine angenehme, stressreduzierende Atmosphäre. Zum Schluss fragt sie, ob die Person noch etwas Wichtiges zum Thema weiss, das nicht abgefragt wurde. Gute Gesprächsführung ist hier besonders wichtig; «Killer-Fragen» sind absolut tabu. Zum kompetenzorientierten Prüfen mit Schwerpunkt Sekundarstufe II: Städeli und Pfiffner (2018).
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 303.
 
@@ -550,13 +544,13 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 303–
 
 ### T4-16 Talkshow
 
-Die Talkshow ahmt das Fernsehformat nach (auch Thementalk genannt). Eine Moderation leitet das Gespräch, drei bis fünf Expertinnen und Experten aus der Klasse streiten um die Sache. Mit interessanten Kontroversen halten sie den Unterhaltungswert hoch. Die Form gehört zu den Gesprächen mit festen Regeln, in denen die Lehrperson nicht direkt inhaltlich eingreift. Ausführlicher dargestellt ist sie bei Achour et al. (2020).
+Die Talkshow, auch Thementalk genannt, ahmt das Fernsehformat nach. Eine Moderation leitet das Gespräch, in dem drei bis fünf Expertinnen und Experten aus der Klasse mit interessanten Kontroversen um die Sache streiten. Die Form gehört zu den Gesprächen mit festen Regeln, in denen die Lehrperson nicht direkt inhaltlich eingreift. Ausführlicher dargestellt ist sie bei Achour et al. (2020).
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 304.
 
 ### T4-17 World Café
 
-Im Raum stehen mehrere Gesprächstische, an jedem wird ein Teilaspekt eines Rahmenthemas besprochen. Je eine Gastgeberin oder ein Gastgeber bereitet einen Kurzvortrag vor und hält ihn an jedem Tisch mehrmals. Die übrigen Lernenden wandern nach Lust und Laune von Tisch zu Tisch. Nach Einschätzung von Meyer und Junghans ist die Methode modisch, aber problematisch: Sie führt nur mit sehr disziplinierten Lernenden tatsächlich zu lehrreichen Gesprächen (vgl. Mattes 2011). Sie gehört zu den Gesprächen mit festen Regeln, in denen die Lehrperson nicht direkt inhaltlich eingreift.
+Das World Café ist ein Gespräch mit festen Regeln, bei dem an mehreren Tischen je ein Teilaspekt eines Rahmenthemas besprochen wird. Je eine Gastgeberin oder ein Gastgeber bereitet einen Kurzvortrag vor und hält ihn an jedem Tisch mehrmals. Die übrigen Lernenden wandern nach Lust und Laune von Tisch zu Tisch. Meyer und Junghans halten die Methode für modisch, aber problematisch, weil sie nur mit sehr disziplinierten Lernenden tatsächlich zu lehrreichen Gesprächen führt (vgl. Mattes 2011).
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.3.1, S. 304.
 

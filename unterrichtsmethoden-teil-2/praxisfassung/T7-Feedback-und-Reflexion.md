@@ -69,7 +69,7 @@ Das Einholen des Feedbacks und die Verhandlungen kosten Zeit, die zunächst der 
 - **Nicht zensieren:** Feedback dient nicht der Bewertung von Schülerleistungen.
 - **Verständlich und konkret fragen:** Der Auftrag ist gut durchdacht und für die Altersstufe verständlich, damit die Lernenden beantworten, wonach gefragt wird. Eine pauschale Frage nach Änderungswünschen ist zu allgemein. Besser sind Fragen zu Punkten, bei denen die Lehrperson Handlungsspielraum hat.
 - **Mit Prozessfragen beginnen:** Fragen zur eigenen Person sind am Anfang riskant.
-- **Nachvollziehbar auswerten:** Andere Auswertende sollen zu denselben Ergebnissen kämen, z. B. durch Auszählen, ein Tortendiagramm oder die Auswahl einzelner Schülerstatements oder eine Positionslinie daraus.
+- **Nachvollziehbar auswerten:** Andere Auswertende sollen zu denselben Ergebnissen kommen können, z. B. durch Auszählen, ein Tortendiagramm oder die Auswahl einzelner Schülerstatements oder eine Positionslinie daraus.
 - **Hinweise einordnen:** Wünsche und Problemformulierungen werden didaktisch gedeutet, Hintergründe auffälliger Aussagen ausgeleuchtet und die Konsequenzen der Klasse mitgeteilt.
 - **Genug Zeit für die Erhebung einplanen:** Sonst bilden langsamere und nachdenklichere Lernende kein fundiertes Urteil.
 - **Bei unehrlichen Antworten abbrechen:** Die Lehrperson bespricht die Gründe mit der Klasse. Störungen haben Vorfahrt.
@@ -78,11 +78,11 @@ Das Einholen des Feedbacks und die Verhandlungen kosten Zeit, die zunächst der 
 
 ### Varianten und Kombinationen
 
-Es gibt mündliche, bildlich-metaphorische und rein schriftliche Verfahren (→ T7-02 bis T7-12). Sie haben eigene Spielregeln, folgen aber alle einer klaren Schrittfolge nach den sechs Schritten. Schriftliche Verfahren sind auch digital möglich, dann gelten die Datenschutzregeln. Die Daten können in die schulinterne Evaluation einfliessen. Dort lässt sich Feedback auch als Praxisforschung (*collaborative action research*) betreiben: Lehrpersonen erforschen ihren eigenen Unterricht, Schülerforscherinnen und Schülerforscher können beteiligt sein.
+Es gibt mündliche, bildlich-metaphorische und rein schriftliche Verfahren (→ T7-02 bis T7-12). Sie haben eigene Spielregeln, folgen aber alle einer klaren Schrittfolge, die sich an das Grundverfahren anlehnt und eingehalten werden sollte. Schriftliche Verfahren sind auch digital möglich, dann gelten die Datenschutzregeln. Die Daten können in die schulinterne Evaluation einfliessen. Dort lässt sich Feedback auch als Praxisforschung (*collaborative action research*) betreiben: Lehrpersonen erforschen ihren eigenen Unterricht, Schülerforscherinnen und Schülerforscher können beteiligt sein.
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreicht regelmässiges Feedback in Hatties Meta-Metaanalyse (Auswertung vieler Metaanalysen) eine durchschnittliche Effektstärke von d = 0,51 (S. 368). Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg steigert. Einschränkend gilt: Der Nutzen tritt nur ein, wenn die Lehrperson klug mit dem Feedback umgeht und die richtigen Konsequenzen zieht. Für den Unterricht heisst das: Rückmeldungen auswerten und Konsequenzen ziehen, sonst bleibt der Nutzen aus. (Zur Einordnung von Effektstärken → B2.)
+Nach Hattie erreicht regelmässiges Feedback in seiner Meta-Metaanalyse (Auswertung vieler Metaanalysen) eine durchschnittliche Effektstärke von d = 0,51 (S. 368). Die Effektstärke d misst, wie stark eine Massnahme den Lernerfolg steigert. Einschränkend gilt: Der Nutzen tritt nur ein, wenn die Lehrperson klug mit dem Feedback umgeht und die richtigen Konsequenzen zieht. Für den Unterricht heisst das: Rückmeldungen auswerten und Konsequenzen ziehen, sonst bleibt der Nutzen aus. (Zur Einordnung von Effektstärken → B2.)
 
 Zum Weiterlesen: Hollenbach & Tillmann (2009).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.8.1, S. 365–368.
@@ -506,7 +506,7 @@ Kurzprofil: Reflexion (ältere Lernende) · EA → GA → PL · ≈ 30–45 Min.
 
 ### So geht's
 
-1. **Zettel vorbereiten.** Die Lehrperson stellt kleine Zettel mit den zehn Merkmalen her, und zwar in Klassenstärke (also so viele, wie die Klasse gross ist).
+1. **Zettel vorbereiten.** Die Lehrperson stellt kleine Zettel mit den zehn Merkmalen her, und zwar in Klassenstärke.
 2. **Merkmale klären.** Sie bespricht mit der Klasse, was die zehn Merkmale bedeuten.
 3. **Karten wählen (EA).** Jede Person wählt zum eigenen Unterricht je zwei Stärke- und zwei Schwächekarten aus.
 4. **Wahl begründen (GA, Vierergruppen).** Alle erläutern, welche Karten sie gewählt haben und warum.

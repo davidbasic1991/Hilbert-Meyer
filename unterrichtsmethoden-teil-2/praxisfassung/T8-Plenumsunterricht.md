@@ -496,7 +496,8 @@ Vier Lerngerüste ergänzen den Plenumsunterricht:
 - Tandem- oder Tuschelgespräche einbauen.
 - Konstruktiv mit Fehlern umgehen und fehlerfreundlichen Unterricht gestalten.
 - Rückmeldungen schon im Arbeitsprozess geben.
-- Eine Feedbackkultur aufbauen (hier nicht weiter ausgeführt).
+- Eine Feedbackkultur aufbauen (→ T7-01).
+- Weitere Lerngerüste: → B6.
 
 Zum Weiterlesen: Oser & Spychiger (2005).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 10.1.7, S. 390–391.

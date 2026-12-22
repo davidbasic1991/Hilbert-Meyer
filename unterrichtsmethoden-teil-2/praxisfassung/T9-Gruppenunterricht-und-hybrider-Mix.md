@@ -134,7 +134,7 @@ Je nach Vorhaben dient ein Basistext zur Vorentlastung im Plenum. Dazu kommen ko
 - **Rollen im Plenum besprechen:** Nicht jedes Mal neu verhandeln. Die Sprecherrolle wechselt, damit möglichst viele sie üben.
 - **Regie durch ein Kind vermeiden:** In gemischten Gruppen löst sonst eine Person die Aufgabe, die anderen schreiben ab.
 - **Gruppengrösse zur Aufgabe wählen:** Sonst sitzen einige herum und schauen zu. Viele Gruppen verlängern die Präsentation, das bei der Planung bedenken.
-- **Schlechte Vorerfahrungen klären:** Im Gespräch herausfinden, woran es lag.
+- **Schlechte Vorerfahrungen klären:** Im Gespräch herausfinden, woran es lag und wie man es diesmal besser macht.
 - **Ausgrenzung verhindern:** In heterogenen Gruppen dürfen schwächere Kinder nicht vom Verständnis wichtiger Schritte ausgeschlossen oder ausgelacht werden. In homogenen Gruppen darf niemand stigmatisiert werden.
 
 ### Varianten und Kombinationen
@@ -407,7 +407,7 @@ Die Struktur zeigt sich an einer gemeinsamen Textarbeit im Fernunterricht. Die E
 - **Arbeitsverdichtung steuern:** Das Zusammenspiel der Sozialformen verdichtet den Prozess stark. Die Steuerung ist sehr anspruchsvoll.
 - **Aufgabe und Schritte vorher klären:** Sie müssen klar benannt sein, denn sie steuern den zeitgleichen Prozess.
 - **Ziel im Blick behalten:** Lehrperson und Lernende sollen das angestrebte Ergebnis stets vor Augen haben und aufmerksam, konzentriert mitarbeiten.
-- **Nicht gleichmässig mischen:** Es geht nicht um eine Gleichverteilung der Sozialformen. Entscheidend ist eine geschickte Kombination, bei der die Stärken der Formen zum Tragen kommen und ihre Schwächen abgeschwächt werden. Das betrifft die Einsatzdauer der Formen.
+- **Nicht gleichmässig mischen:** Es geht nicht um eine Gleichverteilung der Sozialformen. Entscheidend ist eine geschickte Kombination, bei der die Stärken der Formen zum Tragen kommen und ihre Schwächen abgeschwächt werden. Das betrifft die Einsatzdauer, den Aufbau von Lerngerüsten und die Pflege des Arbeitsbündnisses.
 
 ### Varianten und Kombinationen
 - Davon zu unterscheiden ist der Gruppenunterricht in digitalen Settings (→ T9-01). Er kann als zweiter Schritt eines Think-Pair-Share dienen (→ T5-03).

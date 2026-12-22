@@ -6,7 +6,7 @@ Dieser Grundlagenteil erklärt das Gerüst, in das alle Methodenkarten eingehän
 
 ## B0 Überblick: Wie Unterrichtsmethoden geordnet werden
 
-Die Methoden dieses Handbuchs folgen einem Ebenenmodell: Mikro-, Meso- und Makromethodik. Die Kapitel folgen diesem Modell, aber «nicht sklavisch», wie die Autoren selbst sagen. Daraus ergibt sich, in welchem Kapitel welche Methoden stehen. Das Handbuch endet mit einem Ausblick, der keine Methodenkarten enthält.
+Die Methoden dieses Handbuchs folgen einem Ebenenmodell: Mikro-, Meso- und Makromethodik. Die Kapitel folgen diesem Modell, aber «nicht sklavisch», wie die Autoren selbst sagen. Daraus ergibt sich, in welchem Kapitel welche Methoden stehen.
 
 | Ebene | Gegenstand | Kapitel mit Methodenkarten |
 |---|---|---|
@@ -121,7 +121,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitte 1.1 und 1.4, S.
 
 ### Mikro-, Meso- und Makromethodik
 
-Über alle Unterrichtsmethoden legt sich ein Ordnungsraster mit drei Ebenen: der Mikro-, der Meso- und der Makroebene. Dieses Ebenenmodell bildet das theoretische Gerüst dieses Methodenhandbuchs.
+Über alle Unterrichtsmethoden legt sich ein Ordnungsraster mit drei Ebenen: der Mikro-, der Meso- und der Makroebene. Dieses Ebenenmodell bildet das theoretische Gerüst bei Meyer und Junghans und gliedert auch diese Kartensammlung.
 
 Zur Einordnung einer Einzelmethode werden drei Kriterien verbunden: ihre didaktische Funktion, ihre Form und ihr Umfang sowie ihre zeitliche Erstreckung. Es bleibt offen, welches Kriterium zu welcher Ebene gehört. Über die Inhalte, die unterrichtet werden sollen, sagt das Modell so gut wie nichts. Das ist Aufgabe der Fachdidaktik.
 
@@ -258,7 +258,7 @@ Sicht- und Tiefenstruktur sind weitgehend unabhängig voneinander variierbar. Da
 
 ### Die vier methodischen Prinzipien
 
-Die Unterrichtsprinzipien stammen nicht aus einem bestimmten Unterrichtskonzept. Verschiedene Autorinnen und Autoren haben sie entwickelt. Sie gelten auch für die Methodenkarten dieses Handbuchs.
+Die Unterrichtsprinzipien stammen nicht aus einem bestimmten Unterrichtskonzept. Verschiedene Autorinnen und Autoren haben sie entwickelt. Sie gelten für alle Unterrichtsmethoden, auch für die Karten in Teil C.
 
 **Verschiedenheit nutzen.** Schule soll für Kinder und Jugendliche eine Gemeinschaft sein, in der Verschiedene gleichberechtigt angenommen sind. Die Aufgabe ist, Verschiedenheit didaktisch und methodisch klug zu nutzen.
 
@@ -371,7 +371,7 @@ Am unteren Rand liegt die Mikromethodik in acht Familienkästen. Von links nach 
 - Schülerdiskussion 1,9 %
 - gelenktes Gespräch 49 %
 
-**Quallen-Symbol.** Die eingezeichneten Quallen stehen für Handlungsmuster und Inszenierungstechniken, die nach Einschätzung der Autoren zu oft eingesetzt werden. Gemeint sind das gelenkte Gespräch und ein Übermass an Lehrerfragen. Die Folge: In vielen Klassen ist Zuhören die mit Abstand häufigste Schülertätigkeit. Sechs Quallen stehen auf der Karte:
+**Quallen-Symbol.** Die eingezeichneten Quallen stehen für Handlungsmuster und Inszenierungstechniken, die nach Einschätzung der Autoren zu oft eingesetzt werden. Gemeint sind das gelenkte Gespräch und ein Übermass an Lehrerfragen. Die Folge: In vielen Klassen ist Zuhören die mit Abstand häufigste Schülertätigkeit. Sechs Quallen stehen auf der (hier nicht abgebildeten) Landkarte:
 
 - Lehrervortrag (8,3 %), gelenktes Gespräch (49 %) und Katechisieren (6,9 %) im Pfeilband *Charakterisierung*
 - die drei Mikromethodik-Quallen *Fragen stellen*, *Zuhören* und *Antworten*

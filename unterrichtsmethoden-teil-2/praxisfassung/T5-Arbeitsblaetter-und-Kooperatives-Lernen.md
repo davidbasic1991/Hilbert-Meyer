@@ -17,7 +17,7 @@ Dieses Kapitel versammelt Methoden, bei denen Lernende allein, zu zweit oder in 
 | T5-07 | Partnerinterview | Vertiefung nach Plenum · EA → TA · ≈ 15–20 Min. · Vorbereitung gering · Selbstständigkeit mittel |
 | T5-08 | Lerntempoduett | Erarbeitung, Übung · EA → TA · mind. 25 Min., bis 1 Lektion · Vorbereitung mittel · Selbstständigkeit hoch |
 | T5-09 | Gruppenpuzzle | Erarbeitung, Sicherung durch Test oder Produkt · EA → GA (Experten- und Stammgruppen) → PL; Test in EA · 50–65 Min. ohne Eröffnung und Auswertung · Vorbereitung hoch · Selbstständigkeit hoch |
-| T5-10 | Gruppenrallye | Erarbeitung, Übung mit Quiz · GA (Teams) + EA (Test) · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit mittel |
+| T5-10 | Gruppenrallye | Erarbeitung, Übung mit Quiz · GA (Teams), dann Quiz · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit mittel |
 
 ## T5-01 Arbeitsblätter
 
@@ -441,7 +441,7 @@ Ein Lehrtext wird in immer neuen Kleingruppen bearbeitet (englisch: jigsaw, Puzz
 
 - Ein eingegrenzter, in sich strukturierter Inhalt soll mit hoher Selbstregulation (eigenständiges Steuern des Lernens) erarbeitet werden.
 - Alle tragen Verantwortung für den Erfolg der Stammgruppe und schulen ihre didaktische Kompetenz (verständlich vermitteln).
-- Lehren beim Lernen und Lernen beim Lehren macht den meisten Spass, und wer Spass hat, lernt mehr.
+- Beim Lernen zu lehren macht den meisten Lernenden Spass, und wer Spass hat, lernt mehr.
 - Einsetzbar ab der 5. Klasse und in nahezu jedem Fach. Mit vereinfachten Texten (Elementarisierung, Reduktion auf das Wesentliche) geht es schon in der Grundschule.
 
 ### So geht's
@@ -450,7 +450,7 @@ Eröffnung: Die Lehrperson erläutert Ziel und Spielregeln, ordnet das Thema ein
 
 1. **Einzelarbeit in der Stammgruppe (10–15 Min.).** Die Klasse bildet Vierergruppen (auch Dreier- oder Fünfergruppen). Jede Person erhält eines der Expertenblätter A bis D. Sie markiert, notiert Stichworte, zieht Definitionen heraus und hält offene Fragen fest, die sie in die Expertengruppe mitnimmt.
 2. **Expertengruppe (10–20 Min., bei komplexen Inhalten eine ganze Stunde).** Alle mit demselben Blatt treffen sich an den Expertentischen A bis D und arbeiten befristet zusammen. Sie vertiefen das Teilthema, diskutieren und machen sich Notizen für ihre Stammgruppe. Fragen an die Lehrperson, Internet und Lexika sind erlaubt. Zusatzauftrag: Sie überlegen, wie sich der Inhalt verständlich weitergeben lässt. Möglich sind Definitionen, Mindmap (→ T3-01), Conceptmap (→ T3-02) oder Eselsbrücken (Merkhilfen).
-3. **Lehren und Lernen in der Stammgruppe (ca. 30 Min.).** Die Expert*innen geben der Reihe nach ihr Wissen weiter, etwa 7 Min. je Blatt. Eine Klangschale (kleine Metallschale, die beim Anschlagen klingt) gibt das Signal zum Wechsel.
+3. **Lehren und Lernen in der Stammgruppe (ca. 30 Min.).** Die Expert*innen geben der Reihe nach ihr Wissen weiter, etwa 7 Min. je Blatt. Eine Klangschale gibt das Signal zum Wechsel.
 4. **Auswertung im Plenum.** Erfahrungsaustausch über die Gruppenarbeit. Alternativ: Test oder Arbeitsprodukt (→ Varianten).
 
 Ohne Eröffnung und Auswertung dauern die Phasen 50 bis 65 Minuten, mit einer Stunde Expertenarbeit 1 Std. 40 bis 45 Minuten.
@@ -464,8 +464,9 @@ Ohne Eröffnung und Auswertung dauern die Phasen 50 bis 65 Minuten, mit einer St
 
 - **Verstandenes Expertenwissen:** Verstehen die Expert*innen ihren Teil nicht, lernt die Stammgruppe zu wenig. Zeit zur Vertiefung geben, Nachfragen erlauben.
 - **Sinnerfassendes Lesen:** Die Lernenden müssen einen Text von einer bis anderthalb Seiten verstehen und wiedergeben können. Zur Einführung dürfen die Texte kürzer sein, auch Tandems (Zweiergruppen) sind möglich.
-- **Test:** Höchstens 10 Min. dauern lassen; das begrenzt auch den Auswertungsaufwand. Die Gruppen leistungsheterogen (stärkere und schwächere gemischt) zusammensetzen, damit jedes Team gewinnen kann.
+- **Test:** Höchstens 10 Min. dauern lassen. Die Gruppen leistungsheterogen (stärkere und schwächere gemischt) zusammensetzen, damit jedes Team gewinnen kann.
 - **Gruppensieger:** Beim Test konkurrieren Teams, nicht Einzelne: Die Stammgruppen im Kollektiv bewerten. Die Testauswertung dürfen auch Lernende übernehmen.
+- **Gegenseitigkeit:** Die Methode lebt davon, dass alle bereit sind, einander zu lehren und zuzuhören.
 - **Rückgabe:** Die Gruppenleistung würdigen und Anregungen zu den didaktischen Kompetenzen geben. Dazu beobachtet die Lehrperson während der Gruppenarbeit, in welcher Stammgruppe die besten Vermittlungsideen entstehen.
 
 ### Varianten und Kombinationen
@@ -477,7 +478,7 @@ Ohne Eröffnung und Auswertung dauern die Phasen 50 bis 65 Minuten, mit einer St
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreicht das Gruppenpuzzle in Hatties Meta-Metaanalyse (Auswertung vieler Metaanalysen) eine Effektstärke von d = 1,20 (S. 332). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Unter knapp 200 Variablen gibt es nur drei höhere Werte. Für den Unterricht heisst das: Der Aufwand lohnt sich, wenn die Expert*innen ihren Teil wirklich verstehen. (Zur Einordnung von Effektstärken → B2.)
+Nach Hattie und Zierer (2020) erreicht das Gruppenpuzzle in Hatties Meta-Metaanalyse (Auswertung vieler Metaanalysen) eine Effektstärke von d = 1,20 (S. 332). Dabei misst d, wie stark eine Massnahme den Lernerfolg steigert. Unter knapp 200 Variablen gibt es nur drei höhere Werte. Für den Unterricht heisst das: Nur wer seinen Teil verstanden hat, kann ihn gut weitergeben. (Zur Einordnung von Effektstärken → B2.)
 
 ### Beispiel
 
@@ -491,7 +492,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 9.5.5, S. 332–
 
 ## T5-10 Gruppenrallye
 
-Kurzprofil: Erarbeitung, Übung mit Quiz · GA (Teams) + EA (Test) · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit mittel
+Kurzprofil: Erarbeitung, Übung mit Quiz · GA (Teams), dann Quiz · ≈ 1–2 Lektionen · Vorbereitung hoch · Selbstständigkeit mittel
 
 ### Worum geht es?
 

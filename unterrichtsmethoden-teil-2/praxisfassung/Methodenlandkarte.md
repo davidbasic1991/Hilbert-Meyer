@@ -75,7 +75,7 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 | T4-06 | Fragend-entwickelndes Gespräch |  | Erarbeitung | PL | Denkschritte aus eigener Kraft gehen | ≈ 10–20 Min. | mittel | gering |
 | T4-07 | Schülerdiskussion |  | Einstieg, Abschluss oder Zwischenschritt | PL | eigene Meinung bilden und begründen | ≈ 15–30 Min. | gering | hoch |
 | T4-08 | Pro-und-Kontra-Debatte |  | Erarbeitung / Anwendung | GA → PL | argumentieren, Positionen abwägen | 45–60 Min. | mittel | hoch |
-| T4-09 | Sprechmühle |  | Erfahrungen aktivieren oder Abschluss einer Sequenz | PL in Bewegung, wechselnde Paare | Austausch über Gelerntes und Erfahrungen | 15 bis max. 20 Min. | gering | mittel |
+| T4-09 | Sprechmühle |  | Erfahrungen aktivieren oder Abschluss einer Sequenz | PL in Bewegung, wechselnde Paare | Austausch über Gelerntes und Erfahrungen | 15 bis max. 20 Min. | mittel | mittel |
 
 ### T5 – Arbeitsblätter und Kooperatives Lernen
 
@@ -90,7 +90,7 @@ Die Landkarte hilft, schnell die passende Karte zu finden. Sie ersetzt die Karte
 | T5-07 | Partnerinterview |  | Vertiefung nach Plenum | EA → TA | Inhalt wiederholen und vertiefen | ≈ 15–20 Min. | gering | mittel |
 | T5-08 | Lerntempoduett |  | Erarbeitung, Übung | EA → TA | im eigenen Tempo arbeiten, Differenzierung | mind. 25 Min., bis 1 Lektion | mittel | hoch |
 | T5-09 | Gruppenpuzzle |  | Erarbeitung, Sicherung durch Test oder Produkt | EA → GA (Experten- und Stammgruppen) → PL; Test in EA | Lernen durch Lehren | 50–65 Min. ohne Eröffnung und Auswertung | hoch | hoch |
-| T5-10 | Gruppenrallye |  | Erarbeitung, Übung mit Quiz | GA (Teams) + EA (Test) | sich im Team unterstützen, Wissen sichern | ≈ 1–2 Lektionen | hoch | mittel |
+| T5-10 | Gruppenrallye |  | Erarbeitung, Übung mit Quiz | GA (Teams), dann Quiz | sich im Team unterstützen, Wissen sichern | ≈ 1–2 Lektionen | hoch | mittel |
 
 ### T6 – Spielformen und Komplexmethoden
 

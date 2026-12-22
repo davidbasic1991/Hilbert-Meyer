@@ -407,36 +407,19 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.2, S. 268.
 
 ### T3-11 Arbeitstechniken
 
-Arbeitstechniken sind die Fertigkeiten, mit denen Lernende in der Erarbeitung zu vorzeigbaren Ergebnissen kommen. Die folgende Sammlung dient zum Auswählen. Sie ist ein Überblick, kein Lehrplan, und unvollständig. Je nach Fach, Schulform und Schulstufe muss sie ergänzt werden, denn Kompetenzen sind immer an Fachgebiete gebunden.
-
-- **Angeleitetes Arbeiten:** Lesen, Nachschlagen, Zusammenfassen, Schreiben, Niederschriften und Protokolle verfassen, Zeichnen, handwerklich Arbeiten, Präsentieren (allein, im Tandem oder in der Gruppe).
-- **Selbstständiges Arbeiten:** Arbeitsschritte planen und umsetzen; Aufgaben selbstständig erledigen (z. B. Referat, Arbeitsmappe, Experiment); Informationen beschaffen und dokumentieren (Befragungen, Interviews, Beobachtungen, Tabellen); Logbücher, Lernlandkarten und Portfolios führen; digital arbeiten (Daten verwalten, im Internet recherchieren, Glaubwürdigkeit von Informationen klären, mit sozialen Medien angemessen umgehen, also Privatsphäre schützen und Mobbing melden); selbstständig üben (Lernstrategien nutzen, eigene Übungsaufgaben ausdenken); wissenschaftspropädeutisch arbeiten, also an wissenschaftliches Arbeiten herangeführt (Hypothesen formulieren, begründen oder widerlegen).
+Arbeitstechniken sind die Fertigkeiten, mit denen Lernende in der Erarbeitung zu vorzeigbaren Ergebnissen kommen. Zum angeleiteten Arbeiten gehören etwa Lesen, Nachschlagen, Zusammenfassen, Schreiben, Protokollieren, Zeichnen, handwerkliches Arbeiten und Präsentieren. Beim selbstständigen Arbeiten planen Lernende ihre Arbeitsschritte, beschaffen und dokumentieren Informationen, führen Portfolios und üben eigenständig. Hinzu kommen der kritische Umgang mit digitalen Medien und die Heranführung an wissenschaftliches Arbeiten, etwa durch Hypothesenbildung. Die Sammlung ist ein unvollständiger Überblick zum Auswählen, der nach Fach, Schulform und Schulstufe ergänzt werden muss.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.3, S. 268–269.
 
 ### T3-12 Lernstrategien
 
-Lernstrategien sind Vorgehensweisen, die Lernende bewusst einsetzen und steuern. Wer das tut, kann die nächste «Zone der Entwicklung» erreichen, also das, was als Nächstes erlernbar ist. Das Bewusstmachen heisst Metakognition (Nachdenken über das eigene Denken und Lernen). Fünf Bereiche gelten in der Literatur als die wichtigsten, die Liste ist nicht vollständig.
-
-- **Elaboration (Vertiefen):** ein Beispiel ausdenken, ein Bild oder eine Metapher bilden, in eigenen Worten formulieren, durch das Gegenteil verdeutlichen, an altes Wissen anknüpfen.
-- **Reduktion (Verdichten):** Oberbegriffe oder Kategorien bilden (wichtigste Teilstrategie), Lernpensum in Portionen teilen, Text auf Schlüsselsätze oder Schlüsselfragen kürzen, Mindmap oder Conceptmap anlegen.
-- **Wiederholung und Kontrolle:** prüfen, ob die Verdichtung zu plausiblen Ergebnissen geführt hat, Kontrollfragen ausdenken, eigene Fehler finden und korrigieren, Arbeitsplanung überdenken.
-- **Motivational-emotionale Stütze:** sich selbst Mut zusprechen.
-- **Ressourcenmanagement:** Arbeitsplatz herrichten, Lernwerkzeug bereithalten, Zeit einteilen.
+Lernstrategien sind bewusst eingesetzte und gesteuerte Vorgehensweisen, mit denen Lernende die nächste «Zone der Entwicklung» (das als Nächstes Erlernbare) erreichen können. Das Bewusstmachen heisst Metakognition, also Nachdenken über das eigene Denken und Lernen. Von den fünf wichtigsten Bereichen dient die Elaboration dem Vertiefen und die Reduktion dem Verdichten, vor allem durch Oberbegriffe. Dazu kommen Wiederholung und Kontrolle, etwa das Korrigieren eigener Fehler, sowie Mutzuspruch an sich selbst (motivational-emotionale Stütze). Das Ressourcenmanagement umfasst den hergerichteten Arbeitsplatz, bereitgehaltenes Lernwerkzeug und die Zeiteinteilung.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.4, S. 269–270.
 
 ### T3-13 Ideenkiste für Arbeitsergebnisse
 
-Arbeitsergebnisse sind die sichtbaren Lernprodukte. Beim Herstellen erwerben die Lernenden zugleich Fach-, Methoden-, Sozial- und Selbstkompetenzen. Die Ideenkiste sammelt Anregungen für handlungsorientierten Unterricht. Die für die Motivation wichtige Entscheidung über das angestrebte Ergebnis sollte, wenn möglich, mit den Lernenden gemeinsam fallen. Ergebnisse entstehen als Gegenstände (z. B. Arbeitsblatt, Aufsatz, Experiment), durch verbales Handeln (z. B. Gedicht aufsagen, Streitgespräch) oder durch Inszenierung (z. B. Debatte, Standbild). Die Ergebnisse sollten präsentiert (vor der Kleingruppe, der ganzen Klasse oder der Schulöffentlichkeit, → T11-13) und kritisch bewertet werden.
-
-- **Publikationen:** Aufsatzsammlung der Klasse, Flugblatt, Reportagen, selbst gedrucktes und gebundenes Buch.
-- **Bildliche Darstellungen:** Wandzeitung, Fotomontage, Video, Comic, Karikatur, Fries.
-- **Veranstaltungen:** Ausstellung, Elternabend, Basar für einen guten Zweck, Schatzsuche.
-- **Internetauftritte:** Schulwebsite mitgestalten, digitale Wettbewerbe.
-- **Demokratisches Handeln:** Schulversammlung, Eingabe an politische Vertretungen, Kooperation mit einem Naturschutzverein.
-- **Künstlerisch arbeiten:** nach Musik zeichnen oder tanzen, Pantomime, Hörspiel. Zum Beispiel können die Lernenden den Künstler Banksy nachahmen (100 Siebdrucke von Ratten mit Schablonen herstellen und heimlich mit Klebeband in der Schule verteilen).
-- **Modellieren und produzieren:** Grundriss der Schule, Stadtteilmodell, Wassermühle, Marionetten, Klassenraum gestalten.
+Arbeitsergebnisse sind die sichtbaren Lernprodukte, bei deren Herstellung die Lernenden Fach-, Methoden-, Sozial- und Selbstkompetenzen erwerben. Sie entstehen als Gegenstände (z. B. Experiment), durch verbales Handeln (z. B. Streitgespräch) oder durch Inszenierung (z. B. Standbild). Ideen sind zum Beispiel Flugblatt, Reportage, selbst gebundenes Buch, Wandzeitung, Video, Comic, Ausstellung, Elternabend, Basar, Schulwebsite, Schulversammlung, Eingabe an politische Vertretungen, Hörspiel, Pantomime, Stadtteilmodell oder Marionetten. Über das angestrebte Ergebnis, wichtig für die Motivation, wird möglichst gemeinsam mit den Lernenden entschieden. Die Ergebnisse sollten präsentiert (→ T11-13) und kritisch bewertet werden.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.3.5, S. 270–273.
 
@@ -490,7 +473,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 284.
 
 ### T3-22 Das Kreuz mit dem Organisationskram
 
-Organisatorische Aufgaben sind oft unvermeidbar. Sie kosten Unterrichtszeit und bringen keinen Lerngewinn, besonders Klassenlehrpersonen sind betroffen. Deshalb möglichst viele Organisationsaufgaben auslagern und den Rest so vorbereiten, dass er zügig erledigt ist. So kommt man schnell zur Erarbeitung des neuen Stoffs. Lehrpersonen, die während der Stunde viel Organisatorisches erledigen, haben nach empirischer Forschung (Rutter et al. 1980) deutlich mehr Disziplinschwierigkeiten als jene, die zügig zur Erarbeitung übergehen.
+Organisatorische Aufgaben sind oft unvermeidbar. Sie kosten Unterrichtszeit und bringen keinen Lerngewinn, besonders Klassenlehrpersonen sind betroffen. Deshalb möglichst viele Organisationsaufgaben auslagern und den Rest so vorbereiten, dass er zügig erledigt ist. Empirische Forschung (Rutter et al. 1980) spricht für einen zügigen Übergang zur Erarbeitung. Lehrpersonen, die in der Stunde viel Organisatorisches erledigen, haben deutlich mehr Disziplinschwierigkeiten.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.5, S. 285.
 
@@ -514,29 +497,12 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.6, S. 285–28
 
 ### T3-25 Üben: Techniken
 
-Je nach Zweck und Gegenstand braucht das Üben andere Techniken.
-
-- **Automatisierung:** oft «stumpfes Üben» genannt, muss aber nicht stumpf und langweilig sein, etwa bei Vokabeln, Noten und Formeln. Üben und Wiederholen sind hier nahezu identisch.
-- **Vertiefendes Üben:** geht über blosse Wissensaneignung hinaus. Hinzu kommt individuelles Vertiefen zu Hause oder in der Peergroup (Lerngruppe Gleichaltriger).
-- **Anwendung:** neues Wissen praktisch erproben und träges Wissen (Wissen, das nicht genutzt wird) in belangreiches Wissen und Können verwandeln. Anregungen dazu → T3-11.
-- **Üben durch Transfer:** die anspruchsvollste Form, sie muss selbst geübt werden.
-
-Das Auswendiglernen von Gedichten zeigt gut, dass sich der Lerngegenstand erst im Üben endgültig erschliesst.
+Je nach Zweck und Gegenstand braucht das Üben andere Techniken. Die Automatisierung, etwa von Vokabeln, Noten oder Formeln, gleicht fast dem Wiederholen und muss trotz des Etiketts «stumpfes Üben» nicht langweilig sein. Vertiefendes Üben geht über blosse Wissensaneignung hinaus, auch individuell zu Hause oder in der Peergroup (Lerngruppe Gleichaltriger). Die Anwendung erprobt neues Wissen praktisch und verwandelt träges, also ungenutztes Wissen in belangreiches Können (→ T3-11). Am anspruchsvollsten ist das Üben durch Transfer, das selbst geübt werden muss.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.6, S. 286.
 
 ### T3-26 Üben: Ratschläge
 
-Damit Üben gelingt, brauchen die Lernenden Zeit, einen gewissen Eifer (er fehlt oft, kommt aber nach ersten Erfolgen manchmal beim Üben) und Übe-Kompetenz, also basale Lernstrategien und die Fähigkeit, über das eigene Üben nachzudenken. Die Ratschläge für das Üben im Unterricht und zu Hause gelten als empirisch abgesichert.
-
-- **Positive Haltung fördern:** Die Lernenden erleben den Erfolg selbst und überlegen, warum sie erfolgreich waren.
-- **Lernausgangslage beachten und differenzieren:** Nicht alle brauchen dieselben Übungsaufgaben.
-- **Loben, aber nicht übertreiben:** Sonst sinkt die intrinsische Motivation (Freude an der Sache selbst).
-- **Übe-Rhythmen entwickeln:** Eine feste Zeit einführen, denn Regelmässigkeit ist wichtig. Kurze Phasen eignen sich für Vokabeln, Kopfrechnen und Aufwärmen im Sport, längere für komplexe MINT-Aufgaben (Mathematik, Informatik, Naturwissenschaften, Technik) sowie ästhetische und handwerklich-technische Fächer. Für rhythmisiertes gegenüber geballtem Üben nennt Hattie (2013) eine Effektstärke von d = 0,71; d misst, wie stark eine Massnahme den Lernerfolg steigert. (Zur Einordnung von Effektstärken → B2.)
-- **Internet und Lernplattformen nutzen:** Erklärvideos, Vokabelchecks, Chats, Blogs, Messenger und Lernspiele für genau definierte Inhalte erlauben individuelle Lernpfade und Rhythmen.
-- **Ablenkung im Unterricht und vor allem zu Hause reduzieren:** Neue, aufregende Inhalte direkt nach dem Lernen überlagern das Eingeprägte und senken den Lernerfolg.
-- **Übetechniken für zu Hause besprechen:** Die Lehrperson spricht mit der Klasse darüber, was besonders Lernenden aus bildungsfernen Elternhäusern hilft. Dazu gehört eine «übefreundliche Lernumgebung» (ruhiger Platz, wenig Ablenkung, Belohnungen).
-
-Übe-Strategien und Gesetzmässigkeiten werden zum Unterrichtsthema gemacht. Im Ganztagsunterricht ist das Standard, es sollte es auch in Halbtagsschulen sein.
+Üben braucht Zeit, Eifer (der manchmal erst mit ersten Erfolgen kommt) und Übe-Kompetenz, also basale Lernstrategien und Nachdenken über das eigene Üben. Empirisch abgesichert sind Ratschläge wie positive Haltung fördern, differenzieren, massvoll loben, feste Übe-Rhythmen entwickeln und Ablenkung reduzieren. Hattie (2013) nennt für rhythmisiertes gegenüber geballtem Üben d = 0,71, ein Mass dafür, wie stark der Lernerfolg steigt. (Zur Einordnung von Effektstärken → B2.) Für zu Hause hilft eine mit der Klasse besprochene «übefreundliche Lernumgebung», besonders Lernenden aus bildungsfernen Elternhäusern.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 8.6, S. 286–288.

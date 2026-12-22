@@ -224,7 +224,7 @@ Gebraucht werden Texte, Tafel und Medien. Im Vorlesungs-Mix dauert der Vortrag 4
 
 ### Was die Forschung sagt
 
-Nach Hattie und Zierer (2020) erreicht die Direkte Instruktion eine Effektstärke von d = 0,45 (S. 441). Dabei misst d, wie stark eine Massnahme den Lernerfolg im Schnitt steigert. Meyer/Junghans stufen den Wert als «leidlich gut» ein. Für den Unterricht heisst das: Der Wert spricht weder gegen noch für die Direkte Instruktion. Sie bleibt eine von fünf Grundformen, die in ausgewogener Mischung angeboten werden sollen. (Zur Einordnung von Effektstärken → B2.)
+Nach Hattie und Zierer (2020) erreicht die Direkte Instruktion eine Effektstärke von d = 0,45 (S. 441). Dabei misst d, wie stark eine Massnahme den Lernerfolg im Schnitt steigert. Meyer/Junghans stufen den Wert als «leidlich gut» ein. Für den Unterricht heisst das: Die Direkte Instruktion bleibt eine von fünf Grundformen, die in ausgewogener Mischung angeboten werden sollen. (Zur Einordnung von Effektstärken → B2.)
 
 ### Beispiel
 
@@ -613,8 +613,7 @@ Gute Projekte lassen sich an sechs Massstäben messen. Viele Projekttage und -wo
 
 Weitere Hinweise:
 - **Produkt mit Wert planen:** Das Produkt hat Gebrauchs- und Tauschwert und kann auch Dritte ausserhalb der Schule ansprechen. Regelmässige Reflexionsphasen einplanen.
-- **Anspruch und Vorbereitung prüfen:** Projekte sind oft anspruchslos und schlecht vorbereitet.
-- **Schülerpräferenz nicht überschätzen:** Vermutet wird, dass Lernende Projekte dem verkopften Regelunterricht vorziehen, weil sie endlich etwas Praktisches tun können. Belegt ist das nicht.
+- **Anspruch und Vorbereitung prüfen:** Projekte sind oft anspruchslos und schlecht vorbereitet. Vermutlich ziehen Lernende sie auch deshalb dem verkopften Regelunterricht vor. Belegt ist das nicht.
 - **Image-Problem ernst nehmen:** Projekte gelten bei Lernenden und Kollegium oft erst nach der Zeugniskonferenz vor den Ferien als sinnvoll.
 - **Mehr Raum geben:** An vielen Schulen ist der Anteil der Projektarbeit bescheiden. Feste Zeitkontingente helfen.
 
@@ -1040,7 +1039,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.4, S. 436.
 
 ### T11-19 Runder Tisch
 
-Der Runde Tisch ist ein Konzept des Schweizer Psychologen Fritz Oser (1937–2019). Konflikte sollen in ethischen Diskursen gelöst werden. Ein realistischer Diskurs ist ein Gespräch, in dem alle Sichtweisen einbezogen werden. Dafür unterbricht die Lehrperson die Sacharbeit und klärt den Vorfall mit der Klasse; wird etwa jemand für eine falsche Antwort ausgelacht, bleibt es nicht beim eigenen Urteil. Gemeinsam wird besprochen, wie der Vorfall aus verschiedenen Perspektiven zu beurteilen ist und welche Regeln künftig gelten; der Runde Tisch dient als Lerngerüst der Einrichtungsarbeit (→ T11-02).
+Der Runde Tisch, ein Konzept des Schweizer Psychologen Fritz Oser (1937–2019), dient als Lerngerüst der Einrichtungsarbeit (→ T11-02). Konflikte sollen in ethischen Diskursen gelöst werden, die alle Sichtweisen einbeziehen. Wird etwa jemand für eine falsche Antwort ausgelacht, unterbricht die Lehrperson die Sacharbeit und belässt es nicht beim eigenen Urteil. Gemeinsam wird dann geklärt, wie der Vorfall zu beurteilen ist und welche Regeln künftig gelten.
 
 Zum Weiterlesen: Oser (1998).
 
@@ -1048,7 +1047,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.1, S. 423.
 
 ### T11-20 Klassenstunden, Klassenrat und Klassenämter
 
-Klassenstunden sind regelmässige Sitzungen für Klassenangelegenheiten, Klassenämter wie die Wahl der Klassensprecherin lassen Lernende Verantwortung übernehmen. Weitere Beispiele sind Verantwortliche für den Blumenschmuck oder die Frühstückspause. Das gehört zur Einrichtungsarbeit (→ T11-02), die 5 bis 20 Prozent des Gesamtunterrichts ausmacht. Wer sie ernsthaft betreibt, stärkt im Kleinen die Demokratie im Unterricht.
+Klassenstunden sind regelmässige Sitzungen für Klassenangelegenheiten. Klassenämter wie die Wahl der Klassensprecherin oder die Verantwortung für den Blumenschmuck lassen Lernende Verantwortung übernehmen. Diese Einrichtungsarbeit (→ T11-02), die 5 bis 20 Prozent des Gesamtunterrichts ausmacht, stärkt bei ernsthafter Umsetzung im Kleinen die Demokratie im Unterricht.
 
 Zum Weiterlesen: Brügelmann et al. (2021).
 
@@ -1080,7 +1079,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.2, S. 425.
 
 ### T11-25 Vorlesungs-Mix
 
-Dieses Modell ist eine Vorlesung mit nachfolgendem individualisierendem und kooperativem Lernen. An einigen Gymnasien wird es erprobt; zur Wirkung wird nichts berichtet. Mehrere Jahrgänge werden zusammengefasst, ein Wochentag wird ausgegliedert, und eine Lehrperson hält eine 45-minütige Vorlesung. Danach arbeiten die Lernenden nach dem Schema Think-Pair-Share erst allein, dann in Kleingruppen (→ T5-03). In der letzten Stunde stellen sie die Ergebnisse im Plenum vor.
+Dieses an einigen Gymnasien erprobte Modell, zu dessen Wirkung nichts berichtet wird, verbindet eine Vorlesung mit individualisierendem und kooperativem Lernen. Mehrere Jahrgänge werden zusammengefasst, ein Wochentag wird ausgegliedert, und eine Lehrperson hält eine 45-minütige Vorlesung. Danach arbeiten die Lernenden nach dem Schema Think-Pair-Share erst allein, dann in Kleingruppen (→ T5-03). In der letzten Stunde stellen sie die Ergebnisse im Plenum vor.
 
 Zum Weiterlesen: Roth & Koop (2014).
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 11.2.2, S. 425.

@@ -229,7 +229,7 @@ Nach der Frage wartet die Lehrperson zehn Sekunden, manchmal eine ganze Minute (
 - **Wenige, gute Fragen stellen:** Nicht das Fragen, das Übermass ist das Problem.
 - **Offen fragen:** Die Lehrperson will mehr wissen, statt alles besser zu wissen, und entwickelt so die Fragehaltung der Lernenden.
 - **Osterhasenpädagogik vermeiden:** Diethelm Wahl karikiert so das Fragen: Die Lehrperson versteckt die Lösung in einer Fragenkette, bis die Lernenden die vorgesehene Stelle finden.
-- **Nicht verschachteln:** Teilfragen mit Sachinformationen überfordern. Besser präzise fragen, gelassen abwarten.
+- **Nicht verschachteln:** Eine Frage nicht in Teilfragen zerlegen und mit Sachinformationen garnieren. Besser präzise fragen, gelassen abwarten.
 - **Nicht umformulieren:** Berufseinsteigende formulieren unverstandene Fragen gern neu, manchmal zweimal. Besser die erste Frage wiederholen, Zeit geben.
 - **Keine Suggestivfragen:** Sie verpacken eine Zustimmungsaufforderung in eine Frage.
 - **Nase-Pul-Fragen meiden:** Gemeint sind diffuse Fragen, auf die eine ganz konkrete Antwort erwartet wird; man bohrt nach, bis sie fällt.
@@ -477,7 +477,7 @@ Die Beseitigung von Störungen bedeutet viel Mehrarbeit: aufwendigere Vorbereitu
 - **Sicht- und Tiefenstruktur:** Eine Schülerin stört bei der Arbeit. Für die Tiefenstruktur wird gefragt: Langweilt sie sich, ist sie undiszipliniert oder sucht sie Anerkennung? Gleiches Störverhalten kann bei einem Kind Unterforderung, bei einem anderen Überforderung bedeuten.
 - **Verschlüsselte Botschaft:** Ein störender Schüler will vielleicht Zuwendung, weil er zu Hause gelernt hat, dass sie so zu bekommen ist. Oder er rächt sich für eine als ungerecht erlebte Behandlung oder testet in der Pubertät seine Grenzen aus.
 - **Normabweichungen:** Das Klingeln zur Pause ist objektiv eine Störung, gilt aber nicht so. Geringfügig sind etwa ein Kind, das drauflos plappert, eine Schülerin ohne Schreibgerät oder eine Lehrperson, die die Stunde nie pünktlich beendet. Schwerwiegend sind etwa eine betrunkene Lehrperson oder Mobbing.
-- **Rat einholen:** Hilbert Meyer kämpfte als Junglehrer über ein Jahr mit Störungen. Seine frühere Klassenlehrerin besuchte den Unterricht. Nach 45 Minuten sagte sie sinngemäss, nicht die Klasse sei das Problem, er trage mit Ungeduld und Hektik die Unruhe hinein. Er liess sich mehr Zeit, gab klarere Arbeitsaufträge, und nach einigen Wochen half das.
+- **Rat einholen:** Hilbert Meyer kämpfte als Junglehrer über ein Jahr mit Störungen. Seine frühere Klassenlehrerin besuchte den Unterricht. Nach 45 Minuten sagte sie sinngemäss, nicht die Klasse sei das Problem, er trage mit Ungeduld und Hektik die Unruhe hinein. Er gab mehr Zeit und klarere Arbeitsaufträge, und nach einigen Wochen half das.
 - Beispiel Schummeln: → T1-01.
 
 Zum Weiterlesen: Kounin (2006).
@@ -594,7 +594,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 231–23
 
 ### T1-11 Etwas zeigen
 
-Die Lehrperson bringt einen Gegenstand mit oder führt vor, wie etwas funktioniert. Damit ist die Aufmerksamkeit der Klasse fast immer sicher. Das Zeigen gilt als pädagogische «Ur-Geste» (eine sehr alte, grundlegende Form des Lehrens). Berufsanfängerinnen und Berufsanfänger sollten diese Technik häufig nutzen. Als Gegenstände eignen sich z. B. ein Klumpen Rohöl, ein Sonnenkollektor, ein 300 Jahre altes Buch, altes Werkzeug oder eine an Umweltgiften verendete Schleiereule. Der Auftritt kann schon beim Betreten des Raums beginnen, etwa mit einem Hinweis, man habe etwas mitgebracht.
+Die Lehrperson bringt einen Gegenstand mit oder führt vor, wie etwas funktioniert. Damit ist die Aufmerksamkeit der Klasse fast immer sicher. Das Zeigen gilt als pädagogische «Ur-Geste» (eine sehr alte, grundlegende Form des Lehrens) und empfiehlt sich besonders für Berufsanfängerinnen und Berufsanfänger. Als Gegenstände eignen sich z. B. ein Klumpen Rohöl, ein Sonnenkollektor, ein 300 Jahre altes Buch, altes Werkzeug oder eine an Umweltgiften verendete Schleiereule. Der Auftritt kann schon beim Betreten des Raums beginnen, etwa mit einem Hinweis, man habe etwas mitgebracht.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 199.
 
@@ -624,7 +624,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 200.
 
 ### T1-16 Vergrössern und Verkleinern
 
-Ein Sachverhalt wird grösser oder kleiner dargestellt, damit man ihn besser erfassen kann. Vergrössern macht Phänomene sichtbar, die man mit blossem Auge nicht erkennt, und weckt Neugier, etwa bei Schwungübungen mit den Armen im Schreiblehrgang. Verkleinern hilft, wenn die Lernenden vor lauter Einzelheiten das Ganze aus dem Blick verlieren, etwa beim schriftlichen Dividieren, bei Überblickskarten und Übersichtsskizzen. Bei der Fliehkraft liegen zwei Schokoladenstücke auf einem Plattenteller, eines in der Mitte und eines am Rand. Welches bewegt sich schneller? Die Antworten sind oft falsch, bis die Kinder selbst rotieren, z. B. auf einem Drehkarussell oder mit einem Besenstiel; die meisten Kinder, auch die leistungsschwächeren, können die Frage erst danach beantworten.
+Ein Sachverhalt wird grösser oder kleiner dargestellt, damit man ihn besser erfassen kann. Vergrössern macht für das blosse Auge Unsichtbares sichtbar und weckt Neugier, etwa bei Schwungübungen mit den Armen im Schreiblehrgang. Verkleinern verschafft Überblick, wenn Einzelheiten das Ganze verdecken, etwa beim schriftlichen Dividieren oder mit Übersichtsskizzen und Überblickskarten. Bei der Fliehkraft wird gefragt, welches von zwei Schokoladenstücken auf einem Plattenteller sich schneller bewegt: in der Mitte oder am Rand. Die meisten Kinder können dies erst beantworten, nachdem sie selbst rotiert sind, z. B. auf einem Drehkarussell oder mit einem Besenstiel.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 200–201.
 
@@ -642,7 +642,7 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 202.
 
 ### T1-19 Abstrahieren und Konkretisieren
 
-Abstrahieren heisst, vom Einzelfall zum allgemeinen Zusammenhang zu kommen. Konkretisieren heisst, ein allgemeines Prinzip an Beispielen durchzudenken. Verknüpft man beide Schritte geschickt, gewinnen die Lernenden Stück für Stück Klarheit über Struktur, Funktion und Bedeutung eines Gegenstands. Es gibt zwei Vorgehensweisen ohne feste Schrittfolge: induktiv (vom Einzelnen zum Allgemeinen) und deduktiv (vom Allgemeinen zum Einzelnen). Induktiv entwickelt man an konkreten Beispielen eine Problemsicht und leitet daraus den übergreifenden Sinnzusammenhang ab. Deduktiv steht ein Gesetz, Prinzip oder Schema am Anfang und wird an Beispielen durchdacht. Welche Vorgehensweise passt, hängt vom Thema ab; bei bestimmten Themen ist das deduktive Vorgehen von Vorteil.
+Abstrahieren (vom Einzelfall zum Allgemeinen) und Konkretisieren (ein Prinzip an Beispielen durchdenken) schaffen, geschickt verknüpft, schrittweise Klarheit über Struktur, Funktion und Bedeutung eines Gegenstands. Induktiv (vom Einzelnen zum Allgemeinen) entwickelt man an Beispielen eine Problemsicht und leitet daraus den übergreifenden Sinnzusammenhang ab. Deduktiv (vom Allgemeinen zum Einzelnen) steht ein Gesetz, Prinzip oder Schema am Anfang und wird an Beispielen durchdacht. Welche Vorgehensweise passt, hängt vom Thema ab, eine feste Schrittfolge gibt es nicht. Bei bestimmten Themen ist das deduktive Vorgehen von Vorteil.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.3, S. 202.
 
@@ -696,13 +696,13 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
 
 ### T1-28 Beteiligungsrituale: Sprechsteinrunde
 
-Beteiligungsrituale sind eingeübte Techniken, mit denen die Gesprächsbeteiligung planmässig geregelt wird. Die Sprechsteinrunde gibt allen gleiche Chancen, sich zu äussern. Die Lehrperson stellt eine präzise Frage, und ein Gegenstand (z. B. ein Stein oder eine Glaskugel) geht im Stuhlkreis oder in Tischreihen reihum. Nur wer ihn in der Hand hält, spricht in Ich-Form. Wer nichts sagen will, reicht ihn ohne Kommentar weiter. Die Technik muss eingeführt und geübt werden, schon in Grundschulklassen. Sie eignet sich im Unterrichtsgespräch, als Einstieg oder als Blitzlicht am Tages- oder Einheitsende. → T2-17, → T7-02; verwandt: → T1-29.
+Die Sprechsteinrunde ist ein Beteiligungsritual mit gleichen Chancen für alle, das schon in Grundschulklassen eingeführt und geübt werden kann. Nach einer präzisen Frage der Lehrperson geht ein Gegenstand (z. B. Stein oder Glaskugel) im Stuhlkreis oder in Tischreihen reihum. Nur wer ihn hält, spricht in Ich-Form oder reicht ihn ohne Kommentar weiter. Die Technik passt ins Unterrichtsgespräch, als Einstieg oder als Blitzlicht am Tages- oder Einheitsende. → T2-17, → T7-02; verwandt: → T1-29.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207 (Ausführung in 8.2.3, S. 256 und 9.8.2, S. 368).
 
 ### T1-29 Beteiligungsrituale: Redekette
 
-Bei der Redekette wird das Rederecht von Person zu Person weitergegeben, im Unterrichtsgespräch nach einer gestellten Frage. Die Lehrperson nimmt die erste Schülerin oder den ersten Schüler dran. Diese Person äussert sich und gibt das Wort an eine Person ihrer Wahl ab. Auch hier gilt: einführen und üben, was schon in Grundschulklassen geht. Es kann passieren, dass immer dieselben Personen drankommen, etwa die Freundin oder der Freund. Dann hilft es, dies mit den Lernenden zu besprechen. Verwandt: → T1-28.
+Bei der Redekette nimmt die Lehrperson nach einer Frage im Unterrichtsgespräch die erste Schülerin oder den ersten Schüler dran. Diese Person äussert sich und gibt das Wort an eine Person ihrer Wahl ab. Die Technik muss eingeführt und geübt werden, was schon in Grundschulklassen geht. Kommen immer dieselben Personen dran, etwa die Freundin oder der Freund, hilft ein Gespräch darüber mit den Lernenden. Verwandt: → T1-28.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 207.
 
@@ -726,31 +726,31 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.4, S. 208.
 
 ### T1-33 Kleines Experiment: Stunde ohne ein Wort der Lehrperson
 
-Die Idee: Die Lernenden sprechen während einer ganzen Stunde, die Lehrperson sagt selbst kein einziges Wort. Der Versuch sollte einmal selbst ausprobiert werden. Der Zeitbedarf entspricht nach Aussage eines Kollegen dem einer «normalen» Stunde zum Thema. Er hielt in einer 6. Klasse eine Geografiestunde zur Herkunft der Findlinge in der Lüneburger Heide, ohne selbst zu sprechen. Eine Studierendengruppe beobachtete die Stunde: Sie verlief völlig komplikationslos, die Lernenden waren begeistert.
+In diesem Versuch, den man einmal selbst ausprobieren sollte, sprechen die Lernenden eine ganze Stunde, die Lehrperson sagt kein Wort. Der Zeitbedarf entspricht nach Aussage eines Kollegen dem einer «normalen» Stunde zum Thema. Er hielt so in einer 6. Klasse eine Geografiestunde zur Herkunft der Findlinge in der Lüneburger Heide. Laut der beobachtenden Studierendengruppe verlief die Stunde völlig komplikationslos und mit begeisterten Lernenden.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.6.3, S. 218.
 
 ### T1-34 Kleines Experiment: Blickkontakt beim Kopfrechnen
 
-Die Lehrperson schaut einem Kind in die Augen und stellt ihm eine Kopfrechenaufgabe, etwa einem Zehnjährigen: 15 mal 21. Der Junge wendet den Blick sofort ab, konzentriert sich und sucht den Blickkontakt erst wieder, wenn er ein Ergebnis hat. Der Versuch zeigt: Wer eine schwierige Aufgabe löst, kann kaum zugleich in die Augen schauen, weil das Gehirn zu stark belastet wird. Ein abgewendeter Blick ist deshalb nicht automatisch Ausweichen. Er wird schnell so gedeutet, im schlimmeren Fall als Leistungsverweigerung, was oft unangemessen ist. Blickabwendungen sollten richtig gedeutet werden. → T1-07.
+Die Lehrperson schaut einem Kind in die Augen und stellt ihm eine Kopfrechenaufgabe, etwa einem Zehnjährigen: 15 mal 21. Der Junge wendet den Blick sofort ab und sucht den Blickkontakt erst wieder, wenn er ein Ergebnis hat. Wer eine schwierige Aufgabe löst, kann kaum zugleich in die Augen schauen, weil das Gehirn zu stark belastet wird. Ein abgewendeter Blick ist deshalb nicht automatisch Ausweichen oder gar Leistungsverweigerung, obwohl er oft vorschnell so gedeutet wird. → T1-07.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.6.5, S. 223.
 
 ### T1-35 Rückmeldung zur eigenen Körpersprache
 
-Die eigene Körpersprache wird von Kolleg*innen oder Mentor*innen beobachtet, der Unterricht wird eventuell auf Video aufgenommen und danach gründlich besprochen. Ziel ist, die eigene Wirkung bewusst zu machen sowie Stärken und Schwächen zu erkennen. Danach lässt sich an leicht steuerbaren Bausteinen arbeiten: Blickverhalten, Gestik (Handbewegungen) und Proxemik (Bewegung im Raum, Abstand zu anderen). Körpersprache lässt sich nicht beliebig umbauen, es geht nicht darum, sich neu zu erfinden; schon viel ist erreicht, wenn man sie kennt und im Unterricht beachtet. Lehrpersonen bemerken Widersprüche zwischen Verbal- und Körpersprache meist nicht, deshalb ist gelegentliche Supervision (Begleitung mit Rückmeldung durch eine erfahrene Person) geboten; ein Bücherstudium ersetzt die Rückmeldung nicht. → T1-07.
+Kolleg*innen oder Mentor*innen beobachten die eigene Körpersprache, eventuell mit Videoaufnahme, und besprechen danach gründlich Wirkung, Stärken und Schwächen. Anschliessend lässt sich an leicht steuerbaren Bausteinen arbeiten: Blickverhalten, Gestik (Handbewegungen) und Proxemik (Bewegung im Raum, Abstand zu anderen). Neu erfinden muss man sich nicht: Schon viel ist erreicht, wenn man die eigene Körpersprache kennt und im Unterricht beachtet. Widersprüche zwischen Verbal- und Körpersprache bleiben meist unbemerkt, deshalb ist gelegentliche Supervision (Rückmeldung einer erfahrenen Person) geboten, die kein Bücherstudium ersetzt. → T1-07.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.6 (S. 211, 222, 225).
 
 ### T1-36 Rat einholen
 
-Bei häufigen Störungen holt die Lehrperson eine vertraute Kollegin, einen Kollegen oder die Seminarleitung in den Unterricht; die grosse Pause eignet sich dafür nicht. Die Person erhält einen gezielten Beobachtungsauftrag und nennt nach der Stunde, welche Ursachen sie für ausschlaggebend hält und was sie an der Stelle der Lehrperson täte. Gemeinsam klären beide, welche Ursachen die Lehrperson selbst verantwortet, und vereinbaren erste Schritte. Dafür braucht es Ehrlichkeit, und die Beseitigung der Störungen kostet viel Mehrarbeit, etwa aufwendigere Vorbereitung und mehr Gespräche mit Lernenden und Eltern. Tröstende Sätze wie «Der ältere Bruder war genauso» sowie Pauschalaussagen über eine schwierige soziale Lage helfen nicht; man fragt, was genau dahintersteckt. Analyse: → T1-09.
+Bei häufigen Störungen holt die Lehrperson eine vertraute Kollegin, einen Kollegen oder die Seminarleitung in den Unterricht, denn die grosse Pause eignet sich dafür nicht. Die Person beobachtet mit gezieltem Auftrag und nennt danach die aus ihrer Sicht entscheidenden Ursachen und was sie selbst täte. Gemeinsam wird ehrlich geklärt, welche Ursachen die Lehrperson selbst verantwortet, und erste Schritte werden vereinbart. Das kostet Mehrarbeit, etwa für die Vorbereitung und für Gespräche mit Lernenden und Eltern. Tröstende Sätze und Pauschalaussagen über eine schwierige soziale Lage helfen nicht. Analyse: → T1-09.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 228–229 (Fussnote 25 auf S. 229); S. 231 und 233.
 
 ### T1-37 Lernvertrag
 
-Der Lernvertrag ist eine Vereinbarung zwischen der Lehrperson und einzelnen Lernenden. Er kann manchmal helfen, Störungen vorzubeugen (Prävention: Massnahmen, bevor etwas passiert). Ein Beispiel: Eckehart findet den Unterricht langweilig. In ausgewählten Phasen darf er das Thema selbstständig bearbeiten. Dafür verpflichtet er sich, hin und wieder Mitschülerinnen und Mitschülern zu helfen. Als weitere Vorbeugung kommt mehr innere Differenzierung in Frage (Aufgaben und Hilfen, abgestimmt auf unterschiedliche Lernstände in derselben Klasse). → T1-40.
+Der Lernvertrag ist eine Vereinbarung zwischen der Lehrperson und einzelnen Lernenden, die manchmal hilft, Störungen vorzubeugen. Beispiel: Eckehart findet den Unterricht langweilig und darf in ausgewählten Phasen das Thema selbstständig bearbeiten. Dafür verpflichtet er sich, hin und wieder Mitschülerinnen und Mitschülern zu helfen. Vorbeugen kann auch mehr innere Differenzierung (auf unterschiedliche Lernstände abgestimmte Aufgaben und Hilfen). → T1-40.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 232 und 233.
 
@@ -768,13 +768,13 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 232.
 
 ### T1-40 Prävention: früher da sein, mehr Differenzierung
 
-Vorbeugung verringert Störungsanlässe, indem der Unterricht didaktisch und methodisch verändert wird. Fünf Minuten vor Stundenbeginn im Klassenraum zu sein und kleine Dinge zu regeln, kann beruhigend wirken. Sinnvoll kann auch mehr innere Differenzierung sein: Aufgaben und Hilfen, die auf unterschiedliche Lernstände in derselben Klasse abgestimmt sind. Eine andere Form der Vorbeugung zeigt eine konventionelle Sportstunde: Sie beginnt mit fünf Minuten, in denen die Kinder in der Turnhalle toben und kreischen dürfen. Zumindest vor 50 Jahren wirkte das vorbeugend, der aufgestaute Bewegungsdrang war abgebaut. Ebenfalls zur Vorbeugung: → T1-37.
+Vorbeugung verringert Störungsanlässe, indem der Unterricht didaktisch und methodisch verändert wird. Fünf Minuten vor Stundenbeginn im Klassenraum zu sein und kleine Dinge zu regeln, kann beruhigend wirken. Sinnvoll kann auch mehr innere Differenzierung sein, also auf unterschiedliche Lernstände abgestimmte Aufgaben und Hilfen. In einer konventionellen Sportstunde durften die Kinder zuerst fünf Minuten toben und kreischen, was zumindest vor 50 Jahren den Bewegungsdrang vorbeugend abbaute. Ebenfalls zur Vorbeugung: → T1-37.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 232.
 
 ### T1-41 Beziehungspflege nach einer Störung
 
-Nach einer Störung wird die Beziehung zur störenden Person wieder in Ordnung gebracht, mit einem freundlichen Wort, in einem Einzelgespräch oder einem Gespräch in der Pause. Die Lernenden sollen merken, dass sich das Eingreifen auf das Verhalten richtet und nicht gegen die Person. Man zeigt allen Respekt, auch der störenden Person, und erwartet gerade deshalb, dass sie die Regeln der Klassengemeinschaft akzeptiert. Möglich ist auch, die ganze Klasse an die vereinbarten Spielregeln zu erinnern. Ein Beispiel: Jakobs Mutter, die keiner Einladung gefolgt ist, steht an der Klassentür. Die Lehrperson vertröstet sie, würdigt den Besuch kurz, zeigt Freude und vereinbart sofort einen Termin. → T1-43.
+Nach einer Störung wird die Beziehung wieder in Ordnung gebracht, etwa mit einem freundlichen Wort, einem Einzelgespräch oder einem Pausengespräch. Die störende Person soll Respekt erfahren und merken, dass sich das Eingreifen nur auf ihr Verhalten richtet. Gerade deshalb wird erwartet, dass sie die Regeln der Klassengemeinschaft akzeptiert. Auch die ganze Klasse lässt sich an die vereinbarten Spielregeln erinnern. Steht etwa Jakobs Mutter, die keiner Einladung gefolgt ist, an der Klassentür, würdigt man den Besuch kurz freudig und vereinbart sofort einen Termin. → T1-43.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 231–233.
 
@@ -786,6 +786,6 @@ Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 232.
 
 ### T1-43 Konfliktregulierung verschieben (in die Pause)
 
-Konfliktregulierung meint, einen Konflikt zu klären und zu erledigen; nicht jede Störung verlangt dabei eine sofortige Reaktion. Es kann klüger sein, über eine Massnahme erst in der nächsten Pause zu entscheiden. Blitzschnell ist nur zu entscheiden, ob sofort reagiert werden muss oder die Bearbeitung des Konflikts verschoben werden kann. Der Aufschub darf nicht zum Nichtstun werden: Alles zu schlucken ist keine Lösung, weil Nichtstun regelmässig zur Eskalation (Zuspitzung) führt. Angekündigte Massnahmen müssen umgesetzt werden, Inkonsequenz ist unbedingt zu vermeiden. In den Pausen lässt sich das Gespräch mit störenden Lernenden suchen. → T1-41; Beispiel Schummeln: → T1-01.
+Konfliktregulierung heisst, einen Konflikt zu klären und zu erledigen, was nicht immer sofort geschehen muss. Blitzschnell ist nur zu entscheiden, ob sofort reagiert wird oder Entscheidung und Gespräch bis zur nächsten Pause warten können. Zum Nichtstun darf der Aufschub nicht werden, denn das führt regelmässig zur Eskalation (Zuspitzung). Angekündigte Massnahmen müssen umgesetzt werden, Inkonsequenz ist unbedingt zu vermeiden. → T1-41; Beispiel Schummeln: → T1-01.
 
 Fundstelle: Meyer/Junghans, *Unterrichtsmethoden II*, Abschnitt 7.7, S. 228 (Fazit auf S. 233; Pausengespräch S. 231).

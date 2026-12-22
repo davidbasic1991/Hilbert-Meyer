@@ -34,7 +34,7 @@ EA = Einzelarbeit, TA = Tandem (zu zweit), GA = Gruppenarbeit, PL = Plenum (ganz
 
 ### Wirkungsangaben lesen
 
-Werte wie «d = 0,61» sind Effektstärken. Sie geben Orientierung, aber keine Rangliste. Wie weit sie tragen, erklärt der Hinweis «Was Effektstärken leisten – und was nicht» in Teil B, Abschnitt B2.
+Werte wie «d = 0,61» sind Effektstärken. Sie geben Orientierung, aber keine Rangliste. Seitenzahlen in diesen Abschnitten, zum Beispiel «(S. 323)», meinen das Grundlagenwerk von Meyer und Junghans. Wie weit die Werte tragen, erklärt der Hinweis «Was Effektstärken leisten – und was nicht» in Teil B, Abschnitt B2.
 
 ### Weitere Teile
 
